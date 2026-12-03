@@ -26,4 +26,4 @@ Valores médios por coleção, calculados a partir dos `*_avaliacao.json`.
 - **NORMA-5421 (0,664 no último ciclo, 0,994 no ciclo 3):** perde 81 nós porque o `offset_fim` do inciso `VIII` foi localizado numa frase idêntica 11 mil caracteres adiante (camada exata do `anchor.py`).
 - **Análise completa:** nota do Vault `Mestrado/Avaliação/Resultados e erros — 43 documentos.md`.
 
-**Organização:** `{grupo}/{KEY}/{KEY}*`. Os `.log` ficam fora do git.
+**Organização:** `{grupo}/{KEY}/{KEY}*`. Os `.log` ficam fora do git. Os arquivos da sec-rules saíram da árvore em 03/12/2026 e estão no commit `7325e94`; a linha dela na tabela fica como registro.
