@@ -1,8 +1,8 @@
 """
 grafico_metricas.py — média de todas as métricas de `avaliar.py` num conjunto de documentos.
 
-Lê o `{KEY}_avaliacao.json` de cada subpasta de `--resultados` que tenha um (rode
-`avaliar.py` antes); com `--manifesto`, só as normas listadas nele. Na amostra TCU o
+Lê o `{KEY}_avaliacao.json` de cada subpasta das pastas de `--resultados` (uma ou
+mais) que tenha um (rode `avaliar.py` antes); com `--manifesto`, só as normas listadas nele. Na amostra TCU o
 manifesto padrão (`gabarito/tcu_amostra.json`) entra sozinho, pois há pastas de
 normas que saíram da amostra. Gera dois gráficos de P/R/F1 de inícios, de fins e
 de blocos exatos, e cobertura:
@@ -14,6 +14,8 @@ Uso:
     python grafico_metricas.py                       # → resultados_fecho/tcu/tcu_metricas{,_ciclos}.png
     python grafico_metricas.py --resultados resultados_fecho/lei_2017 --titulo "Leis de 2017" \
         --saida resultados_fecho/lei_2017/lei_2017_metricas.png
+    python grafico_metricas.py --resultados resultados_fecho/{lei_2017,L13467,L13709compilado,loman,L2928} \
+        --titulo "Leis" --saida resultados_fecho/leis_metricas.png
 """
 
 import argparse
@@ -39,33 +41,35 @@ COR_INICIAL, COR_FINAL = "#86b6ef", "#104281"
 SUPERFICIE, TINTA, TINTA_2, GRADE, EIXO = "#fcfcfb", "#0b0b0b", "#52514e", "#e4e3df", "#c3c2b7"
 
 
-def chaves(dir_resultados: str, manifesto: str | None) -> list[str]:
-    """Subpastas com `_avaliacao.json`; com manifesto, só as normas listadas nele."""
-    achadas = sorted(k for k in os.listdir(dir_resultados)
-                     if os.path.isfile(os.path.join(dir_resultados, k, f"{k}_avaliacao.json")))
+def chaves(dirs_resultados: list[str], manifesto: str | None) -> list[tuple[str, str]]:
+    """`(pasta, KEY)` de cada subpasta com `_avaliacao.json`; com manifesto, só as normas listadas nele."""
+    achadas = sorted((k, d) for d in dirs_resultados for k in os.listdir(d)
+                     if os.path.isfile(os.path.join(d, k, f"{k}_avaliacao.json")))
+    achadas = [(d, k) for k, d in achadas]
     if manifesto:
         with open(manifesto, encoding="utf-8") as f:
             listadas = {n["key"] for n in json.load(f)["normas"]}
-        faltam = listadas - set(achadas)
+        faltam = listadas - {k for _, k in achadas}
         if faltam:
             raise SystemExit(f"Sem _avaliacao.json: {', '.join(sorted(faltam))}")
-        achadas = [k for k in achadas if k in listadas]
+        achadas = [(d, k) for d, k in achadas if k in listadas]
     if not achadas:
-        raise SystemExit(f"Nenhum _avaliacao.json em {dir_resultados}")
+        raise SystemExit(f"Nenhum _avaliacao.json em {', '.join(dirs_resultados)}")
     return achadas
 
 
-def ler_ciclos(dir_resultados: str, k: str) -> list[dict]:
-    with open(os.path.join(dir_resultados, k, f"{k}_avaliacao.json"), encoding="utf-8") as f:
+def ler_ciclos(chave: tuple[str, str]) -> list[dict]:
+    d, k = chave
+    with open(os.path.join(d, k, f"{k}_avaliacao.json"), encoding="utf-8") as f:
         return json.load(f)["ciclos"]
 
 
-def coletar(dir_resultados: str, keys: list[str]) -> dict:
+def coletar(keys: list[tuple[str, str]]) -> dict:
     """Por métrica: valores de cada norma no ciclo 1 e no último ciclo."""
     valores = {i: {"inicial": [], "final": []} for i in range(len(METRICAS))}
     ciclos_finais = []
     for k in keys:
-        ciclos = ler_ciclos(dir_resultados, k)
+        ciclos = ler_ciclos(k)
         ciclos_finais.append(len(ciclos))
         for i, (_, _, extrair) in enumerate(METRICAS):
             valores[i]["inicial"].append(extrair(ciclos[0]))
@@ -146,13 +150,13 @@ def plotar(dados: dict, titulo: str, caminho: str) -> None:
     plt.close(fig)
 
 
-def trajetorias(dir_resultados: str, keys: list[str]) -> tuple[dict, list[int], int]:
+def trajetorias(keys: list[tuple[str, str]]) -> tuple[dict, list[int], int]:
     """Por métrica: média das normas em cada ciclo, e quantas normas ainda rodavam em cada um.
 
     Como em `grafico_estratos.py`, uma norma que parou antes entra com o valor do seu
     último ciclo: é a segmentação que o pipeline entregaria se interrompido ali.
     """
-    por_norma = [ler_ciclos(dir_resultados, k) for k in keys]
+    por_norma = [ler_ciclos(k) for k in keys]
     teto = max(len(c) for c in por_norma)
     ativas = [sum(len(c) > i for c in por_norma) for i in range(teto)]
     medias = {}
@@ -179,6 +183,8 @@ def plotar_por_ciclo(medias: dict, ativas: list[int], n: int, titulo: str, camin
     eixos = eixos.ravel()
     fig.patch.set_facecolor(SUPERFICIE)
     piso = min(min(v) for v in medias.values())
+    # Afastamento mínimo entre rótulos à direita: fração da escala, não valor fixo.
+    passo = 0.06 * (1.0 - max(0.0, piso - 0.05))
 
     for ax, grupo in zip(eixos, grupos):
         ax.set_facecolor(SUPERFICIE)
@@ -198,7 +204,7 @@ def plotar_por_ciclo(medias: dict, ativas: list[int], n: int, titulo: str, camin
         # Rótulo direto no último ciclo, empurrado para baixo se colidir com o de cima.
         y_ant = None
         for y, rotulo in sorted(finais, reverse=True):
-            y_txt = y if y_ant is None else min(y, y_ant - 0.022)
+            y_txt = y if y_ant is None else min(y, y_ant - passo)
             ax.annotate(rotulo, xy=(teto, y_txt), xytext=(7, 0), textcoords="offset points",
                         va="center", fontsize=7.5, color=TINTA, annotation_clip=False)
             y_ant = y_txt
@@ -234,24 +240,26 @@ def plotar_por_ciclo(medias: dict, ativas: list[int], n: int, titulo: str, camin
 def main():
     tcu = os.path.join(DIR, "resultados_fecho", "tcu")
     parser = argparse.ArgumentParser(description="Média de todas as métricas num conjunto de documentos.")
-    parser.add_argument("--resultados", default=tcu, help="pasta com uma subpasta por documento")
+    parser.add_argument("--resultados", nargs="+", default=[tcu],
+                        help="pasta(s) com uma subpasta por documento")
     parser.add_argument("--manifesto", default=None,
                         help="só as normas listadas (padrão: gabarito/tcu_amostra.json na pasta do TCU)")
     parser.add_argument("--titulo", default="Amostra TCU")
     parser.add_argument("--saida", default=os.path.join(tcu, "tcu_metricas.png"))
     args = parser.parse_args()
 
-    if args.manifesto is None and os.path.abspath(args.resultados) == tcu:
+    if args.manifesto is None and [os.path.abspath(d) for d in args.resultados] == [tcu]:
         args.manifesto = os.path.join(DIR, "gabarito", "tcu_amostra.json")
     keys = chaves(args.resultados, args.manifesto)
-    dados = coletar(args.resultados, keys)
+    print(f"{len(keys)} documentos: {', '.join(k for _, k in keys)}")
+    dados = coletar(keys)
     for i, (grupo, rot, _) in enumerate(METRICAS):
         v = dados["valores"][i]
         print(f"{grupo:14} {rot:3} ciclo 1 {media(v['inicial']):.3f}   final {media(v['final']):.3f}")
     plotar(dados, args.titulo, args.saida)
     print(f"Gráfico salvo em: {args.saida}")
 
-    medias, ativas, n = trajetorias(args.resultados, keys)
+    medias, ativas, n = trajetorias(keys)
     saida_ciclos = os.path.splitext(args.saida)[0] + "_ciclos.png"
     plotar_por_ciclo(medias, ativas, n, args.titulo, saida_ciclos)
     print(f"Gráfico por ciclo salvo em: {saida_ciclos}")
