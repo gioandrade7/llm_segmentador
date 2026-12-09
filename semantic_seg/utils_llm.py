@@ -1,7 +1,8 @@
 import json
 import os
+import time
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import OpenAI, APIConnectionError
 from utils_files import montar_texto_completo, _montar_janela
 from anchor import avancar_por_offset, localizar_trecho
 
@@ -129,15 +130,28 @@ def completar_json(prompt: str, model: str, sistema: str = SISTEMA_PADRAO) -> di
     if not model.startswith("gpt-5"):
         kwargs["temperature"] = 0
 
-    response = client.chat.completions.create(
-        model=model,
-        response_format={"type": "json_object"},
-        messages=[
-            {"role": "system", "content": sistema},
-            {"role": "user", "content": prompt},
-        ],
-        **kwargs,
-    )
+    # Queda de rede (DNS, Wi-Fi, timeout) não derruba a rodada: espera e repete a
+    # mesma chamada por até ~1 h. Erros da API (chave, limite, modelo) seguem subindo.
+    espera_total = 0
+    while True:
+        try:
+            response = client.chat.completions.create(
+                model=model,
+                response_format={"type": "json_object"},
+                messages=[
+                    {"role": "system", "content": sistema},
+                    {"role": "user", "content": prompt},
+                ],
+                **kwargs,
+            )
+            break
+        except APIConnectionError as e:
+            if espera_total >= 3600:
+                raise
+            espera = min(60, 5 * 2 ** min(espera_total // 60, 4))
+            print(f"  ⚠ sem conexão com a API ({e}); nova tentativa em {espera}s", flush=True)
+            time.sleep(espera)
+            espera_total += espera
 
     raw = response.choices[0].message.content.strip()
 
