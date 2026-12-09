@@ -1,0 +1,2269 @@
+%%
+Gabarito de segmentação — loman (Lei Orgânica do Município de Manaus, atualizada até a Emenda n. 118, de 12.08.2024)
+Texto-fonte: text_extraction/out/loman/paginas
+Status: gerado por script a partir dos marcadores em início de linha das páginas extraídas de
+  text_extraction/data/pdf/loman_atualizada_ate_emenda_118-1.pdf (`pdf_extract.py`, estratégia padrão),
+  conferido por continuidade de numeração (não há marcador colado no meio de linha); abertura, preâmbulo,
+  Ato das Disposições Transitórias, tabelas e Lei Complementar anexa escritos à mão. Não revisado nó a nó.
+
+Sintaxe:
+- Uma linha por nó: `- [tipo] início do trecho`; indentação de 2 espaços por nível
+- Tipos: epígrafe (título, composição da Mesa Diretora e vereadores titulares, págs. 1–2), preâmbulo,
+  título (TÍTULO N com a rubrica; também o ATO DAS DISPOSIÇÕES TRANSITÓRIAS), capítulo, seção e subseção
+  (com a rubrica), artigo, parágrafo (§ N / Parágrafo único), inciso (I –), alínea (a)), anexo (cada tabela
+  com título depois do ADCT e a Lei Complementar n. 001/2012 com sua epígrafe e ementa), fecho (local, data
+  e assinaturas da Lei Complementar)
+- Ruído, fora de qualquer nó: o cabeçalho «Lei Orgânica do Município de Manaus / LOMAN» de cada página, o
+  separador «-----» e números de página; o nó que termina antes deles tem fim explícito (` ⟶ `)
+- Artigos antes do primeiro CAPÍTULO de um TÍTULO são filhos do TÍTULO; os do ADCT (Art. 1.º–73,
+  numeração própria) são filhos do ADCT; os da Lei Complementar, do anexo dela
+- Incisos depois de um parágrafo pertencem ao parágrafo; alíneas, ao inciso anterior
+- Texto compilado: a redação anterior e a nova de um mesmo dispositivo aparecem em sequência (ex.: dois
+  incisos XVI no Art. 8.º, dois Art. 65, 168, 260, 280, 281, 361, 371) e cada uma é nó; notas «(Redação dada
+  pela Emenda…)», «(Incluído pela…)», «(Declarado inconstitucional…)» pertencem à unidade em que estão
+- Numeração do original mantida: depois do TÍTULO III vem «TÍTULO I — DA ADMINISTRAÇÃO MUNICIPAL» seguido de
+  «CAPÍTULO IV — DISPOSIÇÕES GERAIS» (assim no PDF; pela sequência seriam TÍTULO IV e CAPÍTULO I); alíneas
+  pulam o k (j → l)
+- Remissões no começo de linha não são marcadores: «IV e V deste artigo» (Art. 187), «§ 1.º, da Constituição»
+  (Art. 104), «§ 3.º deste artigo» (Art. 303), «§ 1.º, desta Lei» (Art. 22 do ADCT)
+- O Art. 147-A vem sem «Art.» («147-A. As entidades privadas…») e é nó, com seus §§ 1.º e 2.º
+- Âncoras com Markdown literal (`**XVI** **– …`): a camada exata do `anchor.py` pularia para uma ocorrência
+  posterior sem Markdown da mesma frase (redação anterior e nova com o mesmo começo)
+- Conteúdo de tabela pertence ao anexo que a intitula
+%%
+
+- Documento
+  - [epígrafe] Lei Orgânica do Município de Manaus LOMAN Atualizada até ⟶ ROBSON DA SILVA TEIXEIRA
+  - [preâmbulo] PREÂMBULO: Nós, representantes do povo do município ⟶ n. 012, de 17.9.2001)
+  - [título] TÍTULO I DAS DISPOSIÇÕES FUNDAMENTAIS
+    - [artigo] Art. 1.º O Município de Manaus, pessoa jurídica de
+    - [artigo] Art. 2.º Os limites do Município são os definidos e
+      - [parágrafo] Parágrafo único. Os limites do Município de Manaus são
+        - [inciso] I – com o Município de Rio Preto da Eva: começa na
+        - [inciso] II – com o Município de Itacoatiara: começa na jusante
+        - [inciso] III – com o Município do Careiro da Várzea: começa na
+        - [inciso] IV – com o Município de Iranduba: começa na
+        - [inciso] V – com o Município de Novo Airão: começa na
+        - [inciso] VI – com o Município de Presidente Figueiredo: começa
+    - [artigo] Art. 3.º A sede do Município, fundada em 1669, tem ⟶ categoria de cidade.
+    - [artigo] Art. 4.º Constituem bens do Município todas as coisas
+    - [artigo] Art. 5.º São símbolos do Município de Manaus a
+    - [artigo] Art. 6.º No exercício de sua autonomia, o Município
+  - [título] TÍTULO II DA COMPETÊNCIA MUNICIPAL
+    - [artigo] Art. 7.º O Município de Manaus, nos limites de sua
+    - [artigo] Art. 8.º Compete ao Município
+      - [inciso] I – legislar sobre assuntos de interesse local
+      - [inciso] II – suplementar a legislação federal e a estadual no
+      - [inciso] III – instituir e arrecadar os tributos de sua
+      - [inciso] IV – dispor sobre a organização e execução dos
+      - [inciso] V – criar, organizar e suprimir distritos, observado o
+      - [inciso] VI – instituir a Guarda Municipal destinada à proteção
+        - [alínea] a) a capacitação e o respectivo treinamento para o uso
+        - [alínea] b) a emissão de identidade funcional na qual conste
+      - [inciso] VII – organizar e prestar, diretamente ou sob regime
+        - [alínea] a) transporte coletivo urbano e intramunicipal, que
+        - [alínea] b) abastecimento de água e esgotos sanitários
+        - [alínea] c) mercados, feiras e matadouros locais
+        - [alínea] d) cemitérios e serviços funerários
+        - [alínea] e) iluminação pública
+        - [alínea] f) limpeza pública, coleta, tratamento e destinação do
+      - [inciso] VIII – manter, com cooperação técnica e financeira da
+      - [inciso] IX – promover o tombamento e a proteção do patrimônio ⟶ local, observada a legislação específica;
+      - [inciso] X – incentivar a cultura e promover o lazer
+      - [inciso] XI – fomentar a produção agropecuária e demais
+      - [inciso] XII – preservar a floresta, a fauna e a flora
+      - [inciso] XIII – realizar serviços de assistência social
+      - [inciso] XIV – realizar programas de apoio às práticas
+      - [inciso] XV – realizar programas permanentes de informação dos
+      - [inciso] **XVI** **– realizar atividades de defesa civil, inclusive a de combat
+      - [inciso] XVI – realizar atividades de defesa civil, inclusive a
+      - [inciso] XVII – promover adequado ordenamento territorial
+      - [inciso] XVIII – elaborar e executar o plano plurianual
+      - [inciso] XIX – executar, diretamente, com recursos próprios ou
+        - [alínea] a) abertura, pavimentação e conservação de vias
+        - [alínea] b) drenagem pluvial e saneamento básico; (Redação dada
+        - [alínea] c) construção e conservação de estradas, parques
+        - [alínea] d) construção e conservação de estradas vicinais
+        - [alínea] e) edificação e conservação de prédios públicos
+      - [inciso] XX – fixar
+        - [alínea] a) tarifas dos serviços públicos, inclusive dos
+        - [alínea] b) horário de funcionamento dos estabelecimentos
+      - [inciso] XXI – sinalizar as vias públicas urbanas e rurais
+      - [inciso] XXII – dispor sobre depósito e destinação de animais e
+      - [inciso] XXIII – regulamentar e fiscalizar a utilização de vias
+      - [inciso] XXIV – conceder licença para
+        - [alínea] a) localização, instalação e funcionamento de
+        - [alínea] b) afixação de cartazes, letreiros, anúncios, faixas
+        - [alínea] c) exercício de comércio eventual ou ambulante
+        - [alínea] d) realização de jogos, espetáculos e divertimentos
+        - [alínea] e) prestação de serviços de táxi
+        - [alínea] f) prestação de serviço de transporte coletivo
+      - [inciso] XXV – exercer o poder de polícia urbanística ⟶ polícia urbanística, especialmente quanto a:
+        - [alínea] a) controle dos loteamentos
+        - [alínea] b) licenciamento e fiscalização de obras em geral
+        - [alínea] c) utilização dos bens públicos de uso comum para
+      - [inciso] XXVI – disciplinar os serviços de carga e descarga
+      - [inciso] XXVII – promover e criar mecanismos de participação
+      - [inciso] XXVIII – combater as causas da pobreza e os fatores de
+      - [inciso] XXIX – instituir mecanismos de participação popular
+      - [parágrafo] Parágrafo único. A Guarda Municipal de que trata o
+    - [artigo] Art. 9.º Ao Município é vedado, além do estabelecido
+      - [inciso] I – outorgar isenções e anistia fiscal ou permitir a
+      - [inciso] II – permitir ou fazer uso de estabelecimento gráfico
+      - [inciso] III – criar ou conferir, sob qualquer título
+    - [artigo] Art. 10. As omissões do Poder Público Municipal que
+    - [artigo] Art. 11. O Município, na forma do artigo 5.º, da
+    - [artigo] Art. 12. Além das competências previstas no artigo 8.º
+  - [título] TÍTULO III DO GOVERNO MUNICIPAL ⟶ DO GOVERNO MUNICIPAL
+    - [capítulo] CAPÍTULO I DOS PODERES MUNICIPAIS
+      - [artigo] Art. 13. Todo poder emana do povo, que o exerce por
+      - [artigo] Art. 14. O Governo Municipal é constituído pelos
+      - [artigo] Art. 15. A soberania popular será exercida, ainda, por
+      - [artigo] Art. 16. O plebiscito, o referendo e a iniciativa
+      - [artigo] Art. 17. O Município não manterá convênio ou acordo
+    - [capítulo] CAPÍTULO II DO PODER LEGISLATIVO
+      - [seção] SEÇÃO I Da Câmara Municipal
+        - [artigo] Art. 18. O Poder Legislativo é exercido com autonomia
+        - [artigo] Art. 19. O número de vagas de Vereadores será fixado
+          - [inciso] I – (suprimido); (Suprimido pela Emenda à Loman n.
+          - [inciso] II – (suprimido); (Suprimido pela Emenda à Loman n.
+          - [inciso] III – (suprimido). (Suprimido pela Emenda à Loman n.
+          - [parágrafo] § 1.º A Câmara Municipal de Vereadores será composta
+          - [parágrafo] § 2.º O aumento do quantitativo na composição de
+        - [artigo] Art. 20. Salvo disposição em contrário desta Lei, as
+        - [artigo] Art. 20-A. As deliberações da Câmara Municipal de
+      - [seção] SEÇÃO II Da Instalação da Legislatura e Posse dos
+        - [artigo] Art. 21. A Câmara Municipal se reunirá em sessão
+          - [parágrafo] § 1.º O Vereador que não tiver prestado o compromisso
+          - [parágrafo] § 2.º São requisitos para a posse dos Vereadores
+            - [inciso] I – a apresentação do diploma respectivo, conferido
+            - [inciso] II – a declaração de bens, repetida quando do término
+          - [parágrafo] § 3.º A declaração de bens resumida do Vereador será
+      - [seção] SEÇÃO III Das Atribuições da Câmara Municipal
+        - [artigo] Art. 22. Cabe à Câmara Municipal, com a sanção do
+          - [inciso] I – assuntos de interesse local, inclusive
+            - [alínea] a) à saúde, à promoção e assistência social e à ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+            - [alínea] b) à proteção dos documentos, obras e outros bens de
+            - [alínea] c) aos meios de acesso à cultura, à educação, à
+            - [alínea] d) à proteção ao meio ambiente e ao combate à poluição
+            - [alínea] e) ao incentivo à indústria, ao comércio e ao turismo
+            - [alínea] f) à criação de distritos industriais
+            - [alínea] g) ao fomento da produção agropecuária e à organização
+            - [alínea] h) à promoção de programas de construção de moradias e
+            - [alínea] i) à integração social dos setores desfavorecidos da
+            - [alínea] j) ao registro, acompanhamento e fiscalização das
+            - [alínea] l) ao estabelecimento e implantação da política de
+            - [alínea] m) à cooperação com a União e o Estado, tendo em vista
+            - [alínea] n) ao uso e armazenamento dos agrotóxicos, seus
+            - [alínea] o) às políticas públicas do Município
+          - [inciso] II – tributos municipais, bem como autorizar isenções
+          - [inciso] III – plano plurianual, diretrizes orçamentárias e
+          - [inciso] IV – obtenção e concessão de empréstimos e operações
+          - [inciso] V – concessão de auxílio e subvenções
+          - [inciso] VI – permissão e concessão de serviços públicos
+          - [inciso] VII – concessão de direito real de uso de bens
+          - [inciso] VIII – alienação e cessão de bens imóveis
+          - [inciso] IX – aquisição de bens imóveis, salvo quando se tratar
+          - [inciso] X – criação, organização e supressão de distritos
+          - [inciso] XI – criação, alteração e extinção de cargos, empregos
+          - [inciso] XII – plano diretor e normas urbanísticas
+          - [inciso] XIII – alteração da denominação de prédios, vias e
+          - [inciso] XIV – Guarda Municipal destinada a proteger os bens
+          - [inciso] XV – ordenamento, parcelamento, uso e ocupação do solo
+          - [inciso] XVI – organização e prestação de serviços públicos.
+        - [artigo] Art. 23. Competem privativamente à Câmara Municipal as ⟶ atribuições:
+          - [inciso] I – eleger sua Mesa Diretora, bem como destituí-la na
+          - [inciso] II – elaborar e aprovar o seu Regimento Interno
+          - [inciso] III – fixar mediante lei os subsídios do Prefeito, do
+          - [inciso] IV – exercer, com o auxílio do Tribunal de Contas do
+          - [inciso] V – julgar as contas anuais do Prefeito e apreciar os
+          - [inciso] VI – sustar os atos normativos do Poder Executivo que
+          - [inciso] VII – dispor sobre sua organização, funcionamento
+          - [inciso] VIII – autorizar o Prefeito e o Vice-Prefeito a se
+          - [inciso] VIII – autorizar o Prefeito e o Vice-Prefeito a se
+          - [inciso] IX – mudar temporariamente sua sede
+          - [inciso] X – fiscalizar e controlar, diretamente, os atos do
+          - [inciso] XI – proceder à tomada de contas do Prefeito
+          - [inciso] XII – processar e julgar o Prefeito, o Vice-Prefeito e
+          - [inciso] XIII – dar posse ao Prefeito e ao Vice-Prefeito
+          - [inciso] XIV – conceder licença ao Prefeito, ao Vice-Prefeito e
+          - [inciso] XV – criar comissões especiais de inquérito sobre fato
+          - [inciso] XVI – convocar os Secretários Municipais ou ocupantes
+          - [inciso] XVII – solicitar informações ao Prefeito Municipal
+          - [inciso] XVIII – autorizar referendo e convocar plebiscito
+          - [inciso] XIX – decidir sobre a perda de mandato de Vereador
+          - [inciso] XX – conceder título honorífico a pessoas que tenham ⟶ dois terços de seus membros;
+          - [inciso] XXI – expedir ato de nomeação, exoneração, demissão
+          - [parágrafo] § 1.º É fixado em 15 dias, prorrogáveis por mais cinco
+          - [parágrafo] § 2.º O não atendimento no prazo estipulado no
+          - [parágrafo] § 3.º Dependem do voto favorável
+            - [inciso] I – de dois terços dos membros da Câmara, a
+              - [alínea] a) concessão de direito real de uso de bens imóveis
+              - [alínea] b) alienação de bens imóveis
+              - [alínea] c) aquisição de bens imóveis por doação com encargos
+              - [alínea] d) outorga de títulos e honrarias
+              - [alínea] e) contratação de empréstimo de entidade privada
+              - [alínea] f) rejeição do parecer prévio do Tribunal de Contas do
+              - [alínea] g) lei de regulamentação de permissões e concessões
+            - [inciso] II – da maioria absoluta dos membros da Câmara
+              - [alínea] a) Código de Obras e Edificações; (Redação dada pela
+              - [alínea] b) Código de Posturas; (Redação dada pela Emenda à
+              - [alínea] c) Plano Diretor; (Redação dada pela Emenda à Loman n.
+              - [alínea] d) Estatuto dos Servidores; (Redação dada pela Emenda
+              - [alínea] e) Concessão de Serviço Público. (Redação dada pela
+          - [parágrafo] § 4.º O quórum qualificado previsto no parágrafo
+          - [parágrafo] § 5.º As regras da Lei n. 1.118/1971 serão aplicadas
+      - [seção] SEÇÃO IV Da Fiscalização Contábil, Financeira e
+        - [artigo] Art. 24. A fiscalização contábil, financeira ⟶ interno de cada Poder e de cada entidade.
+        - [artigo] Art. 25. Toda pessoa física ou entidade que arrecade
+        - [artigo] Art. 26. As entidades da Administração Pública direta
+        - [artigo] Art. 27. A Câmara dos Vereadores, diante de indícios
+          - [parágrafo] § 1.º Não prestados os esclarecimentos, ou
+          - [parágrafo] § 2.º Entendendo o Tribunal de Contas do Estado
+        - [artigo] Art. 28. A apresentação, publicação oficial
+          - [inciso] I – até 30 de março – prazo para o Prefeito fazer
+          - [inciso] II – de 1.º de maio a 30 de junho – prazo durante o
+          - [parágrafo] Parágrafo único. O parecer prévio do Tribunal de
+      - [seção] SEÇÃO V Do Exame Público das Contas Municipais
+        - [artigo] Art. 29. As contas do Município ficarão à disposição
+          - [parágrafo] § 1.º A consulta às contas municipais poderá ser feita ⟶ ou despacho de qualquer autoridade.
+          - [parágrafo] § 2.º A consulta só poderá ser feita no recinto da
+          - [parágrafo] § 3.º A reclamação apresentada deverá
+            - [inciso] I – ter a identificação e a qualificação do reclamante
+            - [inciso] II – ser formalizada em quatro vias no protocolo da
+            - [inciso] III – conter elementos e provas nas quais se
+          - [parágrafo] § 4.º As vias da reclamação apresentada no protocolo
+            - [inciso] I – a primeira via deverá ser encaminhada
+            - [inciso] II – a segunda via deverá ser anexada às contas à
+            - [inciso] III – a terceira via se constituirá em recibo do
+            - [inciso] IV – a quarta via será arquivada na Câmara Municipal.
+          - [parágrafo] § 5.º A anexação da segunda via, de que trata o inciso
+          - [parágrafo] § 6.º A Câmara dará conhecimento, através de avisos
+      - [seção] SEÇÃO VI Da Remuneração dos Agentes Políticos
+        - [artigo] Art. 30. Os subsídios do Prefeito, do Vice-Prefeito
+          - [parágrafo] § 1.º O membro de Poder, o detentor de mandato eletivo
+          - [parágrafo] § 2.º Os subsídios recebidos pelos detentores de ⟶ à Loman n. 061, de 28.4.2009)
+          - [parágrafo] § 3.º O subsídio do Vice-Prefeito e dos
+          - [parágrafo] § 4.º O subsídio pago aos demais integrantes da Mesa
+          - [parágrafo] § 5.º Fixado o subsídio do Prefeito, do Vice-Prefeito
+        - [artigo] Art. 31. (suprimido)
+        - [artigo] Art. 32. O subsídio dos vereadores da Câmara Municipal
+          - [parágrafo] § 1.º Ocorrendo reajuste nos subsídios dos Deputados
+          - [parágrafo] § 2.º O total da despesa com remuneração dos
+        - [artigo] Art. 33. As sessões extraordinárias realizadas pela
+        - [artigo] Art. 34. A lei fixará critérios de indenização de
+          - [parágrafo] Parágrafo único. A indenização de que trata este
+      - [seção] SEÇÃO VII Da Eleição da Mesa da Câmara
+        - [artigo] Art. 35. Até 48 horas após a instalação da nova ⟶ de 24.9.2001)
+          - [parágrafo] § 1.º O mandato dos integrantes da Mesa será de dois
+          - [parágrafo] § 2.º Na hipótese de não haver número suficiente para
+          - [parágrafo] § 3.º A eleição para a renovação da Mesa Diretora
+          - [parágrafo] § 4.º Caberá ao Regimento Interno da Câmara Municipal
+          - [parágrafo] § 5.º Qualquer integrante da Mesa Diretora poderá ser
+      - [seção] SEÇÃO VIII Das Atribuições da Mesa
+        - [artigo] Art. 36. Compete à Mesa Diretora da Câmara Municipal
+          - [inciso] I – apresentar projetos de lei dispondo sobre a
+          - [inciso] II – enviar ao Prefeito Municipal, até 31 de março, os
+          - [inciso] III – propor ao plenário projetos de lei que criem
+          - [inciso] IV – declarar a perda de mandato de Vereador, de
+          - [inciso] V – encaminhar ao Prefeito, até o dia 31 de agosto, a
+          - [inciso] VI – cumprir e fazer cumprir as decisões do Plenário
+          - [inciso] VII – revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] Parágrafo único. Revogado. (Redação dada pela Emenda à
+      - [seção] SEÇÃO IX Das Reuniões ⟶ Das Reuniões
+        - [artigo] Art. 37. A sessão legislativa desenvolve-se de 6 de
+        - [artigo] Art. 38. As sessões da Câmara Municipal serão sempre
+        - [artigo] Art. 39. As sessões somente poderão ser abertas pelo
+          - [parágrafo] Parágrafo único. Na sessão legislativa extraordinária
+        - [artigo] Art. 40. O Vereador que faltar, injustificadamente, a
+          - [parágrafo] Parágrafo único. Em caso de reincidência, compete à
+        - [artigo] Art. 41. A Câmara Municipal admitirá, na forma de seu
+          - [inciso] I – a realização de sessões especiais para debater
+          - [inciso] II – a participação, nas sessões ordinárias, de
+      - [seção] SEÇÃO X Das Comissões
+        - [artigo] Art. 42. A Câmara Municipal terá Comissões permanentes
+          - [parágrafo] Parágrafo único. Às Comissões, em razão da matéria de
+            - [inciso] I – realizar audiências públicas com entidades da
+            - [inciso] II – convocar Secretários Municipais ou ocupantes de
+            - [inciso] III – receber petições, reclamações, representações ou
+            - [inciso] IV – solicitar depoimento de qualquer autoridade ou
+            - [inciso] V – apreciar programas de obras e planos e sobre eles ⟶ obras e planos e sobre eles emitir parecer;
+            - [inciso] VI – acompanhar, junto ao Poder Executivo Municipal, a
+        - [artigo] Art. 43. As Comissões Especiais de Inquérito, que
+        - [artigo] Art. 44. Qualquer entidade da sociedade civil poderá
+          - [parágrafo] Parágrafo único. O Presidente da Câmara enviará o
+      - [seção] SEÇÃO XI Do Presidente e do Vice-Presidente da Câmara
+        - [artigo] Art. 45. Compete ao Presidente da Câmara, além de
+          - [inciso] I – representar a Câmara Municipal
+          - [inciso] II – promulgar as resoluções e os decretos
+          - [inciso] III – declarar extinto o mandato do Prefeito, do
+          - [inciso] IV – apresentar ao Plenário, a cada 60 dias, contados
+          - [inciso] V – requisitar o numerário destinado às despesas da
+          - [inciso] VI – exercer, em substituição automática, a chefia do
+          - [inciso] VII – mandar prestar informações por escrito e expedir
+          - [inciso] VIII – autorizar viagens de vereadores que
+          - [inciso] IX – nomear, exonerar, demitir e aposentar os
+          - [parágrafo] § 1.º Cabe ao Presidente do Poder Legislativo, no ⟶ Municipal e não promulgados pelo Prefeito.
+          - [parágrafo] § 2.º Qualquer Vereador poderá requerer a promulgação
+        - [artigo] Art. 46. O Presidente da Câmara, ou quem o substituir
+          - [inciso] I – na eleição da Mesa Diretora
+          - [inciso] II – quando a matéria exigir, para a sua aprovação, o
+          - [inciso] III – quando ocorrer empate em qualquer votação no
+        - [artigo] Art. 47. Ao primeiro e ao segundo Vice-Presidente
+          - [inciso] I – substituir o Presidente da Câmara em suas faltas
+          - [inciso] II – promulgar e fazer publicar, obrigatoriamente, as
+      - [seção] SEÇÃO XII Da Procuradoria-Geral da Câmara Municipal
+        - [artigo] Art. 48. A consultoria e assessoria jurídica do Poder
+          - [parágrafo] § 1.º No desempenho de suas atribuições, aos
+          - [parágrafo] § 2.º O Procurador-Geral da Câmara Municipal de Manaus
+          - [parágrafo] § 3.º O Procurador-Geral da Câmara possui
+          - [parágrafo] § 4.º Ao Procurador da Câmara Municipal que exerce
+          - [parágrafo] § 5.º Fica assegurado aos Procuradores da Câmara
+          - [parágrafo] § 6.º Para o cargo de Procurador da Câmara Municipal
+      - [seção] SEÇÃO XIII Dos Vereadores
+        - [subseção] SUBSEÇÃO I Disposições Gerais
+          - [artigo] Art. 49. São condições de elegibilidade para a Câmara
+            - [inciso] I – ser brasileiro
+            - [inciso] II – idade mínima de 18 anos
+            - [inciso] III – pleno gozo dos direitos políticos
+            - [inciso] IV – filiação partidária
+            - [inciso] V – domicílio eleitoral no Município
+            - [inciso] VI – não ter sentença transitada em julgado com
+          - [artigo] Art. 50. Os Vereadores gozam de inviolabilidade por
+          - [artigo] Art. 51. Os Vereadores não serão obrigados a
+          - [artigo] Art. 51-A. A Lei estabelecerá a criação de um plano de
+        - [subseção] SUBSEÇÃO II Das Incompatibilidades
+          - [artigo] Art. 52. Os Vereadores não poderão
+            - [inciso] I – desde a expedição do diploma
+              - [alínea] a) firmar ou manter contrato com pessoa jurídica de
+              - [alínea] b) ocupar cargos ou funções que sejam demissíveis ad
+            - [inciso] II – desde a posse
+              - [alínea] a) ser proprietários, controladores ou diretores de
+              - [alínea] b) ocupar cargo ou função de que sejam demissíveis ad
+              - [alínea] c) patrocinar causa em que seja interessada qualquer
+              - [alínea] d) ser titulares de mais de um cargo ou mandato
+          - [artigo] Art. 53. Perderá o mandato o Vereador
+            - [inciso] I – que infringir qualquer das proibições
+            - [inciso] II – cujo procedimento for declarado incompatível com
+            - [inciso] III – que deixar de comparecer, em cada sessão
+            - [inciso] IV – que perder ou tiver suspensos os direitos
+            - [inciso] V – quando o decretar a Justiça Eleitoral, nos casos
+            - [inciso] VI – que sofrer condenação criminal em sentença
+            - [inciso] VII – que deixar de residir no Município
+            - [inciso] VIII – que deixar de tomar posse, sem motivo
+            - [parágrafo] § 1.º Extingue-se o mandato, e assim será declarado
+            - [parágrafo] § 2.º Nos casos dos incisos I, II, VI e VII deste
+            - [parágrafo] § 3.º Nos casos dos incisos III, IV e VIII deste
+            - [parágrafo] § 4.º A renúncia de vereador submetido a processo que
+        - [subseção] SUBSEÇÃO III Das Licenças
+          - [artigo] Art. 54. O Vereador poderá licenciar-se
+            - [inciso] I – por motivo de saúde, devidamente comprovado nos ⟶ saúde, devidamente comprovado nos casos de:
+              - [alínea] a) maternidade ou paternidade, no prazo da lei
+              - [alínea] b) adoção, nos termos em que a lei dispuser
+              - [alínea] c) quando a serviço ou em missão de representação da
+            - [inciso] II – para tratar de interesse particular, desde que o
+            - [inciso] III – para assumir, na condição de suplente, pelo
+            - [inciso] IV – para assumir mandato eletivo estadual ou federal
+            - [parágrafo] § 1.º No caso do inciso II, o Vereador poderá
+            - [parágrafo] § 2.º Para fins de remuneração, considerar-se-á como
+            - [parágrafo] § 3.º O vereador investido no cargo de Secretário
+            - [parágrafo] § 4.º O afastamento para o desempenho de missões
+            - [parágrafo] § 5.º O Vereador licenciado nos termos do Inciso III
+        - [subseção] SUBSEÇÃO IV Da Convocação dos Suplentes
+          - [artigo] Art. 55. No caso de vaga, licença superior a 120 dias
+            - [parágrafo] § 1.º O suplente convocado deverá tomar posse dentro ⟶ sob pena de ser considerado renunciante.
+            - [parágrafo] § 2.º Ocorrendo vaga e não havendo suplente, o
+            - [parágrafo] § 3.º Enquanto a vaga a que se refere o parágrafo
+            - [parágrafo] § 4.º É vedado ao suplente convocado, nos casos de
+      - [seção] SEÇÃO XIV Do Processo Legislativo
+        - [subseção] SUBSEÇÃO I Disposição Geral
+          - [artigo] Art. 56. O processo legislativo municipal compreende a
+            - [inciso] I – emendas à Lei Orgânica Municipal
+            - [inciso] II – leis complementares
+            - [inciso] III – leis ordinárias
+            - [inciso] IV – leis delegadas
+            - [inciso] V – decretos legislativos
+            - [inciso] VI – resoluções.
+        - [subseção] SUBSEÇÃO II Das Emendas e da Revisão à Lei Orgânica do
+          - [artigo] Art. 57. A Lei Orgânica Municipal poderá ser emendada
+            - [inciso] I – de um terço, no mínimo, dos membros da Câmara
+            - [inciso] II – do Prefeito Municipal
+            - [inciso] III – de iniciativa popular, subscrita por, no mínimo
+            - [inciso] IV – de iniciativa da Mesa Diretora por deliberação de
+            - [parágrafo] § 1.º A proposta de emenda à Lei Orgânica Municipal
+            - [parágrafo] § 2.º A emenda à Lei Orgânica Municipal será
+            - [parágrafo] § 3.º O quórum qualificado previsto no § 1.º ⟶ pertinentes à tramitação da propositura.
+          - [artigo] Art. 57-A. A Lei Orgânica do Município só poderá ser
+            - [parágrafo] § 1.º A Comissão Especial de Revisão da Loman será
+            - [parágrafo] § 2.º Em caso de revisão da Lei Orgânica do Município
+            - [parágrafo] § 3.º Para elaboração do anteprojeto de Emenda à
+            - [parágrafo] § 4.º Esgotado o prazo previsto no § 2.º do art. 57-A
+            - [parágrafo] § 5.º O parecer às emendas será emitido pela Comissão
+            - [parágrafo] § 6.º A redação final do Projeto de Emenda à Loman que
+        - [subseção] SUBSEÇÃO III Das Leis
+          - [artigo] Art. 58. A iniciativa das leis complementares e
+          - [artigo] Art. 59. Compete, privativamente, ao Prefeito
+            - [inciso] I – regime jurídico dos servidores
+            - [inciso] II – criação, transformação e extinção de cargos
+            - [inciso] III – orçamento anual, diretrizes orçamentárias e ⟶ diretrizes orçamentárias e plano plurianual;
+            - [inciso] IV – criação, extinção e organização dos órgãos da
+            - [parágrafo] Parágrafo único. No âmbito da Câmara Municipal de
+          - [artigo] Art. 60. A iniciativa popular será exercida pela
+            - [parágrafo] § 1.º A proposta popular deverá ser articulada
+            - [parágrafo] § 2.º A tramitação dos projetos de lei de iniciativa
+            - [parágrafo] § 3.º Caberá ao Regimento Interno da Câmara assegurar
+          - [artigo] Art. 61. São objeto de leis complementares as
+            - [inciso] I – Código Tributário Municipal
+            - [inciso] II – Código de Obras e Edificações
+            - [inciso] III – Código de Postura
+            - [inciso] IV – Código de Zoneamento
+            - [inciso] V – Código de Parcelamento do Solo
+            - [inciso] VI – Plano Diretor
+            - [inciso] VII – Regimento Jurídico dos Servidores
+            - [inciso] VIII – Código Sanitário.
+            - [parágrafo] Parágrafo único. As leis complementares exigem, para a
+          - [artigo] Art. 62. As leis delegadas serão elaboradas pelo
+            - [parágrafo] § 1.º Não serão objeto de delegação os atos de ⟶ diretrizes orçamentárias e orçamento.
+            - [parágrafo] § 2.º A delegação ao Prefeito Municipal terá forma de
+            - [parágrafo] § 3.º Se a resolução determinar a apreciação do
+          - [artigo] Art. 63. Não será admitido qualquer aumento da despesa
+            - [inciso] I – nos projetos de iniciativa exclusiva do Prefeito
+            - [inciso] II – nos projetos sobre organização dos serviços
+          - [artigo] Art. 64. O Prefeito Municipal poderá solicitar
+            - [parágrafo] § 1.º Decorrido, sem deliberação, o prazo fixado no
+            - [parágrafo] § 2.º O prazo referido neste artigo não corre no
+          - [artigo] Art. 65. O projeto de lei aprovado pela Câmara será
+          - [artigo] Art. 65. O projeto de lei aprovado pela Câmara será
+            - [parágrafo] § 1.º Decorrido o prazo de 15 dias úteis, o silêncio
+            - [parágrafo] § 2.º Se o Prefeito considerar o projeto, no todo ou
+            - [parágrafo] § 3.º O veto parcial somente abrangerá texto integral
+            - [parágrafo] § 4.º O veto será apreciado no prazo de 30 dias úteis ⟶ sem ele, em uma única discussão e votação.
+            - [parágrafo] § 5.º O veto somente será rejeitado pela maioria
+            - [parágrafo] § 6.º No vigésimo dia do prazo previsto no § 4.º deste
+            - [parágrafo] § 7.º Se o veto for rejeitado, o projeto será enviado
+            - [parágrafo] § 8.º Se o Prefeito Municipal não promulgar as leis
+            - [parágrafo] § 9.º A manutenção do veto não restaura matéria
+            - [parágrafo] § 10. O projeto de Lei que tratar de matéria de
+          - [artigo] Art. 66. A matéria constante do projeto de lei
+          - [artigo] Art. 67. A Resolução destina-se a regular matéria
+          - [artigo] Art. 68. O Decreto Legislativo destina-se a regular
+          - [artigo] Art. 69. O processo legislativo se dará conforme
+          - [artigo] Art. 70. O cidadão que desejar poderá usar da palavra
+            - [parágrafo] § 1.º Ao inscrever-se, o cidadão deverá fazer
+            - [parágrafo] § 2.º Caberá ao Presidente da Câmara fixar o número de ⟶ poderão fazer uso da palavra em cada sessão.
+            - [parágrafo] § 3.º O Regimento Interno da Câmara estabelecerá as
+    - [capítulo] CAPÍTULO III DO PODER EXECUTIVO
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 71. O Poder Executivo do Município é exercido
+          - [parágrafo] Parágrafo único. O Vice-Prefeito auxiliará o Prefeito
+        - [artigo] Art. 72. O Prefeito e o Vice-Prefeito serão eleitos
+        - [artigo] Art. 73. A eleição do Prefeito importa a do
+        - [artigo] Art. 74. O Prefeito e o Vice-Prefeito tomarão posse
+          - [parágrafo] § 1.º Se, decorridos 10 dias da data fixada para a
+          - [parágrafo] § 2.º No ato de posse e ao término do mandato, o
+        - [artigo] Art. 75. Substituirá o Prefeito, automaticamente, em
+          - [parágrafo] § 1.º Em caso de impedimento do Prefeito e do
+          - [parágrafo] § 2.º Nos casos de impedimento do Presidente da Câmara
+        - [artigo] Art. 76. Vagando os cargos de Prefeito e Vice-Prefeito
+          - [parágrafo] § 1.º Ocorrendo a vacância nos dois últimos anos de
+          - [parágrafo] § 2.º Em qualquer dos casos, os eleitos deverão
+      - [seção] SEÇÃO II Das Proibições
+        - [artigo] Art. 77. O Prefeito não poderá, desde a posse, sob
+          - [inciso] I – firmar ou manter contrato com entidade de direito
+          - [inciso] II – aceitar ou exercer cargo, função ou emprego
+          - [inciso] III – ser titular de mais de um mandato eletivo de
+          - [inciso] IV – patrocinar causas em que seja interessada
+          - [inciso] V – ser proprietário, controlador ou diretor de
+          - [inciso] VI – fixar residência fora do Município.
+      - [seção] SEÇÃO III Das Licenças
+        - [artigo] Art. 78. O Prefeito, o Vice-Prefeito e os Vereadores
+          - [parágrafo] Parágrafo único. A autorização será solicitada através
+        - [artigo] Art. 79. O Prefeito poderá licenciar-se quando
+          - [parágrafo] Parágrafo único. No caso previsto neste artigo e de
+      - [seção] SEÇÃO IV Das Atribuições do Prefeito
+        - [artigo] Art. 80. É da competência do Prefeito
+          - [inciso] I – representar o Município em juízo e fora dele
+          - [inciso] II – exercer a direção superior da Administração
+          - [inciso] III – iniciar o processo legislativo, na forma e nos
+          - [inciso] IV – sancionar, promulgar e fazer publicar, no prazo
+          - [inciso] V – vetar os projetos de lei aprovados pela Câmara
+          - [inciso] VI – encaminhar à Câmara Municipal, até 30 de junho do
+          - [inciso] VII – enviar à Câmara Municipal, anualmente e até o
+          - [inciso] VIII – dispor sobre a organização e o funcionamento da
+          - [inciso] IX – remeter mensagem e plano de governo à Câmara
+          - [inciso] X – prestar, anualmente, em sessão pública, à Câmara
+          - [inciso] XI – prover e extinguir os cargos públicos municipais
+          - [inciso] XII – decretar, nos termos legais, desapropriação por
+          - [inciso] XIII – celebrar convênios com entidades públicas ou ⟶ de objetivos de interesse do Município;
+          - [inciso] XIV – prestar à Câmara Municipal, dentro de 15 dias
+          - [inciso] XV – entregar à Câmara Municipal, até o dia 20 de cada
+          - [inciso] XVI – solicitar o auxílio das forças policiais para
+          - [inciso] XVII – fixar as tarifas dos serviços públicos
+          - [inciso] XVIII – convocar extraordinariamente a Câmara, quando
+          - [inciso] XIX – superintender a arrecadação dos tributos e
+          - [inciso] XX – aplicar as multas previstas na legislação e nos
+          - [inciso] XXI – resolver sobre os requerimentos, reclamações ou
+          - [inciso] XXII – realizar audiências públicas
+          - [inciso] XXIII – decretar estado de emergência e calamidade
+          - [inciso] XXIV – disponibilizar ao Poder Legislativo Municipal
+      - [seção] SEÇÃO V Da Responsabilidade do Prefeito
+        - [artigo] Art. 81. O Prefeito será processado e julgado
+          - [inciso] I – pelo Tribunal de Justiça do Estado nos crimes
+          - [inciso] II – pela Câmara Municipal, de conformidade com o
+            - [alínea] a) impedir o funcionamento regular da Câmara
+            - [alínea] b) impedir o exame de livros, folhas de pagamento e
+            - [alínea] c) desatender, sem motivo justo, a convocações ou a
+            - [alínea] d) retardar a publicação ou deixar de publicar as leis
+            - [alínea] e) deixar de apresentar à Câmara no devido tempo, e em ⟶ proposta orçamentária;
+            - [alínea] f) descumprir o orçamento aprovado para o exercício
+            - [alínea] g) praticar, contra expressa disposição de lei, ato de
+            - [alínea] h) omitir-se ou negligenciar na defesa de bens
+            - [alínea] i) ausentar-se do Município, por tempo superior ao
+            - [alínea] j) proceder de modo incompatível com a dignidade e
+            - [alínea] l) negar-se a demitir Secretário ou dirigente de
+          - [parágrafo] § 1.º Admitir-se-á a denúncia por qualquer Vereador
+          - [parágrafo] § 2.º Não participará do julgamento o Vereador
+          - [parágrafo] § 3.º Se, decorrido o prazo de 180 dias, o julgamento
+          - [parágrafo] § 4.º O Prefeito, na vigência do seu mandato, não pode
+        - [artigo] Art. 82. O Prefeito perderá o mandato
+          - [inciso] I – por cassação, nos termos do inciso II e dos
+            - [alínea] a) infringir qualquer uma das proibições estabelecidas
+            - [alínea] b) ausentar-se do Município sem autorização
+            - [alínea] c) atentar contra a autonomia do Município, o livre
+          - [inciso] II – por extinção, declarada pela Mesa da Câmara
+            - [alínea] a) sofrer condenação criminal em sentença transitada
+            - [alínea] b) perder ou tiver suspensos os direitos políticos
+            - [alínea] c) o decretar a Justiça Eleitoral, nos casos previstos
+            - [alínea] d) de renúncia, por escrito, considerada também como
+        - [artigo] Art. 82-A. Perderá o mandato o Prefeito eleito ou ⟶ 23.3.2011)
+          - [parágrafo] § 1.º O Programa de Metas será amplamente divulgado
+          - [parágrafo] § 2.º O Poder Executivo promoverá, dentro de 30 dias
+          - [parágrafo] § 3.º O Poder Executivo divulgara semestralmente os
+          - [parágrafo] § 4.º Os indicadores de desempenho serão elaborados e
+            - [alínea] a) promoção do desenvolvimento ambientalmente
+            - [alínea] b) inclusão social, com redução das desigualdades
+            - [alínea] c) atendimento das funções sociais da Cidade com
+            - [alínea] d) promoção e defesa dos direitos fundamentais
+            - [alínea] e) promoção do meio ambiente ecologicamente
+            - [alínea] f) universalização do atendimento dos serviços
+          - [parágrafo] § 5.º Ao final de cada ano, o Prefeito divulgará o
+      - [seção] SEÇÃO VI Da Transição Administrativa
+        - [artigo] Art. 83. Até 30 dias das eleições municipais, o
+          - [inciso] I – dívidas do Município, por credor, com as datas dos
+          - [inciso] II – medidas necessárias à regularização das contas
+          - [inciso] III – prestação de contas de convênios celebrados com
+          - [inciso] IV – situação dos contratos com permissionárias e
+          - [inciso] V – estado dos contratos de obras e serviços em
+          - [inciso] VI – transferências a serem recebidas da União e do
+          - [inciso] VII – projetos de lei de iniciativa do Poder
+          - [inciso] VIII – número de cargos e funções, situação dos
+      - [seção] SEÇÃO VII Dos Secretários do Município
+        - [artigo] Art. 84. Os Secretários e Subsecretários do Município
+          - [parágrafo] Parágrafo único. Fica vedada a nomeação de
+            - [inciso] I – desde a condenação até o transcurso do prazo de 8
+              - [alínea] a) contra o patrimônio privado, o sistema financeiro
+              - [alínea] b) contra a economia popular, a fé pública, a
+              - [alínea] c) contra o meio ambiente e a saúde pública; (Incluída
+              - [alínea] d) crimes comuns e eleitorais, para os quais a lei ⟶ pela Emenda à Loman n. 071, de 12.7.2011)
+              - [alínea] e) de abuso de autoridade, nos casos em que houver
+              - [alínea] f) de lavagem ou ocultação de bens, direitos e
+              - [alínea] g) de tráfico de entorpecentes e drogas afins
+              - [alínea] h) de redução à condição análoga à de escravo
+              - [alínea] i) contra a vida e a dignidade sexual; e (Incluída
+              - [alínea] j) praticados por organização criminosa, quadrilha ou
+            - [inciso] II – os presidentes ou diretores de Fundações
+        - [artigo] Art. 85. Os Secretários do Município, ao assumirem ou
+        - [artigo] Art. 86. Aos Secretários do Município cabe
+          - [inciso] I – exercer o planejamento, orientação, coordenação e
+          - [inciso] II – expedir instruções para a execução das leis
+          - [inciso] III – apresentar ao Prefeito relatório anual
+          - [inciso] IV – praticar os atos pertinentes às atribuições que
+          - [inciso] V – delegar atribuições, por ato expresso, a seus
+        - [artigo] Art. 87. Os Secretários do Município são obrigados a
+          - [parágrafo] Parágrafo único. Independentemente de convocação, os
+        - [artigo] Art. 88. São infrações político-administrativas dos ⟶ dentre outras:
+          - [inciso] I – a ausência injustificada à Câmara Municipal ou às
+          - [inciso] II – a prestação de informações falsas ou
+      - [seção] SEÇÃO VIII Da Procuradoria-Geral do Município
+        - [artigo] Art. 89. A Procuradoria-Geral do Município, órgão
+          - [inciso] I – a representação judicial e extrajudicial do
+          - [inciso] II – a defesa dos atos e interesses do Município junto
+          - [inciso] III – assessoria e consultoria jurídica em matéria de
+          - [parágrafo] Parágrafo único. A competência, organização e
+        - [artigo] Art. 90. O Procurador-Geral do Município será
+        - [artigo] Art. 91. O Colégio de Procuradores do Município é o
+          - [parágrafo] Parágrafo único. A organização do Colégio observará
+            - [inciso] I – mandato eletivo, mediante eleição direta e voto
+            - [inciso] II – representação paritária entre os integrantes das
+        - [artigo] Art. 92. O cargo de Procurador do Município, privativo
+        - [artigo] Art. 93. Aos Procuradores do Município é assegurado ⟶ Aos Procuradores do Município é assegurado:
+          - [inciso] I – independência funcional, sujeitos apenas aos
+          - [inciso] II – prerrogativas inerentes à advocacia, podendo
+          - [inciso] III – estabilidade, após dois anos de efetivo
+          - [inciso] IV – irredutibilidade de vencimentos, nos termos da
+          - [inciso] V – isonomia remuneratória com os cargos e funções
+          - [inciso] VI – vencimentos com diferença nunca superior a 10%
+          - [inciso] VII – o recebimento de honorários advocatícios em
+      - [seção] SEÇÃO IX Da Consulta Popular
+        - [artigo] Art. 94. O Prefeito poderá realizar, por sua livre
+        - [artigo] Art. 95. A consulta popular poderá ser realizada
+        - [artigo] Art. 96. A votação será organizada pelo Poder
+          - [parágrafo] § 1.º A proposta será considerada aprovada se o
+          - [parágrafo] § 2.º Poderão ser realizadas, no máximo, duas ⟶ no máximo, duas consultas por ano.
+          - [parágrafo] § 3.º A consulta popular será admitida no Município no
+        - [artigo] Art. 97. O Prefeito proclamará o resultado da consulta
+  - [título] TÍTULO I DA ADMINISTRAÇÃO MUNICIPAL
+    - [capítulo] CAPÍTULO IV DISPOSIÇÕES GERAIS
+      - [artigo] Art. 98. A Administração Municipal será desenvolvida
+        - [parágrafo] Parágrafo único. As secretarias e fundações
+      - [artigo] Art. 99. A Administração Pública direta e indireta do
+        - [parágrafo] Parágrafo único. Os órgãos colegiados das autarquias
+          - [inciso] I – (transformado em parágrafo único)
+          - [inciso] II – (suprimido)
+          - [inciso] III – em consonância com o disposto no artigo 37, §
+          - [inciso] IV – o disposto no inciso anterior aplica-se às
+          - [inciso] V – em matérias publicitárias pagas pelos cofres
+          - [inciso] VI – (suprimido); ----- Lei Orgânica do Município de ⟶ VI – (suprimido);
+          - [inciso] VII – é vedada a inscrição de nomes de autoridades ou
+          - [inciso] VIII – parentes de vereador até terceiro grau não
+      - [artigo] Art. 100. O Poder Executivo encaminhará à Câmara
+      - [artigo] Art. 101. Apenas os titulares dos Poderes Executivo e
+        - [parágrafo] Parágrafo único. Os veículos de propriedade ou a
+      - [artigo] Art. 102. Fica criado o Conselho Municipal de
+        - [parágrafo] § 1.º Da composição do Conselho Municipal de
+          - [inciso] I – o Prefeito Municipal, na condição de Presidente
+          - [inciso] II – o Vice-Prefeito
+          - [inciso] III – os Secretários Municipais
+          - [inciso] IV – os Dirigentes dos órgãos da Administração
+          - [inciso] V – o Procurador-Geral do Município
+          - [inciso] VI – o Presidente do Sindicato dos Servidores
+          - [inciso] VII – o Presidente do Conselho Municipal de
+          - [inciso] VIII – os Administradores Distritais e Regionais.
+        - [parágrafo] § 2.º A organização, funcionamento e provimento das
+    - [capítulo] CAPÍTULO II DOS SERVIDORES PÚBLICOS
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 103. O Município instituirá conselho de política ⟶ Poderes.
+          - [parágrafo] Parágrafo único. A remuneração dos padrões de
+            - [inciso] I – a natureza, o grau de responsabilidade e a
+            - [inciso] II – os requisitos para a investidura
+            - [inciso] III – as peculiaridades dos cargos.
+        - [artigo] Art. 103-A. O servidor público municipal, no âmbito
+        - [artigo] Art.103-A. O servidor público municipal, no âmbito das
+          - [parágrafo] Parágrafo único. O Poder Executivo Municipal
+          - [parágrafo] Parágrafo único. O Poder Executivo Municipal
+        - [artigo] Art. 104. O Município estabelecerá em lei, o regime
+          - [parágrafo] § 1.º Os cargos públicos serão criados por lei, que
+          - [parágrafo] § 2.º O Município assegurará aos servidores da ⟶ § 1.º, da Constituição da República.
+          - [parágrafo] § 3.º O Plano de Cargos e Salários será
+          - [parágrafo] § 4.º É assegurada a revisão geral anual da
+          - [parágrafo] § 5.º Aplica-se como teto remuneratório aos ocupantes
+          - [parágrafo] § 6.º Ficam submetidos à regra do § 5.º deste artigo
+        - [artigo] Art. 105. O Município observará o que dispõem as
+          - [parágrafo] § 1.º Na organização dos concursos públicos do
+          - [parágrafo] § 2.º Os concursos públicos para preenchimento de
+          - [parágrafo] § 3.º É vedada a fixação, no edital de convocação dos
+        - [artigo] Art. 106. A contratação por tempo determinado somente
+        - [artigo] Art. 107. O Município proporcionará aos servidores
+          - [parágrafo] Parágrafo único. Para atender ao disposto no caput
+            - [inciso] I – efetuar cursos regulares de administração pública
+            - [inciso] II – proporcionar o treinamento, aperfeiçoamento e ⟶ requeridas pela administração municipal;
+            - [inciso] III – realizar concursos e seleções
+            - [inciso] IV – firmar convênios com instituições especializadas
+            - [inciso] V – apoiar e promover a formação de mão-de-obra para o
+            - [inciso] VI – outros que a lei estabelecer.
+        - [artigo] Art. 108. Lei disciplinará a aplicação de recursos
+        - [artigo] Art. 109. (Suprimido).
+        - [artigo] Art. 110. É passível de punição, inclusive com
+        - [artigo] Art. 111. As disposições de servidor ou empregado para
+          - [inciso] I – para exercício de cargo em comissão ou função de
+          - [inciso] II – para o exercício de cargos de Secretário
+          - [parágrafo] § 1.º Na hipótese do inciso I, sendo a cessão para
+          - [parágrafo] § 2.º Na hipótese de o servidor cedido à empresa
+          - [parágrafo] § 3.º Poderá a administração pública municipal ceder
+        - [artigo] Art. 112. O Poder Público reservará, no mínimo, cinco ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+          - [parágrafo] Parágrafo único. Anualmente, por ocasião da mensagem
+        - [artigo] Art. 113. (Suprimido).
+        - [artigo] Art. 114. O servidor municipal será responsável
+        - [artigo] Art. 115. Em relação aos servidores públicos em
+          - [parágrafo] Parágrafo único. Os servidores mencionados no caput
+        - [artigo] Art. 116. Nos termos do art. 37, V, da Constituição da
+        - [artigo] Art. 117. Nenhum servidor ativo ou inativo e
+      - [seção] SEÇÃO II Da Assistência e da Previdência Social
+        - [artigo] Art. 118. A assistência e a previdência social serão
+          - [parágrafo] Parágrafo único. São considerados contribuintes
+        - [artigo] Art. 119. Os benefícios da assistência e da
+          - [inciso] I – cobertura integral dos eventos de doenças
+          - [inciso] II – aposentadoria voluntária, compulsória ou por
+          - [inciso] III – pensão aos dependentes, por morte do segurado
+          - [inciso] IV – suprimido; (Redação dada pela Emenda à Loman n.
+          - [inciso] V – auxílio-reclusão
+          - [inciso] VI – auxílio-funeral
+          - [inciso] VII – auxílio-integração social
+          - [inciso] VIII – salário-família
+          - [inciso] IX – seguros; ⟶ IX – seguros;
+          - [inciso] X – assistência judiciária
+          - [inciso] XI – atendimento de dependentes em creches e
+          - [inciso] XII – empréstimos
+          - [inciso] XIII – programas habitacionais.
+          - [parágrafo] § 1.º Integra o benefício previsto no inciso I deste
+            - [inciso] I – atendimento médico convencional e alternativo
+            - [inciso] II – cobertura de tratamento médico-hospitalar fora do
+            - [inciso] III – para efeito do inciso anterior, o setor
+          - [parágrafo] § 2.º Para o cumprimento do parágrafo anterior, o
+          - [parágrafo] § 3.º Ao servidor público municipal acidentado fica
+          - [parágrafo] § 4.º (Suprimido).
+          - [parágrafo] § 5.º (Suprimido).
+          - [parágrafo] § 6.º (Suprimido).
+          - [parágrafo] § 7.º Dentre os seguros previstos no inciso IX deste
+          - [parágrafo] § 8.º A implementação dos programas habitacionais será
+          - [parágrafo] § 9.º É vedada a utilização dos recursos da
+          - [parágrafo] § 10. (Suprimido).
+          - [parágrafo] § 11. É reconhecido ao companheiro ou à companheira o
+            - [inciso] I – fará jus ao benefício de pensão por morte, mesmo ⟶ comprovação do óbito e da relação conjugal;
+            - [inciso] II – o registro junto ao Instituto de Previdência
+          - [parágrafo] § 12. Os recursos da contribuição previdenciária
+          - [parágrafo] § 13. Autoridade que der causa ao descumprimento do
+          - [parágrafo] § 14. Ficam concedidos os benefícios da assistência
+        - [artigo] Art. 120. O Município atenderá ao que dispõem as
+          - [parágrafo] Parágrafo único. Os Poderes Executivo e Legislativo do
+        - [artigo] Art. 121. Os processos de aposentadoria, especialmente
+        - [artigo] Art. 122. Nenhum segurado ou contribuinte opcional
+        - [artigo] Art. 123. A remuneração do servidor público municipal
+        - [artigo] Art. 124. Os pensionistas e servidores públicos
+        - [artigo] Art. 125. (Suprimido).
+        - [artigo] Art. 126. O servidor público municipal fica obrigado a ⟶ jus aos benefícios estabelecidos nesta Lei.
+    - [capítulo] CAPÍTULO III DOS ATOS MUNICIPAIS
+      - [artigo] Art. 127. As leis e os atos administrativos deverão
+      - [artigo] Art. 128. Constituem atos de competência
+        - [inciso] I – do Prefeito, privativamente, o decreto
+        - [inciso] II – dos Secretários Municipais, Subsecretários
+        - [inciso] III – dos titulares dos órgãos de demais níveis, o
+        - [inciso] IV – dos órgãos de deliberação coletiva, de natureza
+        - [parágrafo] Parágrafo único. Os presidentes dos órgãos referidos
+      - [artigo] Art. 129. Para efeito do disposto no artigo 127 desta
+        - [parágrafo] § 1.º O Diário Oficial do Município será organizado
+        - [parágrafo] § 2.º A impressão do Diário Oficial do Município será
+        - [parágrafo] § 3.º As publicações do Poder Legislativo Municipal
+        - [parágrafo] § 4.º As publicações de entidades privadas
+    - [capítulo] CAPÍTULO IV DOS TRIBUTOS MUNICIPAIS
+      - [seção] SEÇÃO I Disposições Gerais ⟶ Disposições Gerais
+        - [artigo] Art. 130. O Município poderá instituir
+          - [inciso] I – os impostos de sua competência
+          - [inciso] II – taxas, em razão do exercício regular do poder de
+          - [inciso] III – contribuição de melhoria, em decorrência de
+          - [inciso] IV – contribuição cobrada de seus servidores, para
+          - [parágrafo] § 1.º Sempre que possível, os impostos terão caráter
+          - [parágrafo] § 2.º As taxas não poderão ter base de cálculo própria
+        - [artigo] Art. 131. A Administração Tributária é atividade
+          - [inciso] I – ao cadastramento econômico-tributário; (Redação
+          - [inciso] II – ao lançamento dos tributos municipais; (Redação
+          - [inciso] III – à arrecadação de tributos; (Redação dada pela
+          - [inciso] IV – à fiscalização do cumprimento das obrigações
+          - [inciso] V – à apreciação de isenção, remissão, anistia
+          - [inciso] VI – ao estabelecimento de política de fiscalização
+          - [inciso] VII – ao julgamento administrativo tributário; e
+          - [inciso] VIII – a outras atividades vinculadas à receita
+          - [parágrafo] Parágrafo único. A competência disposta no caput
+        - [artigo] Art. 132. O Município manterá o Conselho ⟶ pela Emenda à Loman n. 096, de 11.6.2019)
+          - [inciso] I – cinquenta por cento dos servidores representantes
+          - [inciso] II – os representantes dos contribuintes serão
+          - [parágrafo] § 1.º O exercício da função de conselheiro dar-se-á
+          - [parágrafo] § 2.º A presidência e a vice-presidência serão
+        - [artigo] Art. 133. A atualização monetária dos tributos
+          - [parágrafo] § 1.º A base de cálculo do imposto sobre a propriedade
+          - [parágrafo] § 2.º A atualização da base de cálculo do imposto
+          - [parágrafo] § 3.º A atualização da base de cálculo das taxas
+          - [parágrafo] § 4.º A atualização da base de cálculo das taxas de
+            - [inciso] I – quando a variação de custos for inferior ou igual
+            - [inciso] II – quando a variação de custos for superior àqueles
+          - [parágrafo] § 5.º O fator de permissão edílica constitui item ⟶ IPTU.
+      - [seção] SEÇÃO II Das Limitações do Poder de Tributar
+        - [artigo] Art. 134. Sem prejuízo de outras garantias asseguradas
+          - [inciso] **I – suprimido;** _(Redação dada pela Emenda à Loman n. 088, de 2.9.2
+          - [inciso] **II** **– suprimido; (Redação dada pela Emenda à Loman n. 088, de 2.9
+          - [inciso] **III** **– suprimido; (Redação dada pela Emenda à Loman n. 088, de 2.
+          - [inciso] IV – suprimido; (Redação dada pela Emenda à Loman n.
+          - [inciso] V – utilizar tributo com efeito de confisco
+          - [inciso] VI – estabelecer limitações ao tráfego de pessoas ou
+          - [inciso] VII – instituir impostos sobre
+            - [alínea] a) patrimônio, renda ou serviços do Estado, do
+            - [alínea] b) templos de qualquer culto
+            - [alínea] c) patrimônio, renda ou serviços dos partidos
+            - [alínea] d) livros, jornais, periódicos e o papel destinado a
+          - [parágrafo] § 1.º A vedação do inciso VII, "a", é extensiva às
+          - [parágrafo] § 2.º As vedações do inciso VII, "a" e do parágrafo
+          - [parágrafo] § 3.º As vedações expressas no inciso VII, "b" e "c"
+          - [parágrafo] § 4.º A lei determinará medidas para que os
+          - [parágrafo] § 5.º Qualquer subsídio ou isenção, redução de base de
+            - [inciso] I – suprimido; (Redação dada pela Emenda à Loman n.
+            - [inciso] II – suprimido; (Redação dada pela Emenda à Loman n.
+            - [inciso] III – suprimido; (Redação dada pela Emenda à Loman n.
+            - [inciso] IV – suprimido. (Redação dada pela Emenda à Loman n. ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+          - [parágrafo] § 6.º A remissão de créditos tributários somente
+          - [parágrafo] § 7.º A concessão de isenção, anistia ou moratória não
+      - [seção] SEÇÃO III Dos Impostos do Município
+        - [artigo] Art. 135. Compete ao Município instituir imposto sobre
+          - [inciso] I – propriedade predial e territorial urbana
+          - [inciso] II – transmissão inter vivos, a qualquer título, por
+          - [inciso] III – serviços de qualquer natureza, não compreendidos
+          - [parágrafo] § 1.º O imposto previsto no inciso I deste artigo será
+          - [parágrafo] § 2.º O imposto de que trata o inciso II deste artigo
+            - [alínea] a) a transmissão de bens ou direitos incorporados ao
+            - [alínea] b) a aquisição, por servidor público municipal, de
+          - [parágrafo] § 3.º Em relação ao imposto previsto no inciso III do
+            - [inciso] I – fixação de suas alíquotas máximas e mínimas
+            - [inciso] II – exclusão de sua incidência sobre exportações de
+            - [inciso] III – a forma e as condições de como as isenções
+          - [parágrafo] § 4.º O Município poderá instituir contribuição, na
+          - [parágrafo] § 5.º O Município poderá exigir, mediante lei ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+            - [inciso] I – parcelamento ou edificações compulsórios
+            - [inciso] II – sujeição do imóvel ao Imposto sobre Propriedade
+            - [inciso] III – arrecadação, como bem vago, não estando a
+          - [parágrafo] § 6.º A lei municipal de que trata o § 5.º deste
+        - [artigo] Art. 136. É de responsabilidade do órgão competente da
+        - [artigo] Art. 137. Ocorrendo a decadência do direito de
+          - [parágrafo] Parágrafo único. A autoridade municipal, qualquer que
+      - [seção] SEÇÃO IV Da Participação nas Receitas Tributárias
+        - [artigo] Art. 138. Pertence ao Município
+          - [inciso] I – o produto de arrecadação do imposto da União sobre
+          - [inciso] II – cinquenta por cento (50%) do produto da
+          - [inciso] III – cinquenta por cento (50%) do produto da
+          - [inciso] IV – vinte e cinco por cento (25%) do produto da
+          - [inciso] V – a respectiva cota no Fundo de Participação dos ⟶ 159, I, "b", da Constituição da República;
+          - [inciso] VI – setenta por cento (70%) da arrecadação conforme a
+          - [inciso] VII – vinte e cinco por cento (25%) dos recursos
+          - [inciso] VIII – participação no resultado de exploração de
+          - [inciso] IX – vinte e cinco por cento (25%) dos recursos
+        - [artigo] Art. 139. O Município divulgará no órgão de Imprensa
+        - [artigo] Art. 140. De conformidade com o estabelecido no artigo
+          - [parágrafo] Parágrafo único. A Secretaria respectiva examinará a
+    - [capítulo] CAPÍTULO V DA REMUNERAÇÃO DOS SERVIÇOS PÚBLICOS
+      - [artigo] Art. 141. Para obter o ressarcimento da prestação de
+        - [parágrafo] Parágrafo único. Os preços devidos pela utilização de
+      - [artigo] Art. 142. Lei Municipal estabelecerá outros critérios
+    - [capítulo] CAPÍTULO VI DAS FINANÇAS PÚBLICAS
+      - [seção] SEÇÃO I Disposições Gerais ⟶ Disposições Gerais
+        - [artigo] Art. 143. A Lei Municipal disporá sobre finanças
+        - [artigo] Art. 144. As disponibilidades de caixa da Prefeitura
+        - [artigo] Art. 145. A arrecadação de impostos, taxas
+        - [artigo] Art. 146. Nas operações de crédito realizadas pelo
+      - [seção] SEÇÃO II Dos Orçamentos
+        - [artigo] Art. 147. Leis de iniciativa do Poder Executivo
+          - [inciso] I – o plano plurianual
+          - [inciso] II – as diretrizes orçamentárias
+          - [inciso] III – os orçamentos anuais.
+          - [parágrafo] § 1.º O plano plurianual compreenderá
+            - [inciso] I – diretrizes, objetivos e metas para as ações
+            - [inciso] II – investimentos de execução plurianual
+            - [inciso] III – gastos com a execução de programas de duração
+          - [parágrafo] § 2.º As diretrizes orçamentárias compreenderão
+            - [inciso] I – as prioridades da Administração Pública Municipal
+            - [inciso] II – orientações para a elaboração da lei orçamentária
+            - [inciso] III – as disposições sobre as alterações na legislação
+            - [inciso] IV – autorização para a concessão de qualquer vantagem
+            - [inciso] V – as projeções das receitas e despesas para o
+            - [inciso] VI – os critérios para distribuição setorial de ⟶ para distribuição setorial de recursos;
+            - [inciso] VII – os ajustamentos do plano plurianual, decorrentes
+          - [parágrafo] § 3.º O orçamento anual compreenderá
+            - [inciso] I – o orçamento fiscal referente aos Poderes do
+            - [inciso] II – os orçamentos das entidades de Administração
+            - [inciso] III – o orçamento de investimentos das empresas em que
+            - [inciso] IV – o orçamento da seguridade social, abrangendo
+          - [parágrafo] § 4.º Os planos e programas municipais de execução
+          - [parágrafo] § 5.º Os orçamentos previstos no § 3º deste artigo
+          - [parágrafo] § 6.º O projeto de lei orçamentária será acompanhado
+          - [parágrafo] § 7.º A lei orçamentária anual não conterá dispositivo
+          - [parágrafo] § 8.º Até a entrada em vigor da Lei Complementar a que
+            - [inciso] I – Projeto de Lei de Diretrizes Orçamentárias (LDO)
+            - [inciso] II – Projeto de Lei do Plano Plurianual (PPA) – será
+            - [inciso] III – Projeto de Lei Orçamentária Anual (LOA) – será ⟶ pela Emenda à Loman n. 090, de 23.6.2017)
+          - [parágrafo] § 9.º A lei orçamentária anual assegurará
+          - [parágrafo] § 10. As Leis Orçamentárias a que se refere este
+          - [parágrafo] § 11. As Diretrizes do Programa de Metas serão
+          - [parágrafo] § 12. Fica garantida a participação da comunidade, a
+          - [parágrafo] § 13. No Projeto de Lei Orçamentária, 0,4% (zero
+          - [parágrafo] § 13. As emendas individuais ao Projeto de Lei
+            - [inciso] I – a cada ano, será acrescido ao percentual acima
+            - [inciso] I – é obrigatória a execução orçamentária e financeira
+            - [inciso] II – a garantia de execução de que trata este
+            - [inciso] II – a garantia de execução de que trata este
+            - [inciso] III – para fins de cumprimento do disposto neste
+            - [inciso] IV – os restos a pagar provenientes das programações
+            - [inciso] V – se for verificado que a reestimativa da receita e
+            - [inciso] VI – considera-se equitativa a execução das
+            - [inciso] VII – as programações de que trata este parágrafo
+          - [parágrafo] § 14. As programações orçamentárias previstas no § 13
+          - [parágrafo] § 15. Até sessenta dias após a publicação da Lei
+          - [parágrafo] § 16. No Projeto de Lei Orçamentária, um por cento da
+          - [parágrafo] § 17. As emendas de que trata o § 16 deste artigo
+          - [parágrafo] § 18. Entende-se por bancada partidária o conjunto de
+          - [parágrafo] § 19. Os vereadores sem partido, respeitada a
+        - [artigo] 147-A. As entidades privadas beneficiadas por
+          - [parágrafo] § 1.º A prestação de contas deverá ser instruída com
+            - [alínea] a) ofício, encaminhado à Presidência da Comissão de
+            - [alínea] b) balancete demonstrativo de débito e crédito, datado
+            - [alínea] c) documento comprobatório das despesas (notas
+            - [alínea] d) cópia da nota de empenho que concedeu a subvenção
+            - [alínea] e) recibo em nome da entidade, quando se tratar de
+          - [parágrafo] § 2.º A prestação de contas após receber parecer
+      - [seção] SEÇÃO III Das Vedações Orçamentárias
+        - [artigo] Art. 148. São vedados
+          - [inciso] I – o início de programas ou projetos não incluídos no
+          - [inciso] II – a realização de despesas ou a assunção de
+          - [inciso] III – a realização de operações de crédito que excedam
+          - [inciso] IV – a vinculação de receita de impostos a órgão
+          - [inciso] V – a abertura de créditos adicionais suplementares ou
+          - [inciso] VI – a concessão ou utilização de créditos ilimitados
+          - [inciso] VII – a utilização, sem autorização legislativa
+          - [inciso] VIII – a instituição de fundos especiais de qualquer ⟶ autorização legislativa;
+          - [inciso] IX – a transposição, o remanejamento ou a
+          - [inciso] X – a realização de operação externa ou interna de
+          - [inciso] XI – a outorga de mandato procuratório para receber
+          - [inciso] XII – a concessão de subvenção social ou auxílio do
+          - [inciso] XIII – a concessão de subvenção social a pessoas
+          - [inciso] XIV – a concessão de subvenção social ou auxílio à
+          - [parágrafo] § 1.º Os créditos adicionais especiais e
+          - [parágrafo] § 2.º A abertura de crédito extraordinário somente
+          - [parágrafo] § 3.º Sob pena de infração político-administrativa
+          - [parágrafo] § 4.º Somente será concedida subvenção social às
+        - [artigo] Art. 149. Os recursos correspondentes às dotações
+        - [artigo] Art. 150. A despesa com pessoal ativo e inativo do
+          - [parágrafo] § 1.º A concessão de qualquer vantagem ou aumento de
+            - [inciso] I – se houver prévia dotação orçamentária suficiente ⟶ pessoal e aos acréscimos dela decorrentes;
+            - [inciso] II – se houver autorização específica na lei de
+          - [parágrafo] § 2.º Os Poderes Legislativo e Executivo, os órgãos da
+      - [seção] SEÇÃO IV Das Emendas aos Projetos Orçamentários
+        - [artigo] Art. 151. Os projetos de lei relativos ao plano
+          - [parágrafo] § 1.º Caberá à Comissão Permanente da Câmara Municipal
+            - [inciso] I – examinar e emitir parecer sobre os projetos de
+            - [inciso] II – examinar e emitir parecer sobre os planos e
+          - [parágrafo] § 2.º As emendas serão apresentadas na Comissão
+          - [parágrafo] § 3.º As emendas ao projeto de lei do orçamento anual
+            - [inciso] I – sejam compatíveis com o plano plurianual e com a
+            - [inciso] II – indiquem os recursos necessários, admitidos
+              - [alínea] a) dotações para pessoal e seus encargos
+              - [alínea] b) serviço da dívida
+            - [inciso] III – sejam relacionadas
+              - [alínea] a) com a correção de erros ou omissões; ou
+              - [alínea] b) com os dispositivos do texto do projeto de lei.
+          - [parágrafo] § 4.º As emendas ao projeto de lei de diretrizes
+          - [parágrafo] § 5.º O Prefeito poderá enviar mensagem à Câmara ⟶ da parte cuja alteração é proposta.
+          - [parágrafo] § 6.º Os recursos que, em decorrência de veto, emenda
+          - [parágrafo] § 7.º Aplicam-se aos projetos referidos neste artigo
+      - [seção] SEÇÃO V Da Execução Orçamentária
+        - [artigo] Art. 152. A execução do orçamento do Município se
+        - [artigo] Art. 153. O Poder Executivo e o Poder Legislativo, na
+        - [artigo] Art. 154. As alterações orçamentárias durante o
+          - [inciso] I – pelos créditos adicionais, suplementares
+          - [inciso] II – pelos remanejamentos, transferências e
+        - [artigo] Art. 155. Na efetivação dos empenhos sobre as dotações
+        - [artigo] Art. 156. As receitas e despesas orçamentárias serão
+        - [artigo] Art. 157. Poderá ser constituído regime de
+      - [seção] SEÇÃO VI Da Contabilidade Municipal
+        - [artigo] Art. 158. A contabilidade do Município obedecerá, na ⟶ estabelecidas na legislação pertinente.
+          - [parágrafo] § 1.º O serviço de contabilidade será organizado de
+            - [inciso] I – o acompanhamento da execução orçamentária
+            - [inciso] II – o conhecimento da composição patrimonial
+            - [inciso] III – o conhecimento da situação, perante a Fazenda
+            - [inciso] IV – o levantamento do balanço e dos quadros
+            - [inciso] V – a determinação dos custos dos serviços.
+          - [parágrafo] § 2.º O serviço de contabilidade fará o controle
+        - [artigo] Art. 159. A Câmara Municipal terá sua própria
+          - [parágrafo] Parágrafo único. A contabilidade da Câmara Municipal
+      - [seção] SEÇÃO VII Das Contas Municipais
+        - [artigo] Art. 160. O Prefeito Municipal, até 30 de março de
+        - [artigo] Art. 161. Ressalvado o disposto no artigo anterior, as
+          - [inciso] I – demonstrações contábeis, orçamentárias e
+          - [inciso] II – demonstrações contábeis, orçamentárias e
+          - [inciso] III – demonstrações contábeis, orçamentárias e
+          - [inciso] IV – notas explicativas às demonstrações de que trata
+          - [inciso] V – relatório de que trata o artigo 26 desta Lei.
+      - [seção] SEÇÃO VIII Do Controle Interno
+        - [artigo] Art. 162. Os Poderes Executivo e Legislativo manterão ⟶ praticados em cada exercício.
+          - [parágrafo] Parágrafo único. O sistema de controle interno dos
+            - [inciso] I – a avaliação do cumprimento das metas previstas no
+            - [inciso] II – a comprovação da legalidade e a avaliação dos
+            - [inciso] III - exercer o controle dos empréstimos e
+        - [artigo] Art. 163. Os responsáveis pelo controle interno, ao
+    - [capítulo] CAPÍTULO VII DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS
+      - [artigo] Art. 164. Constituem patrimônio do Município seus
+      - [artigo] Art. 165. Compete ao Prefeito Municipal a
+      - [artigo] Art. 166. Todos os bens municipais deverão ser
+      - [artigo] Art. 167. A alienação de bens municipais, subordinada
+        - [inciso] I – quando se tratar de imóveis, dependerá de
+          - [alínea] a) doações, que somente poderão ser efetuadas às
+          - [alínea] b) permuta
+        - [inciso] II – poderão ser alienados, mediante direito de
+        - [inciso] III – quando se tratar de móveis, dependerá de
+          - [alínea] a) doação, permitida exclusivamente para fins de ⟶ para fins de interesse social;
+          - [alínea] b) permuta
+          - [alínea] c) ações, que serão vendidas em Bolsas de Valores
+        - [parágrafo] § 1.º O Município, ao promover programas habitacionais
+        - [parágrafo] § 2.º A venda aos proprietários de imóveis lindeiros
+      - [artigo] Art. 168. A afetação e a desafetação de bens de uso
+      - [artigo] Art. 168. A afetação e a desafetação de bens de uso
+        - [parágrafo] § 1.º As áreas institucionais transferidas ao
+        - [parágrafo] § 1.º As áreas institucionais transferidas ao
+        - [parágrafo] § 2.º As formas e condições de cessão serão
+        - [parágrafo] § 2.º As instituições contempladas no § 1.º deste
+        - [parágrafo] § 3.º As instituições de assistência social devem ser
+        - [parágrafo] § 4.º As instituições sociais deverão comprovar
+        - [parágrafo] § 5.º As formas e condições de cessão serão
+      - [artigo] Art. 169. A aquisição de bens imóveis por compra ⟶ e localização condicionarem a escolha.
+      - [artigo] Art. 170. O uso de bens municipais por terceiros será
+      - [artigo] Art. 171. A concessão administrativa dos bens
+      - [artigo] Art. 172. Nenhum servidor ou empregado será
+      - [artigo] Art. 173. A Procuradoria-Geral do Município será
+      - [artigo] Art. 174. O Município, preferentemente à venda ou
+        - [parágrafo] Parágrafo único. A licitação poderá ser dispensada por
+    - [capítulo] CAPÍTULO VIII DAS OBRAS E SERVIÇOS PÚBLICOS
+      - [artigo] Art. 175. É de responsabilidade do Município, mediante
+      - [artigo] Art. 176. Nenhuma obra pública, salvo os casos de
+        - [inciso] I – a viabilidade do empreendimento, sua conveniência
+        - [inciso] II – o respectivo projeto
+        - [inciso] III – o orçamento de seu custo
+        - [inciso] IV – a indicação dos recursos financeiros para o
+        - [inciso] V – os prazos para o seu início e término. ----- Lei ⟶ V – os prazos para o seu início e término.
+        - [parágrafo] Parágrafo único. O projeto para a realização das obras
+      - [artigo] Art. 177. A permissão ou a concessão de serviço
+        - [parágrafo] § 1.º Serão nulas de pleno direito as permissões e
+        - [parágrafo] § 2.º Os serviços permitidos ou concedidos ficarão
+        - [parágrafo] § 3.º Ficam as empresas que operam em regime de
+      - [artigo] Art. 178. Os usuários estarão representados nas
+        - [inciso] I – planos e programas de expansão dos serviços
+        - [inciso] II – revisão da base de cálculo dos custos
+        - [inciso] III – política tarifária
+        - [inciso] IV – nível de atendimento da população em termos de
+        - [inciso] V – mecanismos para atenção de pedidos e reclamações
+        - [parágrafo] Parágrafo único. A representação dos usuários se fará
+      - [artigo] Art. 179. Na prestação indireta de serviços públicos
+        - [inciso] I – os prazos mínimos e máximos da permissão, bem como
+        - [inciso] II – estabelecimento de penalidades diferenciadas.
+      - [artigo] Art. 180. As empresas permissionárias ou ⟶ trabalho.
+        - [parágrafo] Parágrafo único. A mesma obrigação impõe-se às
+      - [artigo] Art. 181. Nos contratos de permissão ou concessão de
+        - [inciso] I – os direitos dos usuários, inclusive as hipóteses
+        - [inciso] II – as regras para a remuneração do capital e para
+        - [inciso] III – as normas que possam comprovar eficiência no
+        - [inciso] IV – as regras para a fixação da remuneração dos
+        - [inciso] V – as regras para orientar a revisão periódica das
+        - [inciso] VI – as condições de prazo, prorrogação, caducidade
+        - [parágrafo] § 1.º Até abril de cada ano, as empresas
+        - [parágrafo] § 2.º O balanço e o balancete referidos no parágrafo
+        - [parágrafo] § 3.º Na permissão ou concessão de serviços públicos
+        - [parágrafo] § 4.º As empresas concessionárias de serviço público
+          - [alínea] a) cópia do Cadastro Geral de Empregados e
+          - [alínea] b) cópia de Extrato de Recolhimento do Fundo de
+          - [alínea] c) cópia de Extrato do Recolhimento do Instituto
+      - [artigo] Art. 182. Vencido o prazo contratual dos serviços e ⟶ e independente de licitação pública.
+      - [artigo] Art. 183. Não havendo a renovação contratual, a
+      - [artigo] Art. 184. As licitações para a permissão ou concessão
+      - [artigo] Art. 185. O Poder concedente poderá modificar ou
+      - [artigo] Art. 186. É dispensável a licitação para o atendimento
+      - [artigo] Art. 187. A rescisão da permissão ou concessão poderá
+        - [inciso] I – por extinção da pessoa jurídica permissionária ou
+        - [inciso] II – por decretação de falência transitada em julgado
+        - [inciso] III – por renúncia nos termos contratuais
+        - [inciso] IV – por manifesta deficiência do serviço a que a
+        - [inciso] V – por suspensão do serviço a qualquer título, quando
+        - [parágrafo] Parágrafo único. Para a rescisão do contrato, de
+          - [inciso] I – notificação expressa da deficiência e prazo de até
+          - [inciso] II – notificação e multa nos termos contratuais nos
+          - [inciso] III – intervenção, por prazo de até 90 dias, restrita
+          - [inciso] IV – notificação de rescisão, com antecedência de 30
+      - [artigo] Art. 188. A administração poderá modificar, alterar e
+      - [artigo] Art. 189. Cabe ao Município avaliar a oportunidade de
+        - [inciso] I – transferência de propriedades de qualquer forma ⟶ pertinente;
+        - [inciso] II – fusão de empresas
+        - [inciso] III – incorporação de empresas.
+        - [parágrafo] Parágrafo único. A empresa permissionária ou
+      - [artigo] Art. 190. As tarifas de serviços públicos serão
+        - [inciso] **I – suprimido;** _(Redação dada pela Emenda à Loman n. 088, de 2.9.2
+        - [inciso] II – suprimido. (Redação dada pela Emenda à Loman n.
+        - [parágrafo] **§ 1.º Suprimido.** _(Redação dada pela Emenda à Loman n. 088, de 2.9
+        - [parágrafo] § 2.º Suprimido. (Redação dada pela Emenda à Loman n.
+      - [artigo] Art. 191. A tarifa dos transportes coletivos urbanos
+        - [parágrafo] § 1.º A tarifa fixada na forma do caput deste artigo
+        - [parágrafo] § 2.º Não havendo homologação e persistindo as razões
+      - [artigo] Art. 192. O Município manterá a publicidade comercial
+        - [inciso] I – os veículos objeto das permissões ou concessões do
+        - [inciso] II – os veículos objeto das permissões ou concessões
+        - [inciso] III – os pontos de captação de passageiros.
+        - [parágrafo] § 1.º Os contratos de publicidade serão firmados
+        - [parágrafo] § 2.º A publicidade de que trata o caput deste artigo ⟶ do bem e à não promoção da agressão visual.
+        - [parágrafo] § 3.º É vedado o uso de meios estabelecidos nos
+        - [parágrafo] § 4.º Ao transporte público individual fica liberada a
+      - [artigo] Art. 193. O Município poderá consorciar-se com outros
+        - [parágrafo] Parágrafo único. O Município deverá propiciar meios
+      - [artigo] Art. 194. Ao Município é facultado conveniar com a
+        - [parágrafo] Parágrafo único. Na celebração de convênios de que
+          - [inciso] I – propor os planos de expansão dos serviços públicos
+          - [inciso] II – propor critérios para fixação de tarifas ou taxas
+          - [inciso] III – realizar avaliação periódica da prestação dos
+      - [artigo] Art. 195. A criação, pelo Município, de entidade da
+      - [artigo] Art. 196. É vedado ao Município efetuar contratos de
+        - [parágrafo] Parágrafo único. Incorrem na mesma redação as empresas
+    - [capítulo] CAPÍTULO IX DOS DISTRITOS
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 197. Nos distritos haverá um Conselho Distrital ⟶ população e um Administrador Distrital.
+          - [parágrafo] Parágrafo único. A investidura do Administrador
+        - [artigo] Art. 198. A instalação de distrito novo se dará com a
+          - [parágrafo] Parágrafo único. O Prefeito comunicará aos órgãos
+        - [artigo] Art. 199. A eleição dos Conselheiros Distritais e de
+          - [parágrafo] § 1.º O voto para Conselheiro Distrital não será
+          - [parágrafo] § 2.º Qualquer eleitor residente no Distrito onde se
+          - [parágrafo] § 3.º A mudança de residência para fora do Distrito
+          - [parágrafo] § 4.º O mandato dos Conselheiros Distritais terminará
+          - [parágrafo] § 5.º A Câmara Municipal editará, por meio de Decreto
+          - [parágrafo] § 6.º O Decreto Legislativo referido no parágrafo
+          - [parágrafo] § 7.º Quando se tratar de distrito novo, a eleição dos
+          - [parágrafo] § 8.º A posse dos Conselheiros Distritais e do
+      - [seção] SEÇÃO II Dos Conselheiros Distritais
+        - [artigo] Art. 200. Os Conselheiros Distritais, quando de sua
+        - [artigo] Art. 201. A função do Conselheiro Distrital constitui
+        - [artigo] Art. 202. O Conselho Distrital se reunirá
+          - [parágrafo] § 1.º As reuniões do Conselho Distrital serão
+          - [parágrafo] § 2.º Servirá de secretário um dos Conselheiros
+          - [parágrafo] § 3.º Os serviços administrativos do Conselho
+          - [parágrafo] § 4.º Nas reuniões do Conselho Distrital, qualquer
+          - [parágrafo] § 5.º O Regimento Interno do Conselho Distrital será
+        - [artigo] Art. 203. Nos casos de licença oficialmente comunicada
+        - [artigo] Art. 204. Compete ao Conselho Distrital
+          - [inciso] I – elaborar, com a colaboração do Administrador
+          - [inciso] II – opinar, obrigatoriamente, no prazo de 10 dias
+          - [inciso] III – fiscalizar as repartições municipais no distrito
+          - [inciso] IV – representar ao Prefeito ou a Câmara Municipal
+          - [inciso] V – dar parecer sobre reclamações, representações e
+          - [inciso] VI – colaborar com a administração distrital na
+          - [inciso] VII – prestar as informações que lhe forem solicitadas
+      - [seção] SEÇÃO III Do Administrador Distrital ⟶ Do Administrador Distrital
+        - [artigo] Art. 205. O Administrador Distrital terá a remuneração
+          - [parágrafo] Parágrafo único. Criado o Distrito, fica o Prefeito
+        - [artigo] Art. 206. Compete ao Administrador Distrital
+          - [inciso] I – executar e fazer executar, na parte que lhe
+          - [inciso] II – coordenar e supervisionar os serviços públicos
+          - [inciso] III – propor ao Prefeito Municipal a lotação e a
+          - [inciso] IV – promover a guarda e manutenção dos bens públicos
+          - [inciso] V – prestar contas das importâncias recebidas para
+          - [inciso] VI – solicitar ao Prefeito as providências necessárias
+          - [inciso] VII – presidir as reuniões do Conselho Distrital
+          - [inciso] VIII – executar outras atividades que lhe forem
+    - [capítulo] CAPÍTULO X DO PLANEJAMENTO MUNICIPAL
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 207. O Governo Municipal deverá organizar sua
+          - [parágrafo] Parágrafo único. O desenvolvimento do Município terá
+        - [artigo] Art. 208. O processo de planejamento municipal deverá ⟶ conciliar interesses e solucionar conflitos.
+        - [artigo] Art. 209. O planejamento municipal se orientará pelos
+          - [inciso] I – democracia e transparência no acesso às
+          - [inciso] II – eficiência e eficácia na utilização dos recursos
+          - [inciso] III – complementariedade e integração das políticas
+          - [inciso] IV – viabilidade técnica e econômica das proposições
+          - [inciso] V – respeito e adequação à realidade local e regional
+        - [artigo] Art. 210. O Governo Municipal cuidará para que a
+        - [artigo] Art. 211. O planejamento das atividades do Governo
+          - [inciso] I – plano plurianual integrado
+          - [inciso] II – lei de diretrizes orçamentárias
+          - [inciso] III – orçamento anual
+          - [inciso] IV – plano diretor.
+          - [parágrafo] Parágrafo único. Fica o Poder Público obrigado a
+        - [artigo] Art. 212. Os instrumentos de planejamento municipal
+          - [parágrafo] Parágrafo único. A população do Município, através da
+        - [artigo] Art. 213. O Município, em conjunto com o Estado
+          - [parágrafo] Parágrafo único. O Executivo Municipal, na implantação ⟶ observar:
+            - [inciso] I – as disposições e pressupostos do zoneamento a que
+            - [inciso] II – instalação de todas as obras de infraestrutura
+      - [seção] SEÇÃO II Da Cooperação das Associações no Planejamento
+        - [artigo] Art. 214. O Município buscará, por todos os meios ao
+          - [parágrafo] Parágrafo único. Para fins deste artigo, entende-se
+        - [artigo] Art. 215. O Município realizará audiência pública, bem
+          - [parágrafo] Parágrafo único. Os projetos de que trata este artigo
+        - [artigo] Art. 216. A convocação das entidades mencionadas neste
+  - [título] TÍTULO V DAS POLÍTICAS MUNICIPAIS
+    - [capítulo] CAPÍTULO I DA POLÍTICA URBANA
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 217. A política urbana tem por objetivo a
+          - [parágrafo] § 1.º As funções sociais são compreendidas como os
+          - [parágrafo] § 2.º As funções econômicas da cidade dizem respeito à
+        - [artigo] Art. 218. Para assegurar a plena efetividade das
+        - [artigo] Art. 219. Dentro dos limites territoriais do
+          - [inciso] I – no meio urbano, a assentamento de população de
+          - [inciso] II – no meio rural, a programas e projetos de
+          - [parágrafo] Parágrafo único. O Município deverá promover todas as
+            - [inciso] I – início imediato de processo de transferência de
+            - [inciso] II – o direito a títulos definitivos ou de concessão
+            - [inciso] III – será mantido um cadastro atualizado da situação
+        - [artigo] Art. 220. A propriedade pública ou particular urbana
+          - [parágrafo] Parágrafo único. Deverá ser observado em relação à
+        - [artigo] Art. 221. Fica criado o Conselho Municipal de ⟶ serviços e ordenação do espaço urbano.
+          - [parágrafo] § 1.º O Conselho Municipal de Desenvolvimento Urbano
+            - [inciso] I – Câmara Municipal de Manaus; (Redação dada pela
+            - [inciso] II – Procuradoria-Geral do Município; (Redação dada
+            - [inciso] III – Secretaria Municipal de Finanças e Tecnologia da
+            - [inciso] IV – Secretaria Municipal de Meio Ambiente e
+            - [inciso] V – Secretaria Municipal de Infraestrutura; (Redação
+            - [inciso] VI – Secretaria Municipal de Saúde/Visa Manaus
+            - [inciso] VII – Instituto Municipal de Planejamento Urbano
+            - [inciso] VIII – Instituto Municipal de Mobilidade Urbana
+            - [inciso] IX – Casa Civil; (Redação dada pela Emenda à Loman n.
+            - [inciso] X – Sindicato da Indústria da Construção Civil do
+            - [inciso] XI – Sindicato dos Trabalhadores na Construção Civil
+            - [inciso] XII – Conselho Regional de Engenharia e Agronomia do
+            - [inciso] XIII – Conselho de Arquitetura e Urbanismo do
+            - [inciso] XIV – Câmara de Dirigentes Lojistas de Manaus
+            - [inciso] XV – Federação das Indústrias do Estado do Amazonas
+            - [inciso] XVI – Conselho Regional de Contabilidade do Estado do
+            - [inciso] XVII – Associação das Empresas de Mercado Imobiliário
+            - [inciso] XVIII – Conselho Regional de Economia (Corecon)
+            - [inciso] XIX – Agência Reguladora dos Serviços Públicos
+            - [inciso] XX – Conselho de Desenvolvimento Econômico
+            - [inciso] XXI – Secretaria Municipal de Administração
+            - [inciso] XXII – Conselho Municipal dos Direitos da Pessoa com
+          - [parágrafo] § 2.º A forma de organização, funcionamento e ⟶ aprovado por ato do Chefe do Poder Executivo.
+          - [parágrafo] § 3.º Fica extinto o atual Conselho de Zoneamento
+          - [parágrafo] § 4.° A Mesa Diretora, mediante ato do Presidente
+        - [artigo] Art. 222. O Município, em conjunto com o Estado ou com
+          - [parágrafo] § 1.º Terão prevalência os programas habitacionais que
+          - [parágrafo] § 2.º Os programas destinados à retirada das famílias
+        - [artigo] Art. 223. Será estimulada a formação de cooperativas
+        - [artigo] Art. 224. Mediante concorrência pública, o Poder
+        - [artigo] Art. 225. Todos os cemitérios públicos ou
+        - [artigo] Art. 226. O serviço funerário municipal será prestado
+          - [parágrafo] Parágrafo único. A prestação do presente serviço para ⟶ comerciais contratadas regularmente.
+      - [seção] SEÇÃO II Do Planejamento Urbano
+        - [artigo] Art. 227. O Plano Diretor, aprovado por dois terços
+          - [parágrafo] § 1.º O Plano Diretor deverá ser elaborado com a
+          - [parágrafo] § 2.º O Plano Diretor definirá as áreas especiais de
+          - [parágrafo] § 3.º A obrigatoriedade de revisão dos princípios e
+        - [artigo] Art. 228. Para efeito do que trata o artigo anterior e
+        - [artigo] Art. 229. Constituem-se em itens a serem
+          - [inciso] I – estabelecimento das áreas destinadas à construção
+          - [inciso] II – fixação de normas sobre zoneamento
+          - [inciso] III – proibição de construções em áreas de saturação
+          - [inciso] IV – delimitação, reserva e preservação de áreas
+          - [inciso] V – definição dos gabaritos máximos para as
+          - [inciso] VI – definição e manutenção de sistemas de limpeza
+        - [artigo] Art. 230. O Poder Público Municipal, sempre que
+        - [artigo] Art. 231. A realização de obras, dentro dos limites
+          - [parágrafo] § 1.º A execução das obras públicas municipais poderá
+          - [parágrafo] § 2.º Quando da aprovação para fins de edificação, os
+          - [parágrafo] § 3.º A identificação das vias públicas de que trata o
+        - [artigo] Art. 232. A requerimento da maioria absoluta dos
+        - [artigo] Art. 233. Para efeito de planejamento, desconcentração
+          - [parágrafo] Parágrafo único. Adotar-se-ão para as Regiões
+        - [artigo] Art. 234. A área do Tarumã/Ponta Negra fica designada
+        - [artigo] Art. 235. Fica estabelecido que o gabarito máximo a
+          - [parágrafo] § 1.º Considerar-se-á como "em torno" uma área mínima
+          - [parágrafo] § 2.º Tem-se por Sítio Histórico da cidade o trecho
+        - [artigo] Art. 236. A partir da data da promulgação desta Lei
+        - [artigo] Art. 237. Com relação ao ambiente construído e
+          - [parágrafo] § 1.º Os subcentros integrantes da área urbana da
+          - [parágrafo] § 2.º Os tipos de equipamentos que deverão integrar
+          - [parágrafo] § 3.º Para fins de implantação imediata das Regiões
+          - [parágrafo] § 4.º Terão prioridades na instalação dos equipamentos
+          - [parágrafo] § 5.º A existência, na área de jurisdição regional, de
+          - [parágrafo] § 6.º Os agrupamentos devem, se possível, ser
+      - [seção] SEÇÃO III Do Uso e Ocupação do Solo ⟶ Do Uso e Ocupação do Solo
+        - [artigo] Art. 238. A ação do Município, com referência à
+          - [inciso] I – ampliar o acesso dos munícipes a lotes mínimos
+          - [inciso] II – estimular e assistir, tecnicamente, projetos
+          - [inciso] III – urbanizar, regularizar e titular as áreas
+        - [artigo] Art. 239. O Município se obrigará a manter uma reserva
+        - [artigo] Art. 240. Deverão ser submetidos, para fins de
+        - [artigo] Art. 241. O Poder Executivo, para fins de ordenamento
+          - [parágrafo] § 1.º Qualquer área construída acima do permitido pelo
+          - [parágrafo] § 2.º Após o alvará para a execução de obra, a empresa
+            - [inciso] I – multa de 10.000 a 100.000 UFM
+            - [inciso] II – cancelamento do alvará.
+          - [parágrafo] § 3.º Para fins de cumprimento do que se estabelece
+        - [artigo] Art. 242. Inclui-se entre as condicionantes a ⟶ para a prática de esportes e recreação.
+        - [artigo] Art. 243. Os recursos originários de cobrança de que
+          - [parágrafo] § 1.º Integrarão o Fundo de Desenvolvimento Urbano
+            - [inciso] I – recurso do orçamento do Município, previsto
+            - [inciso] II – cobrança das contribuições de melhorias
+            - [inciso] III – transferência do Estado e da União
+            - [inciso] IV – empréstimos ou doações de entidades
+            - [inciso] V – recurso de que trata o artigo 192, § 1.º, desta
+            - [inciso] VI – resultados de aplicações, calculadas com base em
+            - [inciso] VII – outras fontes internas e externas.
+          - [parágrafo] § 2.º A administração do Fundo será operacionalizada
+          - [parágrafo] § 3.º Incorrerá em crime de responsabilidade a
+        - [artigo] Art. 244. Para concessão do "habite-se" a prédios
+          - [parágrafo] Parágrafo único. O Município poderá delegar ao Corpo
+        - [artigo] Art. 245. A contar da promulgação da presente Lei, os
+          - [parágrafo] Parágrafo único. Para o cumprimento do que determina o
+        - [artigo] Art. 246. Na edificação de praças, calçadas e locais ⟶ 2.9.2015)
+          - [parágrafo] Parágrafo único. O Município deverá garantir às
+        - [artigo] Art. 247. O Município isentará de cobrança de taxas e
+        - [artigo] Art. 248. Ficam proibidas as autorizações para
+        - [artigo] Art. 249. Não serão permitidas garagens de coletivos
+      - [seção] SEÇÃO IV Dos Sistemas Viários e dos Transportes
+        - [artigo] Art. 250. Os sistemas viários e de transportes
+        - [artigo] Art. 251. Na defesa e garantia do direito
+          - [inciso] I – viabilizar a efetivação do direito ao transporte à
+          - [inciso] II – proceder ao disciplinamento e fiscalização do uso
+          - [inciso] III – organizar, dirigir e fiscalizar o trânsito de
+          - [parágrafo] Parágrafo único. O Poder Executivo Municipal destinará
+        - [artigo] Art. 252. O transporte urbano e o trânsito de
+          - [parágrafo] Parágrafo único. O Município não poderá delegar a
+        - [artigo] Art. 253. Para o atendimento dos fins a que se
+        - [artigo] Art. 254. Os sistemas municipais viário e de
+          - [inciso] I – a infraestrutura viária
+          - [inciso] II – as unidades de conexão modal e intermodal
+          - [inciso] III – a estrutura operacional
+          - [inciso] IV – os transportes coletivos públicos e privados
+          - [inciso] V – o transporte público individual de passageiros
+          - [inciso] VI – o trânsito de veículos, pessoas e animais.
+          - [parágrafo] § 1.º Integram o inciso IV deste artigo os transportes
+          - [parágrafo] § 2.º A infraestrutura viária abrange
+            - [inciso] I – as vias públicas de uso comum aos diversos tipos
+            - [inciso] II – as vias que constituem corredores estruturais
+            - [inciso] III – a rede de acostamento e ponto de parada das
+            - [inciso] IV – as calçadas, calçadões ou trechos intermediários
+          - [parágrafo] § 3.º As unidades de conexão modal ou intermodal são
+            - [inciso] I – pontos e terminais de embarque e desembarque
+            - [inciso] II – estacionamentos integrados ao sistema de
+            - [inciso] III – terminais intermediários de embarque ⟶ de embarque, desembarque e transbordo.
+          - [parágrafo] § 4.º A estrutura operacional compreende os
+          - [parágrafo] § 5.º Integra o inciso V deste artigo o transporte de
+          - [parágrafo] § 6.º A estrutura operacional do trânsito urbano
+            - [inciso] I – a funcionalidade do sistema viário em condições de
+            - [inciso] II – a circulação de veículos que atendam aos
+            - [inciso] III – o planejamento, o controle e a fiscalização de
+            - [inciso] IV – a adoção de medidas legais de prevenção e
+            - [inciso] V – a coleta, o tratamento e a análise de dados
+        - [artigo] Art. 255. O Poder Público, na forma constitucional, é
+          - [parágrafo] § 1.º A permissão e concessão de serviços de
+          - [parágrafo] § 2.º Não se admitirá o transporte de pessoas em
+        - [artigo] Art. 256. O Município, para a prestação de serviços de
+          - [inciso] I – segurança, higiene e conforto dos passageiros
+          - [inciso] II – prioridade a pedestres e usuários dos serviços
+          - [inciso] III – tarifa social que remunere de forma justa o
+          - [inciso] IV – proteção ambiental contra a poluição atmosférica
+          - [inciso] V – integração operacional e tarifária entre sistemas ⟶ racionalização de itinerários;
+          - [inciso] VI – compatibilização entre o transporte e o uso do
+          - [inciso] VII – participação paritária das entidades
+        - [artigo] Art. 257. São direitos do usuário
+          - [inciso] I – dispor de transporte coletivo, seletivo ou não, em
+          - [inciso] II – ter amplo acesso às informações referentes a
+          - [inciso] III – transporte de pacotes e embrulhos sem pagamento
+          - [inciso] IV – fiscalizar o cumprimento dos itinerários
+          - [inciso] V – propor medidas que objetivem a melhoria do serviço
+          - [inciso] VI – receber troco integral quando efetuar o pagamento
+          - [inciso] VII – o dinheiro que servirá de troco aos passageiros
+          - [parágrafo] § 1.º Fica assegurado aos estudantes de ensino
+            - [inciso] I – residam a mais de 1 (um) quilômetro do
+            - [inciso] II – poderão ser adquiridos 16 (dezesseis) passes
+            - [inciso] III – no período de férias escolares, a concessão do
+            - [inciso] IV – no caso de estudantes que residam a menos de 1
+            - [inciso] V – os dias de aula não frequentados e cujos passes
+          - [parágrafo] § 2.º Cabe ao órgão gestor dos transportes coletivos
+          - [parágrafo] § 3.º As excepcionalidades que não estiverem previstas
+          - [parágrafo] § 4.[o][.]Nenhuma nova tecnologia poderá ser
+        - [artigo] Art. 258. Constituem obrigações das empresas
+          - [inciso] I – garantir a segurança, conforto, higiene e
+          - [inciso] II – cumprir as regras contratuais de serviço e
+          - [inciso] III – submeter os veículos à vistoria periódica pela
+          - [inciso] IV – manter os veículos em perfeito estado de
+          - [inciso] V – selecionar pessoal de operação através de
+          - [inciso] VI – manter, em seus quadros funcionais, para a
+          - [inciso] VII – operar as linhas permitidas ou concedidas com
+          - [inciso] **VIII** **– promover a renovação da frota disponível na proporção de
+          - [inciso] VIII – promover a renovação da frota disponível na
+          - [inciso] IX – cobrar os preços tarifados
+          - [inciso] X – iniciar o serviço no prazo determinado, mediante
+          - [inciso] XI – responder por si e seus prepostos pelos prejuízos
+          - [inciso] XII – segurar em companhia idônea todos os empregados
+          - [inciso] XIII – estabelecer uso regular de uniforme aprovado
+          - [inciso] XIV – registrar, no órgão coordenador do sistema, os
+          - [inciso] XV – concede a todos os seus trabalhadores o passe de
+          - [inciso] XVI – conceder aos filhos menores, de zero a seis anos
+          - [inciso] XVII – conceder vale-refeição a todos os trabalhadores
+          - [inciso] XVIII – manter cinco assentos especiais, por veículos
+          - [inciso] XIX – fica a empresa obrigada a afixar tarjeta de
+          - [inciso] XX – ficam as empresas que operam em regime de
+          - [parágrafo] § 1.º As empresas permissionárias e concessionárias do ⟶ pela Emenda à Loman n. 068, de 29.11.2010)
+            - [inciso] I – arquivamento do contrato na Prefeitura
+            - [inciso] II – uso específico para o serviço objeto da
+            - [inciso] III – identificação própria.
+          - [parágrafo] § 2.º Em caso de descumprimento do disposto no inciso
+        - [artigo] Art. 259. As empresas de transporte coletivo
+        - [artigo] Art. 260. Os passes estudantis deverão ser vendidos
+        - [artigo] Art. 260. Compete ao Órgão Público Municipal de
+          - [parágrafo] Parágrafo único. As passagens adquiridas por
+        - [artigo] Art. 261. Estão isentos do pagamento de tarifas nos
+          - [inciso] I – pessoas com deficiência em atividade escolar ou em
+          - [inciso] II – idosos maiores de 60 (sessenta) anos
+          - [inciso] III – pessoas com elevado grau de deficiência, com
+          - [inciso] **IV** **– os pacientes portadores de câncer em curso de tratamento**
+          - [inciso] IV – os pacientes portadores de câncer em curso de ⟶ pela Emenda à Loman n. 108, de 3.4.2023).
+          - [inciso] V – conselheiros tutelares do município de Manaus.
+          - [parágrafo] § 1.º A efetividade da isenção se dará nas seguintes
+            - [alínea] a) idosos, mediante apresentação de qualquer documento
+            - [alínea] b) crianças ou adolescentes com deficiência, sem
+            - [alínea] c) conselheiros tutelares do município de Manaus
+          - [parágrafo] § 2.º É vedada qualquer identificação organizada pelo
+          - [parágrafo] § 3.º Estende-se ao acompanhante ou representante
+          - [parágrafo] § 4.º O benefício do caput compreenderá todos os dias
+          - [parágrafo] § 5.º Assegura-se ao representante legal, tutor ou
+        - [artigo] Art. 262. O transporte escolar só poderá ser feito em
+          - [parágrafo] Parágrafo único. Os atuais concessionários desse
+        - [artigo] Art. 263. As paradas de ônibus deverão ser
+          - [parágrafo] § 1.º Entre 22h e 5h da manhã é obrigatória, para ⟶ 27.12.2004)
+          - [parágrafo] § 2.º Nas paradas obrigatórias do sistema de
+        - [artigo] Art. 264. Compete ao Poder Executivo Municipal
+          - [inciso] I – abertura e manutenção de vias com garantia de
+          - [inciso] II – construção de terminais e estações rodoviárias
+          - [inciso] III – implantar e conservar as hidrovias como opção
+          - [inciso] IV – proteção e sinalização das vias de circulação
+          - [inciso] V – construção das calçadas e calçadões, mediante
+          - [inciso] VI – implantar e conservar as ciclovias
+          - [inciso] VII – disciplinar o transporte de cargas
+          - [inciso] VIII – viabilização de estudos que visem
+          - [parágrafo] § 1.º O Município priorizará, com relação aos estudos
+          - [parágrafo] § 2.º Atendidas as normas de segurança e higiene do
+          - [parágrafo] § 3.º No edital de licitação de serviços de transporte
+          - [parágrafo] § 4.º Quando da compra de novos veículos de transporte
+        - [artigo] Art. 265. Revogado. (Redação dada pela Emenda à Loman
+          - [parágrafo] Parágrafo único. Revogado. (Redação dada pela Emenda à ⟶ 16.8.2005)
+        - [artigo] Art. 266. Nenhum transporte coletivo poderá ser
+          - [parágrafo] Parágrafo único. Sujeitam-se a essa regra os
+        - [artigo] Art. 267. Em casos excepcionais, de pública e notória
+        - [artigo] Art. 268. Revogado. (Redação dada pela Emenda à Loman
+          - [parágrafo] § 1.º Revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 2.º Revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 3.º O Poder Executivo poderá, através de permissão
+        - [artigo] Art. 269. Revogado. (Redação dada pela Emenda à Loman
+          - [parágrafo] § 1.º Revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 2.º Revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 3.º Revogado. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 4.º Revogado. (Redação dada pela Emenda à Loman n.
+        - [artigo] Art. 270. Fica criado o "passe especial" com efeito de
+          - [parágrafo] Parágrafo único. O passe de que trata o caput deste
+        - [artigo] Art. 271. O transporte coletivo deve ser considerado
+        - [artigo] Art. 272. Compete à Prefeitura fixar e sinalizar os ⟶ correspondente ao Sítio Histórico.
+        - [artigo] Art. 273. Fica proibida a carga e descarga de
+        - [subseção] SUBSEÇÃO I Do Transporte Individual e Coletivo de
+          - [artigo] Art. 274. Para atendimento dos fins a que se destina
+            - [inciso] I – licença anual, por empresa exploradora do serviço
+            - [inciso] II – arquivamento compulsório dos contratos de serviço
+            - [inciso] III – comprovação da existência e manutenção de
+            - [inciso] IV – controle do impacto sobre o meio ambiente.
+          - [artigo] Art. 275. A licença de que trata o artigo 174, I
+          - [artigo] Art. 276. Nos contratos firmados para execução dos
+            - [inciso] I – fixação máxima do número de passageiros por
+            - [inciso] II – definição de rota
+            - [inciso] III – identificação, no veículo, da empresa
+            - [inciso] IV – designação dos veículos por número de ordem
+          - [artigo] Art. 277. A concessão de novas licenças para serviço
+          - [artigo] Art. 278. Fica vedada a transferência de licenças de
+          - [artigo] Art. 279. Para a revogação da licença de operação de ⟶ no artigo 189, I, II, III, desta Lei.
+          - [artigo] Art. 280. O Serviço de Transporte Individual de
+          - [artigo] Art. 280. O Serviço de Transporte Individual de
+            - [parágrafo] § 1.º Só será concedida permissão para o transporte
+            - [parágrafo] § 1.º Só será concedida autorização, para o transporte
+            - [parágrafo] § 2.[o][.] Às empresas, cooperativas ou associações
+            - [parágrafo] § 3.[o] Os pontos de captação de passageiros em locais
+            - [parágrafo] § 4.[o] Revogado. (Redação dada pela Emenda à Loman n.
+            - [parágrafo] § 5.[o] Os serviços de rádio-táxi somente poderão ser
+            - [parágrafo] § 6.[o][.] A EMTU não autorizará às empresas
+            - [parágrafo] § 7.[o][.] As empresas, cooperativas e associações de
+            - [parágrafo] § 8.º Fica autorizada, no âmbito deste Município, a
+            - [parágrafo] § 8.º Fica autorizada, no âmbito do município de
+              - [alínea] a) revogada. (Redação dada pela Emenda n. 085, de
+            - [parágrafo] § 9.º As permissões para o serviço de mototaxista não
+            - [parágrafo] § 9.º As autorizações para o serviço de mototáxi não
+            - [parágrafo] § 10. As empresas operadoras do transporte remunerado
+          - [artigo] Art. 280-A. Para a operação do serviço de transporte
+            - [parágrafo] Parágrafo único. Fica excluída a utilização de Kombi
+            - [parágrafo] Parágrafo único. Fica autorizada a utilização de
+          - [artigo] Art. 281. Os prazos das permissões serão fixados em
+          - [artigo] Art. 281. Quando da revisão periódica a que está
+            - [inciso] I – comprovação de regularidade previdenciária, fiscal
+            - [inciso] II – apresentação do veículo para certificação de que
+            - [inciso] III – a titularidade de autorização, inadmitida a
+          - [artigo] Art. 282. O Poder Público Municipal, como titular do
+    - [capítulo] CAPÍTULO II DA POLÍTICA DO MEIO AMBIENTE
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 283. O meio ambiente ecologicamente saudável e
+          - [parágrafo] Parágrafo único. Para assegurar a efetividade desse
+        - [artigo] Art. 284. O Município integra, na condição de órgão
+        - [artigo] Art. 285. O Município manterá órgão específico, no
+          - [parágrafo] Parágrafo único. Revogado.
+        - [artigo] Art. 286. O Município atuará na questão ambiental ⟶ prioridade, no que segue:
+          - [inciso] I – prevenção e eliminação das consequências advindas
+          - [inciso] II – controle e fiscalização das condições de uso de
+          - [inciso] III – licenciamento de edificações, reformas e
+          - [inciso] IV – fiscalização e controle preventivo de serviços
+          - [inciso] V – coleta, destinação e tratamento de resíduos
+          - [inciso] VI – estocagem, comercialização e transporte, dentro
+          - [inciso] VII – proteger a fauna e a flora, coibindo as práticas
+          - [inciso] VIII – implantar o zoneamento agroecológico do
+          - [parágrafo] Parágrafo único. O Município, nas questões que lhe são
+        - [artigo] Art. 287. A execução de obras com potencial de
+        - [artigo] Art. 288. O Município, através de órgão específico
+          - [parágrafo] Parágrafo único. O Município, na forma do disposto no
+        - [artigo] Art. 289. A educação ambiental será proporcionada pelo
+          - [parágrafo] Parágrafo único. O Município se utilizará de programas
+        - [artigo] Art. 290. O Município, em seu território, de modo a
+          - [parágrafo] Parágrafo único. É vedado o abate, corte ou poda de
+        - [artigo] Art. 291. O Município, independente da ação do Estado
+          - [parágrafo] Parágrafo único. O Município embargará diretamente, no
+        - [artigo] Art. 292. É dever do cidadão informar aos agentes
+          - [parágrafo] Parágrafo único. Na hipótese de situações de infrações
+        - [artigo] Art. 293. Os empreendimentos cuja atividade resulte na
+          - [parágrafo] § 1.º O órgão competente do Poder Público Municipal
+          - [parágrafo] § 2.º Mesmo após tratamento, os agentes liberados ou ⟶ no solo, no subsolo ou em cursos d’água.
+        - [artigo] Art. 294. As empresas contratadas, permissionárias ou
+          - [parágrafo] Parágrafo único. O Poder Público Municipal fica
+        - [artigo] Art. 295. As terras devolutas, de domínio do
+        - [artigo] Art. 296. Está facultado ao Município criar, por
+          - [parágrafo] Parágrafo único. Além do disposto no artigo 231, da
+        - [artigo] Art. 297. As reservas ecológicas, assim definidas na
+        - [artigo] Art. 298. As condutas e atividades lesivas ao meio
+          - [parágrafo] § 1.º Para definição do valor da multa e demais
+          - [parágrafo] § 2.º O Conselho Municipal de Desenvolvimento e Meio
+          - [parágrafo] § 3.º Serão definidas em lei as atividades ou ⟶ com a correspondente gradualidade da multa.
+        - [artigo] Art. 299. Constitui obrigação do Município capacitar e
+        - [artigo] Art. 300. Fica o Município autorizado a contratar, se
+        - [artigo] Art. 301. A expedição de alvará de funcionamento de
+      - [seção] SEÇÃO II Da Coleta, Destinação e Tratamento do Lixo
+        - [artigo] Art. 302. Cabe ao Poder Público Municipal a
+          - [parágrafo] Parágrafo único. O Município não poderá delegar a
+        - [artigo] Art. 303. Merecerão trato específico e diferenciado os
+          - [parágrafo] § 1.º Para efeito da aplicabilidade do que se
+          - [parágrafo] § 2.º São considerados resíduos perigosos
+            - [inciso] I – aqueles que, isoladamente ou em mistura com outras
+              - [alínea] a) causar ou contribuir de modo significativo para um
+              - [alínea] b) representar substancial risco, presente ou
+            - [inciso] II – os líquidos que, por suas características de ⟶ estações de tratamento ou cursos d'água;
+            - [inciso] III – os que apresentarem em suas características
+            - [inciso] IV – esgotos sanitários de hospital e casas de saúde
+            - [inciso] V – resíduos de fontes específicas, que venham a ser
+          - [parágrafo] § 3.º Não serão considerados resíduos sólidos
+            - [inciso] I – esgotos sanitários domésticos
+            - [inciso] II – efluentes industriais provenientes de fontes
+            - [inciso] III – resíduos domiciliares, urbanos ou similares
+            - [inciso] IV – cinzas e escórias provenientes da queima de
+            - [inciso] V – fluidos e outros resíduos decorrentes da
+            - [inciso] VI – outros que venham a ser classificados como tal.
+          - [parágrafo] § 4.º O trato a que se refere o caput deste artigo
+        - [artigo] Art. 304. O sistema Municipal de limpeza pública
+          - [inciso] I – limpeza de vias, instalações, prédios e
+          - [inciso] II – coleta, tratamento e diferenciação de lixo
+          - [inciso] III – realização de investimentos necessários aos
+          - [inciso] IV – comercialização do produto originário do
+          - [parágrafo] § 1.º O sistema deve ser desenvolvido em perfeita
+          - [parágrafo] § 2.º O Município, em consonância com a política
+          - [parágrafo] § 3.º A limpeza pública e a coleta serão desenvolvidas
+        - [artigo] Art. 305. Incorrerá em penalidades de multa a pessoa ⟶ acondicionamento e separação do tipo de lixo.
+          - [parágrafo] Parágrafo único. Para os fins previstos no presente
+        - [artigo] Art. 306. O Município, para execução dos serviços de
+          - [inciso] I – prioridade para coleta de lixo domiciliar e
+          - [inciso] II – recolhimento de lixo urbano em equipamentos
+          - [inciso] III – recolhimento de lixo hospitalar em equipamentos
+          - [inciso] IV – estímulo à iniciativa de grande porte
+          - [inciso] V – proteção ambiental e pessoal contra a poluição e
+          - [inciso] VI – definição do destino final do lixo coletado e
+          - [inciso] VII – fornecimento aos garis coletores de lixo de
+          - [inciso] VIII – suprimido; (Redação dada pela Emenda à Loman n.
+          - [inciso] IX – no Plano Municipal de Gestão Integrada de
+          - [parágrafo] Parágrafo único. No uniforme dos garis, deverá ter
+        - [artigo] Art. 307. Os serviços serão executados diretamente ou
+          - [inciso] I – exigência de experiência mínima no setor de três
+          - [inciso] II – definição de coleta diferenciada
+          - [inciso] III – prazo de contrato não superior a dois anos
+          - [inciso] IV – fixação de frota necessária para o serviço
+          - [inciso] V – equipamentos específicos para o objeto do contrato
+          - [inciso] VI – fixação de tempo de vida útil dos veículos ⟶ anos.
+          - [parágrafo] § 1.º Os contratos, permissões ou concessões serão
+          - [parágrafo] § 2.º Para os casos de manipulação de resíduos
+        - [artigo] Art. 307-A. Poderá o Município de Manaus celebrar
+        - [artigo] Art. 308. Fica proibida a instalação de fábrica de
+        - [artigo] Art. 309. Em casos excepcionais, de pública e notória
+        - [artigo] Art. 310. A Administração Pública poderá modificar
+        - [artigo] Art. 311. É facultado ao Poder Público regulamentar a
+        - [artigo] Art. 312. O Município instituirá, por meio de lei
+        - [artigo] Art. 313. O Município, através do órgão competente
+          - [parágrafo] Parágrafo único. O lixo consistirá de madeira, papel
+      - [seção] SEÇÃO III Da Proteção da Fauna (Incluída pela Emenda à
+        - [artigo] Art. 313-A. O Município incentivará e estimulará a
+          - [parágrafo] Parágrafo único. Cabe ao Poder Executivo regulamentar
+    - [capítulo] CAPÍTULO III DA POLÍTICA DE SAÚDE
+      - [artigo] Art. 314. A saúde é direito de todos os munícipes e
+        - [parágrafo] Parágrafo único. Entende-se como saúde as condições
+      - [artigo] Art. 315. As ações e serviços de saúde no Município
+        - [inciso] I – descentralização por região administrativa sob a
+        - [inciso] II – integração das ações e serviços de saúde
+        - [inciso] III – universalização da assistência de igual
+        - [inciso] IV – participação paritária, em nível de decisão de
+        - [inciso] V – participação direta do usuário, em nível de
+        - [inciso] VI – gestão democrática. (Declarado inconstitucional
+        - [parágrafo] Parágrafo único. A atuação descentralizada, referida
+          - [inciso] I – área geográfica de abrangência
+          - [inciso] II – descrição de clientela
+          - [inciso] III – características socioeconômica e demográfica
+          - [inciso] IV – especificidade e qualidade de serviços à ⟶ de serviços à disposição da população.
+      - [artigo] Art. 316. Para atingir os objetivos estabelecidos no
+        - [inciso] I – condições dignas de trabalho, saneamento, moradia
+        - [inciso] II – respeito ao meio ambiente e controle da poluição
+        - [inciso] III – acesso universal e igualitário de todos os
+      - [artigo] Art. 317. As ações de saúde são de relevância pública
+        - [parágrafo] § 1.º É vedado ao Município cobrar do usuário pela
+        - [parágrafo] § 2.º Serão de caráter obrigatório, no âmbito do
+      - [artigo] Art. 318. O Sistema Único de Saúde, no âmbito do
+        - [parágrafo] § 1.º Os recursos destinados às ações e serviços de
+        - [parágrafo] § 2.º O Município aplicará, anualmente, parte da
+        - [parágrafo] § 3.º É vedada a destinação de recursos públicos para
+        - [parágrafo] § 4.º A aprovação dos contratos de serviços privados
+      - [artigo] Art. 319. São atribuições do Município, no âmbito do
+        - [inciso] I – planejar, organizar, gerir, controlar e avaliar as
+        - [inciso] II – planejar, programar e organizar a rede
+        - [inciso] III – gerir, executar, controlar e avaliar, no que
+        - [inciso] IV – executar serviços de
+          - [alínea] a) vigilância epidemiológica
+          - [alínea] b) vigilância sanitária
+          - [alínea] c) atendimento odontológico, preventivo e de
+          - [alínea] d) alimentação e nutrição; ----- Lei Orgânica do ⟶ d) alimentação e nutrição;
+          - [alínea] e) prevenção, tratamento e reabilitação dos diversos
+        - [inciso] V – planejar e executar a política de saneamento com o
+        - [inciso] VI – executar a política de insumos e equipamentos
+        - [inciso] VII – fiscalizar as agressões ao meio ambiente que
+        - [inciso] VIII – gerir as instalações municipais de saúde
+        - [inciso] IX – avaliar e controlar a execução de convênios e
+        - [inciso] X – autorizar a instalação de serviços privados de
+        - [inciso] XI – garantir a capacitação permanente de recursos
+      - [artigo] Art. 320. A lei disporá sobre a organização e
+      - [artigo] Art. 321. A assistência farmacêutica faz parte da
+        - [inciso] I – garantir o acesso de toda a população aos
+        - [inciso] II – definir estabelecimentos de manipulação
+      - [artigo] Art. 322. É da competência do Poder Público
+      - [artigo] Art. 323. O Município garantirá assistência integral à
+        - [parágrafo] § 1.º Será garantida à mulher livre opção pela
+        - [parágrafo] § 2.º Nos casos de interrupção da gravidez, previstos ⟶ psicológico e social imediato à mulher.
+        - [parágrafo] § 3.º O sistema de saúde prestará serviço de
+        - [parágrafo] § 4.º É garantida a assistência integral à saúde do
+      - [artigo] Art. 324. O Município deverá divulgar, de forma
+      - [artigo] Art. 325. Os estabelecimentos de qualquer natureza
+      - [artigo] Art. 326. Nos postos de saúde mantidos pelo Poder
+      - [artigo] Art. 327. Serão prioritariamente desenvolvidos pelo
+      - [artigo] Art. 328. O Município implantará programas de
+        - [parágrafo] Parágrafo único. Integrará, obrigatoriamente, a
+      - [artigo] Art. 329. O Poder Executivo, através de órgão
+        - [parágrafo] § 1.º As campanhas, com vistas ao que preceitua o
+        - [parágrafo] § 2.º Os animais apreendidos serão vacinados e
+      - [artigo] Art. 330. A política antidrogas, formulada pelo
+        - [inciso] I – realização de estudos e pesquisas sobre a matéria
+        - [inciso] II – promoção de campanhas educativas para ⟶ decorrentes do uso de drogas, álcool e fumo;
+        - [inciso] III – criação de núcleos de toxicômanos e alcoólicos
+        - [inciso] IV – criação de centros de reabilitação de usuários de
+    - [capítulo] CAPÍTULO IV DAS POLÍTICAS CULTURAL E EDUCACIONAL, DO
+      - [seção] SEÇÃO I Da Cultura
+        - [subseção] SUBSEÇÃO I Disposições Gerais
+          - [artigo] Art. 331. O Município garantirá o pleno exercício dos
+          - [artigo] Art. 332. A atuação do Município com relação à cultura
+            - [inciso] I – criação e manutenção de espaços públicos
+            - [inciso] II – identificação, proteção, conservação
+            - [inciso] III – proteção, valorização e difusão das expressões
+            - [inciso] IV – apoio à manutenção de entidades culturais de
+            - [inciso] V – intercâmbio cultural amplo e irrestrito
+            - [inciso] VI – ação coercitiva, impeditiva e punitiva aos danos
+            - [inciso] VII – estímulo e incentivo dos movimentos de jovens
+            - [inciso] VIII – promoção do aperfeiçoamento e valorização de
+            - [inciso] IX – estímulo às iniciativas e organizações privadas
+            - [inciso] X – estímulo e incentivo às pessoas físicas e ⟶ formação de acervos culturais e científicos;
+            - [inciso] XI – desenvolvimento de programas específicos, visando
+            - [inciso] XII – criação de oficina de arte nos bairros
+          - [artigo] Art. 333. O Poder Executivo obriga-se a encaminhar, no
+            - [parágrafo] § 1.º Os prazos a serem observados, para atendimento
+            - [parágrafo] § 2.º O financiamento da programação de que trata este
+            - [parágrafo] § 3.º Do programa também deverão constar, de forma
+          - [artigo] Art. 334. Será garantido, no Município, preço
+          - [artigo] Art. 335. Deverá o Município instituir prêmios
+          - [artigo] Art. 336. Fica criada a Câmara de Cultura como órgão
+          - [artigo] Art. 337. O Executivo Municipal dotará as Regiões
+            - [parágrafo] § 1.º Entende-se por estrutura complexa a que for
+            - [parágrafo] § 2.º Entende-se por estrutura simplificada a composta
+        - [subseção] SUBSEÇÃO II Do Patrimônio Cultural
+          - [artigo] Art. 338. Constituem o patrimônio cultural do
+            - [parágrafo] § 1.º Integram o patrimônio cultural do Município
+              - [inciso] I – as diversas formas de expressões culturais dos
+              - [inciso] II – os modos de criar, fazer e viver dessa mesma
+              - [inciso] III – o ambiente na sua composição de homem, flora e
+              - [inciso] IV – as criações científicas, tecnológicas e
+              - [inciso] V – as obras e objetos de arte ou de valor histórico
+              - [inciso] VI – conjuntos urbanos, sítios ou lugares de valor
+              - [inciso] VII – outros que vierem a ser tombados, adequados ou
+            - [parágrafo] § 2.º Observar-se-á, no que tange à proteção do
+            - [parágrafo] § 3.º A incorporação de bens à condição de patrimônio
+            - [parágrafo] § 4.º O Município reconhece: (Incluído pela Emenda à
+              - [inciso] I – os mestiços e os caboclos como um grupo
+              - [inciso] II – o território do Município como mestiço e caboclo
+              - [inciso] III – os direitos originários dos mestiços e caboclos
+            - [parágrafo] § 5.º Os direitos e interesses do povo mestiço e ⟶ Loman n. 088, de 2.9.2015)
+            - [parágrafo] § 6.º O Poder Público incluirá políticas públicas
+          - [artigo] Art. 339. A partir da publicação do ato de tombamento
+            - [parágrafo] § 1.º A partir da data de promulgação desta Lei, os
+            - [parágrafo] § 2.º Os imóveis localizados no mesmo Sítio, que não
+          - [artigo] Art. 340. O Município protegerá, com a colaboração da
+          - [artigo] Art. 341. Aquele que puser em risco, danificar ou
+            - [parágrafo] Parágrafo único. A descaracterização dolosa de imóvel
+          - [artigo] Art. 342. Fica tombado, para fins de proteção
+            - [parágrafo] § 1.º Incluem-se, no trecho tombado, os igarapés e a ⟶ da cidade.
+            - [parágrafo] § 2.º Fica o Município incumbido de proceder às
+            - [parágrafo] § 3.º O Porto de Manaus, como bem tombado pelo
+        - [subseção] SUBSEÇÃO III Da Manutenção e Ampliação dos Acervos
+          - [artigo] Art. 343. O Executivo investirá com recursos do Fundo
+          - [artigo] Art. 344. O Município garantirá assistência e
+          - [artigo] Art. 345. São integrantes do patrimônio cultural de
+            - [parágrafo] Parágrafo único. Para fins de cumprimento do caput
+      - [seção] SEÇÃO II Da Educação
+        - [artigo] Art. 346. A educação, a cargo do Município, será ⟶ princípios:
+          - [inciso] I – implantação de programas de capacitação e
+          - [inciso] II – implantação progressiva do tempo integral no
+          - [inciso] III – gratuidade do ensino
+          - [inciso] IV – suprimido; (Redação dada pela Emenda à Loman n.
+          - [inciso] V – incentivo à participação da comunidade no processo
+          - [inciso] VI – valorização dos profissionais do ensino mediante
+          - [inciso] VII – revogado; (Redação dada pela Emenda à Loman n.
+          - [inciso] VIII – fornecimento de material didático escolar
+          - [inciso] IX – inclusão obrigatória, no conteúdo programático
+          - [inciso] X – horário especial de ensino ao menor aprendiz e ao
+          - [parágrafo] Parágrafo único. O Município garantirá às comunidades
+        - [artigo] Art. 347. O Município manterá
+          - [inciso] I – educação infantil e ensino fundamental
+          - [inciso] II – atendimento educacional especializado aos
+          - [inciso] III – atendimento em creches às crianças de zero a
+          - [inciso] IV – ensino fundamental noturno regular para os que
+          - [inciso] V – cursos livres permanentes de orientação sobre os
+          - [inciso] VI – programas especiais de ensino às crianças com
+          - [inciso] VII – programas especiais de ensino de técnicas
+          - [inciso] VIII – ação combinada das redes públicas municipais de
+          - [parágrafo] Parágrafo único. Dentre os programas de
+        - [artigo] Art. 348. O Município promoverá, anualmente, o
+        - [artigo] Art. 349. O Município estabelecerá programa específico
+        - [artigo] Art. 349-A. No âmbito de sua competência, o Município
+        - [artigo] Art. 349-A. No âmbito de sua competência, o Município
+          - [parágrafo] § 1.º Os assistentes sociais e psicólogos inseridos
+          - [parágrafo] § 2.º A equipe multiprofissional de cada instituição
+        - [artigo] Art. 350. A distribuição de recursos públicos
+          - [inciso] I – comprovem finalidade não lucrativa e apliquem seus
+          - [inciso] II – assegurem a destinação de seu patrimônio a outra
+          - [inciso] III – promovam ensino gratuito à coletividade. ⟶ – promovam ensino gratuito à coletividade.
+          - [parágrafo] § 1.º Suprimido. (Redação dada pela Emenda à Loman n.
+          - [parágrafo] § 2.º O Poder Executivo publicará, até o dia 10 de
+          - [parágrafo] § 3.º Na distribuição dos recursos de que trata o
+        - [artigo] Art. 351. O calendário escolar municipal será flexível
+        - [artigo] Art. 352. Os currículos escolares serão adequados às
+          - [parágrafo] Parágrafo único. Dos cursos de educação fundamental
+        - [artigo] Art. 353. O Município não manterá escolas de nível
+        - [artigo] Art. 354. O Município aplicará, anualmente, nunca
+          - [parágrafo] § 1.º Não serão consideradas aplicações para o
+          - [parágrafo] § 2.º Dos recursos orçamentários destinados à
+        - [artigo] Art. 355. Fica o Poder Público proibido de utilizar
+        - [artigo] Art. 356. O Município criará e manterá Unidades
+          - [parágrafo] Parágrafo único. O Município viabilizará programas
+        - [artigo] Art. 357. O Poder Público assegurará, mediante
+          - [parágrafo] Parágrafo único. Anualmente, o Poder Público Municipal
+        - [artigo] Art. 358. O ensino é livre à iniciativa privada
+          - [inciso] I – cumprimento das normas gerais da educação nacional
+          - [inciso] II – autorização e avaliação pelo Poder Público
+          - [parágrafo] Parágrafo único. O não atendimento às normas gerais
+        - [artigo] Art. 359. O escotismo é considerado método
+      - [seção] SEÇÃO III Do Desporto e do Lazer
+        - [artigo] Art. 360. O desporto e o lazer, nas suas diversas
+        - [artigo] Art. 361. O Município destinará recursos e investirá
+        - [artigo] Art. 361. O Município destinará recursos e investirá ⟶ pela Emenda à Loman n. 111, de 9.10.2023)
+          - [parágrafo] § 1.º O desporto compreende as práticas notoriamente
+          - [parágrafo] § 2.º O lazer comunitário compreende jogos, esporte
+          - [parágrafo] § 3.º É vedado ao Município subvencionar entidades
+          - [parágrafo] § 4.º Nos espaços públicos de esporte e lazer do
+          - [parágrafo] § 5.º O Município investirá recursos no desporto
+        - [artigo] Art. 362. O Executivo Municipal proverá cada bairro e
+          - [parágrafo] § 1.º Todas as escolas e centros comunitários
+          - [parágrafo] § 2.º O Município garantirá atendimento desportivo e
+        - [artigo] Art. 363. Estará facultado ao Poder Municipal
+        - [artigo] Art. 364. No planejamento de qualquer unidade de
+          - [inciso] I – público-alvo
+          - [inciso] II – o máximo possível de utilização das áreas pelo
+          - [inciso] III – economia de construção e manutenção
+          - [inciso] IV – preservação da identidade cultural
+          - [inciso] V – facilidade de acesso, de funcionamento e ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+          - [inciso] VI – obediência às normas usuais de segurança
+          - [inciso] VII – consideração de valores estéticos e proteção das
+          - [inciso] VIII – preço acessível ao poder aquisitivo da
+        - [artigo] Art. 365. Integrará, obrigatoriamente, a programação
+          - [parágrafo] Parágrafo único. Entende-se como unidades de
+        - [artigo] Art. 366. Do programa geral de construção de unidades
+          - [inciso] I – parques infantis
+          - [inciso] II – locais apropriados para adolescentes
+          - [inciso] III – lugares adequados para adultos, idosos e pessoas
+          - [inciso] IV – acomodações para famílias
+          - [inciso] V – áreas de proteção da natureza
+          - [inciso] VI – centro de criatividade para produção
+          - [parágrafo] § 1.º Os espaços de recreação pública deverão
+          - [parágrafo] § 2.º Os ambientes fechados, destinados à recreação
+        - [artigo] Art. 367. Para o fomento das práticas desportivas no
+          - [parágrafo] Parágrafo único. Mediante plano anual apresentado
+        - [artigo] Art. 368. O Município fomentará as práticas náuticas
+        - [artigo] Art. 369. Não serão admitidas no Município práticas ⟶ extinção.
+        - [artigo] Art. 370. O Município só concederá ou renovará alvará
+      - [seção] SEÇÃO IV Da Questão Indígena (Incluída pela Emenda à
+        - [artigo] Art. 370-A. O Município promoverá e incentivará formas
+          - [parágrafo] § 1.º O Poder Público estabelecerá projetos especiais
+          - [parágrafo] § 2.º Cabe ao Poder Público e à coletividade apoiar as
+          - [parágrafo] § 3.º Fica vedada, no município de Manaus, qualquer
+          - [parágrafo] § 4.º Ficam asseguradas às comunidades indígenas
+          - [parágrafo] § 5.º O Município assegurará às comunidades indígenas
+          - [parágrafo] § 6.º O Município promoverá e valorizará as sociedades
+    - [capítulo] CAPÍTULO V DA POLÍTICA DE ASSISTÊNCIA E PROMOÇÃO SOCIAL
+      - [artigo] **Art. 371.** A maternidade e a paternidade constituem funções sociais ⟶ os mecanismos para o seu desempenho.
+      - [artigo] Art. 371. A maternidade e a paternidade constituem
+        - [inciso] I – Licença Maternidade de cento e vinte dias, com
+        - [inciso] II – Licença Paternidade de sessenta dias, com início
+        - [parágrafo] § 1.º A concessão das licenças previstas nos incisos I
+        - [parágrafo] § 2.º Aplicam-se as regras contidas nos incisos I e II
+      - [artigo] Art. 372. A assistência social será prestada a quem
+      - [artigo] Art. 373. A ação do Município no campo social
+        - [inciso] I – a integração do indivíduo ao mercado de trabalho e
+        - [inciso] II – o amparo à velhice, às vítimas de violência, às
+        - [inciso] III – a defesa dos direitos das crianças e
+        - [inciso] IV – programa de prevenção e atendimento especializado
+        - [inciso] V – a integração das comunidades carentes
+        - [inciso] VI – o amparo às vítimas de acidentes ou fatos
+        - [inciso] VII – garantir, gratuitamente, no âmbito de sua
+        - [inciso] VIII – contribuir com o Estado no que se relaciona à
+        - [inciso] IX – garantir, gratuitamente, a quem dela necessitar
+        - [inciso] X – a tutela específica dos direitos da juventude ⟶ Emenda à Loman n. 088, de 2.9.2015)
+        - [parágrafo] § 1.º Com o objetivo de viabilizar os propósitos deste
+        - [parágrafo] § 2.º A efetividade dos direitos da criança e do
+        - [parágrafo] § 3.º O número de Conselhos Tutelares observará o
+          - [inciso] I – um, a cada cem mil habitantes, em cada setor do
+          - [inciso] II – a criação de um novo Conselho Tutelar será feita
+      - [artigo] Art. 374. Na formulação e desenvolvimento dos
+      - [artigo] Art. 375. As ações do Município, na área da
+        - [inciso] I – descentralização político-administrativa, cabendo
+        - [inciso] II – participação da população, por meio de
+      - [artigo] Art. 376. É dever do Município cooperar para o
+      - [artigo] Art. 377. A criança e o adolescente são sujeitos de ⟶ direitos terem, sempre, absoluta prioridade.
+      - [artigo] Art. 378. As ações do Município de proteção à infância
+        - [inciso] I – descentralização do atendimento
+        - [inciso] II – priorização dos veículos familiares e
+        - [inciso] III – atendimento prioritário às crianças e
+        - [inciso] IV – participação da sociedade civil, através de suas
+        - [inciso] V – realização de programas de assistência médica
+        - [inciso] VI – retirar o menor da rua, reintegrando-o à família
+      - [artigo] Art. 379. O Município atuará complementarmente ao
+        - [parágrafo] Parágrafo único. O atendimento à criança e ao
+      - [artigo] Art. 380. Fica criado o Conselho Municipal de
+        - [parágrafo] § 1.º O Conselho Municipal de Assistência Social é
+          - [inciso] I – 09 (nove) representantes governamentais, incluindo
+          - [inciso] II – 09 (nove) representantes da sociedade civil
+        - [parágrafo] § 2.º A presidência do Conselho Municipal de
+        - [parágrafo] § 3.º O Conselho Municipal de Assistência Social ⟶ Executiva.
+        - [parágrafo] § 4.º A forma de organização, funcionamento
+        - [parágrafo] § 5.º Nas deliberações, regulamentações e demais
+      - [artigo] Art. 381. Será facilitado o trânsito, as atividades e
+      - [artigo] Art. 382. Cabe ao Município criar mecanismos sociais
+        - [parágrafo] Parágrafo único. O Poder Público desenvolverá
+      - [artigo] Art. 383. Suprimido.
+      - [artigo] Art. 384. Suprimido. (Redação dada pela Emenda à Loman
+        - [parágrafo] § 1.º Suprimido. (Redação dada pela Emenda à Loman n.
+        - [parágrafo] § 2.º Suprimido. (Redação dada pela Emenda à Loman n.
+      - [artigo] Art. 385. As empresas que desfrutarem de benefícios
+      - [artigo] Art.385-A. Cabe ao Poder Público, na área de sua
+      - [artigo] Art.385-B. O dever do Poder Público compreende, entre
+        - [inciso] I – a criação e a divulgação, nos meios de comunicação
+        - [inciso] II – a inclusão, na propaganda institucional do ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+        - [inciso] III – a reciclagem periódica dos servidores públicos
+        - [inciso] IV – a punição ao agente público que violar a
+        - [inciso] V – a inclusão de conteúdo programático sobre a
+        - [inciso] VI – o cancelamento, mediante processo administrativo
+    - [capítulo] CAPÍTULO VI DA POLÍTICA ECONÔMICA
+      - [seção] SEÇÃO I Disposições Gerais
+        - [artigo] Art. 386. O Município promoverá o seu desenvolvimento
+          - [parágrafo] Parágrafo único. Para a consecução do objetivo
+        - [artigo] Art. 387. Na promoção do desenvolvimento econômico, o
+          - [inciso] I – fomentar a livre iniciativa
+          - [inciso] II – privilegiar a geração de emprego
+          - [inciso] III – utilizar tecnologia de uso intensivo de mão de
+          - [inciso] IV – racionalizar a utilização de recursos naturais
+          - [inciso] V – compatibilizar a atividade econômica com a
+          - [inciso] VI – proteger os direitos dos usuários dos serviços
+          - [inciso] VII – dar tratamento diferenciado à pequena produção
+          - [inciso] VIII – estimular e privilegiar o associativismo, o
+          - [inciso] IX – eliminar entraves burocráticos que possam limitar ⟶ da atividade econômica.
+        - [artigo] Art. 388. O Município desenvolverá sua ação de forma
+          - [inciso] I – assistência técnica
+          - [inciso] II – crédito especializado ou subsidiado
+          - [inciso] III – estímulos fiscais e financeiros
+          - [inciso] IV – serviços de suporte informativo ou de mercado
+          - [inciso] V – investimento de infraestrutura básica e de apoio.
+        - [artigo] Art. 389. É de responsabilidade do Município, no campo
+        - [artigo] Art. 390. A atuação do Município na área rural estará
+          - [inciso] I – oferecer meios para assegurar ao pequeno produtor
+          - [inciso] II – garantir o escoamento da produção, sobretudo
+          - [inciso] III – garantir a utilização racional dos recursos
+        - [artigo] Art. 391. O Município dispensará tratamento
+          - [parágrafo] Parágrafo único. A diferenciação de tratamento se
+        - [artigo] Art. 392. O Município, em caráter precário e por prazo
+        - [artigo] Art. 393. Fica assegurado às microempresas ou empresas
+          - [inciso] I – a simplificação ou eliminação, através de ato do
+          - [inciso] II – a notificação prévia quando da realização de ⟶ de natureza administrativa e fiscal;
+          - [inciso] III – a habilitação sumária e procedimentos
+        - [artigo] Art. 394. O Município deverá manter articulação
+        - [artigo] Art. 395. O Município propugnará para que, no campo da
+        - [artigo] Art. 396. É vedada a comercialização de gêneros
+        - [artigo] Art. 397. O Município promoverá e incentivará o
+          - [parágrafo] § 1.º Para fins previstos no caput deste artigo, o
+            - [inciso] I – adoção permanente de plano turístico integrado
+            - [inciso] II – priorização de investimentos que visem à formação
+            - [inciso] III – apoio e estímulo à iniciativa privada voltada
+            - [inciso] IV – proteção e incentivo às manifestações folclóricas
+            - [inciso] V – apoio a programa de sensibilização da população e
+            - [inciso] VI – formação de pessoal especializado
+            - [inciso] VII – difusão e divulgação da Cidade de Manaus como
+            - [inciso] VIII – regulamentação de uso, ocupação e fruição de
+            - [inciso] IX – conservação e preservação dos valores artísticos
+            - [inciso] X – manutenção e aparelhamento de logradouros públicos
+          - [parágrafo] § 2.º O Município incentivará o trabalho artesanal e
+          - [parágrafo] § 3.º O Poder Executivo procederá, sistematicamente
+        - [artigo] Art. 398. Fica criado o Conselho Municipal de
+        - [artigo] Art. 399. A lei definirá as condições de participação
+          - [inciso] I – Governo do Estado
+          - [inciso] II – Superintendência da Zona Franca de Manaus
+          - [inciso] III – Associação Comercial do Amazonas
+          - [inciso] IV – Federação das Indústrias do Estado do Amazonas
+          - [inciso] V – Federação da Agricultura do Estado do Amazonas
+          - [inciso] VI – Federação dos Trabalhadores na Agricultura do
+          - [inciso] VII – Federação dos Trabalhadores do Comércio
+          - [inciso] VIII – Federação dos Trabalhadores da Indústria
+          - [inciso] IX – Conselho Regional de Economia – 13.ª Região
+          - [inciso] X – Fundação Universidade do Amazonas
+          - [inciso] XI – Associação Brasileira dos Agentes de Viagens
+          - [inciso] XII – Sindicato do Comércio Varejista
+          - [inciso] XIII – Sindicato do Comércio dos Feirantes
+          - [inciso] XIV – Distritos e Regiões Administrativas.
+          - [parágrafo] Parágrafo único. Integrarão o Conselho a Comissão de
+        - [artigo] Art. 400. O Município, na esfera de sua competência
+          - [parágrafo] § 1.º O Poder Executivo encaminhará à Câmara Municipal
+          - [parágrafo] § 2.º Em casos excepcionais, ouvido o Poder
+        - [artigo] Art. 401. Fica assegurada às empresas prestadoras de
+      - [seção] SEÇÃO II Da Política de Incentivos Fiscais e ⟶ de Incentivos Fiscais e Extrafiscais
+        - [artigo] Art. 402. O Município poderá conceder incentivos
+          - [parágrafo] § 1.º A lei regulamentará a política de incentivos
+            - [inciso] I – reciprocidade – contrapartida a ser oferecida pela
+            - [inciso] II – transitoriedade – condição de prazo certo que
+            - [inciso] III – regressividade – condição necessária à retirada
+            - [inciso] IV – gradualidade – concessão diferenciada do
+          - [parágrafo] § 2.º Os benefícios sociais de que trata o parágrafo
+        - [artigo] Art. 403. Os incentivos fiscais de competência do
+          - [parágrafo] Parágrafo único. O Município concederá os benefícios
+        - [artigo] Art. 404. Os incentivos extrafiscais compreendem
+          - [inciso] I – valorização e difusão das manifestações culturais
+          - [inciso] II – promoção do desporto educação
+          - [inciso] III – apoio à pesquisa, à capacitação científica e
+          - [inciso] IV – apoio às microempresas prestadoras de serviços
+          - [inciso] V – inversões em prol da recuperação de estados
+          - [parágrafo] § 1.º Para atender ao disposto no caput deste artigo
+            - [inciso] I – recursos oriundos das multas de qualquer natureza
+            - [inciso] II – participação no resultado da exploração a que se ⟶ da Constituição da República;
+            - [inciso] III – recursos do orçamento do Município, previstos
+            - [inciso] IV – contribuição de 5% (cinco por cento) da isenção
+            - [inciso] V – transferência da União e do Estado
+            - [inciso] VI – empréstimos ou doações de entidades
+            - [inciso] VII – retornos e resultados de suas aplicações
+            - [inciso] VIII – resultado da remuneração dos recursos
+            - [inciso] IX – outras fontes internas e externas.
+          - [parágrafo] § 2.º É vedada a aplicação dos recursos do fundo para
+          - [parágrafo] § 3.º O fundo mencionado no § 1.º deste artigo será
+        - [artigo] Art. 405. Resultarão na suspensão automática
+          - [inciso] I – ato ou ocorrência grave de responsabilidade
+          - [inciso] II – ato comprovado de burla ao fisco de qualquer
+          - [inciso] III – descumprimento das condições convencionadas para
+          - [parágrafo] § 1.º O Poder Executivo exercerá, sistemática e
+          - [parágrafo] § 2.º O Poder Legislativo, no exercício de suas
+        - [artigo] Art. 406. Os impostos previstos no artigo 135, I, IV
+        - [artigo] Art. 407. As empresas prestadoras de serviços que
+          - [parágrafo] Parágrafo único. Os contratos deverão ser anuais, com ⟶ contratado.
+      - [seção] SEÇÃO III Do Abastecimento
+        - [artigo] Art. 408. O Município exercitará sua função reguladora
+          - [parágrafo] Parágrafo único. O abastecimento de gêneros
+        - [artigo] Art. 409. São instrumentos da política agrícola o
+          - [parágrafo] Parágrafo único. Incluem-se, no planejamento agrícola
+        - [artigo] Art. 410. A política agrícola, a ser implementada pelo
+          - [inciso] I – promover a utilização racional das várzeas e das
+          - [inciso] II – abrir estradas vicinais e conservar as já
+          - [inciso] III – o adequado abastecimento alimentar é condição
+          - [inciso] IV – o processo de desenvolvimento agrícola deve
+          - [inciso] V – a reforma agrária é fundamental ao processo de
+        - [artigo] Art. 411. São objetivos da Política de Abastecimento ⟶ São objetivos da Política de Abastecimento:
+          - [inciso] I – estabelecer e normatizar as ações e instrumentos
+          - [inciso] II – sistematizar, no que couber, a atuação do Poder
+          - [inciso] III – propugnar para que sejam eliminadas distorções
+          - [inciso] IV – proteger o meio ambiente, garantir o seu uso
+          - [inciso] V – estimular a formação de excedentes agrícolas que
+          - [inciso] VI – promover a descentralização da execução dos
+          - [inciso] VII – garantir o desenvolvimento da ciência e da
+          - [inciso] VIII – estimular o processo de beneficiamento e
+        - [artigo] Art. 412. Cabe ao Município a edição da Lei Agrícola
+        - [artigo] Art. 413. Fica assegurado, nos termos desta Lei, e do
+          - [parágrafo] Parágrafo único. Entende-se por produtor rural, para
+        - [artigo] Art. 414. O Município exercerá o controle sobre a
+        - [artigo] Art. 415. Em favor dos objetivos propugnados nesta ⟶ sua ação para:
+          - [inciso] I – divulgar, bem como promover a simplificação e
+          - [inciso] II – selecionar matrizes e reprodutores para a
+          - [inciso] III – estimular o criatório de aves e ampliação dos
+          - [inciso] IV – incrementar a produção de ração animal a partir
+          - [inciso] V – elevar os níveis de sanidade dos rebanhos
+          - [inciso] VI – divulgar, junto às comunidades pesqueiras, as
+          - [inciso] VII – incentivar a organização de pescadores em
+          - [inciso] VIII – estimular a implantação de fábricas de gelo e
+          - [inciso] IX – instituir políticas de distribuição de pescado
+          - [inciso] X – fomentar a criação de peixes em lagos, açudes
+          - [inciso] XI – identificar e divulgar processos nativos de
+          - [inciso] XII – acelerar o processo de regularização fundiária
+          - [inciso] XIII – simplificar e reduzir, ao mínimo, os custos da
+          - [inciso] XIV – realizar o assentamento dirigido em núcleos de
+        - [artigo] Art. 416. O Município reprimirá, na forma da lei
+        - [artigo] Art. 417. O Município, em casos de crise, iminência de
+        - [artigo] Art. 418. O Município apoiará e estimulará a criação ⟶ anistias ou remissão tributária.
+        - [artigo] Art. 419. O Poder Executivo dotará as Regiões
+          - [parágrafo] Parágrafo único. Ficará a cargo da Prefeitura ou
+        - [artigo] Art. 420. O Município exercerá, também, função
+        - [artigo] Art. 421. Fica criada a Comissão de Abastecimento como
+        - [artigo] Art. 422. O Município deverá regulamentar e fiscalizar
+        - [artigo] Art. 423. O Executivo estimulará a implantação de
+      - [seção] SEÇÃO IV Da Defesa do Consumidor
+        - [artigo] Art. 424. O Município se empenhará na defesa dos
+          - [inciso] I – a qualidade e higiene dos alimentos posto à
+          - [inciso] II – a efetividade, regularidade e qualidade dos
+          - [inciso] III – o rigor sanitário nos logradouros ou instalações
+        - [artigo] Art. 425. A atuação do Município, no que tange à
+          - [inciso] I – fiscalização sanitária
+          - [inciso] II – difusão de informações à população, que visem à
+          - [inciso] III – estabelecimentos de normas que resguardem o ⟶ lesivas aos seus direitos e saúde;
+          - [inciso] IV – adoção de mecanismos de coerção, indução e
+          - [inciso] V – controle na utilização de produtos tóxicos e
+          - [inciso] VI – ação coordenada e cooperativa com o Estado e com
+          - [inciso] VII – criação de programa de atendimento, educação e
+          - [parágrafo] Parágrafo único. O Município manterá organismos de
+        - [artigo] Art. 426. O Município desenvolverá sua ação
+          - [inciso] I – nos locais de fabricação ou manipulação de
+          - [inciso] II – locais públicos de recreação, restaurantes
+          - [inciso] III – áreas ao ar livre, nas quais sejam processados
+          - [inciso] IV – feiras, mercados e outros locais de venda
+          - [inciso] V – refeitórios de uso coletivo
+          - [inciso] VI – banheiros coletivos e públicos
+          - [inciso] VII – lavanderias
+          - [inciso] VIII – veículos de transporte de cargas perecíveis e
+        - [artigo] Art. 427. Serão estabelecidas em lei, como observância
+          - [parágrafo] Parágrafo único. Para os casos de reincidência, a lei
+            - [inciso] I – suspensão do Alvará de Localização e Funcionamento
+            - [inciso] II – cassação do Alvará de Localização e Funcionamento
+            - [inciso] III – punição administrativa para os chefes de
+        - [artigo] Art. 427-A. O Poder Público Municipal instituirá o
+          - [parágrafo] Parágrafo único. Os órgãos municipais de defesa do ⟶ pela Emenda à Loman n. 088, de 2.9.2015)
+      - [seção] SEÇÃO V Do Comércio Ambulante
+        - [artigo] Art. 428. O exercício do comércio ambulante, em vias e
+          - [parágrafo] Parágrafo único. Considera-se comércio ambulante
+        - [artigo] Art. 429. O Poder Executivo deverá observar os
+          - [inciso] I – o estabelecimento do zoneamento dos locais com
+            - [alínea] a) as características de frequência de pessoas que
+            - [alínea] b) a existência de espaços livres para exposição das
+            - [alínea] c) o tipo de mercadoria, com distribuição dos espaços
+          - [inciso] II – o horário a que está sujeito o comércio ambulante
+          - [inciso] III – a lista de mercadorias comerciáveis, da qual
+          - [inciso] IV – o comerciante deverá: (Incluído pela Emenda à
+            - [alínea] a) conservar limpa a área em torno do seu ponto de
+            - [alínea] b) estacionar exatamente no local que consta do
+            - [alínea] c) vender somente as mercadorias autorizadas, não
+            - [alínea] d) retirar do logradouro público diariamente, logo
+          - [parágrafo] Parágrafo único. As pessoas com deficiência física e
+        - [artigo] Art. 430. O exercício da atividade de comércio
+        - [artigo] Art. 431. Fica expressamente proibida a utilização e
+          - [inciso] I – verduras e estivas em geral
+          - [inciso] II – bebidas alcoólicas; ----- Lei Orgânica do ⟶ II – bebidas alcoólicas;
+          - [inciso] III – o uso de gás liquefeito de petróleo – GLP
+          - [inciso] IV – armas e utensílios, como terçado, faca, punhal
+          - [inciso] V – mercadorias eletroeletrônicas.
+          - [parágrafo] Parágrafo único. Os alimentos preparados no local
+        - [artigo] Art. 432. Ficam vedados o comércio ambulante e a
+          - [inciso] I – as praças Oswaldo Cruz e 15 de Novembro, o trecho
+          - [inciso] II – as praças Tenreiro Aranha e Torquato Tapajós
+          - [parágrafo] § 1.º Fica vedada, ainda, a atividade de comércio
+            - [inciso] I – Palácio Rio Negro
+            - [inciso] II – Palácio da Justiça
+            - [inciso] III – Teatro Amazonas
+            - [inciso] IV – Paço Municipal
+            - [inciso] V – Biblioteca Pública.
+          - [parágrafo] § 2.º Excetuam-se da vedação, objeto deste artigo e
+          - [parágrafo] § 3.º O Poder Executivo disciplinará a utilização dos
+        - [artigo] Art. 433. Nas feiras itinerantes, será reservado um
+        - [artigo] Art. 434. Nas datas fixadas para os feriados federais
+  - [título] TÍTULO VI DAS DISPOSIÇÕES GERAIS ⟶ DAS DISPOSIÇÕES GERAIS
+    - [artigo] Art. 435. Antes de assumir e de deixar o exercício de
+      - [parágrafo] Parágrafo único. As declarações de bens serão
+    - [artigo] Art. 436. Fica o Poder Executivo obrigado a remeter à
+    - [artigo] Art. 437. São feriados municipais, destinados a
+      - [inciso] I – 05 de setembro – Elevação do Amazonas à categoria
+      - [inciso] II – 24 de outubro - Elevação de Manaus à categoria de
+      - [parágrafo] Parágrafo único. O comércio e as instituições públicas
+    - [artigo] Art. 438. A partir da data da promulgação desta Lei
+      - [parágrafo] Parágrafo único. Fica revogada a Lei n. 1.769, de 03
+    - [artigo] Art. 439. A renovação do cadastro imobiliário do
+    - [artigo] Art. 440. Os processos de aposentadoria e
+    - [artigo] Art. 441. Todas as Câmaras que integrem os Conselhos
+    - [artigo] Art. 442. A remuneração e subsídio dos ocupantes de ⟶ pela Emenda à Loman n. 061, de 28.4.2009)
+    - [artigo] Art. 443. Aos servidores de carreiras típicas de
+    - [artigo] Art. 444. Ficam transformados em cargos as funções que
+      - [parágrafo] § 1.º Os servidores, que na data da publicação desta
+      - [parágrafo] § 2.º Os cargos transformados por este artigo serão
+    - [artigo] Art. 445. A Administração Direta, Indireta e Fundações
+    - [artigo] Art. 446. Os servidores de que trata o art. 444 desta
+  - [título] ATO DAS DISPOSIÇÕES TRANSITÓRIAS
+    - [artigo] Art. 1.º O Prefeito, o Presidente da Câmara Municipal
+    - [artigo] Art. 2.º Ficam extintos todos os Conselhos que não
+      - [parágrafo] Parágrafo único. O Executivo remeterá ao Legislativo ⟶ Conselhos constantes desta Lei.
+    - [artigo] Art. 3.º Ficam revogadas todas as procurações
+      - [parágrafo] Parágrafo único. O Poder Executivo poderá outorgar
+    - [artigo] Art. 4.º A partir da data de promulgação desta Lei
+      - [parágrafo] Parágrafo único. O Arquivo do Município fará a
+    - [artigo] Art. 5.º O Poder Executivo deverá encaminhar à Câmara
+    - [artigo] Art. 6.º Os servidores públicos do Município da
+      - [parágrafo] § 1.º O tempo de serviço dos servidores referidos
+      - [parágrafo] § 2.º O disposto neste artigo não se aplica aos
+    - [artigo] Art. 7.º Dentro de 180 dias, a contar da promulgação
+    - [artigo] Art. 8.º Para fins do disposto no artigo 103, § 7.º
+    - [artigo] Art. 9.º A viúva ou viúvo, esposa ou esposo ⟶ Loman n. 10/94, de 21.2.1995)
+      - [parágrafo] Parágrafo único. A invalidez permanente será
+    - [artigo] Art. 10. A contar da promulgação da presente Lei, o
+      - [parágrafo] § 1.º Para fins do que trata o caput deste artigo
+      - [parágrafo] § 2.º Para os contratos em vigor com prazo
+      - [parágrafo] § 3.º Obrigado a edificar ou contratar uso de imóveis
+      - [parágrafo] § 4.º Excetuam-se das regras definidas no presente
+      - [parágrafo] § 5.º No prazo de um ano, o Poder Executivo submeterá
+    - [artigo] Art. 11. A Lei Orçamentária de 1990 poderá ser revista
+    - [artigo] Art. 12. O Município consignará, anualmente, em seu
+    - [artigo] Art. 13. Até a promulgação da lei complementar
+      - [parágrafo] Parágrafo único. Quando a despesa com pessoal exceder
+    - [artigo] Art. 14. No prazo de 180 dias, a contar da promulgação ⟶ geradores do endividamento do Município.
+      - [parágrafo] Parágrafo único. A Comissão terá a força legal de
+    - [artigo] Art. 15. A legislação fiscal do Município de Manaus
+    - [artigo] Art. 16. O Poder Executivo reavaliará todos os
+      - [parágrafo] Parágrafo único. As condições de concessão, critérios
+    - [artigo] Art. 17. Ficam revogadas todas as isenções de impostos
+    - [artigo] Art. 18. As isenções tributárias, concedidas aos
+    - [artigo] Art. 19. A vigência da política de incentivos
+    - [artigo] Art. 20. Fica concedido o prazo de 30 (trinta) dias
+    - [artigo] Art. 21. Os débitos fiscais devidos ao Município até
+      - [parágrafo] § 1.º Consideram-se, para efeito deste artigo, as
+      - [parágrafo] § 2.º As microempresas deverão requerer ao Município
+      - [parágrafo] § 3.º Os benefícios de que trata este artigo não se ⟶ devedores que tenham Vereadores como sócios.
+    - [artigo] Art. 22. Até a entrada em vigor da Lei Municipal a que
+      - [inciso] I – acréscimo anual de 70% (setenta por cento) do
+      - [inciso] II – acréscimo anual de 50% (cinquenta por cento) do
+      - [inciso] III – acréscimo anual de 20% (vinte por cento) do
+      - [parágrafo] Parágrafo único. Para efeito da cobrança do imposto
+        - [inciso] I – centro antigo tombado – a área de que trata o
+        - [inciso] II – centro urbano de concentração densa – o trecho
+        - [inciso] III – área urbana de concentração esparsa – toda área
+    - [artigo] Art. 23. Até que seja fixada a lei complementar
+    - [artigo] Art. 24. Para concessão do Alvará de ampliação de
+    - [artigo] Art. 25. Fica o Poder Executivo autorizado a expedir o
+    - [artigo] Art. 26. No prazo de 60 dias, após a promulgação desta
+    - [artigo] Art. 27. Para efeito do que dispõe o artigo 233, desta
+      - [parágrafo] § 1.º As Regiões Administrativas, de que trata o caput
+      - [parágrafo] § 2.º A delimitação da área urbana passa a considerar
+    - [artigo] Art. 28. O Poder Executivo está obrigado a proceder
+    - [artigo] Art. 29. No prazo de um ano, após a promulgação desta
+      - [parágrafo] Parágrafo único. Somente o Município dará nome às
+    - [artigo] Art. 30. Serão revistas, dentro de 180 dias, pela
+    - [artigo] Art. 31. No prazo de 90 dias, após a promulgação desta
+    - [artigo] Art. 32. Serão revistas pela Câmara Municipal, através
+      - [parágrafo] Parágrafo único. Para a revisão, serão observados os
+    - [artigo] Art. 33. No prazo de 180 dias, o Poder Executivo
+    - [artigo] Art. 34. Fica proibida a utilização da denominação de
+    - [artigo] Art. 35. A construção de muros e calçadas no sítio
+      - [parágrafo] § 1.º O Poder Executivo poderá estender o prazo por
+      - [parágrafo] § 2.º Decorrido o prazo de 60 dias, sem que seja
+      - [parágrafo] § 3.º Para o Centro Tombado, o prazo de execução de
+    - [artigo] Art. 36. No prazo de seis meses, a contar da
+      - [parágrafo] Parágrafo único. O descumprimento desta norma será
+    - [artigo] Art. 37. O Município se ocupará da regularização
+      - [inciso] I – ficam regularizados, com expedição de respectivo ⟶ o artigo 134, da Constituição do Estado;
+      - [inciso] II – nos assentamentos habitacionais não regularizados
+      - [inciso] III – nos assentamentos novos, o prazo para
+      - [parágrafo] Parágrafo único. Para fins do disposto no caput deste
+    - [artigo] Art. 38. O Poder Executivo realizará, no prazo máximo
+    - [artigo] Art. 39. A Prefeitura, no prazo de 180 dias, procederá
+      - [parágrafo] Parágrafo único. O mesmo estudo deverá contemplar e
+    - [artigo] Art. 40. Fica estabelecido o prazo máximo de dois anos
+    - [artigo] Art. 41. Ficam regularizados os sepultamentos
+    - [artigo] Art. 42. No prazo de 180 dias, contados da promulgação
+    - [artigo] Art. 43. No prazo de 120 dias, contados da publicação
+    - [artigo] Art. 44. Fica estabelecido o prazo de um ano, a contar
+    - [artigo] Art. 45. O Município deverá, no prazo máximo de um
+      - [inciso] I – Parques Municipais; ----- Lei Orgânica do ⟶ I – Parques Municipais;
+      - [inciso] II – Reservas Ecológicas
+      - [inciso] III – Parques Zoológicos.
+    - [artigo] Art. 46. A Prefeitura efetuará a identificação dos
+      - [parágrafo] § 1.º Identificados os responsáveis pela depredação, a
+      - [parágrafo] § 2.º Concluída a recuperação de que tratam o caput e
+    - [artigo] Art. 47. A Prefeitura definirá, no prazo de 240 dias
+    - [artigo] Art. 48. Até a realização de novo zoneamento da
+    - [artigo] Art. 49. Fica estabelecido o prazo de um ano para que
+    - [artigo] Art. 50. A Prefeitura dispõe do prazo de 60 dias para
+    - [artigo] Art. 51. A Prefeitura, através de órgão competente
+    - [artigo] Art. 52. A Prefeitura definirá, no prazo de 06 (seis
+      - [parágrafo] Parágrafo único. A Prefeitura deverá identificar e
+    - [artigo] Art. 53. O Poder Executivo Municipal, em colaboração ⟶ priorizando as ações de medicina preventiva.
+    - [artigo] Art. 54. O Município deverá, no prazo de 03 (três)
+    - [artigo] Art. 55. Nos 10 primeiros anos da promulgação da
+      - [parágrafo] Parágrafo único. Para eliminar o analfabetismo, o
+        - [inciso] I – destinação, no orçamento anual, de dotação
+        - [inciso] II – criação de campanhas permanentes de
+        - [inciso] III – utilização racional de espaços cedidos por
+        - [inciso] IV – promoção de cursos de alfabetização para os pais
+        - [inciso] V – criação, no âmbito administrativo, de mecanismos
+        - [inciso] VI – utilização dos modernos recursos de comunicação
+    - [artigo] Art. 56. Suprimido. (Redação dada pela Emenda à Loman
+    - [artigo] Art. 57. Suprimido. (Redação dada pela Emenda à Loman
+    - [artigo] Art. 58. A Escola de Serviço Público Municipal será
+    - [artigo] Art. 59. O Executivo Municipal implantará, no prazo de
+    - [artigo] Art. 60. O Município organizará e estruturará, com a
+    - [artigo] Art. 61. O Poder Executivo constituirá, no prazo ⟶ autoridade.
+    - [artigo] Art. 62. Para fins de concentrações e animações
+    - [artigo] Art. 63. A Prefeitura, no prazo máximo de 02 (dois)
+      - [parágrafo] Parágrafo único. Para fins de atendimento ao que se
+    - [artigo] Art. 64. O Município definirá, no prazo de um ano, a
+    - [artigo] Art. 65. Todas as permissões e concessões de serviços
+    - [artigo] Art. 66. A partir da data de promulgação desta Lei
+      - [parágrafo] Parágrafo único. É vedado ao Município efetuar novos
+    - [artigo] Art. 67. A partir da promulgação desta Lei, fica
+    - [artigo] Art. 68. As licenças, permissões, concessões ou
+    - [artigo] Art. 69. O Município mandará imprimir esta Lei para
+    - [artigo] Art. 70. Esta Lei, aprovada pela Câmara Municipal ⟶ contrário.
+    - [artigo] Art. 71. Da Lei Orgânica do Município serão elaborados
+    - [artigo] Art. 72. Suprimido. (Redação dada pela Emenda à Loman
+    - [artigo] Art. 73. O Poder Executivo Municipal regulamentará, no ⟶ (Incluído pela Emenda à Loman n. 070, de 3.5.2011)
+  - [anexo] EMENDAS QUE MODIFICARAM A LEI ORGÂNICA DO MUNICÍPIO DE MANAUS
+  - [anexo] LEGISLAÇÃO QUE REGULAMENTA A LEI ORGÂNICA DO MUNICÍPIO DE MANAUS
+  - [anexo] DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM
+  - [anexo] LEGISLAÇÃO COMPLEMENTAR LEI COMPLEMENTAR N. 001, DE 17.7.2012
+    - [artigo] Art. 1.º A iniciativa popular de Projetos de Lei e de ⟶ direito de cidadania.
+    - [artigo] Art. 2.º A iniciativa popular será exercida para
+    - [artigo] Art. 3.º As proposituras tratadas nesta Lei deverão
+      - [parágrafo] § 1.º As listas de assinaturas serão organizadas por
+      - [parágrafo] § 2.º Ante a recepção da propositura popular, a Mesa
+      - [parágrafo] § 3.º A apresentação da propositura à Mesa Diretora da
+      - [parágrafo] § 4.º Quando o Projeto de Lei ou a emenda a Projeto de
+    - [artigo] Art. 4.º Verificado o cumprimento dos requisitos
+      - [parágrafo] Parágrafo único. Constatado o não cumprimento de
+    - [artigo] Art. 5.º É assegurada a defesa da propositura pelo
+    - [artigo] Art. 6.º A propositura de iniciativa popular deverá
+    - [artigo] Art. 7.º O Projeto de Lei e a Emenda a Projeto de Lei
+    - [artigo] Art. 8.º As matérias tratadas pelas proposituras
+    - [artigo] Art. 9.º A retirada da propositura poderá ser feita
+    - [artigo] Art. 10. Do resultado da deliberação em Plenário será
+    - [artigo] Art. 11. A presente Lei entra em vigor na data de sua
+  - [fecho] Manaus, 17 de julho de 2012 ⟶ Ouvidor-Geral

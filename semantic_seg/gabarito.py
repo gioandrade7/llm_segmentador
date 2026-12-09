@@ -55,6 +55,10 @@ TIPOS = {
     # normativos (sisu-rules)
     "epígrafe", "ementa", "preâmbulo", "capítulo", "seção", "artigo",
     "parágrafo", "inciso", "alínea", "item", "fecho",
+    # normativos com TÍTULO, SUBSEÇÃO e matéria anexa (estatuto-ufam, loman)
+    "anexo",
+    # diário oficial: órgão > unidade > ato, cada ato com seus dispositivos e fecho (dou2-2026-12-07)
+    "órgão", "unidade", "ato",
     # artigo científico (conference)
     "título", "resumo", "palavras-chave", "subseção", "subsubseção", "referências", "referência",
     # regras com enumeração por família de marcador (ppb_rules)
@@ -66,11 +70,14 @@ TIPOS = {
 _FAMILIAS = {"letra", "número", "romano", "maiúscula", "letra-dupla", "continuação"}
 
 # Ordem do mais grosso ao mais fino: um filho tem de ser mais fino que o pai.
-# Inciso sob artigo ou sob parágrafo é válido; artigo sob parágrafo não. Tipos
-# fora daqui (epígrafe, título, resumo…) são folhas diretas da raiz.
-_ORDEM = {"capítulo": 1, "seção": 2, "referências": 2, "subseção": 3, "referência": 3, "subsubseção": 4,
-          "artigo": 3, "parágrafo": 4, "inciso": 5, "alínea": 6, "item": 7,
-          **{f: 8 for f in ("letra", "número", "romano", "maiúscula", "letra-dupla", "continuação")}}
+# Inciso sob artigo ou sob parágrafo é válido; artigo sob parágrafo não; artigo
+# sob subseção também (TÍTULO > CAPÍTULO > SEÇÃO > SUBSEÇÃO > Art.). Tipos fora
+# daqui (epígrafe, título, anexo, resumo…) ficam na raiz e podem ter filhos:
+# TÍTULO N e anexos têm capítulos ou artigos. Num diário oficial, órgão > unidade
+# > ato ficam acima de capítulo: o ato tem artigos, anexos, itens e fecho.
+_ORDEM = {"órgão": -3, "unidade": -2, "ato": -1, "capítulo": 1, "seção": 2, "referências": 2, "subseção": 3, "referência": 3, "subsubseção": 4,
+          "artigo": 4, "parágrafo": 5, "inciso": 6, "alínea": 7, "item": 8,
+          **{f: 9 for f in ("letra", "número", "romano", "maiúscula", "letra-dupla", "continuação")}}
 
 _LINHA_NO = re.compile(r"^(?P<ind> *)- \[(?P<tipo>[^\]]+)\] (?P<ancora>.+?)(?: ⟶ (?P<ancora_fim>.+))?$")
 _LINHA_RAIZ = re.compile(r"^- Documento\s*$")

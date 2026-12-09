@@ -1,0 +1,341 @@
+%%
+Gabarito de segmentação — estatuto-ufam (Estatuto da Universidade do Amazonas, entregue ao CNE em 29.12.1998)
+Texto-fonte: text_extraction/out/estatuto-ufam/paginas
+Status: gerado por script a partir dos marcadores em início de linha das páginas extraídas de
+  text_extraction/data/pdf/ESTATUTO DA UFAM.pdf (`pdf_extract.py`, estratégia padrão) e conferido por
+  continuidade de numeração e contra o texto; não há marcador colado no meio de linha. Não revisado nó a nó.
+
+Sintaxe:
+- Uma linha por nó: `- [tipo] início do trecho`; indentação de 2 espaços por nível
+- Tipos: título (TÍTULO N com a rubrica), capítulo e seção (com a rubrica), artigo, parágrafo (§ N /
+  Parágrafo Único), inciso (I., II. …), alínea (a)), fecho (nota de entrega ao CNE)
+- Não há epígrafe: o documento abre em TÍTULO I. O número de página no topo de cada página é ruído
+- Artigos antes do primeiro CAPÍTULO de um TÍTULO são filhos do TÍTULO (Art. 1º–3º, 9, 64–65, 77–81)
+- Incisos depois de um parágrafo pertencem ao parágrafo; alíneas, ao inciso anterior ou, sem inciso,
+  ao artigo ou parágrafo (Art. 14, 16 e § 2º do Art. 14)
+- Numeração do original mantida como está: o Art. 8 pula o inciso X (IX → XI), o Art. 19 repete o
+  inciso VI e não tem VII, e três incisos vêm sem ponto (IX do Art. 15, I do Art. 17, XVIII do Art. 19)
+- O número de página e o separador «-----» no fim de cada página são ruído: o nó que termina antes deles
+  tem fim explícito (` ⟶ `)
+- O fecho é a nota «Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98.
+  Processo n.º 23001.000455/98-99.»; o número da página depois dela é ruído (fim explícito)
+%%
+
+- Documento
+  - [título] TÍTULO I DA UNIVERSIDADE
+    - [artigo] Art. 1º. – A Universidade do Amazonas, com sede na
+    - [artigo] Art. 2º. – A Universidade goza de autonomia
+    - [artigo] Art. 3º. – A organização e o funcionamento da
+      - [inciso] I. o presente Estatuto, que encerra as definições e
+      - [inciso] II. o Regimento Geral, que regulará, a partir do
+      - [inciso] III. os regimentos das unidades acadêmicas, que
+      - [parágrafo] Parágrafo Único – Os documentos previstos neste artigo
+    - [capítulo] CAPÍTULO I DA FINALIDADE
+      - [artigo] Art. 4º. – A Universidade tem por finalidade cultivar
+        - [inciso] I. estimular a criação cultural e o desenvolvimento do
+        - [inciso] II. formar diplomados nas diferentes áreas do
+        - [inciso] III. promover a investigação científica, visando ao ⟶ do ser humano sobre o meio em que vive;
+        - [inciso] IV. manter, a partir da preocupação com a realidade
+        - [inciso] V. promover a divulgação de conhecimentos culturais
+        - [inciso] VI. suscitar o desejo permanente de aperfeiçoamento
+        - [inciso] VII. estimular o conhecimento dos problemas do mundo
+        - [inciso] VIII. promover uma extensão aberta à população
+    - [capítulo] CAPÍTULO II DOS PRINCÍPIOS
+      - [artigo] Art. 5º – A Universidade organizar-se-á com a
+        - [inciso] I. unidade de patrimônio e de administração
+        - [inciso] II. organicidade da estrutura, com base em
+        - [inciso] III. integração e indissociabilidade das funções de
+        - [inciso] IV. racionalidade e organização, com plena utilização
+        - [inciso] V. universalidade do conhecimento e fomento à
+        - [inciso] VI. publicidade de todas as suas ações
+        - [inciso] VII. gratuidade do ensino
+        - [inciso] VIII. intercâmbio com outras instituições
+        - [inciso] IX. liberdade de expressão, difusão e socialização do
+        - [inciso] X. compromisso permanente com a busca da paz e a
+        - [inciso] XI. garantia de padrão de qualidade
+        - [inciso] XII. gestão democrática do ensino público
+        - [inciso] XIII. alternância de poder com base na legislação ⟶ de poder com base na legislação vigente.
+    - [capítulo] CAPÍTULO III DA CONSTITUIÇÃO BÁSICA
+      - [artigo] Art. 6º. – A Universidade, para integração dos
+        - [inciso] I. Instituto de Ciências Exatas
+        - [inciso] II. Instituto de Ciências Biológicas
+        - [inciso] III. Instituto de Ciências Humanas e Letras
+        - [inciso] IV. Faculdade de Tecnologia
+        - [inciso] V. Faculdade de Estudos Sociais
+        - [inciso] VI. Faculdade de Ciências da Saúde
+        - [inciso] VII. Faculdade de Educação
+        - [inciso] VIII. Faculdade de Ciências Agrárias
+        - [inciso] IX. Faculdade de Direito
+        - [inciso] X. Faculdade de Educação Física.
+        - [parágrafo] § 1º - Os institutos e faculdades referidos neste
+        - [parágrafo] § 2º - A criação de novas unidades será de competência
+      - [artigo] Art. 7[º ] - Para que seja instalada qualquer
+        - [parágrafo] § 1º - Na criação de departamentos, serão atendidos os
+          - [inciso] I. agrupamento de disciplinas afins, abrangendo área
+          - [inciso] II. disponibilidade de instalações e de equipamentos
+          - [inciso] III. número de professores não inferior a 08 (oito) e
+        - [parágrafo] § 2º - Os departamentos são autônomos para todos os
+        - [parágrafo] § 3º – A Universidade poderá organizar centros ⟶ atividades departamentais.
+      - [artigo] Art. 8[º ] - Além das unidades previstas no artigo 6º
+        - [inciso] I. Sistema de Bibliotecas
+        - [inciso] II. Centro de Processamento de Dados
+        - [inciso] III. Centro de Artes
+        - [inciso] IV. Hospital Universitário
+        - [inciso] V. Centro de Ciências do Ambiente
+        - [inciso] VI. Imprensa Universitária
+        - [inciso] VII. Fazenda Experimental
+        - [inciso] VIII. Biotério Central
+        - [inciso] IX. Prefeitura do Campus Universitário
+        - [inciso] XI. Centro de Apoio Multidisciplinar
+        - [inciso] XII. Museu Amazônico.
+        - [parágrafo] § 1º - A criação de novos órgãos suplementares será de
+        - [parágrafo] § 2º - Os campi avançados são unidades estratégicas
+  - [título] TÍTULO II DA ADMINISTRAÇÃO UNIVERSITÁRIA
+    - [artigo] Art. 9º – A administração da Universidade dar-se-á em
+    - [capítulo] CAPÍTULO I DA ADMINISTRAÇÃO SUPERIOR
+      - [artigo] Art. 10 – A administração superior da Universidade
+        - [inciso] I. pelo Conselho Universitário (CONSUNI), com funções
+        - [inciso] II. pelo Conselho de Administração (CONSAD), com ⟶ deliberativas e normativas;
+        - [inciso] III. pelo Conselho de Ensino, Pesquisa e Extensão
+        - [inciso] IV. pelas seguintes câmaras setoriais, com funções
+          - [alínea] a) Câmara de Ensino de Graduação
+          - [alínea] b) Câmara de Pesquisa e Pós-Graduação
+          - [alínea] c) Câmara de Extensão e Interiorização
+          - [alínea] d) Câmara de Administração e Finanças
+          - [alínea] e) Câmara de Recursos Humanos
+          - [alínea] f) Câmara de Assuntos da Comunidade Universitária.
+        - [inciso] V. pela Reitoria, com função executiva.
+      - [seção] SEÇÃO I DOS ÓRGÃOS DELIBERATIVOS SUPERIORES
+        - [artigo] Art. 11 – O Conselho Universitário, órgão máximo da
+          - [inciso] I. o Reitor, como Presidente
+          - [inciso] II. o Vice-Reitor
+          - [inciso] III. os Diretores das unidades acadêmicas
+          - [inciso] IV. 16 (dezesseis) representantes do corpo docente
+          - [inciso] V. 05 (cinco) representantes do corpo discente
+          - [inciso] VI. 05 (cinco) representantes do corpo técnico
+          - [inciso] VII. 02 (dois) representantes da comunidade local ou
+          - [parágrafo] Parágrafo Único - Os membros do Conselho Universitário
+        - [artigo] Art. 12 – Compete ao Conselho Universitário
+          - [inciso] I. reformar o presente Estatuto e elaborar e reformar
+          - [inciso] II. homologar, pelo menos 80 (oitenta) dias antes da
+          - [inciso] III. apreciar recursos de decisões originárias do ⟶ e Vice-Reitor;
+          - [inciso] IV. apreciar vetos do Reitor a decisões dos colegiados
+          - [inciso] V. deliberar sobre a concessão de títulos honoríficos
+          - [inciso] VI. dirimir dúvidas e conflitos de competência entre
+          - [inciso] VII. decidir, após inquérito administrativo, sobre
+          - [inciso] VIII. promover, mediante Inquérito Administrativo, a
+          - [inciso] IX. deliberar sobre suspensão temporária, parcial ou
+          - [inciso] X. organizar lista tríplice para o preenchimento de
+          - [inciso] XI. apreciar o plano de trabalho e os relatórios
+          - [inciso] XII. autorizar a realização de operações de crédito ou
+          - [inciso] XIII. autorizar a celebração de contratos, acordos e
+          - [inciso] XIV. deliberar, originariamente ou em grau de recurso
+          - [inciso] XV. propor o quadro de pessoal docente
+          - [inciso] XVI. estabelecer normas relativas à carreira do
+          - [inciso] XVII. homologar, à vista dos planos aprovados pelo
+          - [inciso] XVIII. homologar a criação ou extinção de
+          - [parágrafo] § 1º - As decisões a que se referem os incisos I, IV
+          - [parágrafo] § 2º - As decisões a que se referem os incisos II e V
+          - [parágrafo] § 3º - Integra o Conselho Universitário, como membro
+        - [artigo] Art. 13 – O Conselho Universitário reunir-se-á ⟶ da maioria absoluta de seus membros.
+          - [parágrafo] § 1[o ]– O Conselho Universitário funcionará em
+          - [parágrafo] § 2[o] – Perderá o mandato o conselheiro que, sem
+          - [parágrafo] § 3[o] – A convocação do Conselho Universitário
+          - [parágrafo] § 4[o] – Observado o disposto neste artigo, o
+        - [artigo] Art. 14 - O Conselho de Administração será constituído
+          - [alínea] a) o Reitor, como Presidente
+          - [alínea] b) os Pró-Reitores de Administração, de Planejamento e
+          - [alínea] c) os Diretores de unidades acadêmicas
+          - [alínea] d) 03 (três) representantes dos servidores
+          - [alínea] e) 02 (dois) representantes discentes
+          - [alínea] f) 01 (um) representante da comunidade local ou
+          - [parágrafo] § 1[o] – Os membros do Conselho de Administração a que
+          - [parágrafo] § 2º - O Conselho de Administração delibera em
+            - [alínea] a) Câmara de Administração e Finanças
+            - [alínea] b) Câmara de Recursos Humanos
+            - [alínea] c) Câmara de Assuntos da Comunidade Universitária.
+        - [artigo] Art. 15 - Compete ao Conselho de Administração
+          - [inciso] I. conhecer de recursos interpostos de atos dos
+          - [inciso] II. homologar tabelas de valores a serem cobrados pela
+          - [inciso] III. deliberar sobre atos do Reitor praticados ad
+          - [inciso] IV. deliberar sobre criação, modificação e extinção de
+          - [inciso] V. aprovar normas sobre admissão, lotação, remoção e ⟶ pessoal técnico-administrativo;
+          - [inciso] VI. aprovar os regimentos das unidades acadêmicas, dos
+          - [inciso] VII. deliberar, originariamente ou em grau de recurso
+          - [inciso] VIII. aprovar os orçamentos anuais e plurianuais
+          - [inciso] IX autorizar a aceitação de legados, doações e
+        - [artigo] Art. 16 - O Conselho de Ensino, Pesquisa e Extensão
+          - [alínea] a) o Reitor, como Presidente
+          - [alínea] b) os Pró-Reitores de Ensino de Graduação, de Pesquisa
+          - [alínea] c) os Diretores de unidades acadêmicas
+          - [alínea] d) 03 (três) representantes do corpo discente
+          - [alínea] e) 02 (dois) representantes do corpo
+          - [alínea] f) 01 (um) representante da comunidade local ou
+          - [parágrafo] § 1[o] – Os membros do Conselho de Ensino, Pesquisa e
+          - [parágrafo] § 2º – O Conselho de Ensino, Pesquisa e Extensão
+            - [alínea] a) Câmara de Ensino de Graduação
+            - [alínea] b) Câmara de Pesquisa e Pós-Graduação
+            - [alínea] c) Câmara de Extensão e Interiorização.
+        - [artigo] Art. 17 - Ao Conselho de Ensino, Pesquisa e Extensão
+          - [inciso] I superintender ou coordenar, em nível superior ao da
+          - [inciso] II. fixar normas complementares às do Regimento Geral
+          - [inciso] III. deliberar, originariamente ou em grau de recurso
+          - [parágrafo] § 1º – Cabe, ainda, ao CONSEPE decidir ou propor
+            - [alínea] a) a criação, expansão, modificação e extinção de
+            - [alínea] b) a ampliação e diminuição de vagas
+            - [alínea] c) a elaboração da programação dos cursos; 8 ⟶ c) a elaboração da programação dos cursos;
+            - [alínea] d) a programação das pesquisas e das atividades de
+            - [alínea] e) a contratação e dispensa de professores
+            - [alínea] f) os planos de carreira docente
+            - [alínea] g) as atribuições das funções do pessoal docente
+            - [alínea] h) as atividades de supervisão e fiscalização
+            - [alínea] i) medidas de natureza corretiva ou punitiva, conforme
+          - [parágrafo] § 2[o] - As decisões relacionadas nos incisos I e II
+        - [artigo] Art. 18 - A composição e a competência das Câmaras
+    - [capítulo] CAPÍTULO II DA REITORIA
+      - [artigo] Art. 19 – A Reitoria, órgão superior executivo da
+        - [inciso] I. representar a Universidade
+        - [inciso] II. fiscalizar, coordenar e superintender as
+        - [inciso] III. administrar as finanças da Universidade
+        - [inciso] IV. ubmeter ao Conselho de Administração (CONSAD), nas
+        - [inciso] V. nomear e admitir, exonerar e demitir o pessoal da
+        - [inciso] VI. expedir atos de provimento e dar posse em cargos
+        - [inciso] VI. conceder licença e autorização de afastamento, na
+        - [inciso] VIII. exercer o poder disciplinar, na forma da
+        - [inciso] IX. conferir graus, diplomas e outros títulos
+        - [inciso] X. firmar contratos, acordos e convênios
+        - [inciso] XI. convocar e presidir as reuniões dos órgãos
+        - [inciso] XII. presidir reuniões dos colegiados universitários a
+        - [inciso] XIII. vetar, no todo ou em parte, deliberações dos
+        - [inciso] XIV. baixar as resoluções ou provisões das ⟶ superiores;
+        - [inciso] XV. tomar, ad referendum dos colegiados superiores, e
+        - [inciso] XVI. instituir comissões ou grupos de trabalho
+        - [inciso] XVII. submeter ao Conselho Universitário o relatório
+        - [inciso] XVIII submeter ao plenário do Conselho de
+        - [inciso] XIX. cumprir e fazer cumprir o Estatuto e o Regimento
+        - [parágrafo] Parágrafo Único - O veto do Reitor a deliberações dos
+      - [artigo] Art. 20 - Os cargos de Reitor e de Vice-Reitor serão
+      - [artigo] Art. 21 - Compete ao Vice-Reitor
+        - [inciso] I. substituir o Reitor em suas faltas ou impedimentos
+        - [inciso] II. exercer as atribuições que lhe forem delegadas
+      - [artigo] Art. 22 - Em faltas ou impedimentos simultâneos do
+      - [artigo] Art. 23 - Além do Vice-Reitor, haverá na Reitoria
+        - [parágrafo] Parágrafo Único - A criação, fusão ou extinção de ⟶ Conselho de Administração.
+    - [capítulo] CAPÍTULO III DAS UNIDADES, DOS COLEGIADOS E DOS ÓRGÃOS
+      - [artigo] Art. 24 - A administração das Unidades Acadêmicas será
+        - [inciso] I. Conselho Departamental
+        - [inciso] II. Diretoria
+        - [inciso] III. Departamentos.
+      - [artigo] Art. 25 - O Conselho Departamental será o órgão
+        - [inciso] I. o Diretor, como Presidente
+        - [inciso] II. o Vice-Diretor, como Vice-Presidente
+        - [inciso] III. os Chefes dos departamentos acadêmicos da Unidade
+        - [inciso] IV. 01 (um) representante docente de cada departamento
+        - [inciso] V. representantes discentes e técnico-administrativos
+        - [parágrafo] Parágrafo Único - A Diretoria, exercida pelo Diretor e
+      - [artigo] Art. 26 - Os cargos de Diretor e Vice-Diretor de
+      - [artigo] Art. 27 - Nas faltas ou impedimentos do Titular, a
+      - [artigo] Art. 28 - Sempre que uma unidade acadêmica não tenha
+      - [artigo] Art. 29 - O Departamento compreenderá disciplinas
+        - [parágrafo] Parágrafo Único - Além dos docentes, participação do ⟶ Regimento Geral, com mandato de 01 (um) ano.
+      - [artigo] Art. 30 - Cada Departamento será coordenado por um
+        - [parágrafo] Parágrafo Único - Cada Departamento terá um Subchefe
+      - [artigo] Art. 31 - Das deliberações dos Departamentos ou de
+        - [parágrafo] Parágrafo Único - Das decisões dos Diretores de
+      - [artigo] Art. 32 – A Coordenação didática de cada Curso de
+        - [parágrafo] § 1[o] - Cada Colegiado de Curso funcionará sob a
+        - [parágrafo] § 2[o] - Das decisões do Colegiado de Curso caberá
+      - [artigo] Art. 33 - Os órgãos suplementares terão sua
+  - [título] TÍTULO III DO REGIME DIDÁTICO-CIENTÍFICO
+    - [artigo] Art. 34 - As atividades universitárias serão exercidas ⟶ das funções de ensino, pesquisa e extensão.
+    - [capítulo] CAPÍTULO I DO ENSINO
+      - [artigo] Art. 35 - A Universidade poderá ministrar as seguintes
+        - [inciso] I. seqüenciais, por campo de saber, de diferentes
+        - [inciso] II. de graduação, abertos a candidatos que tenham
+        - [inciso] III. de pós-graduação, compreendendo programas de
+        - [inciso] IV. de extensão, abertos a candidatos que atendam aos
+      - [artigo] Art. 36 - Os cursos de graduação habilitarão ao
+      - [artigo] Art. 37 - Os cursos de pós-graduação terão por fim
+        - [parágrafo] § 1º - O mestrado objetivará enriquecer o cabedal
+        - [parágrafo] § 2º - O doutorado proporcionará formação científica e
+      - [artigo] Art. 38 - Os cursos de especialização e
+      - [artigo] Art. 39 - Os cursos de extensão visam a difundir
+      - [artigo] Art. 40 - A coordenação didática de cada curso de
+      - [artigo] Art. 41 - A Universidade aceitará a transferência de ⟶ que dispuser o Regimento Geral.
+        - [parágrafo] Parágrafo Único - As transferências ex-officio
+      - [artigo] Art. 42 - A Universidade, quando da ocorrência de
+      - [artigo] Art. 43 - O ano letivo regular, independentemente do
+        - [parágrafo] Parágrafo Único - Haverá por ano dois períodos de
+      - [artigo] Art. 44 - É obrigatória a freqüência de alunos e
+      - [artigo] Art. 45 - Os alunos que tenham extraordinário
+      - [artigo] Art. 46 - A Universidade oferecerá, no período
+      - [artigo] Art. 47 - Os calendários dos cursos serão aprovados
+      - [artigo] Art. 48 - A criação de cursos fora da sede da
+    - [capítulo] CAPÍTULO II DA PESQUISA
+      - [artigo] Art. 49 - A pesquisa terá por objetivo fundamental ⟶ estabelecidos neste Estatuto.
+      - [artigo] Art. 50 - A Universidade empreenderá esforços no
+      - [artigo] Art. 51 - A organização e o funcionamento da pesquisa
+    - [capítulo] CAPÍTULO III DA EXTENSÃO
+      - [artigo] Art. 52 - A extensão terá por objetivo desenvolver um
+      - [artigo] Art. 53 - A organização e o funcionamento da extensão
+  - [título] TÍTULO IV DA COMUNIDADE UNIVERSITÁRIA
+    - [artigo] Art. 54 - A Comunidade Universitária é constituída
+    - [artigo] Art. 55 - Anualmente, essa Comunidade reunir-se-á em
+    - [artigo] Art. 56 - O regime disciplinar dos membros da
+    - [artigo] Art. 57 - O papel social, os relacionamentos ⟶ neste Estatuto e no Regimento Geral.
+    - [capítulo] CAPÍTULO I DO CORPO DOCENTE
+      - [artigo] Art. 58 - O corpo docente é formado pelos integrantes
+        - [parágrafo] Parágrafo Único – A nomeação, a exoneração, o regime
+    - [capítulo] CAPÍTULO II DO CORPO DISCENTE
+      - [artigo] Art. 59 - O corpo discente é constituído de alunos
+        - [parágrafo] § 1º – São alunos regulares os matriculados em cursos
+        - [parágrafo] § 2º - São alunos especiais os graduados matriculados
+        - [parágrafo] § 3º - A integralização de disciplinas cursadas na
+        - [parágrafo] § 4º - São alunos avulsos aqueles que, matriculados em
+      - [artigo] Art. 60 - Os mecanismos de ingresso, de saída, o ⟶ observada a legislação pertinente.
+    - [capítulo] CAPÍTULO III DO CORPO TÉCNICO-ADMINISTRATIVO
+      - [artigo] Art. 61 - O corpo técnico-administrativo é constituído
+        - [parágrafo] Parágrafo Único - Os mecanismos de ingresso, a
+  - [título] TÍTULO V DOS DIPLOMAS, CERTIFICADOS E TÍTULOS
+    - [artigo] Art. 62 - Aos alunos regulares que venham a concluir
+    - [artigo] Art. 63 - Aos alunos que venham a concluir cursos de
+    - [artigo] Art. 64 - Os diplomas de cursos superiores
+      - [parágrafo] § 1º - Os diplomas de graduação expedidos por
+      - [parágrafo] § 2º - Os diplomas de mestrado e de doutorado ⟶ e em nível equivalente ou superior.
+    - [artigo] Art. 65 - A Universidade poderá conferir títulos
+      - [inciso] I. de Professor Emérito, aos docentes do seu quadro
+      - [inciso] II. de Professor Honoris Causa, a professores e
+      - [inciso] III. de Doutor Honoris Causa, a personalidades que se
+      - [parágrafo] Parágrafo Único - Além dos títulos honoríficos, a
+  - [título] TÍTULO VI DO PATRIMÔNIO E REGIME FINANCEIRO
+    - [capítulo] CAPÍTULO I DO PATRIMÔNIO
+      - [artigo] Art. 66 - O patrimônio da Universidade será gerido na
+    - [capítulo] CAPÍTULO II DA ADMINISTRAÇÃO FINANCEIRA
+      - [artigo] Art. 67 - O orçamento anual da Universidade consignará
+        - [parágrafo] Parágrafo Único - O orçamento anual poderá ser ⟶ aplicáveis.
+      - [artigo] Art. 68 - A Universidade adotará regime financeiro e
+        - [parágrafo] Parágrafo Único - Ficará a cargo da Reitoria, pelos
+      - [artigo] Art. 69 - É vedada a retenção de renda nos setores da
+      - [artigo] Art. 70 - A Universidade criará mecanismos que
+      - [artigo] Art. 71 - Os recursos provenientes de prestação de
+        - [parágrafo] Parágrafo Único – A Reitoria criará mecanismos de
+  - [título] TÍTULO VII DISPOSIÇÕES GERAIS E TRANSITÓRIAS
+    - [artigo] Art. 72 - A Universidade utilizará os serviços
+      - [parágrafo] Parágrafo Único - Quando, além do emprego dos recursos
+    - [artigo] Art. 73 - Os órgãos colegiados da Universidade somente ⟶ casos em que seja exigido quorum especial.
+      - [parágrafo] § 1º - Em segunda convocação, 30 (trinta) minutos
+      - [parágrafo] § 2º - Os membros dos órgãos colegiados terão direito
+      - [parágrafo] § 3º - Nos órgãos colegiados e comissões
+    - [artigo] Art. 74 - Nas eleições da Universidade, havendo
+    - [artigo] Art. 75 - Nos empates verificados em relação ao corpo
+    - [artigo] Art. 76 - A Universidade até o final do oitavo ano de
+      - [inciso] I. pelo menos um terço do corpo docente esteja
+      - [inciso] II. no mínimo um terço do corpo docente possua
+      - [inciso] III. em qualquer época, 30% (trinta por cento) dos
+      - [parágrafo] Parágrafo Único - Entenda-se por regime de trabalho em
+    - [artigo] Art. 77 - Na Universidade do Amazonas, os professores
+    - [artigo] Art. 78 - Os bens imóveis da Universidade só poderão
+    - [artigo] Art. 79 - O Conselho Universitário constituirá ⟶ com a Lei nº 9.484, de 27 de agosto de 1997.
+    - [artigo] Art. 80 - O Reitor providenciará para que, no prazo de
+    - [artigo] Art. 81 - O presente Estatuto, uma vez aprovado pelo
+  - [fecho] Entregue para apreciação e aprovação pelo Conselho ⟶ 23001.000455/98-99.
