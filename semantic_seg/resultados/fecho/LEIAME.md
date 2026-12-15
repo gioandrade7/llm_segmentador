@@ -51,3 +51,24 @@ Documentos rodados um a um com `main.py`, fora do `rodar_rodada.py`. Os quatro p
 - **Análise completa:** nota do Vault `Mestrado/Avaliação/Resultados e erros — 43 documentos.md`.
 
 **Organização:** `{grupo}/{KEY}/{KEY}*`; os quatro documentos acrescentados têm `grupo` = `KEY`. Os `.log` ficam fora do git. Os arquivos da sec-rules saíram da árvore em 03/12/2026 e estão no commit `7325e94`; a linha dela na tabela fica como registro.
+
+## Reavaliação pelas posições gravadas (14/12/2026)
+
+Os `*_avaliacao.json` acima reencontram as âncoras (`offset_inicio`/`offset_fim`) no texto. Os `*_avaliacao_pos.json` usam o `pos_inicio`/`pos_fim` que o pipeline gravou em cada bloco (`python -m avaliacao.avaliar <prefixo> --posicoes --sufixo _pos`), o modo em que os baselines também são avaliados. Sem chamada à API.
+
+- **Páginas conferidas:** antes de reavaliar, as páginas de cada documento foram regeneradas nesta máquina e conferidas bloco a bloco: `texto[pos_inicio:pos_fim]` é igual ao `texto` gravado em todos os blocos de todos os ciclos. As do TCU vieram de `scripts.dataset_tcu --refazer` (gabaritos e manifesto inalterados), as das leis de 2017 do RTF, as da `L13467` e da LGPD do `pdf_extract.py --estrategia texto`.
+- **Fora:** o `edital-inep-064`. O `pdf_extract.py` desta máquina (pymupdf4llm 0.0.17) não gera as marcas `<mark>` das páginas originais, que não estão nesta máquina.
+
+| Coleção | Docs | F1 exato, último ciclo (âncoras → posições) | F1 exato, melhor ciclo (âncoras → posições) |
+|---|---|---|---|
+| tcu | 29 | 0,964 → 0,964 | 0,985 → 0,985 |
+| lei_2017 | 10 | 1,000 → 1,000 | 1,000 → 1,000 |
+| L13467 | 1 | 1,000 → 1,000 | 1,000 → 1,000 |
+| L13709compilado | 1 | 0,990 → 0,991 | 0,990 → 0,991 |
+| edital-sorteio | 1 | 1,000 → 1,000 | 1,000 → 1,000 |
+| estatuto-ufam | 1 | 0,970 → 0,970 | 0,986 → 0,986 |
+| loman | 1 | 0,945 → 0,945 | 0,955 → 0,955 |
+| L2928 | 1 | 0,919 → 0,919 | 0,943 → 0,943 |
+| dou2-2026-12-07 | 1 | 0,650 → 0,651 | 0,702 → 0,726 |
+
+13 documentos mudam em algum ciclo, quase sempre na terceira casa (maior diferença no último ciclo: NORMA-26102, 0,980 → 0,984). A única mudança grande é o ciclo 4 do DOU (0,284 → 0,726), o artefato de reancoragem descrito acima. A NORMA-5421 não muda: o salto de âncora dela aconteceu no próprio pipeline, que gravou as posições já deslocadas.
