@@ -31,7 +31,8 @@ A origem do gabarito decide em que tabela o documento entra. Gabaritos gerados p
 
 - **Tabela principal:** grupo A. A conclusão sobre regras contra LLM se apoia nela.
 - **TCU em separado** (nota 4 do orientador), com a ressalva de que o gabarito foi gerado por regex. O número de referência é o da partição `teste` (18 normas). As 11 de `dev` (NORMA-18201, -19646, -20055, -20204, -20542, -20797, -20901, -21260, -21767, -24582, -5421) aparecem à parte. B8 (Fernandes et al.) entra só aqui.
-- **[a confirmar]** se o grupo B vai numa tabela própria ou junto com o TCU, e se o `dou2-2026-12-07` entra nas repetições (é o documento mais caro: ~15 h).
+- **[a confirmar]** se o grupo B vai numa tabela própria ou junto com o TCU.
+- **DOU:** o `dou2-2026-12-07` fica **fora da repetição 1** (decisão de 14/12/2026): sozinho ele custa cerca de 690 milhões de tokens de entrada por repetição, três quartos do total. **[a confirmar]** com o orientador se entra depois; cada documento roda independente, então ele pode ser rodado à parte com a mesma marca (`--grupos dou2-2026-12-07`).
 - **Fora:** `sec-rules` (gabarito ainda é rascunho da pág. 16 em diante; B1, B2 e B8 não se aplicam) **[a confirmar]**; `do1-2026-01-13` e `dou2-2026-12-07-p41-55` (testes do `anchor.py`).
 - **Pendência:** as páginas do `edital-inep-064` não estão nesta máquina, e o `pdf_extract.py` atual não as reproduz. Sem elas o edital fica fora.
 
