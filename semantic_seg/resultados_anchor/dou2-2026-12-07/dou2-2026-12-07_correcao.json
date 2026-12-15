@@ -1,0 +1,432 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 3475,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Portarias AGU nº 412, nº 413 e nº 414, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pela PORTARIA AGU nº 412 contém, após a assinatura JORGE RODRIGO ARAÚJO MESSIAS, também as unidades autônomas PORTARIA AGU nº 413 e PORTARIA AGU nº 414, sem cortes antes delas."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, itens nº 667 a nº 673, pág. 11",
+          "tipo": "sem_bloco",
+          "descricao": "os atos numerados nº 667, nº 668, nº 669, nº 670, nº 671, nº 672 e nº 673 aparecem dentro de trecho SEM BLOCO, embora sejam unidades numeradas da sequência iniciada pelas Portarias MinC."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, itens nº 679, nº 697 e nº 698, pág. 11",
+          "tipo": "sem_bloco",
+          "descricao": "os itens nº 679 e nº 697 a nº 698 não foram incluídos em blocos, apesar de serem atos numerados autônomos da mesma publicação."
+        },
+        {
+          "onde": "Nº 708 Designar ODAIR FIRMINO DE SOUSA, pág. 12",
+          "tipo": "sobreposicao",
+          "descricao": "o texto integral do item nº 708 está marcado como SOBREPOSIÇÃO, indicando que foi incluído em mais de um bloco."
+        },
+        {
+          "onde": "PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026, item nº 384, pág. 13",
+          "tipo": "sem_bloco",
+          "descricao": "o marcador \"N° 384\" ficou fora de bloco; o texto do ato só passa a ser segmentado a partir de seu Art. 1º."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL SE/MAPA nº 2.201, Art. 3º, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "o Art. 3º \"Esta Portaria entra em vigor na data de publicação\" está fora de bloco, entre o Art. 2º e a assinatura CLEBER OLIVEIRA SOARES."
+        },
+        {
+          "onde": "PORTARIA MAST nº 405, incisos III e IV do Art. 1º, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos III e IV da enumeração de atribuições aparecem em trecho SEM BLOCO, embora continuem a lista iniciada pelos incisos I e II."
+        },
+        {
+          "onde": "ATO nº 24, de 4 de dezembro de 2026, terceiro comando NOMEAR, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "o comando \"NOMEAR MARIA GABRIELA ZIEBELL GOULART\" está fora de bloco, entre o segundo comando de nomeação e a assinatura."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, item nº 707, pág. 12",
+          "tipo": "sem_bloco",
+          "descricao": "a continuação do item nº 707, iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\", está fora de bloco."
+        },
+        {
+          "onde": "PORTARIA SEORI-MD nº 5.788, de 3 de dezembro de 2026, pág. 15",
+          "tipo": "sem_bloco",
+          "descricao": "o cabeçalho e o corpo da portaria estão em trecho SEM BLOCO; somente a assinatura JOSÉ ROBERTO FERNANDES JÚNIOR foi segmentada."
+        },
+        {
+          "onde": "PORTARIA SGA/SE/MEC nº 371, Art. 1º, pág. 18",
+          "tipo": "sem_bloco",
+          "descricao": "o Art. 1º da portaria está fora de bloco, entre a identificação funcional da servidora e o Art. 2º."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, itens nº 667, nº 679 e nº 697, pág. 11",
+          "tipo": "ancora",
+          "descricao": "os blocos devolvidos com início nesses três itens não foram localizados nas marcações, e os respectivos textos constam como SEM BLOCO."
+        },
+        {
+          "onde": "pág. 73, repetição dos itens nº 6.697 a nº 6.710 da Câmara dos Deputados junto ao anúncio \"Biblioteca Machado de Assis\"",
+          "tipo": "corte_indevido",
+          "descricao": "a ordem de leitura mistura uma repetição parcial de atos da Câmara com publicidade da Biblioteca Machado de Assis, produzindo cortes no meio de atos e texto de colunas diferentes intercalado."
+        },
+        {
+          "onde": "págs. 78 a 87, tabelas e editais em múltiplas colunas",
+          "tipo": "corte_indevido",
+          "descricao": "a extração intercala colunas de tabelas e textos de editais distintos, inclusive repetindo linhas em tabelas Markdown; os cortes resultantes refletem a ordem corrompida do PDF, não uma unidade textual linear."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Inclua os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** da PORTARIA MAST nº 405 (pág. 6) em blocos de subdispositivo próprios, como os demais incisos do Art. 1º.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF."
+    },
+    "arquivo_blocos": "resultados_anchor/dou2-2026-12-07/dou2-2026-12-07_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 1667,
+    "insights_aplicados": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Inclua os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** da PORTARIA MAST nº 405 (pág. 6) em blocos de subdispositivo próprios, como os demais incisos do Art. 1º.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Presidência da República, pág. 1",
+          "tipo": "sobreposicao",
+          "descricao": "O marcador \"Presidência da República\" aparece em sobreposição, tendo sido incluído em mais de um bloco."
+        },
+        {
+          "onde": "PORTARIA SGA/AGU Nº 1.838, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "A assinatura \"MARIANA CRUZ MONTENEGRO\", que constitui o fecho da portaria, ficou fora de bloco."
+        },
+        {
+          "onde": "PORTARIA SGA/AGU Nº 1.839 e PORTARIA SGA/AGU Nº 1.841, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pela PORTARIA SGA/AGU Nº 1.839 contém também a íntegra da PORTARIA SGA/AGU Nº 1.841, sem corte antes do título desta última."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL SE/MAPA Nº 2.207 e PORTARIA DE PESSOAL SE/MAPA Nº 2.209, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Os comandos iniciados por \"Designar MARCIO MARCOLINI\" e por \"Dispensar, a contar de 15 de novembro de 2026, MAURICIO DE ALEXANDRINO\" ficaram fora dos blocos de suas respectivas portarias."
+        },
+        {
+          "onde": "PORTARIA MAST Nº 405, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II, IV e o parágrafo único do Art. 1º ficaram fora de bloco; os incisos III e IV são subdispositivos que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, item Nº 672, pág. 11",
+          "tipo": "sem_bloco",
+          "descricao": "O item \"Nº 672 Designar JOANA ROCHA SANTOS\" ficou integralmente fora de bloco."
+        },
+        {
+          "onde": "PORTARIA FCP Nº 578, pág. 13",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 2º, \"Esta Portaria entra em vigor na data de sua publicação\", ficou fora de bloco."
+        },
+        {
+          "onde": "PORTARIA GR Nº 8.694, pág. 35",
+          "tipo": "sem_bloco",
+          "descricao": "A portaria inteira da Universidade Federal Rural do Rio de Janeiro, desde o título até a assinatura ROBERTO DE SOUZA RODRIGUES, ficou fora de bloco."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL CCS/UFSM Nº 241 e Nº 242, págs. 35-36",
+          "tipo": "sem_bloco",
+          "descricao": "Os dispositivos finais \"II- Esta Portaria entra em vigor...\" e \"III- O servidor deixará de perceber Adicional de Insalubridade\" da Portaria nº 241, bem como o item II da Portaria nº 242, ficaram fora de bloco."
+        },
+        {
+          "onde": "PORTARIA Nº 3.370, da Fundação Universidade do Amazonas, pág. 37",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 1º que autoriza o afastamento de KELSON MOTA TEIXEIRA DE OLIVEIRA ficou fora de bloco."
+        },
+        {
+          "onde": "PORTARIA SUSEP Nº 8.618, pág. 41",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 5º, a nota de republicação e a assinatura ALESSANDRO SERAFIN OCTAVIANI LUIS ficaram fora de bloco."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL DICAT/SE/MGI Nº 14.548, pág. 43",
+          "tipo": "sem_bloco",
+          "descricao": "O título e o preâmbulo da portaria ficaram fora de bloco, enquanto seus artigos foram segmentados separadamente."
+        },
+        {
+          "onde": "PORTARIA MIDR Nº 4.273, pág. 49",
+          "tipo": "sem_bloco",
+          "descricao": "A portaria que designa SILVANA COSTA DE OLIVEIRA ficou fora de bloco."
+        },
+        {
+          "onde": "PORTARIAS DE 3 DE DEZEMBRO DE 2026 da Polícia Federal, pág. 50",
+          "tipo": "sem_bloco",
+          "descricao": "As Portarias nºs 485, 486 e 487 ficaram fora de bloco após a assinatura da Portaria nº 479."
+        },
+        {
+          "onde": "PORTARIA CGCAF/DECIPEX/SGP/MGI Nº 14.522, pág. 47",
+          "tipo": "sobreposicao",
+          "descricao": "A assinatura \"DENISE MENEZES DE OLIVEIRA\" aparece em sobreposição."
+        },
+        {
+          "onde": "Págs. 73 e 78 a 87",
+          "tipo": "corte_indevido",
+          "descricao": "Há mistura de colunas, repetição de atos e tabelas reemitidas fora da ordem lógica de leitura, inclusive no conteúdo da Câmara dos Deputados e nos extensos editais de prova de vida."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável. Em especial, não deixe o item **Nº 672 Designar JOANA ROCHA SANTOS** sem bloco.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Na PORTARIA MAST nº 405 (pág. 6), inicie blocos próprios para os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** do Art. 1º; também não omita os incisos II e o parágrafo único desse artigo.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Na **PORTARIA SGA/AGU nº 1.839, DE 2 DE DEZEMBRO DE 2026** (pág. 3), termine o bloco antes de **PORTARIA SGA/AGU nº 1.841, DE 1º DE DEZEMBRO DE 2026** e inicie um bloco próprio nesta última portaria; inclua também a assinatura de cada portaria no respectivo fecho.\n- Nas PORTARIAS DE PESSOAL SE/MAPA nºs **2.207** e **2.209** (pág. 6), inclua, respectivamente, os comandos iniciados por \"Designar MARCIO MARCOLINI\" e por \"Dispensar, a contar de 15 de novembro de 2026, MAURICIO DE ALEXANDRINO\" nos blocos das respectivas portarias.\n- Na **PORTARIA FCP nº 578, DE 1º DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco para o Art. 2º e não deixe seu texto fora da segmentação.\n- Segmente integralmente a **PORTARIA GR nº 8.694, DE 3 DE DEZEMBRO DE 2026** (pág. 35), da Universidade Federal Rural do Rio de Janeiro, desde o título até a assinatura ROBERTO DE SOUZA RODRIGUES.\n- Nas PORTARIAS DE PESSOAL CCS/UFSM nºs **241** e **242** (págs. 35-36), inclua todos os dispositivos finais, inclusive os itens II e III, em seus blocos próprios.\n- Segmente integralmente a **PORTARIA nº 3.370, DE 3 DE DEZEMBRO DE 2026** da Fundação Universidade do Amazonas (pág. 37), incluindo o Art. 1º que autoriza o afastamento de KELSON MOTA TEIXEIRA DE OLIVEIRA.\n- Na **PORTARIA SUSEP nº 8.618, DE 27 DE NOVEMBRO DE 2026** (pág. 41), inclua o Art. 5º, a nota de republicação e a assinatura no fecho único da portaria.\n- Na **PORTARIA DE PESSOAL DICAT/SE/MGI nº 14.548, DE 2 DE DEZEMBRO DE 2026** (pág. 43), inicie o bloco no título da portaria e mantenha nele todo o preâmbulo antes do Art. 1º.\n- Segmente integralmente a **PORTARIA MIDR nº 4.273, DE 3 DE DEZEMBRO DE 2026** (pág. 49), que designa SILVANA COSTA DE OLIVEIRA.\n- No conjunto **PORTARIAS DE 3 DE DEZEMBRO DE 2026** da Polícia Federal (pág. 50), inicie blocos próprios nos marcadores nº 485, nº 486 e nº 487; não deixe esses atos após a Portaria nº 479 sem segmentação."
+    },
+    "arquivo_blocos": "resultados_anchor/dou2-2026-12-07/dou2-2026-12-07_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 3578,
+    "insights_aplicados": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável. Em especial, não deixe o item **Nº 672 Designar JOANA ROCHA SANTOS** sem bloco.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Na PORTARIA MAST nº 405 (pág. 6), inicie blocos próprios para os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** do Art. 1º; também não omita os incisos II e o parágrafo único desse artigo.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Na **PORTARIA SGA/AGU nº 1.839, DE 2 DE DEZEMBRO DE 2026** (pág. 3), termine o bloco antes de **PORTARIA SGA/AGU nº 1.841, DE 1º DE DEZEMBRO DE 2026** e inicie um bloco próprio nesta última portaria; inclua também a assinatura de cada portaria no respectivo fecho.\n- Nas PORTARIAS DE PESSOAL SE/MAPA nºs **2.207** e **2.209** (pág. 6), inclua, respectivamente, os comandos iniciados por \"Designar MARCIO MARCOLINI\" e por \"Dispensar, a contar de 15 de novembro de 2026, MAURICIO DE ALEXANDRINO\" nos blocos das respectivas portarias.\n- Na **PORTARIA FCP nº 578, DE 1º DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco para o Art. 2º e não deixe seu texto fora da segmentação.\n- Segmente integralmente a **PORTARIA GR nº 8.694, DE 3 DE DEZEMBRO DE 2026** (pág. 35), da Universidade Federal Rural do Rio de Janeiro, desde o título até a assinatura ROBERTO DE SOUZA RODRIGUES.\n- Nas PORTARIAS DE PESSOAL CCS/UFSM nºs **241** e **242** (págs. 35-36), inclua todos os dispositivos finais, inclusive os itens II e III, em seus blocos próprios.\n- Segmente integralmente a **PORTARIA nº 3.370, DE 3 DE DEZEMBRO DE 2026** da Fundação Universidade do Amazonas (pág. 37), incluindo o Art. 1º que autoriza o afastamento de KELSON MOTA TEIXEIRA DE OLIVEIRA.\n- Na **PORTARIA SUSEP nº 8.618, DE 27 DE NOVEMBRO DE 2026** (pág. 41), inclua o Art. 5º, a nota de republicação e a assinatura no fecho único da portaria.\n- Na **PORTARIA DE PESSOAL DICAT/SE/MGI nº 14.548, DE 2 DE DEZEMBRO DE 2026** (pág. 43), inicie o bloco no título da portaria e mantenha nele todo o preâmbulo antes do Art. 1º.\n- Segmente integralmente a **PORTARIA MIDR nº 4.273, DE 3 DE DEZEMBRO DE 2026** (pág. 49), que designa SILVANA COSTA DE OLIVEIRA.\n- No conjunto **PORTARIAS DE 3 DE DEZEMBRO DE 2026** da Polícia Federal (pág. 50), inicie blocos próprios nos marcadores nº 485, nº 486 e nº 487; não deixe esses atos após a Portaria nº 479 sem segmentação.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "pág. 2, PORTARIA AGU nº 412, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pela Portaria AGU nº 412 contém, sem cortes próprios, as Portarias AGU nº 413 e nº 414, cada qual com preâmbulo, comando e assinatura."
+        },
+        {
+          "onde": "pág. 4, PORTARIA Nº 261, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "ancora",
+          "descricao": "O ato inteiro aparece como texto sem bloco e também consta entre os blocos não localizados; a assinatura VINÍCIUS DAMASCENO DO NASCIMENTO foi separada em outro bloco."
+        },
+        {
+          "onde": "pág. 7, ATO Nº 24, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "sem_bloco",
+          "descricao": "O terceiro comando do ato, iniciado por \"NOMEAR MARIA GABRIELA ZIEBELL GOULART\", está fora de bloco."
+        },
+        {
+          "onde": "pág. 8, PORTARIA MCOM nº 412, DE 2 DE DEZEMBRO DE 2026",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 3º, \"Esta Portaria entra em vigor na data de publicação\", está fora de bloco."
+        },
+        {
+          "onde": "pág. 13, PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026, N° 406",
+          "tipo": "ancora",
+          "descricao": "O Art. 1º do ato N° 406, referente a IZABEL MACHADO DA COSTA, está sem bloco e o bloco correspondente não foi localizado."
+        },
+        {
+          "onde": "pág. 23, PORTARIA Nº 35, DE 3 DE DEZEMBRO DE 2026, do Campus Areia",
+          "tipo": "ancora",
+          "descricao": "O título e o preâmbulo da Portaria nº 35 estão sem bloco; o bloco devolvido para essa portaria não foi localizado."
+        },
+        {
+          "onde": "pág. 25, PORTARIA Nº 4.531 - REI/IFG, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "ancora",
+          "descricao": "O Art. 1º, iniciado por \"Designar, a partir de 01/12/2026, o servidor Igor Adriano de Oliveira Reis\", está sem bloco e o bloco correspondente não foi localizado."
+        },
+        {
+          "onde": "pág. 43, PORTARIAS DE PESSOAL DICAT/SE/MGI nºs 14.545, 14.547, 14.548 e 14.581",
+          "tipo": "sobreposicao",
+          "descricao": "Os títulos, preâmbulos, dispositivos e assinaturas dessas quatro portarias aparecem em sobreposição; na Portaria nº 14.548, inclusive o Art. 4º está sobreposto."
+        },
+        {
+          "onde": "pág. 44, PORTARIA DEPRO/SGP/MGI nº 14.535, DE 2 DE DEZEMBRO DE 2026",
+          "tipo": "sobreposicao",
+          "descricao": "O título, preâmbulo, Arts. 1º a 6º e assinatura da Portaria nº 14.535 aparecem em sobreposição."
+        },
+        {
+          "onde": "pág. 46, PORTARIA CGBEN/DECIPEX/SGP/MGI nº 14.630, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "ancora",
+          "descricao": "O título e o preâmbulo estão sem bloco e o bloco devolvido para a portaria não foi localizado."
+        },
+        {
+          "onde": "pág. 65, PORTARIA MTE nº 2.148, DE 4 DE DEZEMBRO DE 2026",
+          "tipo": "ancora",
+          "descricao": "O título e o preâmbulo da Portaria MTE nº 2.148 estão sem bloco e o bloco devolvido para esse ato não foi localizado."
+        },
+        {
+          "onde": "págs. 73 e 78–87",
+          "tipo": "sem_bloco",
+          "descricao": "Há mistura de colunas, repetição de atos, interposição de publicidade e tabelas duplicadas, incluindo conteúdo da Câmara dos Deputados no meio de página publicitária e editais/tabelas fora da ordem de leitura. Trata-se de erro de extração de PDF, não corrigível por segmentação."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável. Em especial, não deixe o item **Nº 672 Designar JOANA ROCHA SANTOS** sem bloco.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Na PORTARIA MAST nº 405 (pág. 6), inicie blocos próprios para os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** do Art. 1º; também não omita os incisos II e o parágrafo único desse artigo.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Na **PORTARIA SGA/AGU nº 1.839, DE 2 DE DEZEMBRO DE 2026** (pág. 3), termine o bloco antes de **PORTARIA SGA/AGU nº 1.841, DE 1º DE DEZEMBRO DE 2026** e inicie um bloco próprio nesta última portaria; inclua também a assinatura de cada portaria no respectivo fecho.\n- Nas PORTARIAS DE PESSOAL SE/MAPA nºs **2.207** e **2.209** (pág. 6), inclua, respectivamente, os comandos iniciados por \"Designar MARCIO MARCOLINI\" e por \"Dispensar, a contar de 15 de novembro de 2026, MAURICIO DE ALEXANDRINO\" nos blocos das respectivas portarias.\n- Na **PORTARIA FCP nº 578, DE 1º DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco para o Art. 2º e não deixe seu texto fora da segmentação.\n- Segmente integralmente a **PORTARIA GR nº 8.694, DE 3 DE DEZEMBRO DE 2026** (pág. 35), da Universidade Federal Rural do Rio de Janeiro, desde o título até a assinatura ROBERTO DE SOUZA RODRIGUES.\n- Nas PORTARIAS DE PESSOAL CCS/UFSM nºs **241** e **242** (págs. 35-36), inclua todos os dispositivos finais, inclusive os itens II e III, em seus blocos próprios.\n- Segmente integralmente a **PORTARIA nº 3.370, DE 3 DE DEZEMBRO DE 2026** da Fundação Universidade do Amazonas (pág. 37), incluindo o Art. 1º que autoriza o afastamento de KELSON MOTA TEIXEIRA DE OLIVEIRA.\n- Na **PORTARIA SUSEP nº 8.618, DE 27 DE NOVEMBRO DE 2026** (pág. 41), inclua o Art. 5º, a nota de republicação e a assinatura no fecho único da portaria.\n- Na **PORTARIA DE PESSOAL DICAT/SE/MGI nº 14.548, DE 2 DE DEZEMBRO DE 2026** (pág. 43), inicie o bloco no título da portaria e mantenha nele todo o preâmbulo antes do Art. 1º.\n- Segmente integralmente a **PORTARIA MIDR nº 4.273, DE 3 DE DEZEMBRO DE 2026** (pág. 49), que designa SILVANA COSTA DE OLIVEIRA.\n- No conjunto **PORTARIAS DE 3 DE DEZEMBRO DE 2026** da Polícia Federal (pág. 50), inicie blocos próprios nos marcadores nº 485, nº 486 e nº 487; não deixe esses atos após a Portaria nº 479 sem segmentação.\n- Na **PORTARIA Nº 261, DE 4 DE DEZEMBRO DE 2026** (pág. 4), inicie o bloco no título, mantenha todo o preâmbulo e o comando que designa JONATHAN GABRIEL ALVES DE ALMEIDA, e associe a assinatura VINÍCIUS DAMASCENO DO NASCIMENTO ao fecho do ato.\n- Na **PORTARIA MCOM nº 412, DE 2 DE DEZEMBRO DE 2026** (pág. 8), inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** no bloco correspondente ao próprio artigo.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 406 Art. 1º Designar IZABEL MACHADO DA COSTA** e mantenha nele todo o Art. 1º até antes do Art. 2º.\n- Na **PORTARIA Nº 35, DE 3 DE DEZEMBRO DE 2026**, do Campus Areia do IFPB (pág. 23), inicie um bloco no título e mantenha o preâmbulo no mesmo bloco até antes do Art. 1º.\n- Na **PORTARIA Nº 4.531 - REI/IFG, DE 4 DE DEZEMBRO DE 2026** (pág. 25), inclua em bloco próprio o Art. 1º iniciado por \"Designar, a partir de 01/12/2026, o servidor Igor Adriano de Oliveira Reis\".\n- Nas PORTARIAS DE PESSOAL DICAT/SE/MGI nºs **14.545, 14.547, 14.548 e 14.581** (pág. 43), produza cada trecho uma única vez: não sobreponha título, preâmbulo, artigos ou assinatura entre blocos. Em especial, mantenha os Arts. 1º a 5º da Portaria nº 14.548 e os Arts. 1º a 3º da Portaria nº 14.581 sem duplicação.\n- Na **PORTARIA DEPRO/SGP/MGI nº 14.535, DE 2 DE DEZEMBRO DE 2026** (pág. 44), produza o título, o preâmbulo, os Arts. 1º a 6º e a assinatura MARIA APARECIDA CHAGAS FERREIRA uma única vez, sem sobreposição entre blocos.\n- Na **PORTARIA CGBEN/DECIPEX/SGP/MGI nº 14.630, DE 4 DE DEZEMBRO DE 2026** (pág. 46), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.\n- Na **PORTARIA MTE nº 2.148, DE 4 DE DEZEMBRO DE 2026** (pág. 65), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º."
+    },
+    "arquivo_blocos": "resultados_anchor/dou2-2026-12-07/dou2-2026-12-07_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 3631,
+    "insights_aplicados": "- Inicie blocos próprios antes de **PORTARIA AGU nº 413, DE 4 DE DEZEMBRO DE 2026** e de **PORTARIA AGU nº 414, DE 4 DE DEZEMBRO DE 2026** (pág. 2); não mantenha essas portarias dentro do bloco iniciado pela PORTARIA AGU nº 412.\n- Nas **PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026** (pág. 11), inicie um bloco em cada ato numerado nº 667, nº 668, nº 669, nº 670, nº 671, nº 672, nº 673, nº 679, nº 697 e nº 698, preservando integralmente o texto de cada ato até o próximo marcador aplicável. Em especial, não deixe o item **Nº 672 Designar JOANA ROCHA SANTOS** sem bloco.\n- Inclua o item **Nº 708 Designar ODAIR FIRMINO DE SOUSA** (pág. 12) em um único bloco, sem duplicar seu texto em qualquer outro bloco.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 384** e mantenha-o associado ao seu Art. 1º e ao seu Art. 2º.\n- Inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** da PORTARIA DE PESSOAL SE/MAPA nº 2.201 (pág. 5) no bloco correspondente ao próprio Art. 3º.\n- Na PORTARIA MAST nº 405 (pág. 6), inicie blocos próprios para os incisos **III - orientar os funcionários** e **IV - executar as demais atribuições** do Art. 1º; também não omita os incisos II e o parágrafo único desse artigo.\n- Inclua o terceiro comando **NOMEAR MARIA GABRIELA ZIEBELL GOULART** do ATO nº 24 (pág. 7) no bloco da unidade correspondente.\n- Mantenha, no bloco do item **Nº 707 Designar CAROLINA DOS SANTOS BATISTA** (pág. 12), a continuação iniciada por \"da Secretaria de Economia Criativa do Ministério da Cultura\".\n- Segmente integralmente a **PORTARIA SEORI-MD nº 5.788, DE 3 DE DEZEMBRO DE 2026** (pág. 15), desde seu título até antes da assinatura JOSÉ ROBERTO FERNANDES JÚNIOR.\n- Inclua o **Art. 1º Caberá ao órgão de destino apresentar a servidora ao seu órgão de origem** da PORTARIA SGA/SE/MEC nº 371 (pág. 18) no bloco do próprio artigo.\n- Não tente corrigir por segmentação a mistura de colunas e a repetição de atos nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Na **PORTARIA SGA/AGU nº 1.839, DE 2 DE DEZEMBRO DE 2026** (pág. 3), termine o bloco antes de **PORTARIA SGA/AGU nº 1.841, DE 1º DE DEZEMBRO DE 2026** e inicie um bloco próprio nesta última portaria; inclua também a assinatura de cada portaria no respectivo fecho.\n- Nas PORTARIAS DE PESSOAL SE/MAPA nºs **2.207** e **2.209** (pág. 6), inclua, respectivamente, os comandos iniciados por \"Designar MARCIO MARCOLINI\" e por \"Dispensar, a contar de 15 de novembro de 2026, MAURICIO DE ALEXANDRINO\" nos blocos das respectivas portarias.\n- Na **PORTARIA FCP nº 578, DE 1º DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco para o Art. 2º e não deixe seu texto fora da segmentação.\n- Segmente integralmente a **PORTARIA GR nº 8.694, DE 3 DE DEZEMBRO DE 2026** (pág. 35), da Universidade Federal Rural do Rio de Janeiro, desde o título até a assinatura ROBERTO DE SOUZA RODRIGUES.\n- Nas PORTARIAS DE PESSOAL CCS/UFSM nºs **241** e **242** (págs. 35-36), inclua todos os dispositivos finais, inclusive os itens II e III, em seus blocos próprios.\n- Segmente integralmente a **PORTARIA nº 3.370, DE 3 DE DEZEMBRO DE 2026** da Fundação Universidade do Amazonas (pág. 37), incluindo o Art. 1º que autoriza o afastamento de KELSON MOTA TEIXEIRA DE OLIVEIRA.\n- Na **PORTARIA SUSEP nº 8.618, DE 27 DE NOVEMBRO DE 2026** (pág. 41), inclua o Art. 5º, a nota de republicação e a assinatura no fecho único da portaria.\n- Na **PORTARIA DE PESSOAL DICAT/SE/MGI nº 14.548, DE 2 DE DEZEMBRO DE 2026** (pág. 43), inicie o bloco no título da portaria e mantenha nele todo o preâmbulo antes do Art. 1º.\n- Segmente integralmente a **PORTARIA MIDR nº 4.273, DE 3 DE DEZEMBRO DE 2026** (pág. 49), que designa SILVANA COSTA DE OLIVEIRA.\n- No conjunto **PORTARIAS DE 3 DE DEZEMBRO DE 2026** da Polícia Federal (pág. 50), inicie blocos próprios nos marcadores nº 485, nº 486 e nº 487; não deixe esses atos após a Portaria nº 479 sem segmentação.\n- Na **PORTARIA Nº 261, DE 4 DE DEZEMBRO DE 2026** (pág. 4), inicie o bloco no título, mantenha todo o preâmbulo e o comando que designa JONATHAN GABRIEL ALVES DE ALMEIDA, e associe a assinatura VINÍCIUS DAMASCENO DO NASCIMENTO ao fecho do ato.\n- Na **PORTARIA MCOM nº 412, DE 2 DE DEZEMBRO DE 2026** (pág. 8), inclua o **Art. 3º Esta Portaria entra em vigor na data de publicação** no bloco correspondente ao próprio artigo.\n- No conjunto **PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026** (pág. 13), inicie um bloco no marcador **N° 406 Art. 1º Designar IZABEL MACHADO DA COSTA** e mantenha nele todo o Art. 1º até antes do Art. 2º.\n- Na **PORTARIA Nº 35, DE 3 DE DEZEMBRO DE 2026**, do Campus Areia do IFPB (pág. 23), inicie um bloco no título e mantenha o preâmbulo no mesmo bloco até antes do Art. 1º.\n- Na **PORTARIA Nº 4.531 - REI/IFG, DE 4 DE DEZEMBRO DE 2026** (pág. 25), inclua em bloco próprio o Art. 1º iniciado por \"Designar, a partir de 01/12/2026, o servidor Igor Adriano de Oliveira Reis\".\n- Nas PORTARIAS DE PESSOAL DICAT/SE/MGI nºs **14.545, 14.547, 14.548 e 14.581** (pág. 43), produza cada trecho uma única vez: não sobreponha título, preâmbulo, artigos ou assinatura entre blocos. Em especial, mantenha os Arts. 1º a 5º da Portaria nº 14.548 e os Arts. 1º a 3º da Portaria nº 14.581 sem duplicação.\n- Na **PORTARIA DEPRO/SGP/MGI nº 14.535, DE 2 DE DEZEMBRO DE 2026** (pág. 44), produza o título, o preâmbulo, os Arts. 1º a 6º e a assinatura MARIA APARECIDA CHAGAS FERREIRA uma única vez, sem sobreposição entre blocos.\n- Na **PORTARIA CGBEN/DECIPEX/SGP/MGI nº 14.630, DE 4 DE DEZEMBRO DE 2026** (pág. 46), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.\n- Na **PORTARIA MTE nº 2.148, DE 4 DE DEZEMBRO DE 2026** (pág. 65), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Sumário, pág. 1",
+          "tipo": "corte_indevido",
+          "descricao": "Há um corte antes da entrada de sumário “Presidência da República ... 1”, que é item de índice e não marcador estrutural do corpo do Diário Oficial."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL SE/MAPA Nº 2.187, DE 3 DE DEZEMBRO DE 2026, pág. 4",
+          "tipo": "ancora",
+          "descricao": "O bloco foi devolvido como não localizado e todo o texto da portaria, inclusive o comando “Dispensar DANIELA FIRMINO SANTANA AMARAL”, ficou sem bloco."
+        },
+        {
+          "onde": "PORTARIA Nº 210, DE 4 DE DEZEMBRO DE 2026, da CNEN, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 2º (“Os efeitos desta Portaria entram em vigor na data do óbito do instituidor da pensão.”) está fora de bloco."
+        },
+        {
+          "onde": "ATO Nº 24, DE 4 DE DEZEMBRO DE 2026, do CEITEC, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O terceiro comando do ato, iniciado por “NOMEAR MARIA GABRIELA ZIEBELL GOULART”, está sem bloco."
+        },
+        {
+          "onde": "PORTARIA MCOM Nº 431, DE 3 DE DEZEMBRO DE 2026, pág. 9",
+          "tipo": "englobante",
+          "descricao": "A Portaria MCOM nº 431 começa no mesmo bloco que contém a assinatura da Portaria MCOM nº 430, sem corte próprio antes do título da nova portaria."
+        },
+        {
+          "onde": "PORTARIA MCOM Nº 25.454, DE 4 DE DEZEMBRO DE 2026, pág. 10",
+          "tipo": "sem_bloco",
+          "descricao": "A assinatura “JOÃO ALOÍSIO VIEIRA” está sem bloco após o Art. 2º."
+        },
+        {
+          "onde": "PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026, item nº 399, pág. 13",
+          "tipo": "sobreposicao",
+          "descricao": "O texto do item nº 399 e de seu Art. 2º aparece em mais de um bloco."
+        },
+        {
+          "onde": "PORTARIA DEPRO/SGP/MGI Nº 14.616, DE 3 DE DEZEMBRO DE 2026, pág. 44",
+          "tipo": "sobreposicao",
+          "descricao": "O título, o preâmbulo e o Art. 1º da portaria estão em sobreposição; a assinatura também está marcada como sobreposta."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL SSC/MGI Nº 14.641, DE 4 DE DEZEMBRO DE 2026, pág. 48",
+          "tipo": "sobreposicao",
+          "descricao": "O texto integral da Portaria nº 14.641, incluindo título, Art. 1º, Art. 2º e assinatura, está em sobreposição."
+        },
+        {
+          "onde": "PORTARIA Nº 4.130, DE 3 DE DEZEMBRO DE 2026, da Polícia Rodoviária Federal, pág. 53",
+          "tipo": "sem_bloco",
+          "descricao": "O título e o preâmbulo da portaria ficaram sem bloco; somente os artigos posteriores foram segmentados."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL Nº 25, DE 1º DE DEZEMBRO DE 2026, da Senasp, págs. 53-54",
+          "tipo": "sem_bloco",
+          "descricao": "A composição do Grupo de Trabalho do Art. 1º e os incisos V a IX do Art. 3º aparecem sem bloco."
+        },
+        {
+          "onde": "PORTARIA COAF Nº 92, DE 2 DE DEZEMBRO DE 2026, págs. 65-66",
+          "tipo": "sem_bloco",
+          "descricao": "Os títulos internos “COMPOSIÇÃO”, “FUNCIONAMENTO”, “ACOMPANHAMENTO”, “PRAZO”, “CASOS NÃO PREVISTOS” e “VIGÊNCIA” aparecem sem bloco apesar de integrarem o ato."
+        },
+        {
+          "onde": "Págs. 73 e 78 a 87",
+          "tipo": "sem_bloco",
+          "descricao": "Há mistura de colunas, repetição de atos, tabelas duplicadas e texto de Biblioteca Machado de Assis intercalado a atos da Câmara e a editais; a ordem de leitura da extração está corrompida."
+        },
+        {
+          "onde": "EDITAL Nº 12/2026 da Coordenação de Atendimento/DECIPEX, págs. 78-84",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido como não localizado tem âncora misturada com conteúdo tabular de duas colunas; a mesma região contém texto duplicado e fora da ordem."
+        },
+        {
+          "onde": "EDITAL DCOMB-RPPU/INSS Nº 21, DE 3 DE DEZEMBRO DE 2026, págs. 85-87",
+          "tipo": "sem_bloco",
+          "descricao": "Grande parte da relação de aposentados e pensionistas e os itens 2 a 5 do edital aparecem sem bloco, em razão de mistura de colunas."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Não inicie bloco para entradas do Sumário, inclusive “Presidência da República ... 1” na pág. 1; descarte o índice como texto pré-textual.\n- Na PORTARIA DE PESSOAL SE/MAPA Nº 2.187, DE 3 DE DEZEMBRO DE 2026 (pág. 4), inicie um bloco no título e cubra todo o preâmbulo e o comando “Dispensar DANIELA FIRMINO SANTANA AMARAL” até antes da assinatura CLEBER OLIVEIRA SOARES.\n- Na PORTARIA Nº 210, DE 4 DE DEZEMBRO DE 2026, da CNEN (pág. 7), inclua o Art. 2º no bloco correspondente ao próprio dispositivo.\n- No ATO Nº 24, DE 4 DE DEZEMBRO DE 2026, do CEITEC (pág. 7), mantenha no bloco do ato o terceiro comando iniciado por “NOMEAR MARIA GABRIELA ZIEBELL GOULART”.\n- Termine o bloco da PORTARIA MCOM Nº 430, DE 3 DE DEZEMBRO DE 2026 antes do título da PORTARIA MCOM Nº 431, DE 3 DE DEZEMBRO DE 2026 (pág. 9), e inicie bloco próprio para a Portaria nº 431.\n- Na PORTARIA MCOM Nº 25.454, DE 4 DE DEZEMBRO DE 2026 (pág. 10), inclua a assinatura JOÃO ALOÍSIO VIEIRA no fecho do ato.\n- No conjunto PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026 (pág. 13), produza o item Nº 399 e o respectivo Art. 2º uma única vez, sem sobreposição.\n- Na PORTARIA DEPRO/SGP/MGI Nº 14.616, DE 3 DE DEZEMBRO DE 2026 (pág. 44), produza título, preâmbulo, Arts. 1º a 6º e assinatura uma única vez, sem sobrepor trechos entre blocos.\n- Na PORTARIA DE PESSOAL SSC/MGI Nº 14.641, DE 4 DE DEZEMBRO DE 2026 (pág. 48), produza título, preâmbulo, Arts. 1º e 2º e assinatura uma única vez, sem sobreposição.\n- Na PORTARIA Nº 4.130, DE 3 DE DEZEMBRO DE 2026, da Polícia Rodoviária Federal (pág. 53), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.\n- Na PORTARIA DE PESSOAL Nº 25, DE 1º DE DEZEMBRO DE 2026, da Senasp (págs. 53-54), não deixe sem bloco a composição do Grupo de Trabalho no Art. 1º nem os incisos V a IX do Art. 3º.\n- Na PORTARIA COAF Nº 92, DE 2 DE DEZEMBRO DE 2026 (págs. 65-66), mantenha os títulos internos “COMPOSIÇÃO”, “FUNCIONAMENTO”, “ACOMPANHAMENTO”, “PRAZO”, “CASOS NÃO PREVISTOS” e “VIGÊNCIA” associados aos blocos dos dispositivos subsequentes, sem descartá-los.\n- Não tente corrigir por segmentação a mistura de colunas, a repetição de atos e a intercalação de anúncios da Biblioteca Machado de Assis nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Mantenha as diretrizes anteriores referentes às portarias AGU, MinC, MAPA, MAST, CEITEC, SEORI-MD, MEC, Funarte, UFSM, SUSEP, MGI, MIDR, Polícia Federal, MCOM, IFG, FCP, UFRRJ e demais atos já especificados, aplicando-as sem criar sobreposição."
+    },
+    "arquivo_blocos": "resultados_anchor/dou2-2026-12-07/dou2-2026-12-07_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 2435,
+    "insights_aplicados": "- Não inicie bloco para entradas do Sumário, inclusive “Presidência da República ... 1” na pág. 1; descarte o índice como texto pré-textual.\n- Na PORTARIA DE PESSOAL SE/MAPA Nº 2.187, DE 3 DE DEZEMBRO DE 2026 (pág. 4), inicie um bloco no título e cubra todo o preâmbulo e o comando “Dispensar DANIELA FIRMINO SANTANA AMARAL” até antes da assinatura CLEBER OLIVEIRA SOARES.\n- Na PORTARIA Nº 210, DE 4 DE DEZEMBRO DE 2026, da CNEN (pág. 7), inclua o Art. 2º no bloco correspondente ao próprio dispositivo.\n- No ATO Nº 24, DE 4 DE DEZEMBRO DE 2026, do CEITEC (pág. 7), mantenha no bloco do ato o terceiro comando iniciado por “NOMEAR MARIA GABRIELA ZIEBELL GOULART”.\n- Termine o bloco da PORTARIA MCOM Nº 430, DE 3 DE DEZEMBRO DE 2026 antes do título da PORTARIA MCOM Nº 431, DE 3 DE DEZEMBRO DE 2026 (pág. 9), e inicie bloco próprio para a Portaria nº 431.\n- Na PORTARIA MCOM Nº 25.454, DE 4 DE DEZEMBRO DE 2026 (pág. 10), inclua a assinatura JOÃO ALOÍSIO VIEIRA no fecho do ato.\n- No conjunto PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026 (pág. 13), produza o item Nº 399 e o respectivo Art. 2º uma única vez, sem sobreposição.\n- Na PORTARIA DEPRO/SGP/MGI Nº 14.616, DE 3 DE DEZEMBRO DE 2026 (pág. 44), produza título, preâmbulo, Arts. 1º a 6º e assinatura uma única vez, sem sobrepor trechos entre blocos.\n- Na PORTARIA DE PESSOAL SSC/MGI Nº 14.641, DE 4 DE DEZEMBRO DE 2026 (pág. 48), produza título, preâmbulo, Arts. 1º e 2º e assinatura uma única vez, sem sobreposição.\n- Na PORTARIA Nº 4.130, DE 3 DE DEZEMBRO DE 2026, da Polícia Rodoviária Federal (pág. 53), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.\n- Na PORTARIA DE PESSOAL Nº 25, DE 1º DE DEZEMBRO DE 2026, da Senasp (págs. 53-54), não deixe sem bloco a composição do Grupo de Trabalho no Art. 1º nem os incisos V a IX do Art. 3º.\n- Na PORTARIA COAF Nº 92, DE 2 DE DEZEMBRO DE 2026 (págs. 65-66), mantenha os títulos internos “COMPOSIÇÃO”, “FUNCIONAMENTO”, “ACOMPANHAMENTO”, “PRAZO”, “CASOS NÃO PREVISTOS” e “VIGÊNCIA” associados aos blocos dos dispositivos subsequentes, sem descartá-los.\n- Não tente corrigir por segmentação a mistura de colunas, a repetição de atos e a intercalação de anúncios da Biblioteca Machado de Assis nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF.\n- Mantenha as diretrizes anteriores referentes às portarias AGU, MinC, MAPA, MAST, CEITEC, SEORI-MD, MEC, Funarte, UFSM, SUSEP, MGI, MIDR, Polícia Federal, MCOM, IFG, FCP, UFRRJ e demais atos já especificados, aplicando-as sem criar sobreposição.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Sumário, pág. 1",
+          "tipo": "corte_indevido",
+          "descricao": "há um bloco iniciado em “Presidência da República” contendo entradas do índice, embora o Sumário deva permanecer descartado como texto pré-textual."
+        },
+        {
+          "onde": "PORTARIAS Nº 260 e Nº 261, DE 4 DE DEZEMBRO DE 2026, Departamento de Gestão do GSI, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os dois atos completos, incluindo títulos, preâmbulos, comandos e as assinaturas, estão em trecho marcado sem bloco; também constam entre os blocos não localizados."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL SE/MAPA Nº 2.206, DE 4 DE DEZEMBRO DE 2026, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "o Art. 2º (“Esta Portaria entra em vigor na data de publicação.”) ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "ATO Nº 24, DE 4 DE DEZEMBRO DE 2026, CEITEC, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "o terceiro comando, iniciado por “NOMEAR MARIA GABRIELA ZIEBELL GOULART”, ficou sem bloco."
+        },
+        {
+          "onde": "PORTARIAS MCOM Nº 409, 413, 414, 417, 420 e 423, págs. 7 a 9",
+          "tipo": "sem_bloco",
+          "descricao": "em cada uma dessas portarias, o Art. 3º (“Esta Portaria entra em vigor na data de publicação.”) ficou sem bloco."
+        },
+        {
+          "onde": "PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026, pág. 11; item Nº 713, pág. 12",
+          "tipo": "sem_bloco",
+          "descricao": "os itens Nº 678 a Nº 680 e o item Nº 713 ficaram fora de blocos."
+        },
+        {
+          "onde": "PORTARIAS DE PESSOAL ANATEL Nº 1.184 e Nº 1.186, pág. 10",
+          "tipo": "sem_bloco",
+          "descricao": "os Arts. 1º e 2º da Portaria nº 1.184 e o Art. 2º da Portaria nº 1.186 estão fora de blocos."
+        },
+        {
+          "onde": "PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026, págs. 13-14",
+          "tipo": "sem_bloco",
+          "descricao": "o Art. 2º do item Nº 400 e o marcador “Nº 424” ficaram sem bloco."
+        },
+        {
+          "onde": "PORTARIAS PROGEPE/UFPR Nº 4.070, Nº 4.072 e Nº 4.106, págs. 32-33",
+          "tipo": "sem_bloco",
+          "descricao": "os títulos, preâmbulos e comandos desses três atos ficaram em trechos sem bloco."
+        },
+        {
+          "onde": "PORTARIA DE PESSOAL DICAT/SE/MGI Nº 14.474, DE 2 DE DEZEMBRO DE 2026, pág. 42",
+          "tipo": "sobreposicao",
+          "descricao": "todo o ato, do título à assinatura, está marcado como sobreposição."
+        },
+        {
+          "onde": "PORTARIA PROGEP-SCRF Nº 952, DE 4 DE DEZEMBRO DE 2026, UFPB, pág. 31",
+          "tipo": "sobreposicao",
+          "descricao": "a portaria e sua assinatura TEREZINHA DOMICIANO DANTAS MARTINS estão marcadas como sobreposição."
+        },
+        {
+          "onde": "Atos da Polícia Federal, págs. 50-53",
+          "tipo": "englobante",
+          "descricao": "diversas portarias autônomas consecutivas, como as PORTARIAS DG/PF Nº 833 a 837 e DGP/PF Nº 4.571 a 4.608, aparecem sem cortes entre seus títulos; cada portaria deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Atos da Câmara dos Deputados, págs. 72-73",
+          "tipo": "sem_bloco",
+          "descricao": "as nomeações Nº 6.704 a Nº 6.710 estão fora de blocos, após os itens anteriores terem sido segmentados individualmente."
+        },
+        {
+          "onde": "ANEXO II do EDITAL SEAPEN/COAP/CGGP/DAGES/FUNAI, pág. 85",
+          "tipo": "sem_bloco",
+          "descricao": "os itens 3 a 6 do procedimento para comprovação de vida ficaram sem bloco."
+        },
+        {
+          "onde": "Págs. 73 e 78 a 87",
+          "tipo": "ancora",
+          "descricao": "há mistura de colunas, repetição intercalada de conteúdo, anúncios da Biblioteca Machado de Assis e tabelas duplicadas, inclusive com texto de editais de prova de vida reordenado de forma impossível; trata-se de erro de extração do PDF."
+        },
+        {
+          "onde": "Blocos não localizados",
+          "tipo": "ancora",
+          "descricao": "os seis blocos devolvidos sem âncora incluem as Portarias GSI nº 260 e nº 261, o item MinC nº 678, um conjunto de portarias de pág. 39, o cabeçalho da Polícia Federal e a Portaria CREF4/SP nº 4.809; a falha impede sua associação confiável ao texto segmentado."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Não inicie bloco para entradas do Sumário, inclusive “Presidência da República ... 1” na pág. 1; descarte integralmente o índice como texto pré-textual.\n- Nas PORTARIAS Nº 260 e Nº 261, DE 4 DE DEZEMBRO DE 2026, do Departamento de Gestão do Gabinete de Segurança Institucional (pág. 4), inicie um bloco próprio no título de cada portaria, inclua seu preâmbulo e comando e crie o bloco de fecho correspondente para “VINÍCIUS DAMASCENO DO NASCIMENTO”.\n- Na PORTARIA DE PESSOAL SE/MAPA Nº 2.206, DE 4 DE DEZEMBRO DE 2026 (pág. 6), inicie bloco no Art. 2º “Esta Portaria entra em vigor na data de publicação.”.\n- No ATO Nº 24, DE 4 DE DEZEMBRO DE 2026, do CEITEC (pág. 7), mantenha no bloco do ato o terceiro comando iniciado por “NOMEAR MARIA GABRIELA ZIEBELL GOULART”.\n- Nas PORTARIAS MCOM Nº 409, 413, 414, 417, 420 e 423 (págs. 7 a 9), inicie bloco próprio em cada Art. 3º “Esta Portaria entra em vigor na data de publicação.”.\n- Nas PORTARIAS MINC DE 4 DE DEZEMBRO DE 2026 (pág. 11), inicie blocos próprios nos itens Nº 678, Nº 679 e Nº 680; no mesmo conjunto (pág. 12), inicie bloco próprio no item Nº 713.\n- Nas PORTARIAS DE PESSOAL ANATEL Nº 1.184 e Nº 1.186, DE 3 DE DEZEMBRO DE 2026 (pág. 10), inicie blocos nos Arts. 1º e 2º da Portaria nº 1.184 e no Art. 2º da Portaria nº 1.186.\n- No conjunto PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026 (págs. 13-14), inicie bloco no Art. 2º do item Nº 400 e no marcador do item Nº 424, sem duplicar nem sobrepor o texto.\n- Nas PORTARIAS PROGEPE/UFPR Nº 4.070, Nº 4.072 e Nº 4.106 (págs. 32-33), inicie um bloco no título de cada portaria e mantenha nele seu preâmbulo e comando, antes do respectivo fecho.\n- Na PORTARIA DE PESSOAL DICAT/SE/MGI Nº 14.474, DE 2 DE DEZEMBRO DE 2026 (pág. 42), produza título, preâmbulo, Arts. 1º a 3º e assinatura uma única vez, sem sobreposição.\n- Na PORTARIA PROGEP-SCRF Nº 952, DE 4 DE DEZEMBRO DE 2026, da UFPB (pág. 31), produza título, preâmbulo, incisos I e II e assinatura uma única vez, sem sobreposição.\n- Nas págs. 50 a 53, inicie bloco separado no título de cada ato autônomo da Polícia Federal, incluindo as PORTARIAS DG/PF Nº 833 a 837 e DGP/PF Nº 4.571 a 4.608; não deixe uma portaria absorver o título ou o conteúdo da portaria seguinte.\n- Nos ATOS de 3 de dezembro de 2026 da Câmara dos Deputados (págs. 72-73), inicie bloco próprio em cada nomeação Nº 6.704 a Nº 6.710.\n- No ANEXO II do EDITAL SEAPEN/COAP/CGGP/DAGES/FUNAI (pág. 85), inicie blocos nos itens 3, 4, 5 e 6 do procedimento para comprovação de vida.\n- Na PORTARIA DE PESSOAL SE/MAPA Nº 2.187, DE 3 DE DEZEMBRO DE 2026 (pág. 4), inicie um bloco no título e cubra todo o preâmbulo e o comando “Dispensar DANIELA FIRMINO SANTANA AMARAL” até antes da assinatura CLEBER OLIVEIRA SOARES.\n- Na PORTARIA Nº 210, DE 4 DE DEZEMBRO DE 2026, da CNEN (pág. 7), inclua o Art. 2º no bloco correspondente ao próprio dispositivo.\n- Termine o bloco da PORTARIA MCOM Nº 430, DE 3 DE DEZEMBRO DE 2026 antes do título da PORTARIA MCOM Nº 431, DE 3 DE DEZEMBRO DE 2026 (pág. 9), e inicie bloco próprio para a Portaria nº 431.\n- Na PORTARIA MCOM Nº 25.454, DE 4 DE DEZEMBRO DE 2026 (pág. 10), inclua a assinatura JOÃO ALOÍSIO VIEIRA no fecho do ato.\n- No conjunto PORTARIAS DE PESSOAL FUNARTE DE 3 DE DEZEMBRO DE 2026 (pág. 13), produza o item Nº 399 e o respectivo Art. 2º uma única vez, sem sobreposição.\n- Na PORTARIA DEPRO/SGP/MGI Nº 14.616, DE 3 DE DEZEMBRO DE 2026 (pág. 44), produza título, preâmbulo, Arts. 1º a 6º e assinatura uma única vez, sem sobrepor trechos entre blocos.\n- Na PORTARIA DE PESSOAL SSC/MGI Nº 14.641, DE 4 DE DEZEMBRO DE 2026 (pág. 48), produza título, preâmbulo, Arts. 1º e 2º e assinatura uma única vez, sem sobreposição.\n- Na PORTARIA Nº 4.130, DE 3 DE DEZEMBRO DE 2026, da Polícia Rodoviária Federal (pág. 53), inicie o bloco no título e mantenha nele todo o preâmbulo até antes do Art. 1º.\n- Na PORTARIA DE PESSOAL Nº 25, DE 1º DE DEZEMBRO DE 2026, da Senasp (págs. 53-54), não deixe sem bloco a composição do Grupo de Trabalho no Art. 1º nem os incisos V a IX do Art. 3º.\n- Na PORTARIA COAF Nº 92, DE 2 DE DEZEMBRO DE 2026 (págs. 65-66), mantenha os títulos internos “COMPOSIÇÃO”, “FUNCIONAMENTO”, “ACOMPANHAMENTO”, “PRAZO”, “CASOS NÃO PREVISTOS” e “VIGÊNCIA” associados aos blocos dos dispositivos subsequentes, sem descartá-los.\n- Não tente corrigir por segmentação a mistura de colunas, a repetição de atos e a intercalação de anúncios da Biblioteca Machado de Assis nas págs. 73 e 78 a 87; trate esses trechos como erro de extração de PDF."
+    },
+    "arquivo_blocos": "resultados_anchor/dou2-2026-12-07/dou2-2026-12-07_ciclo5.json"
+  }
+]
