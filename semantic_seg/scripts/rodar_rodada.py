@@ -1,8 +1,11 @@
 """
 rodar_rodada.py — Roda `main.py` e `avaliar.py` em lote, um processo por documento.
 
-Cobre as normas de `gabarito/tcu_amostra.json`, as leis de 2017 com gabarito, o edital,
-a `sec-rules` e as leis extraídas de PDF (`L13467`, `L13709compilado`), organizados como `{raiz}/{grupo}/{KEY}/{KEY}`, com a saída de
+Por padrão cobre os documentos da avaliação (`avaliacao/PROTOCOLO.md`, seção 3) menos o
+DOU: as normas de `gabarito/tcu_amostra.json`, as leis de 2017 com gabarito, `L13467`,
+`L13709compilado`, `edital-sorteio`, `estatuto-ufam`, `loman` e `L2928` (`GRUPOS_PADRAO`).
+`dou2-2026-12-07`, `edital-inep-064` e `sec-rules` só entram pedidos em `--grupos` ou
+`--documentos`. Cada documento fica em `{raiz}/{grupo}/{KEY}/{KEY}`, com a saída de
 cada processo em `{KEY}.log` e início e fim de cada documento em `{raiz}/status.txt`.
 Os documentos mais longos entram primeiro, porque determinam a duração da rodada.
 
@@ -15,6 +18,7 @@ Uso:
     python -m scripts.rodar_rodada --raiz resultados/rodada
     python -m scripts.rodar_rodada --raiz resultados/rodada --grupos lei_2017   # só as leis
     python -m scripts.rodar_rodada --raiz resultados/rodada --documentos NORMA-1516 sec-rules
+    python -m scripts.rodar_rodada --raiz resultados/repeticao1 --grupos dou2-2026-12-07   # o DOU, à parte
 """
 
 import argparse
@@ -35,6 +39,14 @@ DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINAS = os.path.join(DIR, "..", "text_extraction", "out")
 _trava = threading.Lock()
 
+# Documentos de uma página por arquivo em `text_extraction/out/<KEY>/paginas`; o grupo é a própria KEY.
+AVULSOS = ("L13467", "L13709compilado", "edital-sorteio", "estatuto-ufam", "loman", "L2928",
+           "dou2-2026-12-07", "edital-inep-064", "sec-rules")
+# Rodados sem pedir. Fora: o DOU (custo; decisão de 14/12/2026), o edital-inep-064 (sem as
+# páginas originais) e a sec-rules (gabarito em rascunho).
+GRUPOS_PADRAO = ("tcu", "lei_2017", "L13467", "L13709compilado", "edital-sorteio", "estatuto-ufam",
+                 "loman", "L2928")
+
 
 def documentos() -> list[tuple[str, str, str]]:
     """`(grupo, key, pasta das páginas)` de cada documento, do mais longo ao mais curto (em bytes)."""
@@ -43,7 +55,7 @@ def documentos() -> list[tuple[str, str, str]]:
     for gabarito in glob.glob(os.path.join(DIR, "gabarito", "LEI-2017-*.md")):
         key = os.path.splitext(os.path.basename(gabarito))[0]
         docs.append(("lei_2017", key, os.path.join(PAGINAS, "lei_2017", key)))
-    for key in ("edital-inep-064", "sec-rules", "L13467", "L13709compilado"):
+    for key in AVULSOS:
         docs.append((key, key, os.path.join(PAGINAS, key, "paginas")))
     return docs
 
@@ -108,7 +120,8 @@ def main():
                         help="páginas por região (começo/meio/fim) lidas pelo identificador")
     parser.add_argument("--paralelo", default=31, type=int, help="documentos ao mesmo tempo")
     parser.add_argument("--grupos", nargs="+", default=None,
-                        help="roda só estes grupos (tcu, lei_2017, edital-inep-064, sec-rules, L13467, L13709compilado)")
+                        help=f"roda estes grupos em vez dos padrão ({', '.join(GRUPOS_PADRAO)}); "
+                             f"também: dou2-2026-12-07, edital-inep-064, sec-rules")
     parser.add_argument("--documentos", nargs="+", default=None,
                         help="roda só estes documentos (ex.: NORMA-1516 sec-rules)")
     parser.add_argument("--simular", action="store_true", help="lista os comandos sem rodar nada")
@@ -118,8 +131,9 @@ def main():
     extras = [*(["--seed", str(args.seed)] if args.seed is not None else []),
               *(["--reasoning-effort", args.reasoning_effort] if args.reasoning_effort else [])]
 
+    grupos = args.grupos or (None if args.documentos else GRUPOS_PADRAO)
     docs = [d for d in documentos()
-            if (args.grupos is None or d[0] in args.grupos)
+            if (grupos is None or d[0] in grupos)
             and (args.documentos is None or d[1] in args.documentos)]
     sem_paginas = [f"{d[0]}/{d[1]}" for d in docs if tamanho(d) < 0]
     if sem_paginas:
