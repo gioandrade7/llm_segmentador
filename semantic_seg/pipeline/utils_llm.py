@@ -3,8 +3,8 @@ import os
 import time
 from dotenv import load_dotenv
 from openai import OpenAI, APIConnectionError
-from utils_files import montar_texto_completo, _montar_janela
-from anchor import avancar_por_offset, localizar_trecho
+from pipeline.utils_files import montar_texto_completo, _montar_janela
+from pipeline.anchor import avancar_por_offset, localizar_trecho
 
 load_dotenv()
 

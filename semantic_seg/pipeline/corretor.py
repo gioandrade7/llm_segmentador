@@ -20,8 +20,8 @@ um bloco e texto que ficou fora de qualquer bloco.
 import re
 from collections import Counter
 
-from utils_files import montar_texto_completo
-from utils_llm import completar_json, processar_documento_completo, secao_estrutura
+from pipeline.utils_files import montar_texto_completo
+from pipeline.utils_llm import completar_json, processar_documento_completo, secao_estrutura
 
 # Marcações inseridas no texto enviado ao analisador. O segmentador não as vê.
 CORTE      = "───── corte ─────"

@@ -1,9 +1,9 @@
 import os
 import json
 import argparse
-from utils_files import carregar_paginas
-from corretor import segmentar_com_correcao
-from identificador import identificar_padrao
+from pipeline.utils_files import carregar_paginas
+from pipeline.corretor import segmentar_com_correcao
+from pipeline.identificador import identificar_padrao
 
 
 

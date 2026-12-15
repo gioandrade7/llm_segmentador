@@ -11,18 +11,18 @@ de blocos exatos, e cobertura:
   - `{saida}_ciclos`: média das normas em cada ciclo.
 
 Uso:
-    python grafico_metricas.py                       # → resultados_fecho/tcu/tcu_metricas{,_ciclos}.png
-    python grafico_metricas.py --resultados resultados_fecho/lei_2017 --titulo "Leis de 2017" \
-        --saida resultados_fecho/lei_2017/lei_2017_metricas.png
-    python grafico_metricas.py --resultados resultados_fecho/{lei_2017,L13467,L13709compilado,loman,L2928} \
-        --titulo "Leis" --saida resultados_fecho/leis_metricas.png
+    python -m avaliacao.grafico_metricas                       # → resultados/fecho/tcu/tcu_metricas{,_ciclos}.png
+    python -m avaliacao.grafico_metricas --resultados resultados/fecho/lei_2017 --titulo "Leis de 2017" \
+        --saida resultados/fecho/lei_2017/lei_2017_metricas.png
+    python -m avaliacao.grafico_metricas --resultados resultados/fecho/{lei_2017,L13467,L13709compilado,loman,L2928} \
+        --titulo "Leis" --saida resultados/fecho/leis_metricas.png
 """
 
 import argparse
 import json
 import os
 
-DIR = os.path.dirname(os.path.abspath(__file__))
+DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # (grupo, rótulo, função que extrai o valor de um ciclo de `_avaliacao.json`)
 METRICAS = [
     ("Inícios", "P", lambda c: c["precisao"]),
@@ -238,7 +238,7 @@ def plotar_por_ciclo(medias: dict, ativas: list[int], n: int, titulo: str, camin
 
 
 def main():
-    tcu = os.path.join(DIR, "resultados_fecho", "tcu")
+    tcu = os.path.join(DIR, "resultados", "fecho", "tcu")
     parser = argparse.ArgumentParser(description="Média de todas as métricas num conjunto de documentos.")
     parser.add_argument("--resultados", nargs="+", default=[tcu],
                         help="pasta(s) com uma subpasta por documento")

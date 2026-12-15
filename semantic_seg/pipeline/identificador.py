@@ -15,8 +15,8 @@ de implícito.
 Uma única chamada de LLM por rodada — não por ciclo de correção.
 """
 
-from utils_llm import completar_json
-from utils_files import montar_texto_completo
+from pipeline.utils_llm import completar_json
+from pipeline.utils_files import montar_texto_completo
 
 SISTEMA_IDENTIFICACAO = (
     "Você é um especialista em estrutura de documentos. O documento é estruturado: "

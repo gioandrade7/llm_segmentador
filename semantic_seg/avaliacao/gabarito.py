@@ -33,8 +33,8 @@ costuma ser citado antes no corpo, numa tabela ou legenda, e o nó começa onde
 ele abre a linha.
 
 Uso:
-    python gabarito.py gabarito/sisu-rules.md
-    python gabarito.py gabarito/sisu-rules.md --trechos   # mostra o texto de cada nó
+    python -m avaliacao.gabarito gabarito/sisu-rules.md
+    python -m avaliacao.gabarito gabarito/sisu-rules.md --trechos   # mostra o texto de cada nó
 """
 
 import argparse
@@ -46,10 +46,10 @@ from collections import Counter
 
 from bisect import bisect_left, bisect_right
 
-from anchor import _localizar_ancora, _normalizar, _normalizar_texto_cached
-from utils_files import carregar_paginas, montar_texto_completo
+from pipeline.anchor import _localizar_ancora, _normalizar, _normalizar_texto_cached
+from pipeline.utils_files import carregar_paginas, montar_texto_completo
 
-RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 TIPOS = {
     # normativos (sisu-rules)

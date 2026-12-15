@@ -7,14 +7,14 @@ errado. Cada bloco cujo início não é nó do gabarito conta como corte espúri
 origens somam exatamente os nós perdidos, o que `main` confere.
 
 Uso:
-    python diagnostico_erros.py resultados_fecho/tcu           # último ciclo de cada norma da amostra
+    python -m avaliacao.diagnostico_erros resultados/fecho/tcu           # último ciclo de cada norma da amostra
 """
 import contextlib, glob, io, json, os, re, sys
-S=os.path.dirname(os.path.abspath(__file__))
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,S); os.chdir(S)
-import avaliar as A
-from gabarito import carregar_gabarito, _pagina
-from anchor import _normalizar_texto_cached
+import avaliacao.avaliar as A
+from avaliacao.gabarito import carregar_gabarito, _pagina
+from pipeline.anchor import _normalizar_texto_cached
 
 _G={}
 def gab(nome):

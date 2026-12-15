@@ -42,10 +42,10 @@ ou seção) × tamanho do texto (pequena, média, grande). Em cada estrato entra
 `gabarito.py` resolver cada âncora exatamente no início do seu `<p>`.
 
 Uso:
-    python dataset_tcu.py                       # 6 estratos × 5 = 30 normas
-    python dataset_tcu.py --semente 7 --por-estrato 10
-    python dataset_tcu.py --refazer             # mesmas normas, regras atuais
-    python gabarito.py gabarito/NORMA-28362.md --trechos
+    python -m scripts.dataset_tcu                       # 6 estratos × 5 = 30 normas
+    python -m scripts.dataset_tcu --semente 7 --por-estrato 10
+    python -m scripts.dataset_tcu --refazer             # mesmas normas, regras atuais
+    python -m avaliacao.gabarito gabarito/NORMA-28362.md --trechos
 """
 
 import argparse
@@ -61,10 +61,10 @@ import sys
 from collections import Counter
 from html.parser import HTMLParser
 
-from gabarito import ErroGabarito, carregar_gabarito
-from utils_files import carregar_paginas, montar_texto_completo
+from avaliacao.gabarito import ErroGabarito, carregar_gabarito
+from pipeline.utils_files import carregar_paginas, montar_texto_completo
 
-RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DIR_GABARITO = os.path.join(RAIZ_REPO, "semantic_seg", "gabarito")
 DIR_PAGINAS = os.path.join("text_extraction", "out", "tcu")   # relativo à raiz
 

@@ -29,8 +29,8 @@ também três medidas pelo fim:
   texto dentro dos nós, sem o ruído) que caem dentro de algum bloco previsto.
 
 Uso:
-    python avaliar.py resultados/sisu-rules/sisu-rules resultados/conference/conference_v2
-    python avaliar.py resultados/conference/conference_v2 --gabarito gabarito/conference.md
+    python -m avaliacao.avaliar resultados/sisu-rules/sisu-rules resultados/conference/conference_v2
+    python -m avaliacao.avaliar resultados/conference/conference_v2 --gabarito gabarito/conference.md
 
 Cada argumento é o prefixo de uma execução (`--saida` sem `.json`); lê todos os
 `{prefixo}_cicloN.json`. O gabarito é `gabarito/<nome>.md`, com o sufixo `_vN`
@@ -44,10 +44,10 @@ import os
 import re
 from bisect import bisect_left
 
-from anchor import _localizar_ancora, _normalizar_texto_cached
-from gabarito import ErroGabarito, carregar_gabarito
+from pipeline.anchor import _localizar_ancora, _normalizar_texto_cached
+from avaliacao.gabarito import ErroGabarito, carregar_gabarito
 
-DIR_GABARITO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gabarito")
+DIR_GABARITO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "gabarito")
 
 
 def _ciclos(prefixo: str) -> list[tuple[int, str]]:

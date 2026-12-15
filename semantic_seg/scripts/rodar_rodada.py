@@ -2,7 +2,7 @@
 rodar_rodada.py — Roda `main.py` e `avaliar.py` em lote, um processo por documento.
 
 Cobre as normas de `gabarito/tcu_amostra.json`, as leis de 2017 com gabarito, o edital,
-a `sec-rules` e as leis extraídas de PDF (`L13467`, `L13709compilado`), na mesma organização de `resultados_fecho/`: `{raiz}/{grupo}/{KEY}/{KEY}`, com a saída de
+a `sec-rules` e as leis extraídas de PDF (`L13467`, `L13709compilado`), na mesma organização de `resultados/fecho/`: `{raiz}/{grupo}/{KEY}/{KEY}`, com a saída de
 cada processo em `{KEY}.log` e início e fim de cada documento em `{raiz}/status.txt`.
 Os documentos mais longos entram primeiro, porque determinam a duração da rodada.
 
@@ -11,10 +11,10 @@ pulado, e documento já segmentado só é avaliado. Como `main.py` grava no fim,
 processo que caiu não deixa resultado parcial e recomeça do zero.
 
 Uso:
-    python rodar_rodada.py --raiz resultados_rodada --simular    # só lista os comandos
-    python rodar_rodada.py --raiz resultados_rodada
-    python rodar_rodada.py --raiz resultados_rodada --grupos lei_2017   # só as leis
-    python rodar_rodada.py --raiz resultados_rodada --documentos NORMA-1516 sec-rules
+    python -m scripts.rodar_rodada --raiz resultados/rodada --simular    # só lista os comandos
+    python -m scripts.rodar_rodada --raiz resultados/rodada
+    python -m scripts.rodar_rodada --raiz resultados/rodada --grupos lei_2017   # só as leis
+    python -m scripts.rodar_rodada --raiz resultados/rodada --documentos NORMA-1516 sec-rules
 """
 
 import argparse
@@ -27,7 +27,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-DIR = os.path.dirname(os.path.abspath(__file__))
+DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINAS = os.path.join(DIR, "..", "text_extraction", "out")
 _trava = threading.Lock()
 
@@ -59,10 +59,10 @@ def comandos(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int,
     prefixo = os.path.join(raiz, grupo, key, key)
     if os.path.exists(f"{prefixo}_avaliacao.json"):
         return prefixo, []
-    segmentar = [sys.executable, "main.py", "--diretorio", paginas, "--saida", f"{prefixo}.json",
+    segmentar = [sys.executable, "-m", "pipeline.main", "--diretorio", paginas, "--saida", f"{prefixo}.json",
                  "--janela-paginas", str(janela), "--max-ciclos", str(max_ciclos),
                  "--paginas-amostra", str(amostra)]
-    avaliar = [sys.executable, "avaliar.py", prefixo]
+    avaliar = [sys.executable, "-m", "avaliacao.avaliar", prefixo]
     return prefixo, ([avaliar] if os.path.exists(f"{prefixo}.json") else [segmentar, avaliar])
 
 
