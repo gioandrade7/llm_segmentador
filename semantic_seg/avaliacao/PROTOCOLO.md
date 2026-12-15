@@ -1,0 +1,61 @@
+# Protocolo da avaliação: baselines e ablações
+
+Fixado em 14/12/2026, **antes** das execuções da avaliação (Fase 1 em diante), para que nenhuma escolha abaixo dependa dos números que elas produzirem. Mudanças posteriores entram como emenda datada no fim, sem apagar o texto original. O plano completo está na nota do Vault `Mestrado/Avaliação/Plano de execução — baselines e ablações.md`, a partir do documento "Baselines e ablações para a avaliação do segmentador" (30/11/2026).
+
+Itens marcados **[a confirmar]** dependem do orientador.
+
+## 1. Modelo e amostragem
+
+- **Modelo:** `gpt-5.6-terra` (OpenAI), no pipeline e nos baselines com LLM (B4, B5, B7). O identificador exato devolvido pela API fica em cada `_execucao.json` (`modelos_devolvidos`).
+- **Temperatura:** a padrão da API (1). O modelo **recusa** `temperature=0` (erro 400, testado em 14/12/2026). A nota do orientador pedia temperatura 0; com este modelo não é possível.
+- **Fixados em toda chamada:** `seed=42` (de melhor esforço: a API não garante determinismo e não devolve `system_fingerprint`) e `reasoning_effort="medium"`.
+- **Consequência:** a variação entre execuções existe e é medida pelas repetições (seção 4). O `resultados/fecho` (19/11/2026) rodou sem `seed` e sem `reasoning_effort` explícito, então não conta como repetição.
+- **Datas:** cada execução grava início e fim no `_execucao.json`.
+
+## 2. Métrica
+
+- **Principal:** F1 de **blocos exatos** (início e fim casam com o mesmo nó do gabarito), tolerância 0, no **último ciclo**. O melhor ciclo não é reportado como resultado, porque só se sabe qual é olhando o gabarito. Ele pode aparecer como teto, rotulado como tal.
+- **Secundárias:** P/R/F1 de inícios, P/R/F1 de fins e cobertura, todas do `avaliacao.avaliar`.
+- **Posições:** todos os métodos são avaliados pelo `pos_inicio`/`pos_fim` gravados em cada bloco (`avaliacao.avaliar --posicoes`), e não pela reancoragem. Antes de avaliar, as páginas de cada documento são conferidas contra o texto gravado nos blocos (ver `resultados/fecho/LEIAME.md`).
+- **Agregação:** média simples por documento dentro de cada grupo (seção 3), não ponderada por número de nós.
+
+## 3. Documentos e tabelas
+
+A origem do gabarito decide em que tabela o documento entra. Gabaritos gerados por regras sobre o mesmo texto podem favorecer os baselines por regras (B1, B2, B3, B8).
+
+| Grupo | Documentos | Gabarito |
+|---|---|---|
+| **A. Conferidos** | 10 leis de 2017, `L13467`, `L13709compilado` (LGPD), `edital-sorteio` | gerado por script e conferido à mão ou contra fonte independente; `edital-sorteio` conferido nó a nó |
+| **B. Gerados por script, não conferidos nó a nó** | `estatuto-ufam`, `loman`, `L2928`, `edital-inep-064`, `dou2-2026-12-07` | conferidos por continuidade de numeração e posição do marcador |
+| **C. TCU** | 29 normas de `gabarito/tcu_amostra.json` | gerado por regex a partir do HTML (`dataset_tcu.py`), nunca conferido à mão |
+
+- **Tabela principal:** grupo A. A conclusão sobre regras contra LLM se apoia nela.
+- **TCU em separado** (nota 4 do orientador), com a ressalva de que o gabarito foi gerado por regex. O número de referência é o da partição `teste` (18 normas). As 11 de `dev` (NORMA-18201, -19646, -20055, -20204, -20542, -20797, -20901, -21260, -21767, -24582, -5421) aparecem à parte. B8 (Fernandes et al.) entra só aqui.
+- **[a confirmar]** se o grupo B vai numa tabela própria ou junto com o TCU, e se o `dou2-2026-12-07` entra nas repetições (é o documento mais caro: ~15 h).
+- **Fora:** `sec-rules` (gabarito ainda é rascunho da pág. 16 em diante; B1, B2 e B8 não se aplicam) **[a confirmar]**; `do1-2026-01-13` e `dou2-2026-12-07-p41-55` (testes do `anchor.py`).
+- **Pendência:** as páginas do `edital-inep-064` não estão nesta máquina, e o `pdf_extract.py` atual não as reproduz. Sem elas o edital fica fora.
+
+## 4. Repetições e decisão sobre a variação (nota 2 do orientador)
+
+- O pipeline completo roda **3 vezes** com a configuração principal: janela de 10 páginas, até 5 ciclos, 5 páginas por região na amostra do identificador.
+- **Reportar:** média, desvio-padrão e amplitude (mínimo e máximo) do F1 principal por grupo, e a amplitude por documento.
+- **Regra, fixada aqui:** a variação é **pequena** se, em cada grupo da seção 3, a amplitude do F1 médio entre as 3 repetições for menor que **0,01** e menor que **metade da menor diferença** entre o pipeline e o baseline mais próximo nesse grupo.
+  - Pequena: as demais configurações (ablações e baselines com LLM) rodam uma vez.
+  - Grande: as ablações também rodam 3 vezes. **[a confirmar]** se os baselines com LLM (B4, B5, B7) também.
+- A A1 (sem auditor) é o ciclo 1 de cada repetição, sem execução extra.
+
+## 5. Custo e tempo (nota 3 do orientador)
+
+- Cada execução grava `{saida}_custo.json`: tokens de entrada (e em cache), de saída e de raciocínio, e latência, por chamada, por etapa (identificador, segmentador, auditor) e por ciclo, mais o tempo total do processo.
+- **Custo em US$:** calculado depois, sobre os tokens, com a tabela de preços e a data em que foi consultada.
+- **Tempo:** reportar a latência somada das chamadas e o tempo total por documento. O tempo de parede da rodada inteira depende do paralelismo e não é comparável entre métodos.
+- Baselines sem LLM: tempo de execução local.
+
+## 6. Procedência
+
+- Todo o código da avaliação parte da marca `avaliacao-v1`. Cada execução grava em `{saida}_execucao.json` o commit, a branch, os arquivos rastreados com alteração não commitada, os parâmetros, a amostragem e as versões do Python e da `openai`.
+- Uma execução com alteração não commitada não entra nas tabelas.
+
+## Emendas
+
+(nenhuma)
