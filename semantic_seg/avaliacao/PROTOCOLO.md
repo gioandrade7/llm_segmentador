@@ -9,14 +9,14 @@ Itens marcados **[a confirmar]** dependem do orientador.
 - **Modelo:** `gpt-5.6-terra` (OpenAI), no pipeline e nos baselines com LLM (B4, B5, B7). O identificador exato devolvido pela API fica em cada `_execucao.json` (`modelos_devolvidos`).
 - **Temperatura:** a padrão da API (1). O modelo **recusa** `temperature=0` (erro 400, testado em 14/12/2026). A nota do orientador pedia temperatura 0; com este modelo não é possível.
 - **Fixados em toda chamada:** `seed=42` (de melhor esforço: a API não garante determinismo e não devolve `system_fingerprint`) e `reasoning_effort="medium"`.
-- **Consequência:** a variação entre execuções existe e é medida pelas repetições (seção 4). O `resultados/fecho` (19/11/2026) rodou sem `seed` e sem `reasoning_effort` explícito, então não conta como repetição.
+- **Consequência:** a variação entre execuções existe e é medida pelas repetições (seção 4). A rodada principal anterior (19/11/2026, `resultados/fecho`) rodou sem `seed`, sem `reasoning_effort` explícito e com o `anchor.py` antigo, então não conta como repetição. Ela e todos os resultados anteriores saíram da árvore em 14/12/2026 e estão no commit `e858ca4`: **só entram nas tabelas as execuções feitas a partir de `avaliacao-v1`**.
 - **Datas:** cada execução grava início e fim no `_execucao.json`.
 
 ## 2. Métrica
 
 - **Principal:** F1 de **blocos exatos** (início e fim casam com o mesmo nó do gabarito), tolerância 0, no **último ciclo**. O melhor ciclo não é reportado como resultado, porque só se sabe qual é olhando o gabarito. Ele pode aparecer como teto, rotulado como tal.
 - **Secundárias:** P/R/F1 de inícios, P/R/F1 de fins e cobertura, todas do `avaliacao.avaliar`.
-- **Posições:** todos os métodos são avaliados pelo `pos_inicio`/`pos_fim` gravados em cada bloco (`avaliacao.avaliar --posicoes`), e não pela reancoragem. Antes de avaliar, as páginas de cada documento são conferidas contra o texto gravado nos blocos (ver `resultados/fecho/LEIAME.md`).
+- **Posições:** todos os métodos são avaliados pelo `pos_inicio`/`pos_fim` gravados em cada bloco (`avaliacao.avaliar --posicoes`), e não pela reancoragem. As páginas usadas na avaliação são as mesmas em que o pipeline roda. As de 14/12/2026 foram regeneradas e conferidas bloco a bloco contra o texto gravado na rodada anterior (registro em `resultados/fecho/LEIAME.md`, no commit `e858ca4`).
 - **Agregação:** média simples por documento dentro de cada grupo (seção 3), não ponderada por número de nós.
 
 ## 3. Documentos e tabelas
