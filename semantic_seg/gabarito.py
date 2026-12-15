@@ -216,7 +216,7 @@ def ler_esboco(caminho: str) -> tuple[str, list[dict]]:
 
 def localizar_inicio(texto: str, ancora: str, pos: int) -> int:
     """Início da primeira ocorrência de `ancora` a partir de `pos`: `anchor.py`, depois forma compacta."""
-    ini, _ = _localizar_ancora(texto, ancora, pos)
+    ini, _ = _localizar_ancora(texto, ancora, pos, mais_proximo=False)
     if ini != -1:
         return ini
     compacto, mapa = _compacto(texto)
