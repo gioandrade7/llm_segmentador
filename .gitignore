@@ -6,11 +6,13 @@ text_extraction/out/*
 !text_extraction/out/ppb_rules/
 
 # Os PDFs fonte de teste SÃO versionados (é o que torna o pipeline
-# reproduzível); o resto de data/ não.
+# reproduzível), assim como as leis federais em RTF (data/rtf/<ano>/,
+# 1946–2017, lidas pelo rtf_txt.py); o resto de data/ não.
 text_extraction/data/*
 !text_extraction/data/pdf/
 text_extraction/data/pdf/*
 !text_extraction/data/pdf/*.pdf
+!text_extraction/data/rtf/
 
 # ── Módulo 2: semantic_seg/ ───────────────────────────────────
 # resultados/ é versionado inteiro (uma pasta por documento): as rodadas custam
