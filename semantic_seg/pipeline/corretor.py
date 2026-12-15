@@ -20,6 +20,7 @@ um bloco e texto que ficou fora de qualquer bloco.
 import re
 from collections import Counter
 
+from pipeline import registro
 from pipeline.utils_files import montar_texto_completo
 from pipeline.utils_llm import completar_json, processar_documento_completo, secao_estrutura
 
@@ -222,7 +223,7 @@ def analisar_blocos(
     prompt = construir_prompt_analise(
         texto_marcado, len(blocos), sem_posicao, insights_atuais, padrao
     )
-    return completar_json(prompt, model, sistema=SISTEMA_ANALISE)
+    return completar_json(prompt, model, sistema=SISTEMA_ANALISE, etapa="auditor")
 
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -263,6 +264,7 @@ def segmentar_com_correcao(
     SEP = "█" * 62
     while True:
         ciclo += 1
+        registro.definir_ciclo(ciclo)
         de_quantos = f"/{max_ciclos}" if max_ciclos else ""
         print(f"\n{SEP}")
         print(f"  CICLO {ciclo}{de_quantos} — segmentação"
@@ -309,4 +311,5 @@ def segmentar_com_correcao(
                   f"pendentes.\n")
             break
 
+    registro.definir_ciclo(None)
     return blocos, historico

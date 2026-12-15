@@ -26,6 +26,10 @@ import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from pipeline import registro  # noqa: E402  (procedência da rodada)
 
 DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINAS = os.path.join(DIR, "..", "text_extraction", "out")
@@ -41,9 +45,15 @@ def documentos() -> list[tuple[str, str, str]]:
         docs.append(("lei_2017", key, os.path.join(PAGINAS, "lei_2017", key)))
     for key in ("edital-inep-064", "sec-rules", "L13467", "L13709compilado"):
         docs.append((key, key, os.path.join(PAGINAS, key, "paginas")))
-    # Por caracteres, não por páginas: L13467 e L13709compilado têm 2 páginas gigantes cada.
-    tamanho = lambda d: sum(os.path.getsize(os.path.join(d[2], f)) for f in os.listdir(d[2]))
-    return sorted(docs, key=lambda d: -tamanho(d))
+    return docs
+
+
+def tamanho(doc: tuple[str, str, str]) -> int:
+    """Bytes das páginas do documento (por caracteres, não por páginas: L13467 e
+    L13709compilado têm 2 páginas gigantes cada). -1 quando a pasta não existe."""
+    if not os.path.isdir(doc[2]):
+        return -1
+    return sum(os.path.getsize(os.path.join(doc[2], f)) for f in os.listdir(doc[2]))
 
 
 def registrar(raiz: str, mensagem: str) -> None:
@@ -53,7 +63,8 @@ def registrar(raiz: str, mensagem: str) -> None:
         f.write(linha + "\n")
 
 
-def comandos(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int, amostra: int) -> tuple[str, list[list[str]]]:
+def comandos(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int, amostra: int,
+             extras: list[str]) -> tuple[str, list[list[str]]]:
     """Prefixo do documento e o que falta rodar para ele."""
     grupo, key, paginas = doc
     prefixo = os.path.join(raiz, grupo, key, key)
@@ -61,14 +72,16 @@ def comandos(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int,
         return prefixo, []
     segmentar = [sys.executable, "-m", "pipeline.main", "--diretorio", paginas, "--saida", f"{prefixo}.json",
                  "--janela-paginas", str(janela), "--max-ciclos", str(max_ciclos),
-                 "--paginas-amostra", str(amostra)]
-    avaliar = [sys.executable, "-m", "avaliacao.avaliar", prefixo]
+                 "--paginas-amostra", str(amostra), *extras]
+    # Pelas posições gravadas pelo pipeline, não pelas âncoras (ver avaliacao/avaliar.py).
+    avaliar = [sys.executable, "-m", "avaliacao.avaliar", prefixo, "--posicoes"]
     return prefixo, ([avaliar] if os.path.exists(f"{prefixo}.json") else [segmentar, avaliar])
 
 
-def rodar(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int, amostra: int) -> int:
+def rodar(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int, amostra: int,
+          extras: list[str]) -> int:
     """Roda o que falta do documento e devolve o código de saída do primeiro passo que falhar."""
-    prefixo, passos = comandos(doc, raiz, janela, max_ciclos, amostra)
+    prefixo, passos = comandos(doc, raiz, janela, max_ciclos, amostra, extras)
     nome = f"{doc[0]}/{doc[1]}"
     if not passos:
         registrar(raiz, f"pulado {nome}")
@@ -99,21 +112,44 @@ def main():
     parser.add_argument("--documentos", nargs="+", default=None,
                         help="roda só estes documentos (ex.: NORMA-1516 sec-rules)")
     parser.add_argument("--simular", action="store_true", help="lista os comandos sem rodar nada")
+    parser.add_argument("--seed", default=None, type=int, help="repassado ao pipeline.main (padrão dele: 42)")
+    parser.add_argument("--reasoning-effort", default=None, help="repassado ao pipeline.main (padrão dele: medium)")
     args = parser.parse_args()
+    extras = [*(["--seed", str(args.seed)] if args.seed is not None else []),
+              *(["--reasoning-effort", args.reasoning_effort] if args.reasoning_effort else [])]
 
     docs = [d for d in documentos()
             if (args.grupos is None or d[0] in args.grupos)
             and (args.documentos is None or d[1] in args.documentos)]
+    sem_paginas = [f"{d[0]}/{d[1]}" for d in docs if tamanho(d) < 0]
+    if sem_paginas:
+        print(f"✗ Sem páginas em text_extraction/out/ para: {', '.join(sem_paginas)}")
+        print("  (as do TCU saem de `python -m scripts.dataset_tcu --refazer`)")
+        sys.exit(1)
+    docs.sort(key=lambda d: -tamanho(d))
     if args.simular:
         for doc in docs:
-            _, passos = comandos(doc, args.raiz, args.janela_paginas, args.max_ciclos, args.paginas_amostra)
+            _, passos = comandos(doc, args.raiz, args.janela_paginas, args.max_ciclos, args.paginas_amostra, extras)
             print(f"{doc[0]}/{doc[1]}: {' && '.join(' '.join(p[1:]) for p in passos) or 'pulado'}")
         return
 
     os.makedirs(os.path.join(DIR, args.raiz), exist_ok=True)
     os.chdir(DIR)
+    # Procedência da rodada; cada documento grava também o seu `_execucao.json`.
+    # Uma rodada retomada acrescenta uma entrada em vez de apagar a anterior.
+    caminho_exec = os.path.join(args.raiz, "execucao.json")
+    entradas = json.load(open(caminho_exec, encoding="utf-8")) if os.path.exists(caminho_exec) else []
+    entradas.append({"inicio": datetime.now().astimezone().isoformat(timespec="seconds"),
+                     "comando": sys.argv, "parametros": vars(args),
+                     "documentos": [f"{d[0]}/{d[1]}" for d in docs], **registro.procedencia()})
+    with open(caminho_exec, "w", encoding="utf-8") as f:
+        json.dump(entradas, f, indent=2, ensure_ascii=False)
     with ThreadPoolExecutor(args.paralelo) as pool:
-        codigos = list(pool.map(lambda d: rodar(d, args.raiz, args.janela_paginas, args.max_ciclos, args.paginas_amostra), docs))
+        codigos = list(pool.map(lambda d: rodar(d, args.raiz, args.janela_paginas, args.max_ciclos,
+                                                args.paginas_amostra, extras), docs))
+    entradas[-1]["fim"] = datetime.now().astimezone().isoformat(timespec="seconds")
+    with open(caminho_exec, "w", encoding="utf-8") as f:
+        json.dump(entradas, f, indent=2, ensure_ascii=False)
     falhas = [f"{d[0]}/{d[1]}" for d, c in zip(docs, codigos) if c]
     registrar(args.raiz, f"TODOS TERMINARAM ({len(docs) - len(falhas)} ok, {len(falhas)} com erro)")
     if falhas:
