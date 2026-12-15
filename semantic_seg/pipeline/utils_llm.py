@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 from openai import OpenAI, APIConnectionError
 from pipeline.utils_files import montar_texto_completo, _montar_janela
 from pipeline.anchor import avancar_por_offset, localizar_trecho
+from pipeline import registro
 
 load_dotenv()
 
@@ -122,19 +123,38 @@ SISTEMA_PADRAO = (
 )
 
 
-def completar_json(prompt: str, model: str, sistema: str = SISTEMA_PADRAO) -> dict:
-    """Envia um prompt ao LLM e devolve o JSON parseado da resposta."""
+# Amostragem. Os modelos `gpt-5*` só aceitam a temperatura padrão (1): a API
+# recusa `temperature=0` (testado em 14/12/2026 com o `gpt-5.6-terra`). Neles,
+# fixa-se o que o modelo aceita, o `seed` (de melhor esforço, sem garantia de
+# determinismo) e o `reasoning_effort`; a variação que sobra é medida
+# repetindo a execução. Nos demais modelos, temperatura 0 e o mesmo `seed`.
+# O `main.py` sobrescreve estes valores pelos da linha de comando.
+AMOSTRAGEM = {"seed": 42, "reasoning_effort": "medium"}
+
+
+def parametros_amostragem(model: str) -> dict:
+    """Os parâmetros de amostragem efetivamente enviados para `model`."""
+    if model.startswith("gpt-5"):
+        return {"seed": AMOSTRAGEM["seed"], "reasoning_effort": AMOSTRAGEM["reasoning_effort"]}
+    return {"seed": AMOSTRAGEM["seed"], "temperature": 0}
+
+
+def completar_json(prompt: str, model: str, sistema: str = SISTEMA_PADRAO, etapa: str = "?") -> dict:
+    """Envia um prompt ao LLM e devolve o JSON parseado da resposta.
+
+    `etapa` (`identificador`, `segmentador`, `auditor`) só serve ao registro
+    de custo e tempo (`registro.py`).
+    """
     client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-    kwargs = {}
-    if not model.startswith("gpt-5"):
-        kwargs["temperature"] = 0
+    kwargs = parametros_amostragem(model)
 
     # Queda de rede (DNS, Wi-Fi, timeout) não derruba a rodada: espera e repete a
     # mesma chamada por até ~1 h. Erros da API (chave, limite, modelo) seguem subindo.
     espera_total = 0
     while True:
         try:
+            inicio = time.time()
             response = client.chat.completions.create(
                 model=model,
                 response_format={"type": "json_object"},
@@ -144,6 +164,7 @@ def completar_json(prompt: str, model: str, sistema: str = SISTEMA_PADRAO) -> di
                 ],
                 **kwargs,
             )
+            latencia = time.time() - inicio
             break
         except APIConnectionError as e:
             if espera_total >= 3600:
@@ -163,9 +184,12 @@ def completar_json(prompt: str, model: str, sistema: str = SISTEMA_PADRAO) -> di
         raw = raw.strip()
 
     try:
-        return json.loads(raw)
+        resultado = json.loads(raw)
     except json.JSONDecodeError:
-        return raw
+        resultado = raw
+    registro.anotar(etapa, model, response, latencia, espera_total,
+                    json_valido=isinstance(resultado, dict))
+    return resultado
 
 
 def _chamar_llm(
@@ -181,7 +205,7 @@ def _chamar_llm(
     # O modelo às vezes devolve JSON malformado; completar_json() entrega a
     # string crua, então o segmentador repete a chamada em vez de quebrar.
     for tentativa in range(1, 4):
-        resultado = completar_json(prompt, model)
+        resultado = completar_json(prompt, model, etapa="segmentador")
         if isinstance(resultado, dict):
             return resultado
         print(f"  ⚠  JSON inválido na resposta (tentativa {tentativa}/3)")

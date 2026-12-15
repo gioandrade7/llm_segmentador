@@ -132,6 +132,7 @@ def identificar_padrao(
         construir_prompt_identificacao(montar_texto_completo(amostra), nums, total),
         model,
         sistema=SISTEMA_IDENTIFICACAO,
+        etapa="identificador",
     )
 
     # padrao["paginas_amostradas"] = nums

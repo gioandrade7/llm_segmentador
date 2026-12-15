@@ -2,7 +2,7 @@
 grafico_estratos.py — F1 de blocos exatos por ciclo, agregado por estrato da amostra TCU.
 
 Lê o manifesto (`gabarito/tcu_amostra.json`) e o `{KEY}_avaliacao.json` de cada
-norma em `resultados/fecho/tcu/<KEY>/` (rode `avaliar.py` antes). Um painel por
+norma em `<--resultados>/<KEY>/` (rode `avaliar.py` antes). Um painel por
 profundidade (plana, profunda); em cada um, a média de cada faixa de tamanho e,
 ao fundo, a trajetória de cada norma.
 
@@ -11,8 +11,8 @@ Depois de parar, ela entra na média com o valor do seu último ciclo: é a
 segmentação que o pipeline entregaria se fosse interrompido naquele ciclo.
 
 Uso:
-    python -m avaliacao.grafico_estratos                       # → resultados/fecho/tcu/tcu_estratos.png
-    python -m avaliacao.grafico_estratos --saida outro.png
+    python -m avaliacao.grafico_estratos --resultados resultados/repeticao1/tcu   # → .../tcu/tcu_estratos.png
+    python -m avaliacao.grafico_estratos --resultados resultados/repeticao1/tcu --saida outro.png
 """
 
 import argparse
@@ -106,9 +106,11 @@ def plotar(normas: list[dict], teto: int, caminho: str) -> None:
 def main():
     parser = argparse.ArgumentParser(description="F1 por ciclo, agregado por estrato da amostra TCU.")
     parser.add_argument("--manifesto", default=os.path.join(DIR, "gabarito", "tcu_amostra.json"))
-    parser.add_argument("--resultados", default=os.path.join(DIR, "resultados", "fecho", "tcu"))
-    parser.add_argument("--saida", default=os.path.join(DIR, "resultados", "tcu", "tcu_estratos.png"))
+    parser.add_argument("--resultados", required=True, help="pasta do TCU de uma rodada (ex.: resultados/repeticao1/tcu)")
+    parser.add_argument("--saida", default=None, help="PNG de saída (padrão: <resultados>/tcu_estratos.png)")
     args = parser.parse_args()
+    if args.saida is None:
+        args.saida = os.path.join(args.resultados, "tcu_estratos.png")
 
     with open(args.manifesto, encoding="utf-8") as f:
         manifesto = json.load(f)

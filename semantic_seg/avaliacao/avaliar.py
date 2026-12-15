@@ -34,7 +34,24 @@ Uso:
 
 Cada argumento é o prefixo de uma execução (`--saida` sem `.json`); lê todos os
 `{prefixo}_cicloN.json`. O gabarito é `gabarito/<nome>.md`, com o sufixo `_vN`
-removido do nome. Escreve `{prefixo}_avaliacao.json` e `{prefixo}_avaliacao.png`.
+removido do nome. Escreve `{prefixo}_avaliacao.json` e `{prefixo}_avaliacao.png`
+(com `--sufixo S`, `{prefixo}_avaliacaoS.json` e `.png`).
+
+De onde vêm as posições dos blocos:
+
+- **padrão (âncoras):** reencontra `offset_inicio`/`offset_fim` no texto,
+  refazendo o ponteiro do pipeline (`spans_previstos`). Uma âncora que casa
+  numa frase idêntica mais adiante desloca o bloco e os seguintes: foi o que
+  derrubou o ciclo 4 do DOU de 07/12/2026 para 0,284.
+- **`--posicoes`:** usa o `pos_inicio`/`pos_fim` gravados em cada bloco
+  (`spans_gravados`), como o pipeline os calculou, sem nova busca. É o modo
+  dos baselines, que cortam o texto diretamente e não têm âncoras. Vale só se
+  as páginas forem as mesmas em que o resultado foi gerado: o pipeline e o
+  gabarito montam o texto com a mesma função (`montar_texto_completo`).
+
+Nos dois modos, um bloco sem início localizado (âncora não encontrada, ou
+`pos_inicio` nulo) fica fora da conta e é contado em `ancoras_nao_localizadas`;
+um fim não localizado é -1.
 """
 
 import argparse
@@ -86,6 +103,22 @@ def spans_previstos(texto: str, blocos: list[dict]) -> tuple[list[tuple[int, int
         _, fim = _localizar_ancora(texto, b.get("offset_fim") or "", ini, preferir_sufixo=True)
         spans.append((ini, fim))
         pos_fim = fim if fim != -1 else ini + 1
+    return spans, perdidos
+
+
+def spans_gravados(blocos: list[dict]) -> tuple[list[tuple[int, int]], int]:
+    """
+    Posições `(início, fim)` tiradas de `pos_inicio`/`pos_fim` de cada bloco, sem
+    refazer a busca das âncoras. Mesmo contrato de `spans_previstos`: blocos sem
+    `pos_inicio` são contados em `perdidos`, e `fim` é -1 quando `pos_fim` falta.
+    """
+    spans, perdidos = [], 0
+    for b in blocos:
+        ini, fim = b.get("pos_inicio"), b.get("pos_fim")
+        if ini is None:
+            perdidos += 1
+            continue
+        spans.append((ini, fim if fim is not None else -1))
     return spans, perdidos
 
 
@@ -201,7 +234,7 @@ def metricas(acertos: int, n_prev: int, n_gab: int) -> dict:
     return {"precisao": p, "revocacao": r, "f1": f1}
 
 
-def avaliar(prefixo: str, caminho_gabarito: str, tolerancia: int) -> dict:
+def avaliar(prefixo: str, caminho_gabarito: str, tolerancia: int, posicoes: bool = False) -> dict:
     texto, nos = carregar_gabarito(caminho_gabarito)
     # Dois nós podem cair no mesmo ponto normalizado; fronteira é um conjunto.
     inicios_gab = _para_normalizado(texto, [n["inicio"] for n in nos])
@@ -212,7 +245,7 @@ def avaliar(prefixo: str, caminho_gabarito: str, tolerancia: int) -> dict:
     for ciclo, caminho in _ciclos(prefixo):
         with open(caminho, encoding="utf-8") as f:
             blocos = json.load(f)
-        spans, perdidos = spans_previstos(texto, blocos)
+        spans, perdidos = spans_gravados(blocos) if posicoes else spans_previstos(texto, blocos)
         inicios = _para_normalizado(texto, [ini for ini, _ in spans])
         prev = sorted(set(inicios))
         acertos = casar(prev, gab, tolerancia)
@@ -243,6 +276,7 @@ def avaliar(prefixo: str, caminho_gabarito: str, tolerancia: int) -> dict:
         "prefixo": prefixo,
         "gabarito": caminho_gabarito,
         "tolerancia": tolerancia,
+        "posicoes_de": "pos_inicio/pos_fim gravados" if posicoes else "âncoras reencontradas",
         "ciclos": linhas,
     }
 
@@ -319,6 +353,10 @@ def main():
     parser.add_argument("--tolerancia", type=int, default=0,
                         help="Distância máxima, em chars normalizados, para casar duas fronteiras.")
     parser.add_argument("--sem-grafico", action="store_true", help="Não gera o PNG.")
+    parser.add_argument("--posicoes", action="store_true",
+                        help="Usa pos_inicio/pos_fim gravados nos blocos em vez de reencontrar as âncoras.")
+    parser.add_argument("--sufixo", default="",
+                        help="Acrescentado ao nome da saída: {prefixo}_avaliacao{sufixo}.json (ex.: _pos).")
     args = parser.parse_args()
 
     if args.gabarito and len(args.prefixos) > 1:
@@ -334,7 +372,7 @@ def main():
             print(f"✗ {prefixo}: nenhum {prefixo}_cicloN.json")
             continue
         try:
-            resultado = avaliar(prefixo, caminho_gab, args.tolerancia)
+            resultado = avaliar(prefixo, caminho_gab, args.tolerancia, posicoes=args.posicoes)
         except ErroGabarito as e:
             print(f"✗ {caminho_gab}\n{e}")
             continue
@@ -355,11 +393,12 @@ def main():
                   + (f"  ({fi['fins_nao_localizados']} fim(ns) não localizado(s))"
                      if fi["fins_nao_localizados"] else ""))
 
-        with open(f"{prefixo}_avaliacao.json", "w", encoding="utf-8") as f:
+        saida = f"{prefixo}_avaliacao{args.sufixo}"
+        with open(f"{saida}.json", "w", encoding="utf-8") as f:
             json.dump(resultado, f, ensure_ascii=False, indent=2)
         if not args.sem_grafico:
-            plotar(resultado, f"{prefixo}_avaliacao.png")
-            print(f"  → {prefixo}_avaliacao.json, {prefixo}_avaliacao.png")
+            plotar(resultado, f"{saida}.png")
+            print(f"  → {saida}.json, {saida}.png")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 import os
 import json
 import argparse
+from pipeline import registro, utils_llm
 from pipeline.utils_files import carregar_paginas
 from pipeline.corretor import segmentar_com_correcao
 from pipeline.identificador import identificar_padrao
@@ -36,10 +37,18 @@ def main():
     parser.add_argument("--extensao",      default=".md",        help="Extensão dos arquivos de página (padrão: .md).")
     parser.add_argument("--saida",         default=None,         help="Caminho para salvar o resultado completo em JSON.")
     parser.add_argument("--model",         default="gpt-5.6-terra",     help="Modelo OpenAI a utilizar.")
-    parser.add_argument("--janela-paginas",default=10, type=int, help="Número de páginas por janela de contexto (padrão: 20).")
+    parser.add_argument("--janela-paginas",default=10, type=int, help="Número de páginas por janela de contexto (padrão: 10).")
     parser.add_argument("--max-ciclos",    default=0, type=int,  help="Teto de ciclos de segmentação + correção. 0 (padrão) roda até o analisador aprovar.")
     parser.add_argument("--paginas-amostra", default=5, type=int, help="Páginas por região (começo/meio/fim) enviadas ao identificador (padrão: 5).")
+    parser.add_argument("--seed",          default=utils_llm.AMOSTRAGEM["seed"], type=int,
+                        help="Seed enviado em toda chamada (de melhor esforço na API).")
+    parser.add_argument("--reasoning-effort", default=utils_llm.AMOSTRAGEM["reasoning_effort"],
+                        choices=["minimal", "low", "medium", "high"],
+                        help="Esforço de raciocínio nos modelos gpt-5* (padrão: medium).")
     args = parser.parse_args()
+
+    registro.iniciar()
+    utils_llm.AMOSTRAGEM.update(seed=args.seed, reasoning_effort=args.reasoning_effort)
 
     # ── Carregamento ──────────────────────────────────────────────────────────
     paginas = carregar_paginas(args.diretorio, extensao=args.extensao)
@@ -100,7 +109,7 @@ def main():
                 json.dump(padrao_dict, f, indent=2, ensure_ascii=False)
             print(f"Padrão estrutural salvo em: {caminho_padrao}")
 
-        registro = []
+        historico_correcao = []
         for entrada in historico:
             caminho_ciclo = f"{base}_ciclo{entrada['ciclo']}.json"
             with open(caminho_ciclo, "w", encoding="utf-8") as f:
@@ -108,14 +117,36 @@ def main():
             print(f"Extração do ciclo {entrada['ciclo']} salva em: {caminho_ciclo}"
                   f" ({entrada['blocos_produzidos']} blocos)")
 
-            registro.append({**{k: v for k, v in entrada.items() if k != "blocos"},
+            historico_correcao.append({**{k: v for k, v in entrada.items() if k != "blocos"},
                              "arquivo_blocos": caminho_ciclo})
 
-        if registro:
+        if historico_correcao:
             caminho_correcao = f"{base}_correcao.json"
             with open(caminho_correcao, "w", encoding="utf-8") as f:
-                json.dump(registro, f, indent=2, ensure_ascii=False)
+                json.dump(historico_correcao, f, indent=2, ensure_ascii=False)
             print(f"Histórico de correção salvo em: {caminho_correcao}")
+
+        # Custo e tempo de cada chamada, e a procedência da execução (commit,
+        # modelo, parâmetros, datas): ver `registro.py`.
+        custo = registro.resumo_custo()
+        with open(f"{base}_custo.json", "w", encoding="utf-8") as f:
+            json.dump(custo, f, indent=2, ensure_ascii=False)
+        t = custo["total"]
+        print(f"Custo salvo em: {base}_custo.json ({t['chamadas']} chamadas, "
+              f"{t['tokens_entrada']:,} tokens de entrada, {t['tokens_saida']:,} de saída, "
+              f"{custo['tempo_total_s']} s)")
+
+        execucao = registro.resumo_execucao(
+            parametros=vars(args),
+            amostragem={**utils_llm.parametros_amostragem(args.model),
+                        "observacao": "temperatura padrão da API (1) nos modelos gpt-5*, que recusam 0"
+                                      if args.model.startswith("gpt-5") else "temperatura 0"},
+        )
+        with open(f"{base}_execucao.json", "w", encoding="utf-8") as f:
+            json.dump(execucao, f, indent=2, ensure_ascii=False)
+        if execucao["alteracoes_nao_commitadas"]:
+            print(f"⚠  Execução com código não commitado: {execucao['alteracoes_nao_commitadas']}")
+        print(f"Procedência salva em: {base}_execucao.json")
 
 
 if __name__ == "__main__":

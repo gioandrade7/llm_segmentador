@@ -11,11 +11,10 @@ de blocos exatos, e cobertura:
   - `{saida}_ciclos`: média das normas em cada ciclo.
 
 Uso:
-    python -m avaliacao.grafico_metricas                       # → resultados/fecho/tcu/tcu_metricas{,_ciclos}.png
-    python -m avaliacao.grafico_metricas --resultados resultados/fecho/lei_2017 --titulo "Leis de 2017" \
-        --saida resultados/fecho/lei_2017/lei_2017_metricas.png
-    python -m avaliacao.grafico_metricas --resultados resultados/fecho/{lei_2017,L13467,L13709compilado,loman,L2928} \
-        --titulo "Leis" --saida resultados/fecho/leis_metricas.png
+    python -m avaliacao.grafico_metricas --resultados resultados/repeticao1/tcu   # → .../tcu/tcu_metricas{,_ciclos}.png
+    python -m avaliacao.grafico_metricas --resultados resultados/repeticao1/lei_2017 --titulo "Leis de 2017"
+    python -m avaliacao.grafico_metricas --resultados resultados/repeticao1/{lei_2017,L13467,L13709compilado} \
+        --titulo "Leis" --saida resultados/repeticao1/leis_metricas.png
 """
 
 import argparse
@@ -238,18 +237,24 @@ def plotar_por_ciclo(medias: dict, ativas: list[int], n: int, titulo: str, camin
 
 
 def main():
-    tcu = os.path.join(DIR, "resultados", "fecho", "tcu")
     parser = argparse.ArgumentParser(description="Média de todas as métricas num conjunto de documentos.")
-    parser.add_argument("--resultados", nargs="+", default=[tcu],
-                        help="pasta(s) com uma subpasta por documento")
+    parser.add_argument("--resultados", nargs="+", required=True,
+                        help="pasta(s) com uma subpasta por documento (ex.: resultados/repeticao1/tcu)")
     parser.add_argument("--manifesto", default=None,
-                        help="só as normas listadas (padrão: gabarito/tcu_amostra.json na pasta do TCU)")
+                        help="só as normas listadas (padrão: gabarito/tcu_amostra.json quando a única pasta é a `tcu`)")
     parser.add_argument("--titulo", default="Amostra TCU")
-    parser.add_argument("--saida", default=os.path.join(tcu, "tcu_metricas.png"))
+    parser.add_argument("--saida", default=None,
+                        help="PNG de saída (padrão: <pasta>/<nome da pasta>_metricas.png, com uma pasta só)")
     args = parser.parse_args()
 
-    if args.manifesto is None and [os.path.abspath(d) for d in args.resultados] == [tcu]:
+    so_tcu = len(args.resultados) == 1 and os.path.basename(os.path.normpath(args.resultados[0])) == "tcu"
+    if args.manifesto is None and so_tcu:
         args.manifesto = os.path.join(DIR, "gabarito", "tcu_amostra.json")
+    if args.saida is None:
+        if len(args.resultados) > 1:
+            parser.error("--saida é obrigatório com mais de uma pasta")
+        pasta = os.path.normpath(args.resultados[0])
+        args.saida = os.path.join(pasta, f"{os.path.basename(pasta)}_metricas.png")
     keys = chaves(args.resultados, args.manifesto)
     print(f"{len(keys)} documentos: {', '.join(k for _, k in keys)}")
     dados = coletar(keys)
