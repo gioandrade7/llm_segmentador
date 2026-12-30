@@ -2,9 +2,11 @@
 hierarquia_gabarito.py — Hierarquia de marcadores tirada do gabarito (ablação A6).
 
 A A6 troca a resposta do identificador pela hierarquia que o gabarito marca, no
-mesmo formato (um nível por linha, do mais externo ao mais interno), para
-separar os erros do identificador dos erros do segmentador e do auditor: o resto
-do pipeline não muda.
+mesmo formato, para separar os erros do identificador dos erros do segmentador
+e do auditor: o resto do pipeline não muda. O formato é o que o identificador
+mais escreve (`_padrao.json` das 141 execuções da Fase 1): um nível por linha,
+do mais externo ao mais interno, sem numeração, com o nome do nível e os
+marcadores entre parênteses — `Artigo (Art. 1º, Art. 12, Art. 25)`.
 
 Regras da conversão, fixas e sem olhar resultado nenhum:
 - Cada tipo de nó do gabarito é um nível, menos o `fecho`: o fecho é definido
@@ -19,9 +21,10 @@ Regras da conversão, fixas e sem olhar resultado nenhum:
   preâmbulo, título, anexo…) entram logo antes do capítulo, na ordem em que
   aparecem. As famílias de marcador (`letra`, `número`, `romano`…), que não têm
   ordem fixa entre si, seguem a profundidade média dos seus nós.
-- Cada nível traz até `N_EXEMPLOS` exemplos de como a unidade começa, tirados das
-  âncoras do gabarito tal como estão escritas: o primeiro nó do nível e mais
-  outros espalhados pelo documento, com primeira palavra diferente.
+- Cada nível traz até `N_EXEMPLOS` marcadores, tirados das âncoras do gabarito
+  (`marcador`): o do primeiro nó do nível e outros espalhados pelo documento,
+  todos diferentes. Unidade sem marcador (epígrafe, órgão, ato, rubrica…) mostra
+  as primeiras `PALAVRAS_SEM_MARCADOR` palavras.
 
 Uso:
     python -m avaliacao.hierarquia_gabarito gabarito/NORMA-6140.md
@@ -31,11 +34,26 @@ Uso:
 import argparse
 import contextlib
 import io
+import re
 
 from avaliacao.gabarito import _FAMILIAS, _ORDEM, ler_esboco
 
 N_EXEMPLOS = 3
-PALAVRAS_EXEMPLO = 6     # palavras de cada âncora mostradas como exemplo
+PALAVRAS_SEM_MARCADOR = 4
+
+# Marcadores no começo de uma âncora, do mais específico ao mais geral.
+MARCADORES = [re.compile(p) for p in (
+    r"^Art\.?\s*\d+(?:\.\d+)*(?:\s*\.?\s*[º°o](?![a-z]))?(?:\s*-\s*[A-Z]\b)?\.?",   # Art. 1º, Art.103-A., Art. 1 o
+    r"^§\s*\d+\s*(?:\.?[º°o](?![a-z]))?",                                         # § 1º, § 1.º, §6º
+    r"^Parágrafo\s+(?i:único)\.?",
+    r"^(?i:CAP[IÍ]TULO|SUBSE[CÇ][AÃ]O|SE[CÇ][AÃ]O|T[IÍ]TULO|ANEXO|TITLE)\s+[IVXLCDMivxlcdm\d]+\b",  # CAPÍTULO I, TITLE II
+    r"^SEC\.\s*\d+[A-Z]?\.",                                                     # SEC. 203A.
+    r"^\([a-zA-Z0-9]+\)",                                                            # (a), (1), (ii), (I)
+    r"^[IVXLCDM]+\)?\s*[-–—.]",                                                   # I –, II -, IV., III) -
+    r"^[a-z]\)",                                                                  # a)
+    r"^\d+(?:\.\d+)*\.(?=\s|$)",                                                   # 1., 4.1., 8.3.1.
+    r"^N[º°o]\s*\d+(?:\.\d+)*",                                                    # Nº 1.193, N° 402
+)]
 
 NOMES = {
     "epígrafe": "Epígrafe", "ementa": "Ementa", "preâmbulo": "Preâmbulo", "título": "Título",
@@ -50,26 +68,30 @@ NOMES = {
 FORA = {"fecho"}
 
 
-def _exemplo(ancora: str) -> str:
-    palavras = ancora.split()
-    return " ".join(palavras[:PALAVRAS_EXEMPLO]) + (" …" if len(palavras) > PALAVRAS_EXEMPLO else "")
+def marcador(ancora: str) -> str:
+    """O marcador que abre a âncora; sem marcador, as primeiras palavras."""
+    texto = re.sub(r"^[\s\[*_>#]+", "", ancora)
+    for padrao in MARCADORES:
+        if m := padrao.match(texto):
+            return " ".join(m.group(0).split())
+    palavras = re.sub(r"[*_]", "", texto).split()
+    return " ".join(palavras[:PALAVRAS_SEM_MARCADOR]).rstrip(",;:—-– ")
 
 
 def _escolher_exemplos(ancoras: list[str]) -> list[str]:
-    """Até N_EXEMPLOS âncoras com primeira palavra distinta, a partir de posições espalhadas."""
-    if not ancoras:
-        return []
-    candidatas = [ancoras[round(i * (len(ancoras) - 1) / 9)] for i in range(10)] if len(ancoras) > 1 else ancoras
-    escolhidas, vistas = [], set()
-    for a in [ancoras[0], *candidatas, *ancoras]:
-        chave = a.split()[0] if a.split() else a
-        if chave in vistas:
-            continue
-        vistas.add(chave)
-        escolhidas.append(a)
-        if len(escolhidas) == N_EXEMPLOS:
+    """Até N_EXEMPLOS marcadores distintos: o primeiro e outros de posições espalhadas."""
+    if len(ancoras) > 1:
+        candidatas = [ancoras[round(i * (len(ancoras) - 1) / 9)] for i in range(10)]
+    else:
+        candidatas = ancoras
+    escolhidos = []
+    for a in [*candidatas[:1], *candidatas, *ancoras]:
+        m = marcador(a)
+        if m and m not in escolhidos:
+            escolhidos.append(m)
+        if len(escolhidos) == N_EXEMPLOS:
             break
-    return [_exemplo(a) for a in escolhidas]
+    return escolhidos
 
 
 def hierarquia_do_gabarito(caminho: str) -> str:
@@ -95,12 +117,11 @@ def hierarquia_do_gabarito(caminho: str) -> str:
         return (_ORDEM.get(tipo, 0.5), media if tipo in _FAMILIAS else k, n["primeiro"])
 
     linhas = []
-    for n, (tipo, k) in enumerate(sorted(niveis, key=chave), start=1):
+    for tipo, k in sorted(niveis, key=chave):
         nome = NOMES.get(tipo, tipo.capitalize())
         if k:
             nome += f" dentro de {nome.lower()}" + (f" ({k + 1}º grau)" if k > 1 else "")
-        exemplos = "; ".join(f"«{e}»" for e in _escolher_exemplos(niveis[(tipo, k)]["ancoras"]))
-        linhas.append(f"nível {n}: {nome} — {exemplos}")
+        linhas.append(f"{nome} ({', '.join(_escolher_exemplos(niveis[(tipo, k)]['ancoras']))})")
     return "\n".join(linhas)
 
 
