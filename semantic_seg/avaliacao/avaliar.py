@@ -362,19 +362,23 @@ def main():
     if args.gabarito and len(args.prefixos) > 1:
         parser.error("--gabarito só vale com um único prefixo")
 
+    falhas = 0
     for prefixo in args.prefixos:
         prefixo = re.sub(r"\.json$", "", prefixo)
         caminho_gab = args.gabarito or _gabarito_padrao(prefixo)
         if not os.path.exists(caminho_gab):
             print(f"✗ {prefixo}: gabarito não encontrado ({caminho_gab})")
+            falhas += 1
             continue
         if not _ciclos(prefixo):
             print(f"✗ {prefixo}: nenhum {prefixo}_cicloN.json")
+            falhas += 1
             continue
         try:
             resultado = avaliar(prefixo, caminho_gab, args.tolerancia, posicoes=args.posicoes)
         except ErroGabarito as e:
             print(f"✗ {caminho_gab}\n{e}")
+            falhas += 1
             continue
 
         print(f"\n{prefixo}  ×  {caminho_gab}")
@@ -399,6 +403,9 @@ def main():
         if not args.sem_grafico:
             plotar(resultado, f"{saida}.png")
             print(f"  → {saida}.json, {saida}.png")
+
+    if falhas:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
