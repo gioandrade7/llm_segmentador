@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório, incluindo os considerandos e a fórmula \"resolve \\\"ad referendum\\\" do Plenário:\", ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "Inciso \"I - averiguar as demonstrações financeiras no Sainco\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os incisos irmãos \"II - verificar, no Sainco\" e \"III - solicitar, quando verificar incorreções\"."
+        },
+        {
+          "onde": "Inciso \"VIII - Ministério da Previdência e Assistência Social - MPAS\", pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VIII contém também o inciso irmão \"IX - Ministério das Relações Exteriores - MRE\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e terminado imediatamente antes de \"Art. 1º Fica instituído\".\n- Termine o bloco de \"I - averiguar as demonstrações financeiras no Sainco\" imediatamente antes de \"II - verificar, no Sainco\" (pág. 1) e inicie um bloco próprio para cada um dos incisos II e III.\n- Termine o bloco de \"VIII - Ministério da Previdência e Assistência Social - MPAS\" imediatamente antes de \"IX - Ministério das Relações Exteriores - MRE\" (pág. 2) e inicie um bloco próprio para o inciso IX."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20542/NORMA-20542_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e terminado imediatamente antes de \"Art. 1º Fica instituído\".\n- Termine o bloco de \"I - averiguar as demonstrações financeiras no Sainco\" imediatamente antes de \"II - verificar, no Sainco\" (pág. 1) e inicie um bloco próprio para cada um dos incisos II e III.\n- Termine o bloco de \"VIII - Ministério da Previdência e Assistência Social - MPAS\" imediatamente antes de \"IX - Ministério das Relações Exteriores - MRE\" (pág. 2) e inicie um bloco próprio para o inciso IX.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20542/NORMA-20542_ciclo2.json"
+  }
+]

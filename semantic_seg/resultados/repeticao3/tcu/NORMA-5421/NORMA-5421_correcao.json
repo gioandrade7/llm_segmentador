@@ -1,0 +1,157 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 118,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o texto introdutório do ato, incluindo os considerandos e “resolve:”, ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "inciso V do Art. 4º, “V - coordenar a atualização...”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso V contém também o inciso VI - “coordenar o desenvolvimento...”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "inciso IV do Art. 6º, “IV - promover a colaboração...”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém os incisos V a X do Art. 6º, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "inciso XXI do Art. 6º, “XXI - zelar...”, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XXI contém também os incisos XXII e XXIII, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 8º, “Art. 8º Compete à Assessoria:”, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 8º contém os incisos I a VIII, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "incisos XII a XIX do Art. 8º, iniciados por “XII - apoiar a participação do Secretário-Adjunto...”, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos XII a XIX do Art. 8º ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso IV do Art. 10, “IV - operacionalizar o ressarcimento de:”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também a alínea a) - “despesas realizadas pelas autoridades...”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "incisos VII a X do Art. 10, iniciados por “VII - manter-se informada...”, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos VII a X do Art. 10 ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso XIV do Art. 14, “XIV - disponibilizar, no Portal TCU...”, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "o trecho final da palavra “Administração”, exibido como “inistração;”, ficou fora do bloco do inciso XIV."
+        },
+        {
+          "onde": "inciso III do Art. 16, “III - analisar e elaborar as minutas...”, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV a X do Art. 16, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "inciso VII do Art. 18, “VII - receber, registrar, distribuir...”, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também os incisos VIII e IX do Art. 18, sem cortes nos respectivos marcadores."
+        },
+        {
+          "onde": "inciso XI do Art. 18, “XI - manter atualizado o rol de responsáveis...”, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XI contém também os incisos XII a XVII do Art. 18, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-5421/NORMA-5421_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 162,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso XIV do Art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “XIV - prestar apoio técnico e operacional...” contém também o inciso seguinte “XV - desenvolver outras atividades inerentes à sua finalidade.”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Inciso IX do Art. 16, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e” contém também o inciso seguinte “X - desenvolver outras atividades inerentes à sua finalidade.”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-5421/NORMA-5421_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 163,
+    "insights_aplicados": "- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso VII do Art. 8º, págs. 3 e 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “VII - coordenar o acompanhamento das metas definidas no Plano Diretor de Administração pelas subunidades da Secretaria-Adjunta de Administração;” contém também o inciso VIII, iniciado em “VIII - acompanhar o cumprimento das metas definidas no Plano Diretor de Administração pelas unidades integrantes da Secretaria-Geral de Administração;”."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 8º, termine o bloco do inciso VII, iniciado em “VII - coordenar o acompanhamento das metas definidas...” (pág. 3), antes de “VIII - acompanhar o cumprimento das metas definidas...” (pág. 3), e inicie um bloco próprio para o inciso VIII.\n- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-5421/NORMA-5421_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 163,
+    "insights_aplicados": "- No Art. 8º, termine o bloco do inciso VII, iniciado em “VII - coordenar o acompanhamento das metas definidas...” (pág. 3), antes de “VIII - acompanhar o cumprimento das metas definidas...” (pág. 3), e inicie um bloco próprio para o inciso VIII.\n- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e inicie blocos próprios para XXII e XXIII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso XXII do Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “XXII - consoante diretriz emanada pela Secretaria-Adjunta de Administração...” contém também o inciso irmão “XXIII - prestar apoio administrativo-operacional solicitado pelo Secretário-Adjunto.”, sem bloco próprio para este último."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para os incisos V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e termine o bloco do inciso XXII antes de “XXIII - prestar apoio administrativo-operacional solicitado pelo Secretário-Adjunto.”, iniciando blocos próprios para XXII e XXIII.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 8º, termine o bloco do inciso VII, iniciado em “VII - coordenar o acompanhamento das metas definidas...” (pág. 3), antes de “VIII - acompanhar o cumprimento das metas definidas...” (pág. 3), e inicie um bloco próprio para o inciso VIII.\n- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-5421/NORMA-5421_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 157,
+    "insights_aplicados": "- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para os incisos V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e termine o bloco do inciso XXII antes de “XXIII - prestar apoio administrativo-operacional solicitado pelo Secretário-Adjunto.”, iniciando blocos próprios para XXII e XXIII.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco em cada inciso I a XIX, inclusive nos incisos XII a XIX iniciados por “XII - apoiar a participação do Secretário-Adjunto...” (pág. 4).\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 8º, termine o bloco do inciso VII, iniciado em “VII - coordenar o acompanhamento das metas definidas...” (pág. 3), antes de “VIII - acompanhar o cumprimento das metas definidas...” (pág. 3), e inicie um bloco próprio para o inciso VIII.\n- No Art. 4º (págs. 1 e 2), termine o bloco do inciso XIV, iniciado em “XIV - prestar apoio técnico e operacional...”, antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” (pág. 2) e inicie um bloco próprio para o inciso XV.\n- No Art. 16 (pág. 7), termine o bloco do inciso IX, iniciado em “IX - instruir pedidos de ressarcimento de seguro internacional de saúde; e”, antes de “X - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso X.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No Art. 4º (pág. 1), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio no inciso VI.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso I do Art. 10, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “I - criar e manter cadastro das autoridades ativas e inativas...” contém também o início do inciso II, “II - prestar às autoridades, e a seus pensionistas...”, sem corte próprio."
+        },
+        {
+          "onde": "Alíneas e) a j) do inciso III do Art. 10, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas “e) pagamento de diárias;” até “j) concessão de vantagens e benefícios.” ficaram fora de qualquer bloco, embora cada alínea deva iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 4), termine o bloco do inciso I, iniciado em “I - criar e manter cadastro das autoridades ativas e inativas...”, imediatamente antes de “II - prestar às autoridades, e a seus pensionistas...” e inicie um bloco próprio para o inciso II.\n- No inciso III do Art. 10 (pág. 4), termine o bloco da alínea d), “d) emissão de passagens;”, antes de “e) pagamento de diárias;” e inicie blocos próprios para cada uma das alíneas e) a j), até “j) concessão de vantagens e benefícios.”.\n- No Art. 6º (págs. 2 e 3), termine o bloco do inciso IV antes de “V - alimentar e manter atualizado no Portal TCU...” e inicie blocos próprios para os incisos V a X; termine o bloco do inciso XXI antes de “XXII - consoante diretriz...” e termine o bloco do inciso XXII antes de “XXIII - prestar apoio administrativo-operacional solicitado pelo Secretário-Adjunto.”, iniciando blocos próprios para XXII e XXIII.\n- No Art. 8º (págs. 3 e 4), termine o bloco do caput antes de “I - elaborar pareceres...” e inicie um bloco para cada inciso I a XIX, inclusive para os incisos VIII a XIX.\n- No Art. 18 (págs. 7 e 8), termine o bloco do inciso VII antes de “VIII - constituir...” e abra blocos próprios para VIII e IX; termine também o bloco do inciso XI antes de “XII - controlar os serviços reprográficos...” e abra blocos próprios para XII a XVII.\n- No Art. 16 (pág. 7), termine o bloco do inciso III antes de “IV - atestar viagem a serviço...” e inicie blocos próprios para os incisos IV a X, inclusive separando o inciso IX de “X - desenvolver outras atividades inerentes à sua finalidade.”.\n- No Art. 10 (págs. 4 e 5), termine o bloco do inciso IV antes de “a) despesas realizadas pelas autoridades...” e inicie um bloco para essa alínea; inicie também blocos próprios para os incisos VII a X, a partir de “VII - manter-se informada...”.\n- No Art. 4º (págs. 1 e 2), termine o bloco do inciso V antes de “VI - coordenar o desenvolvimento...” e inicie um bloco próprio para o inciso VI; termine também o bloco do inciso XIV antes de “XV - desenvolver outras atividades inerentes à sua finalidade.” e inicie um bloco próprio para o inciso XV.\n- Crie um bloco inicial para o preâmbulo que começa em “O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO” e termina em “resolve:” (pág. 1), antes do bloco do Art. 1º.\n- No inciso XIV do Art. 14 (pág. 6), mantenha integralmente no mesmo bloco o texto “Secretaria-Geral de Administração;”, incluindo o trecho final “inistração;”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-5421/NORMA-5421_ciclo5.json"
+  }
+]

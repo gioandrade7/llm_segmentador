@@ -1,0 +1,113 @@
+[
+  {
+    "inicio": "2026-12-14T23:55:42-04:00",
+    "comando": [
+      "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/scripts/rodar_rodada.py",
+      "--raiz",
+      "resultados/repeticao1"
+    ],
+    "parametros": {
+      "raiz": "resultados/repeticao1",
+      "janela_paginas": 10,
+      "max_ciclos": 5,
+      "paginas_amostra": 5,
+      "paralelo": 31,
+      "grupos": null,
+      "documentos": null,
+      "simular": false,
+      "seed": null,
+      "reasoning_effort": null
+    },
+    "documentos": [
+      "loman/loman",
+      "L2928/L2928",
+      "L13709compilado/L13709compilado",
+      "L13467/L13467",
+      "estatuto-ufam/estatuto-ufam",
+      "tcu/NORMA-6140",
+      "tcu/NORMA-26102",
+      "tcu/NORMA-6257",
+      "tcu/NORMA-6783",
+      "tcu/NORMA-21767",
+      "tcu/NORMA-5421",
+      "tcu/NORMA-20182",
+      "tcu/NORMA-18201",
+      "tcu/NORMA-19646",
+      "tcu/NORMA-21225",
+      "tcu/NORMA-20797",
+      "tcu/NORMA-21260",
+      "tcu/NORMA-1516",
+      "tcu/NORMA-1463",
+      "tcu/NORMA-21386",
+      "tcu/NORMA-20186",
+      "tcu/NORMA-19297",
+      "tcu/NORMA-18793",
+      "tcu/NORMA-24582",
+      "lei_2017/LEI-2017-13429",
+      "tcu/NORMA-20901",
+      "tcu/NORMA-20082",
+      "tcu/NORMA-19618",
+      "tcu/NORMA-20055",
+      "tcu/NORMA-20204",
+      "tcu/NORMA-19948",
+      "tcu/NORMA-20633",
+      "edital-sorteio/edital-sorteio",
+      "tcu/NORMA-20277",
+      "lei_2017/LEI-2017-13432",
+      "tcu/NORMA-20542",
+      "tcu/NORMA-21439",
+      "lei_2017/LEI-2017-13416",
+      "lei_2017/LEI-2017-13426",
+      "lei_2017/LEI-2017-13430",
+      "lei_2017/LEI-2017-13421",
+      "lei_2017/LEI-2017-13435",
+      "lei_2017/LEI-2017-13423",
+      "lei_2017/LEI-2017-13422",
+      "lei_2017/LEI-2017-13418"
+    ],
+    "commit": "d1c4a35d8742cef12f09fe703d301aca1bb3e891",
+    "branch": "repeticao1",
+    "alteracoes_nao_commitadas": [],
+    "python": "3.12.2",
+    "openai": "2.33.0",
+    "plataforma": "macOS-26.6.2-arm64-arm-64bit",
+    "fim": "2026-12-15T13:59:20-04:00"
+  },
+  {
+    "inicio": "2026-12-17T03:10:51-04:00",
+    "comando": [
+      "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/scripts/rodar_rodada.py",
+      "--raiz",
+      "resultados/repeticao1",
+      "--documentos",
+      "dou2-2026-12-07",
+      "sec-rules"
+    ],
+    "parametros": {
+      "raiz": "resultados/repeticao1",
+      "janela_paginas": 10,
+      "max_ciclos": 5,
+      "paginas_amostra": 5,
+      "paralelo": 31,
+      "grupos": null,
+      "documentos": [
+        "dou2-2026-12-07",
+        "sec-rules"
+      ],
+      "simular": false,
+      "seed": null,
+      "reasoning_effort": null
+    },
+    "documentos": [
+      "dou2-2026-12-07/dou2-2026-12-07",
+      "sec-rules/sec-rules"
+    ],
+    "commit": "d1c4a35d8742cef12f09fe703d301aca1bb3e891",
+    "branch": "repeticao1",
+    "alteracoes_nao_commitadas": [],
+    "python": "3.12.2",
+    "openai": "2.33.0",
+    "plataforma": "macOS-26.6.2-arm64-arm-64bit",
+    "fim": "2026-12-17T21:53:29-04:00"
+  }
+]

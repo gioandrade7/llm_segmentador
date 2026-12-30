@@ -1,0 +1,122 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 85,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Considerando o disposto no art. 10 da Resolução TCU nº 217`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o mesmo bloco contém também os três preâmbulos iniciados por `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`."
+        },
+        {
+          "onde": "`XIII - ciclo de vida da informação`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XIII contém também os incisos `XIV - documento de natureza pública` e `XV - documento de domínio público`."
+        },
+        {
+          "onde": "antes de `Considerando que o Tribunal gera`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Separe, na pág. 1, cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108`, e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 82,
+    "insights_aplicados": "- Separe, na pág. 1, cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108`, e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 2º A regulamentação da classificação quanto ao prazo de retenção`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `§ 2º` contém também o marcador e o texto de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 5º Quanto à confidencialidade`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 5º contém os incisos irmãos `I - públicas`, `II - restritas` e `III - sigilosas`, embora cada inciso deva iniciar um bloco próprio."
+        },
+        {
+          "onde": "`Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 10º contém indevidamente o `Art. 11`, seus incisos `I - baixo`, `II - médio` e `III - alto`, e o `Art. 12`, todos marcadores de unidades que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 88,
+    "insights_aplicados": "- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 13 contém, sem cortes próprios, os incisos `I - baixo`, `II - médio` e `III - alto`, que são unidades hierárquicas independentes."
+        },
+        {
+          "onde": "`§ 3º As informações produzidas ou recebidas antes da publicação desta resolução`, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "O § 3º do art. 16 ficou fora de todos os blocos."
+        },
+        {
+          "onde": "`§ 3º As informações produzidas ou recebidas antes da publicação desta resolução`, pág. 6",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco não localizável para essa unidade, com a grafia divergente `produzzidas`; por isso o § 3º não foi ancorado no texto extraído."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` antes de `I - baixo` e inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`; termine o bloco de `III - alto` antes de `Art. 14.`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 6, inicie um bloco próprio em `§ 3º As informações produzidas ou recebidas antes da publicação desta resolução podem ser classificadas` e use a grafia efetivamente extraída `produzidas`, com um só `z`; termine-o antes de `§ 4º A classificação a que se refere o parágrafo anterior`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 87,
+    "insights_aplicados": "- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` antes de `I - baixo` e inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`; termine o bloco de `III - alto` antes de `Art. 14.`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 6, inicie um bloco próprio em `§ 3º As informações produzidas ou recebidas antes da publicação desta resolução podem ser classificadas` e use a grafia efetivamente extraída `produzidas`, com um só `z`; termine-o antes de `§ 4º A classificação a que se refere o parágrafo anterior`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - matéria cujo sigilo seja considerado pelo Tribunal como imprescindível`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também os incisos IV - denúncias formuladas, V - processos administrativos disciplinares e sindicâncias, VI - dados funcionais e pessoais e VII - outros assuntos considerados pelo gestor da informação, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 4, termine o bloco de `III - matéria cujo sigilo seja considerado pelo Tribunal como imprescindível` antes de `IV - denúncias formuladas` e inicie blocos próprios em `IV - denúncias formuladas`, `V - processos administrativos disciplinares e sindicâncias`, `VI - dados funcionais e pessoais` e `VII - outros assuntos considerados pelo gestor da informação`.\n- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` antes de `I - baixo` e inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`; termine o bloco de `III - alto` antes de `Art. 14.`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 6, inicie um bloco próprio em `§ 3º As informações produzidas ou recebidas antes da publicação desta resolução podem ser classificadas` e use a grafia efetivamente extraída `produzidas`, com um só `z`; termine-o antes de `§ 4º A classificação a que se refere o parágrafo anterior`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 79,
+    "insights_aplicados": "- Na pág. 4, termine o bloco de `III - matéria cujo sigilo seja considerado pelo Tribunal como imprescindível` antes de `IV - denúncias formuladas` e inicie blocos próprios em `IV - denúncias formuladas`, `V - processos administrativos disciplinares e sindicâncias`, `VI - dados funcionais e pessoais` e `VII - outros assuntos considerados pelo gestor da informação`.\n- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` antes de `I - baixo` e inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`; termine o bloco de `III - alto` antes de `Art. 14.`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 6, inicie um bloco próprio em `§ 3º As informações produzidas ou recebidas antes da publicação desta resolução podem ser classificadas` e use a grafia efetivamente extraída `produzidas`, com um só `z`; termine-o antes de `§ 4º A classificação a que se refere o parágrafo anterior`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 3º contém, sem cortes próprios, os incisos I a XII; cada inciso é uma unidade da hierarquia e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:` antes de `I - informação` e inicie blocos próprios em cada inciso de `I - informação` até `XII - rótulo`.\n- Na pág. 4, termine o bloco de `III - matéria cujo sigilo seja considerado pelo Tribunal como imprescindível` antes de `IV - denúncias formuladas` e inicie blocos próprios em `IV - denúncias formuladas`, `V - processos administrativos disciplinares e sindicâncias`, `VI - dados funcionais e pessoais` e `VII - outros assuntos considerados pelo gestor da informação`.\n- Na pág. 5, termine o bloco de `Art. 10. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à disponibilidade` antes de `Art. 11. O impacto da indisponibilidade` e inicie um bloco próprio no art. 11; termine o bloco do art. 11 antes de `I - baixo`, inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`, e termine o bloco de `III - alto` antes de `Art. 12. As informações produzidas ou custodiadas pelo Tribunal são classificadas quanto à integridade`.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` antes de `I - baixo` e inicie blocos próprios em `I - baixo`, `II - médio` e `III - alto`; termine o bloco de `III - alto` antes de `Art. 14.`.\n- Na pág. 3, termine o bloco de `Art. 5º Quanto à confidencialidade` antes de `I - públicas` e inicie blocos próprios em `I - públicas`, `II - restritas` e `III - sigilosas`.\n- Na pág. 3, termine o bloco de `§ 2º A regulamentação da classificação quanto ao prazo de retenção` antes de `§ 3º As informações produzidas ou custodiadas pelo Tribunal terão sua criticidade posteriormente definida` e inicie um bloco próprio no § 3º.\n- Na pág. 1, separe cada preâmbulo iniciado por `Considerando`: termine o bloco de `Considerando o disposto no art. 10 da Resolução TCU nº 217` antes de `Considerando que a Portaria TCU nº 108` e inicie blocos próprios em `Considerando que a Portaria TCU nº 108`, `Considerando a importância de o Tribunal instituir` e `Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6`.\n- Na pág. 3, termine o bloco de `XIII - ciclo de vida da informação` antes de `XIV - documento de natureza pública` e inicie blocos próprios em `XIV - documento de natureza pública` e `XV - documento de domínio público`.\n- Na pág. 6, inicie um bloco próprio em `§ 3º As informações produzidas ou recebidas antes da publicação desta resolução podem ser classificadas` e use a grafia efetivamente extraída `produzidas`, com um só `z`; termine-o antes de `§ 4º A classificação a que se refere o parágrafo anterior`.\n- Na pág. 1, inclua a fórmula introdutória `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` em um bloco antes do preâmbulo iniciado por `Considerando que o Tribunal gera`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo5.json"
+  }
+]

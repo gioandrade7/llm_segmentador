@@ -1,0 +1,47 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 43,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e encerrado em \"resolve:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório substantivo anterior ao Art. 1º ficou sem bloco; apenas o marcador de página é ruído."
+        },
+        {
+          "onde": "`III - taxonomia: lista de assuntos hierarquizada`, Art. 2º, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também os incisos IV, V, VI e VII, que são unidades próprias e devem iniciar blocos separados."
+        },
+        {
+          "onde": "`IV - deliberar sobre tipos e formatos de conteúdo`, Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também os incisos V, VI e VII, que são unidades próprias e devem iniciar blocos separados."
+        },
+        {
+          "onde": "`I - representar e coordenar o Comitê`, Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os incisos II a X, que são unidades próprias e devem iniciar blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de iniciar o bloco de \"Art. 1º\".\n- No Art. 7º (pág. 3), termine o bloco de \"I - representar e coordenar o Comitê\" antes de \"II - organizar pauta\" e inicie blocos próprios em cada inciso II, III, IV, V, VI, VII, VIII, IX e X.\n- No Art. 6º (pág. 3), termine o bloco de \"IV - deliberar sobre tipos e formatos de conteúdo\" antes de \"V - deliberar sobre a desativação\" e inicie blocos próprios nos incisos V, VI e VII.\n- No Art. 2º (págs. 1-2), termine o bloco de \"III - taxonomia: lista de assuntos hierarquizada\" antes de \"IV - unidade gestora de conteúdo\" e inicie blocos próprios nos incisos IV, V, VI e VII."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de iniciar o bloco de \"Art. 1º\".\n- No Art. 7º (pág. 3), termine o bloco de \"I - representar e coordenar o Comitê\" antes de \"II - organizar pauta\" e inicie blocos próprios em cada inciso II, III, IV, V, VI, VII, VIII, IX e X.\n- No Art. 6º (pág. 3), termine o bloco de \"IV - deliberar sobre tipos e formatos de conteúdo\" antes de \"V - deliberar sobre a desativação\" e inicie blocos próprios nos incisos V, VI e VII.\n- No Art. 2º (págs. 1-2), termine o bloco de \"III - taxonomia: lista de assuntos hierarquizada\" antes de \"IV - unidade gestora de conteúdo\" e inicie blocos próprios nos incisos IV, V, VI e VII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  }
+]

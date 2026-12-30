@@ -1,0 +1,50 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" (pág. 1)",
+          "tipo": "sem_bloco",
+          "descricao": "O preâmbulo, incluindo os considerandos e a conclusão \"resolve:\", ficou fora de qualquer bloco antes de \"CAPÍTULO I\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" e incluindo todos os considerandos até \"resolve:\", imediatamente antes de \"CAPÍTULO I\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21439/NORMA-21439_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" e incluindo todos os considerandos até \"resolve:\", imediatamente antes de \"CAPÍTULO I\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 1º O estágio de estudantes...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `Art. 1º` contém também o marcador e o texto do `§ 1º O estudante deve, comprovadamente, estar frequentando...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" e incluindo todos os considerandos até \"resolve:\", imediatamente antes de \"CAPÍTULO I\".\n- Termine o bloco de `Art. 1º O estágio de estudantes, no âmbito do Tribunal de Contas da União...` imediatamente antes de `§ 1º O estudante deve, comprovadamente, estar frequentando...` (pág. 1) e inicie um bloco próprio no `§ 1º`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21439/NORMA-21439_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 24,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" e incluindo todos os considerandos até \"resolve:\", imediatamente antes de \"CAPÍTULO I\".\n- Termine o bloco de `Art. 1º O estágio de estudantes, no âmbito do Tribunal de Contas da União...` imediatamente antes de `§ 1º O estudante deve, comprovadamente, estar frequentando...` (pág. 1) e inicie um bloco próprio no `§ 1º`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" e incluindo todos os considerandos até \"resolve:\", imediatamente antes de \"CAPÍTULO I\".\n- Termine o bloco de `Art. 1º O estágio de estudantes, no âmbito do Tribunal de Contas da União...` imediatamente antes de `§ 1º O estudante deve, comprovadamente, estar frequentando...` (pág. 1) e inicie um bloco próprio no `§ 1º`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21439/NORMA-21439_ciclo3.json"
+  }
+]

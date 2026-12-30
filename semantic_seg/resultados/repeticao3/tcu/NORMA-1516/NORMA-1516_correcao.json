@@ -1,0 +1,136 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 92,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VII do art. 5º contém também os incisos VIII a XV do mesmo artigo, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`II - desenvolver, dentro dos padrões estabelecidos...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II do art. 9º contém também os incisos III e IV, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`II - instruir processos de solicitação...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II do art. 10 contém também os incisos III a XIII, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos apresenta saltos: o inciso IV sucede o II, o XI sucede o IX e o XV sucede o XIII; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando o bloco do inciso II imediatamente antes do inciso III.\n- No art. 5º, encerre o bloco de `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` antes de `VIII - a partir de cooperação com o Serav...` e inicie blocos próprios para cada inciso VIII a XV (pág. 3).\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 92,
+    "insights_aplicados": "- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando o bloco do inciso II imediatamente antes do inciso III.\n- No art. 5º, encerre o bloco de `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` antes de `VIII - a partir de cooperação com o Serav...` e inicie blocos próprios para cada inciso VIII a XV (pág. 3).\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO IV — DAS COMPETÊNCIAS DA DIRAUD`, `Art. 5º Compete à Diraud:` e incisos I a XV, págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no CAPÍTULO IV contém, sem cortes próprios, o Art. 5º e todos os seus incisos I a XV."
+        },
+        {
+          "onde": "`Art. 8º Compete à Diac:` e `I - realizar a gestão integrada...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 8º contém também o inciso I, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`IX - comunicar à Secretaria de Comunicação (Secom)...`, `X - apoiar a realização...`, `XI - manter arquivo...`, `XII - manter atualizadas...` e `XIII - desempenhar...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IX do art. 10 contém também os incisos X, XI, XII e XIII, sem cortes antes desses marcadores."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, incisos II/IV, IX/XI e XIII/XV, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "A numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 112,
+    "insights_aplicados": "- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "após a ementa de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o ponto final da ementa e todo o preâmbulo iniciado por `O SECRETÁRIO DE MÉTODOS E SUPORTE AO CONTROLE EXTERNO...` ficaram sem bloco antes do `Art. 1º`."
+        },
+        {
+          "onde": "`I - desenvolver, propor, sistematizar...`, art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também o inciso seguinte, `II - apoiar as unidades técnicas subordinadas...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "art. 6º, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "a numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não constam no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` (pág. 1), mantenha a ementa completa, incluindo seu ponto final, e o preâmbulo iniciado por `O SECRETÁRIO DE MÉTODOS E SUPORTE AO CONTROLE EXTERNO...`, até imediatamente antes de `Art. 1º`.\n- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- No art. 2º, encerre o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas...` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex...` (pág. 1) e inicie um bloco próprio no inciso II.\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "- No bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` (pág. 1), mantenha a ementa completa, incluindo seu ponto final, e o preâmbulo iniciado por `O SECRETÁRIO DE MÉTODOS E SUPORTE AO CONTROLE EXTERNO...`, até imediatamente antes de `Art. 1º`.\n- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- No art. 2º, encerre o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas...` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex...` (pág. 1) e inicie um bloco próprio no inciso II.\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - propor e realizar fiscalizações e demais ações de controle externo...`, art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso IV contém também os incisos V a XI do art. 2º, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "`VII - propor, executar, acompanhar e controlar os planos e metas...`, art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também o inciso VIII (`VIII - manter registro sobre a pactuação de metas...`)."
+        },
+        {
+          "onde": "art. 6º, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "a numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 2º, encerre o bloco de `IV - propor e realizar fiscalizações e demais ações de controle externo por iniciativa própria...` imediatamente antes de `V - apoiar a supervisão de trabalhos de fiscalização;` (pág. 1). Inicie um bloco próprio em cada inciso V a XI, encerrando cada um antes do inciso seguinte.\n- No art. 4º, encerre o bloco de `VII - propor, executar, acompanhar e controlar os planos e metas da respectiva subunidade;` imediatamente antes de `VIII - manter registro sobre a pactuação de metas...` (pág. 2), e inicie um bloco próprio no inciso VIII.\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio.\n- No bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` (pág. 1), mantenha a ementa completa, incluindo seu ponto final, e o preâmbulo iniciado por `O SECRETÁRIO DE MÉTODOS E SUPORTE AO CONTROLE EXTERNO...`, até imediatamente antes de `Art. 1º`.\n- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- No art. 2º, encerre o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas...` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex...` (pág. 1) e inicie um bloco próprio no inciso II."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 113,
+    "insights_aplicados": "- No art. 2º, encerre o bloco de `IV - propor e realizar fiscalizações e demais ações de controle externo por iniciativa própria...` imediatamente antes de `V - apoiar a supervisão de trabalhos de fiscalização;` (pág. 1). Inicie um bloco próprio em cada inciso V a XI, encerrando cada um antes do inciso seguinte.\n- No art. 4º, encerre o bloco de `VII - propor, executar, acompanhar e controlar os planos e metas da respectiva subunidade;` imediatamente antes de `VIII - manter registro sobre a pactuação de metas...` (pág. 2), e inicie um bloco próprio no inciso VIII.\n- Verifique a fonte do art. 6º para recuperar os incisos III, X e XIV, ausentes entre os incisos II e IV, IX e XI, e XIII e XV (págs. 3-4); se estiverem presentes no texto de entrada, cada um deve iniciar bloco próprio.\n- No bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` (pág. 1), mantenha a ementa completa, incluindo seu ponto final, e o preâmbulo iniciado por `O SECRETÁRIO DE MÉTODOS E SUPORTE AO CONTROLE EXTERNO...`, até imediatamente antes de `Art. 1º`.\n- No CAPÍTULO IV, encerre o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` (pág. 2). Inicie um bloco próprio no Art. 5º e encerre-o antes de `I - desenvolver, aperfeiçoar...`; em seguida, inicie blocos próprios em cada inciso I a XV do art. 5º, inclusive nos incisos `VII - coordenar o Núcleo de Supervisão de Auditorias (NSA);` até `XV - acompanhar o processo de entrega...` (págs. 2-3).\n- No art. 10, inicie um bloco próprio em cada inciso de `III - responder a demandas da ouvidoria;` até `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` (pág. 5), encerrando cada inciso imediatamente antes do marcador do inciso seguinte; em especial, termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` antes de `X - apoiar a realização de eventos...`.\n- No art. 8º, encerre o bloco de `Art. 8º Compete à Diac:` imediatamente antes de `I - realizar a gestão integrada das soluções de tecnologia da informação...` (pág. 4) e inicie um bloco próprio nesse inciso.\n- No art. 9º, encerre o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` antes de `III - apoiar o desenvolvimento...` e inicie também um bloco próprio em `IV - manifestar-se, ouvida a unidade desenvolvedora...` (pág. 5).\n- No art. 2º, encerre o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas...` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex...` (pág. 1) e inicie um bloco próprio no inciso II.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo5.json"
+  }
+]

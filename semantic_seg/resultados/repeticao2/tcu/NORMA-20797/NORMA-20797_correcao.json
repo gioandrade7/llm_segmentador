@@ -1,0 +1,93 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "pág. 1, antes do primeiro “considerando o dever de preservar...”",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso II do Art. 5º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "A unidade “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e” ficou fora de bloco."
+        },
+        {
+          "onde": "inciso II do Art. 5º, pág. 4",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco cuja âncora corresponde ao inciso II do Art. 5º, mas não o localizou, embora o texto integral da unidade esteja presente no documento."
+        },
+        {
+          "onde": "inciso IX do Art. 2º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “IX - item não digitalizável” contém também os incisos X, XI e XII, que são unidades irmãs e deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 64,
+    "insights_aplicados": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3°, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 3° A unidade gestora do acesso...” contém, sem blocos próprios, os §§ 1º, 2º, 3º e 4º."
+        },
+        {
+          "onde": "§ 2º do Art. 5º, págs. 4-5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “§ 2º Os documentos referidos nos incisos do caput...” contém também os §§ 3º, 4º, 5º, 6º, 7º e 8º do Art. 5º, sem cortes entre essas unidades."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”.\n- Na pág. 3, termine o bloco do Art. 3° antes de “§ 1º O termo a que se refere o caput...” e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º desse artigo.\n- Nas págs. 4-5, termine o bloco do § 2º do Art. 5º antes de “§ 3º O acesso a base de dados classificada...” e inicie blocos próprios em cada um dos §§ 3º, 4º, 5º, 6º, 7º e 8º do Art. 5º."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”.\n- Na pág. 3, termine o bloco do Art. 3° antes de “§ 1º O termo a que se refere o caput...” e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º desse artigo.\n- Nas págs. 4-5, termine o bloco do § 2º do Art. 5º antes de “§ 3º O acesso a base de dados classificada...” e inicie blocos próprios em cada um dos §§ 3º, 4º, 5º, 6º, 7º e 8º do Art. 5º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3°, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 3° A unidade gestora do acesso...” contém, sem blocos próprios, os §§ 1º, 2º, 3º e 4º do artigo."
+        },
+        {
+          "onde": "inciso III do § 2º do Art. 4º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “III - norma legal ou regulamentar;” contém também os incisos IV - “decisão judicial;” e V - “decisão fundamentada do relator, do Presidente ou do Tribunal”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”.\n- Na pág. 3, termine o bloco do Art. 3° antes de “§ 1º O termo a que se refere o caput...” e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º desse artigo.\n- Na pág. 3, no § 2º do Art. 4º, termine o bloco do inciso III após “III - norma legal ou regulamentar;” e inicie blocos próprios em “IV - decisão judicial;” e “V - decisão fundamentada do relator, do Presidente ou do Tribunal”.\n- Nas págs. 4-5, termine o bloco do § 2º do Art. 5º antes de “§ 3º O acesso a base de dados classificada...” e inicie blocos próprios em cada um dos §§ 3º, 4º, 5º, 6º, 7º e 8º do Art. 5º."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Inicie um bloco próprio, na pág. 1, para o texto introdutório “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, antes do primeiro considerando.\n- Na pág. 4, inicie e localize um bloco próprio no inciso II do Art. 5º: “II - manifestação da unidade gestora do acesso a base de dados custodiada, contendo seu parecer fundamentado quanto ao atendimento da demanda; e”.\n- Na pág. 2, termine o bloco do inciso IX do Art. 2º após “padrões de armazenamento definidos pela tecnologia do Tribunal;” e inicie blocos próprios em “X - unidade gestora do acesso a base de dados”, “XI - unidade interessada” e “XII - unidade responsável por base de dados”.\n- Na pág. 3, termine o bloco do Art. 3° antes de “§ 1º O termo a que se refere o caput...” e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º desse artigo.\n- Na pág. 3, no § 2º do Art. 4º, termine o bloco do inciso III após “III - norma legal ou regulamentar;” e inicie blocos próprios em “IV - decisão judicial;” e “V - decisão fundamentada do relator, do Presidente ou do Tribunal”.\n- Nas págs. 4-5, termine o bloco do § 2º do Art. 5º antes de “§ 3º O acesso a base de dados classificada...” e inicie blocos próprios em cada um dos §§ 3º, 4º, 5º, 6º, 7º e 8º do Art. 5º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo4.json"
+  }
+]

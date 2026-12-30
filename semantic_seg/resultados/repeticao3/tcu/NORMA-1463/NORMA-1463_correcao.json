@@ -1,0 +1,152 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - apoiar a supervisão de trabalhos de fiscalização;`, do art. 2º, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos IV a X do art. 2º estão fora de qualquer bloco, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`I - responder consultas formuladas pelas unidades técnicas da Segecex`, do art. 4º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II a XIII do art. 4º estão fora de qualquer bloco, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`X - promover a integração entre os atores internos e externos ao Tribunal`, do art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso X do art. 5º contém também os incisos XI e XII, que são unidades irmãs e devem constituir blocos próprios."
+        },
+        {
+          "onde": "`IX - atuar, em articulação com o Siac e com o Seprod`, do art. 6º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IX do art. 6º contém também os incisos X a XV, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais`, do art. 9º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do art. 9º contém também o inciso IV, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 10. Compete à Assessoria:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 10 contém os incisos I a XIII; cada inciso é uma unidade hierárquica e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie também um bloco próprio em `XII - acompanhar o processo de entrega`.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1463/NORMA-1463_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 92,
+    "insights_aplicados": "- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie também um bloco próprio em `XII - acompanhar o processo de entrega`.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco da Portaria contém também `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)`."
+        },
+        {
+          "onde": "`X - promover a integração entre os atores internos e externos ao Tribunal`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso X do art. 5º contém também os incisos `XI - promover a integração do processo de prestação de contas anuais` e `XII - acompanhar o processo de entrega`."
+        },
+        {
+          "onde": "`X- manter disponibilizada no Portal do TCU`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso X do art. 6º contém também os incisos XI a XV."
+        },
+        {
+          "onde": "`I - propor, aperfeiçoar, manter atualizados e disseminar os normativos`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I do art. 7º contém também os incisos II e III."
+        },
+        {
+          "onde": "`CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também `Art. 8º Compete ao Siac:` e os incisos I a VIII."
+        },
+        {
+          "onde": "`IX - comunicar à Secretaria de Comunicação (Secom)`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IX do art. 10 contém também os incisos X a XIII."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie também um bloco próprio em `XII - acompanhar o processo de entrega`.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1463/NORMA-1463_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 108,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie também um bloco próprio em `XII - acompanhar o processo de entrega`.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - desenvolver, propor, sistematizar, e disseminar normas`, art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também o inciso `II - apoiar as unidades técnicas subordinadas à Segecex`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`X - promover a integração entre os atores internos e externos ao Tribunal`, art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso X contém também o inciso `XI - promover a integração do processo de prestação de contas anuais`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`VI - contribuir para a melhoria da qualidade das instruções`, art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o inciso `VII - promover a integração das denúncias e representações`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 2º, pág. 1, termine o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex` e inicie um bloco próprio para o inciso II.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais`; inicie blocos próprios nos incisos XI e `XII - acompanhar o processo de entrega`.\n- No art. 6º, pág. 3, termine o bloco de `VI - contribuir para a melhoria da qualidade das instruções` imediatamente antes de `VII - promover a integração das denúncias e representações` e inicie um bloco próprio para o inciso VII.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1463/NORMA-1463_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 107,
+    "insights_aplicados": "- No art. 2º, pág. 1, termine o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex` e inicie um bloco próprio para o inciso II.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais`; inicie blocos próprios nos incisos XI e `XII - acompanhar o processo de entrega`.\n- No art. 6º, pág. 3, termine o bloco de `VI - contribuir para a melhoria da qualidade das instruções` imediatamente antes de `VII - promover a integração das denúncias e representações` e inicie um bloco próprio para o inciso VII.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3º, incisos V e VI, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `V - Serviço de Produção de Informações Gerenciais e Sistemas Departamentais (Seprod); e` e `VI - Assessoria.` ficaram sem bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 3º, pág. 2, inicie blocos próprios para `V - Serviço de Produção de Informações Gerenciais e Sistemas Departamentais (Seprod); e` e `VI - Assessoria.`, imediatamente após o inciso `IV - Serviço de Integração e Organização de Informações para Ações de Controle (Siac);`.\n- No art. 2º, pág. 1, termine o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex` e inicie um bloco próprio para o inciso II.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais`; inicie blocos próprios nos incisos XI e `XII - acompanhar o processo de entrega`.\n- No art. 6º, pág. 3, termine o bloco de `VI - contribuir para a melhoria da qualidade das instruções` imediatamente antes de `VII - promover a integração das denúncias e representações` e inicie um bloco próprio para o inciso VII.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1463/NORMA-1463_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "- No art. 3º, pág. 2, inicie blocos próprios para `V - Serviço de Produção de Informações Gerenciais e Sistemas Departamentais (Seprod); e` e `VI - Assessoria.`, imediatamente após o inciso `IV - Serviço de Integração e Organização de Informações para Ações de Controle (Siac);`.\n- No art. 2º, pág. 1, termine o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex` e inicie um bloco próprio para o inciso II.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais`; inicie blocos próprios nos incisos XI e `XII - acompanhar o processo de entrega`.\n- No art. 6º, pág. 3, termine o bloco de `VI - contribuir para a melhoria da qualidade das instruções` imediatamente antes de `VII - promover a integração das denúncias e representações` e inicie um bloco próprio para o inciso VII.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO IV — DAS COMPETÊNCIAS DA DIRAUD`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo capítulo contém indevidamente o `Art. 5º Compete à Diraud:` e os incisos `I - propor, aperfeiçoar...` a `IV - propor e realizar fiscalizações...`, que são unidades hierárquicas e devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `CAPÍTULO IV — DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:` e inicie um bloco próprio para o art. 5º. Termine o bloco do art. 5º antes de `I - propor, aperfeiçoar, manter atualizados e disseminar normas` e inicie blocos próprios para cada inciso I a IV, até `IV - propor e realizar fiscalizações de iniciativa da Semec ou em parceria com as demais secretarias subordinadas à Segecex;`.\n- No art. 3º, pág. 2, inicie blocos próprios para `V - Serviço de Produção de Informações Gerenciais e Sistemas Departamentais (Seprod); e` e `VI - Assessoria.`, imediatamente após o inciso `IV - Serviço de Integração e Organização de Informações para Ações de Controle (Siac);`.\n- No art. 2º, pág. 1, termine o bloco de `I - desenvolver, propor, sistematizar, e disseminar normas` imediatamente antes de `II - apoiar as unidades técnicas subordinadas à Segecex` e inicie um bloco próprio para o inciso II.\n- No art. 2º, pág. 1, inicie blocos próprios nos incisos `IV - adotar, em conjunto com a STI`, `V - propor padrões de qualidade`, `VI - propor e realizar fiscalizações`, `VII - realizar intercâmbio`, `VIII - contribuir para a definição`, `IX - disseminar boas práticas` e `X - manifestar-se sobre normas`, após o inciso III.\n- No art. 4º, pág. 2, inicie blocos próprios nos incisos II a XIII, a partir de `II - contribuir para a definição de competências profissionais`, sem deixar esses incisos fora de bloco.\n- No art. 5º, pág. 3, termine o bloco de `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais`; inicie blocos próprios nos incisos XI e `XII - acompanhar o processo de entrega`.\n- No art. 6º, pág. 3, termine o bloco de `VI - contribuir para a melhoria da qualidade das instruções` imediatamente antes de `VII - promover a integração das denúncias e representações` e inicie um bloco próprio para o inciso VII.\n- No art. 6º, pág. 4, termine o bloco de `IX - atuar, em articulação com o Siac e com o Seprod` antes de `X- manter disponibilizada no Portal do TCU` e inicie blocos próprios nos incisos X a XV.\n- No art. 7º, pág. 4, termine o bloco de `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios nos incisos II e III.\n- No art. 8º, págs. 4 e 5, termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DO SIAC` antes de `Art. 8º Compete ao Siac:`; termine o bloco do art. 8º antes de `I - realizar a gestão integrada`; e inicie blocos próprios em cada inciso I a VIII, sem agrupá-los.\n- No art. 9º, pág. 5, termine o bloco de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais` antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio no inciso IV.\n- No art. 10, pág. 5, termine o bloco de `Art. 10. Compete à Assessoria:` antes de `I - preparar pareceres, pronunciamentos, expedientes e comunicações` e inicie um bloco próprio em cada inciso I a XIII; em especial, termine o inciso IX antes de `X - apoiar a realização de eventos` e separe os incisos X a XIII.\n- Na pág. 1, termine o bloco de `PORTARIA-SEMEC Nº 1, DE 22 DE JANEIRO DE 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)` e inicie um bloco próprio para o art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-1463/NORMA-1463_ciclo5.json"
+  }
+]

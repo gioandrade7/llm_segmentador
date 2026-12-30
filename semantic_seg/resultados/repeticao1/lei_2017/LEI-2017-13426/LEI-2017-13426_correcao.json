@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 9,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - o estudo das localidades ou regiões`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso I contém também os incisos irmãos `II - o quantitativo de animais` e `III - o tratamento prioritário`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco do inciso `I - o estudo das localidades ou regiões` imediatamente antes de `II - o quantitativo de animais` (pág. 1) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso `II - o quantitativo de animais` imediatamente antes de `III - o tratamento prioritário` (pág. 1) e inicie um bloco próprio no inciso III."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13426/LEI-2017-13426_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 10,
+    "insights_aplicados": "- Termine o bloco do inciso `I - o estudo das localidades ou regiões` imediatamente antes de `II - o quantitativo de animais` (pág. 1) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso `II - o quantitativo de animais` imediatamente antes de `III - o tratamento prioritário` (pág. 1) e inicie um bloco próprio no inciso III.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13426/LEI-2017-13426_ciclo2.json"
+  }
+]

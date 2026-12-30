@@ -1,0 +1,37 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 20,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e encerrado em \"resolve \\\"ad referendum\\\" do Plenário:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "Incisos \"IV - Ministério da Cultura - MinC;\" até \"IX - Ministério das Relações Exteriores - MRE.\", pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos IV, V, VI, VII, VIII e IX da enumeração introduzida pelo Art. 9º ficaram sem bloco; cada inciso é uma unidade própria."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco inicial o preâmbulo que abre com \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e termina em \"resolve \\\"ad referendum\\\" do Plenário:\" (pág. 1), antes de iniciar o bloco de \"Art. 1º\".\n- Na enumeração do Art. 9º (pág. 2), inicie um bloco próprio para cada um dos incisos \"IV - Ministério da Cultura - MinC;\", \"V - Ministério Extraordinário dos Esportes - MESP;\", \"VI - Ministério da Indústria, do Comércio e do Turismo - MICT;\", \"VII - Ministério do Meio Ambiente, dos Recursos Hídricos e da Amazônia Legal - MMA;\", \"VIII - Ministério da Previdência e Assistência Social - MPAS;\" e \"IX - Ministério das Relações Exteriores - MRE.\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20542/NORMA-20542_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- Inclua em um bloco inicial o preâmbulo que abre com \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" e termina em \"resolve \\\"ad referendum\\\" do Plenário:\" (pág. 1), antes de iniciar o bloco de \"Art. 1º\".\n- Na enumeração do Art. 9º (pág. 2), inicie um bloco próprio para cada um dos incisos \"IV - Ministério da Cultura - MinC;\", \"V - Ministério Extraordinário dos Esportes - MESP;\", \"VI - Ministério da Indústria, do Comércio e do Turismo - MICT;\", \"VII - Ministério do Meio Ambiente, dos Recursos Hídricos e da Amazônia Legal - MMA;\", \"VIII - Ministério da Previdência e Assistência Social - MPAS;\" e \"IX - Ministério das Relações Exteriores - MRE.\".",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20542/NORMA-20542_ciclo2.json"
+  }
+]

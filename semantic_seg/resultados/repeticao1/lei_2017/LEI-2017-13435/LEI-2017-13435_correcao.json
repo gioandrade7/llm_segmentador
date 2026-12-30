@@ -1,0 +1,50 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 8,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - reuniões com a comunidade;`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos irmãos `IV - ações de divulgação em espaços públicos;` e `V - iluminação ou decoração de espaços com a cor dourada.`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `III - reuniões com a comunidade;` imediatamente antes de `IV - ações de divulgação em espaços públicos;` (pág. 1) e inicie um bloco próprio para o inciso IV.\n- Termine o bloco de `IV - ações de divulgação em espaços públicos;` imediatamente antes de `V - iluminação ou decoração de espaços com a cor dourada.` (pág. 1) e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13435/LEI-2017-13435_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 9,
+    "insights_aplicados": "- Termine o bloco de `III - reuniões com a comunidade;` imediatamente antes de `IV - ações de divulgação em espaços públicos;` (pág. 1) e inicie um bloco próprio para o inciso IV.\n- Termine o bloco de `IV - ações de divulgação em espaços públicos;` imediatamente antes de `V - iluminação ou decoração de espaços com a cor dourada.` (pág. 1) e inicie um bloco próprio para o inciso V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - divulgação nas diversas mídias;`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso II está fora de qualquer bloco, embora seja uma unidade própria da lista iniciada pelo parágrafo único do art. 1º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio em `II - divulgação nas diversas mídias;` (pág. 1), imediatamente após o término do bloco de `I - realização de palestras e eventos;`.\n- Termine o bloco de `III - reuniões com a comunidade;` imediatamente antes de `IV - ações de divulgação em espaços públicos;` (pág. 1) e inicie um bloco próprio para o inciso IV.\n- Termine o bloco de `IV - ações de divulgação em espaços públicos;` imediatamente antes de `V - iluminação ou decoração de espaços com a cor dourada.` (pág. 1) e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13435/LEI-2017-13435_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 10,
+    "insights_aplicados": "- Inicie um bloco próprio em `II - divulgação nas diversas mídias;` (pág. 1), imediatamente após o término do bloco de `I - realização de palestras e eventos;`.\n- Termine o bloco de `III - reuniões com a comunidade;` imediatamente antes de `IV - ações de divulgação em espaços públicos;` (pág. 1) e inicie um bloco próprio para o inciso IV.\n- Termine o bloco de `IV - ações de divulgação em espaços públicos;` imediatamente antes de `V - iluminação ou decoração de espaços com a cor dourada.` (pág. 1) e inicie um bloco próprio para o inciso V.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13435/LEI-2017-13435_ciclo3.json"
+  }
+]

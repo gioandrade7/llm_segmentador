@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 51,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório da Portaria, incluindo a fórmula “resolve:”, ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "Art. 2º “Cabe ao Secretário de Recursos Humanos:”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2º contém os incisos I, II e III, embora cada inciso seja uma unidade própria e deva iniciar bloco."
+        },
+        {
+          "onde": "§ 4º do Art. 3º “É vedada a inscrição de servidor que:”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 4º contém os incisos I e II, que são unidades próprias e deveriam estar em blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco inicial próprio o preâmbulo que começa por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e termina em “resolve:” (pág. 1), antes de iniciar o bloco do Art. 1º.\n- No Art. 2º “Cabe ao Secretário de Recursos Humanos:” (pág. 1), termine o bloco do artigo após os dois-pontos e inicie blocos próprios em “I - editar e fazer publicar”, “II - definir os procedimentos operacionais” e “III - homologar o resultado do concurso”.\n- No § 4º do Art. 3º “É vedada a inscrição de servidor que:” (pág. 1), termine o bloco do parágrafo após os dois-pontos e inicie blocos próprios em “I - estiver em gozo” e “II - encontrar-se impedido de participar”."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18793/NORMA-18793_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 57,
+    "insights_aplicados": "- Inclua em um bloco inicial próprio o preâmbulo que começa por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e termina em “resolve:” (pág. 1), antes de iniciar o bloco do Art. 1º.\n- No Art. 2º “Cabe ao Secretário de Recursos Humanos:” (pág. 1), termine o bloco do artigo após os dois-pontos e inicie blocos próprios em “I - editar e fazer publicar”, “II - definir os procedimentos operacionais” e “III - homologar o resultado do concurso”.\n- No § 4º do Art. 3º “É vedada a inscrição de servidor que:” (pág. 1), termine o bloco do parágrafo após os dois-pontos e inicie blocos próprios em “I - estiver em gozo” e “II - encontrar-se impedido de participar”.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Inclua em um bloco inicial próprio o preâmbulo que começa por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e termina em “resolve:” (pág. 1), antes de iniciar o bloco do Art. 1º.\n- No Art. 2º “Cabe ao Secretário de Recursos Humanos:” (pág. 1), termine o bloco do artigo após os dois-pontos e inicie blocos próprios em “I - editar e fazer publicar”, “II - definir os procedimentos operacionais” e “III - homologar o resultado do concurso”.\n- No § 4º do Art. 3º “É vedada a inscrição de servidor que:” (pág. 1), termine o bloco do parágrafo após os dois-pontos e inicie blocos próprios em “I - estiver em gozo” e “II - encontrar-se impedido de participar”."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18793/NORMA-18793_ciclo2.json"
+  }
+]

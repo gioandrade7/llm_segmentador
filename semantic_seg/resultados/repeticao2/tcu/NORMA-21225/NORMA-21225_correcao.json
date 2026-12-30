@@ -1,0 +1,142 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 129,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório, incluindo todos os considerandos e a fórmula “resolve:”, ficou fora de qualquer bloco antes da Seção I."
+        },
+        {
+          "onde": "Art. 7º, incisos V a VIII, iniciados por “V - prejudicar ou causar risco a planos...” , pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos V, VI, VII e VIII do Art. 7º ficaram fora de bloco; apenas os incisos I a IV foram segmentados."
+        },
+        {
+          "onde": "Art. 12, inciso II, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II (“grupo de pessoas que pode acessar a informação;”) contém também o inciso III (“termo final de restrição de acesso...”), que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 17, § 1º, inciso III, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III (“a permanência das razões da classificação; e”) contém também o inciso IV (“a possibilidade de danos ou riscos...”), que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 19, § 1º, inciso I, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I (“têm o seu acesso restrito...”) contém também o inciso II (“podem ter autorizada sua divulgação...”), que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 128,
+    "insights_aplicados": "- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso III do Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “III - confidencialidade” contém também os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”), que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 5º contém, sem cortes, os §§ 1º, 2º, 3º e 4º, embora cada parágrafo seja uma unidade hierárquica que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Seção VII, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco da “Seção VII — Da Proteção e do Controle da Informação” contém o início do Art. 18, que deve ser um bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 132,
+    "insights_aplicados": "- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 2º do Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em “§ 2º O intercâmbio de informações e documentos...” contém também os marcadores e textos dos §§ 3º e 4º do Art. 2º, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "incisos II, III e IV do Art. 6º, págs. 2-3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos “II - secreta: 15 (quinze) anos;”, “III - ultrassecreta: 25 (vinte e cinco) anos; e” e “IV - pessoal: 100 (cem) anos.” não foram incluídos em nenhum bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º, inicie blocos próprios nos incisos II (“II - secreta: 15 (quinze) anos;”), III (“III - ultrassecreta: 25 (vinte e cinco) anos; e”) e IV (“IV - pessoal: 100 (cem) anos.”), nas págs. 2-3.\n- No Art. 2º, termine o bloco do § 2º (“§ 2º O intercâmbio de informações e documentos...”) antes de “§ 3º O tratamento de informação não pública resultante...” e inicie blocos próprios nos §§ 3º e 4º, na pág. 1.\n- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 134,
+    "insights_aplicados": "- No Art. 6º, inicie blocos próprios nos incisos II (“II - secreta: 15 (quinze) anos;”), III (“III - ultrassecreta: 25 (vinte e cinco) anos; e”) e IV (“IV - pessoal: 100 (cem) anos.”), nas págs. 2-3.\n- No Art. 2º, termine o bloco do § 2º (“§ 2º O intercâmbio de informações e documentos...”) antes de “§ 3º O tratamento de informação não pública resultante...” e inicie blocos próprios nos §§ 3º e 4º, na pág. 1.\n- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- Termine o bloco do inciso II do Art. 12 (“grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 9º, inciso I, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por “Art. 9º Em função do grau de confidencialidade...” contém, sem bloco próprio, o inciso I (“I - no grau ultrassecreto, de colegiado do TCU...”)."
+        },
+        {
+          "onde": "Art. 19, § 2º, incisos III a V, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso III (“III - ao cumprimento de ordem judicial;”) contém também os incisos IV (“IV - à defesa de direitos humanos; ou”) e V (“V - à proteção do interesse público e geral preponderante.”), que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- No Art. 19, § 2º (pág. 6), termine o bloco do inciso III (“III - ao cumprimento de ordem judicial;”) antes de “IV - à defesa de direitos humanos; ou”; inicie bloco próprio no inciso IV e termine-o antes de “V - à proteção do interesse público e geral preponderante.”, iniciando também bloco próprio no inciso V.\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 6º, inicie blocos próprios nos incisos II (“II - secreta: 15 (quinze) anos;”), III (“III - ultrassecreta: 25 (vinte e cinco) anos; e”) e IV (“IV - pessoal: 100 (cem) anos.”), nas págs. 2 e 3.\n- No Art. 2º, termine o bloco do § 2º (“§ 2º O intercâmbio de informações e documentos...”) antes de “§ 3º O tratamento de informação não pública resultante...” e inicie blocos próprios nos §§ 3º e 4º, na pág. 1.\n- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 9º (pág. 3), termine o bloco do caput (“Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:”) antes de “I - no grau ultrassecreto...” e inicie um bloco próprio no inciso I.\n- Termine o bloco do inciso II do Art. 12 (“II - grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“III - a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“I - têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 135,
+    "insights_aplicados": "- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- No Art. 19, § 2º (pág. 6), termine o bloco do inciso III (“III - ao cumprimento de ordem judicial;”) antes de “IV - à defesa de direitos humanos; ou”; inicie bloco próprio no inciso IV e termine-o antes de “V - à proteção do interesse público e geral preponderante.”, iniciando também bloco próprio no inciso V.\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 6º, inicie blocos próprios nos incisos II (“II - secreta: 15 (quinze) anos;”), III (“III - ultrassecreta: 25 (vinte e cinco) anos; e”) e IV (“IV - pessoal: 100 (cem) anos.”), nas págs. 2 e 3.\n- No Art. 2º, termine o bloco do § 2º (“§ 2º O intercâmbio de informações e documentos...”) antes de “§ 3º O tratamento de informação não pública resultante...” e inicie blocos próprios nos §§ 3º e 4º, na pág. 1.\n- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 9º (pág. 3), termine o bloco do caput (“Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:”) antes de “I - no grau ultrassecreto...” e inicie um bloco próprio no inciso I.\n- Termine o bloco do inciso II do Art. 12 (“II - grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“III - a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“I - têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 6º, entre o inciso II e o inciso IV, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso III — “III - ultrassecreta: 25 (vinte e cinco) anos; e” — ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 6º, inciso III, pág. 2",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco não localizado para o inciso III, com a âncora final grafada “ultrassecrecreta”, divergente do texto-fonte “ultrassecreta”; por isso o bloco não foi ancorado e o texto ficou sem bloco."
+        },
+        {
+          "onde": "Parágrafo único do Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Parágrafo único. Para a classificação...” contém também os incisos I — “I - a gravidade do risco...” — e II — “II - o prazo máximo...”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º (pág. 2), termine o bloco do inciso III (“III - confidencialidade: princípio de segurança da informação...”) antes de “IV - custodiante” e inicie blocos próprios para os incisos IV (“custodiante”), V (“gestor da informação”), VI (“classificação da informação”) e VII (“rótulo”).\n- No Art. 7º (pág. 3), inicie blocos próprios para os incisos V (“prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas”), VI (“prejudicar ou causar risco a projetos de pesquisa e desenvolvimento...”), VII (“pôr em risco a segurança de instituições...”) e VIII (“comprometer atividades de inteligência do Tribunal...”).\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco iniciado em “Parágrafo único. Para a classificação da informação...” antes de “I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e” e inicie um bloco próprio no inciso I; termine-o antes de “II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.” e inicie também um bloco próprio no inciso II.\n- No Art. 19, § 2º (pág. 6), termine o bloco do inciso III (“III - ao cumprimento de ordem judicial;”) antes de “IV - à defesa de direitos humanos; ou”; inicie bloco próprio no inciso IV e termine-o antes de “V - à proteção do interesse público e geral preponderante.”, iniciando também bloco próprio no inciso V.\n- No Art. 5º (pág. 2), termine o bloco do caput antes de “§ 1º Classifica-se como pública...” e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 6º (págs. 2 e 3), inicie blocos próprios nos incisos II (“II - secreta: 15 (quinze) anos;”), III (“III - ultrassecreta: 25 (vinte e cinco) anos; e”) e IV (“IV - pessoal: 100 (cem) anos.”). Use exatamente “ultrassecreta” como consta no texto-fonte, sem alterar a grafia, e não deixe o inciso III fora de bloco.\n- No Art. 2º, termine o bloco do § 2º (“§ 2º O intercâmbio de informações e documentos...”) antes de “§ 3º O tratamento de informação não pública resultante...” e inicie blocos próprios nos §§ 3º e 4º, na pág. 1.\n- Crie um bloco introdutório para o preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais...” e inclua nele os considerandos até “resolve:” (pág. 1), antes de iniciar o bloco da Seção I.\n- Termine o bloco da “Seção VII — Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU controlar...” (pág. 5) e inicie um bloco próprio no Art. 18.\n- No Art. 9º (pág. 3), termine o bloco do caput (“Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:”) antes de “I - no grau ultrassecreto...” e inicie um bloco próprio no inciso I.\n- Termine o bloco do inciso II do Art. 12 (“II - grupo de pessoas que pode acessar a informação;”) antes de “III - termo final de restrição de acesso...” e inicie um bloco novo no inciso III (pág. 4).\n- Termine o bloco do inciso III do § 1º do Art. 17 (“III - a permanência das razões da classificação; e”) antes de “IV - a possibilidade de danos ou riscos...” e inicie um bloco novo no inciso IV (pág. 5).\n- Termine o bloco do inciso I do § 1º do Art. 19 (“I - têm o seu acesso restrito...”) antes de “II - podem ter autorizada sua divulgação...” e inicie um bloco novo no inciso II (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo5.json"
+  }
+]

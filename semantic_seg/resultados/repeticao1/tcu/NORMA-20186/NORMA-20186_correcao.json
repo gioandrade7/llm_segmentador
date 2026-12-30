@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 50,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo anterior a “Art. 1º Ao Tribunal de Contas da União compete...”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório que vai de “O TRIBUNAL DE CONTAS DA UNIÃO...” até “resolve:” ficou sem bloco; trata-se de texto documental anterior à primeira unidade."
+        },
+        {
+          "onde": "“Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:”, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 2º contém os incisos I, II, III e IV, embora cada inciso seja uma unidade hierárquica que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "“II - a requisição de serviços técnicos especializados...”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso II do art. 12 contém também “III - a contratação de especialistas.”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, imediatamente antes de “Art. 1º Ao Tribunal de Contas da União compete...”.\n- No art. 2º, encerre o bloco introdutório antes de “I - floresta pública:” (pág. 1) e inicie blocos próprios em cada inciso I, II, III e IV; o inciso IV começa por “IV - gestão direta:” e continua até a pág. 2.\n- No art. 12, pág. 5, termine o bloco de “II - a requisição de serviços técnicos especializados...” imediatamente antes de “III - a contratação de especialistas.” e inicie um bloco novo no inciso III."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20186/NORMA-20186_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 56,
+    "insights_aplicados": "- Inicie um bloco para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, imediatamente antes de “Art. 1º Ao Tribunal de Contas da União compete...”.\n- No art. 2º, encerre o bloco introdutório antes de “I - floresta pública:” (pág. 1) e inicie blocos próprios em cada inciso I, II, III e IV; o inciso IV começa por “IV - gestão direta:” e continua até a pág. 2.\n- No art. 12, pág. 5, termine o bloco de “II - a requisição de serviços técnicos especializados...” imediatamente antes de “III - a contratação de especialistas.” e inicie um bloco novo no inciso III.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20186/NORMA-20186_ciclo2.json"
+  }
+]

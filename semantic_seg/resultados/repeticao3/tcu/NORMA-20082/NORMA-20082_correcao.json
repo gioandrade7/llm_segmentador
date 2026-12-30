@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 38,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento ficou fora de qualquer bloco antes de “Seção I”."
+        },
+        {
+          "onde": "Art. 5º “Compete à Comissão de Jurisprudência:”, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém, sem blocos próprios, os incisos I a VIII, embora cada inciso romano inicie uma unidade."
+        },
+        {
+          "onde": "Inciso V “providenciar a indexação e a publicação das Súmulas aprovadas...”, pág. 2, do Art. 6º",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém também o inciso VI “assessorar a Comissão de Jurisprudência na organização e registro de suas reuniões.”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais, legais e regimentais... resolve:” (pág. 1), antes de iniciar o bloco de “Seção I”.\n- No Art. 5º “Compete à Comissão de Jurisprudência:” (págs. 1-2), termine o bloco do enunciado introdutório antes de “I - manter a atualização...” e inicie blocos separados em cada inciso I, II, III, IV, V, VI, VII e VIII.\n- No Art. 6º (pág. 2), termine o bloco do inciso “V - providenciar a indexação e a publicação das Súmulas aprovadas...” imediatamente antes de “VI - assessorar a Comissão de Jurisprudência na organização e registro de suas reuniões.” e inicie um bloco próprio no inciso VI."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20082/NORMA-20082_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais, legais e regimentais... resolve:” (pág. 1), antes de iniciar o bloco de “Seção I”.\n- No Art. 5º “Compete à Comissão de Jurisprudência:” (págs. 1-2), termine o bloco do enunciado introdutório antes de “I - manter a atualização...” e inicie blocos separados em cada inciso I, II, III, IV, V, VI, VII e VIII.\n- No Art. 6º (pág. 2), termine o bloco do inciso “V - providenciar a indexação e a publicação das Súmulas aprovadas...” imediatamente antes de “VI - assessorar a Comissão de Jurisprudência na organização e registro de suas reuniões.” e inicie um bloco próprio no inciso VI.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20082/NORMA-20082_ciclo2.json"
+  }
+]

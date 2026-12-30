@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 51,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - zelar pelo cumprimento das diretrizes e orientações do Comitê Gestor do Portal TCU`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV do Art. 7º contém também os incisos V a X, que são unidades próprias."
+        },
+        {
+          "onde": "`IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV do Art. 6º contém também os incisos V, VI e VII, que são unidades próprias."
+        },
+        {
+          "onde": "`O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das suas atribuições legais e regimentais`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O preâmbulo e os considerandos iniciais, até `resolve:`, ficaram fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 7º (pág. 3), termine o bloco do inciso `IV - zelar pelo cumprimento das diretrizes e orientações do Comitê Gestor do Portal TCU` antes de `V - decidir sobre publicações urgentes` e inicie blocos próprios para cada um dos incisos V, VI (`articular a definição de unidades gestoras`), VII (`aprovar atualizações no portal`), VIII (`autorizar alterações nas áreas de conteúdo`), IX (`analisar e decidir sobre o encaminhamento`) e X (`promover avaliação periódica`).\n- No Art. 6º (pág. 3), termine o bloco do inciso `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal` antes de `V - deliberar sobre a desativação` e inicie blocos próprios para os incisos V, VI (`deliberar sobre a retirada de conteúdos publicados`) e VII (`deliberar sobre casos omissos`).\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das suas atribuições legais e regimentais`, incluindo os considerandos até `resolve:`, antes do Art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- No Art. 7º (pág. 3), termine o bloco do inciso `IV - zelar pelo cumprimento das diretrizes e orientações do Comitê Gestor do Portal TCU` antes de `V - decidir sobre publicações urgentes` e inicie blocos próprios para cada um dos incisos V, VI (`articular a definição de unidades gestoras`), VII (`aprovar atualizações no portal`), VIII (`autorizar alterações nas áreas de conteúdo`), IX (`analisar e decidir sobre o encaminhamento`) e X (`promover avaliação periódica`).\n- No Art. 6º (pág. 3), termine o bloco do inciso `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal` antes de `V - deliberar sobre a desativação` e inicie blocos próprios para os incisos V, VI (`deliberar sobre a retirada de conteúdos publicados`) e VII (`deliberar sobre casos omissos`).\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das suas atribuições legais e regimentais`, incluindo os considerandos até `resolve:`, antes do Art. 1º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 61,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento, incluindo os considerandos e a fórmula \"resolve:\", ficou fora de qualquer bloco antes de \"CAPÍTULO I\"."
+        },
+        {
+          "onde": "Inciso \"VIII - selecionar as obras para as exposições;\", do Art. 8º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VIII contém também os incisos IX, X, XI, XII, XIII, XIV e XV do Art. 8º, sem cortes próprios."
+        },
+        {
+          "onde": "Inciso \"VII - zelar pela manutenção do Museu e pela preservação de seu patrimônio;\", do Art. 11, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado nesse inciso VII contém também os incisos VIII, IX, X, XI, XII e XIII do Art. 11, sem cortes próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais\" (pág. 1), incluindo os considerandos e \"resolve:\", e termine-o imediatamente antes de \"CAPÍTULO I\".\n- No Art. 8º (pág. 2), termine cada inciso e inicie um novo bloco em \"IX - definir a linguagem visual e estética\", \"X - redigir os textos críticos\", \"XI - orientar e acompanhar a execução\", \"XII - acompanhar o treinamento\", \"XIII - supervisionar as publicações\", \"XIV - indicar obras para integrar\" e \"XV - comparecer às reuniões\"; não mantenha esses incisos no bloco de \"VIII - selecionar as obras para as exposições\".\n- No Art. 11 (pág. 3), termine o bloco de \"VII - zelar pela manutenção do Museu\" antes de \"VIII - indicar obras para integrar\" e inicie blocos próprios também em \"IX - fiscalizar o uso do Museu\", \"X - representar o Museu\", \"XI - promover intercâmbio\", \"XII - gerenciar servidores\" e \"XIII - apresentar à Presidência\"."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19618/NORMA-19618_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Inicie um bloco para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais\" (pág. 1), incluindo os considerandos e \"resolve:\", e termine-o imediatamente antes de \"CAPÍTULO I\".\n- No Art. 8º (pág. 2), termine cada inciso e inicie um novo bloco em \"IX - definir a linguagem visual e estética\", \"X - redigir os textos críticos\", \"XI - orientar e acompanhar a execução\", \"XII - acompanhar o treinamento\", \"XIII - supervisionar as publicações\", \"XIV - indicar obras para integrar\" e \"XV - comparecer às reuniões\"; não mantenha esses incisos no bloco de \"VIII - selecionar as obras para as exposições\".\n- No Art. 11 (pág. 3), termine o bloco de \"VII - zelar pela manutenção do Museu\" antes de \"VIII - indicar obras para integrar\" e inicie blocos próprios também em \"IX - fiscalizar o uso do Museu\", \"X - representar o Museu\", \"XI - promover intercâmbio\", \"XII - gerenciar servidores\" e \"XIII - apresentar à Presidência\".",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19618/NORMA-19618_ciclo2.json"
+  }
+]

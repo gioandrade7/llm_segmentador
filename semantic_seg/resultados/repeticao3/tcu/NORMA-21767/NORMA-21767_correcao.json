@@ -1,0 +1,202 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 128,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de \"CAPÍTULO I — das disposições preliminares\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto inicial \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação da definição, \"ou deixar de cumprir obrigação acessória prevista no contrato;\", ficou fora do bloco do inciso VI."
+        },
+        {
+          "onde": "inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\", pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "A conjunção final \"e\" ficou fora do bloco do inciso I, embora seja continuação desse item."
+        },
+        {
+          "onde": "inciso III do Art. 4º, \"III - a estrita observância:\", pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas \"b) dos princípios do contraditório...\" e \"c) das vedações ao agente público...\" ficaram sem bloco próprio."
+        },
+        {
+          "onde": "inciso VI do Art. 5º, \"VI - não celebrar o contrato ou a ata de registro de preços\", pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos VII a XII do Art. 5º ficaram fora de blocos, apesar de cada um iniciar unidade própria."
+        },
+        {
+          "onde": "Seção II — \"Sanções\", pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção II contém também o Art. 6º, os incisos I a IV e o parágrafo único do Art. 6º, todos marcadores que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "inciso I do § 2º do Art. 7º, \"I - o licitante ou o contratado, por sua espontânea vontade\", pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também o inciso II do § 2º, \"II - a conduta praticada ser decorrente da apresentação de documentação\"."
+        },
+        {
+          "onde": "inciso VI do Art. 8º, \"VI - a implantação ou o aperfeiçoamento do programa de integridade\", pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o inciso VII, \"VII - a manutenção do emprego dos trabalhadores\"."
+        },
+        {
+          "onde": "inciso I do parágrafo único do Art. 11, \"I - de três a cinco anos\", pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os incisos II a VI do parágrafo único do Art. 11."
+        },
+        {
+          "onde": "inciso II do Art. 12, \"II - de quatro a seis anos\", pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III a V do Art. 12 ficaram fora de blocos, embora sejam unidades próprias."
+        },
+        {
+          "onde": "Seção II — \"Procedimento ordinário\", pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção II contém também o Art. 19, \"Art. 19. No procedimento ordinário\", que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "inciso I do Art. 33, \"I - reparação integral do dano causado à Administração Pública\", pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II a V do Art. 33 ficaram fora de blocos, apesar de cada inciso iniciar unidade própria."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; depois, inicie blocos distintos no Art. 6º, em cada inciso I a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- Termine o bloco do inciso I do § 2º do Art. 7º (pág. 4) antes de \"II - a conduta praticada ser decorrente\" e inicie um bloco novo nesse inciso II.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21767/NORMA-21767_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 150,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; depois, inicie blocos distintos no Art. 6º, em cada inciso I a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- Termine o bloco do inciso I do § 2º do Art. 7º (pág. 4) antes de \"II - a conduta praticada ser decorrente\" e inicie um bloco novo nesse inciso II.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 6º Serão aplicadas\" contém também o inciso \"I - advertência;\", que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 7º, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 7º A aplicação das sanções\" contém, sem cortes próprios, os incisos I, II e III e o marcador \"§ 1º Para os fins desta Portaria\"."
+        },
+        {
+          "onde": "§ 1º do Art. 7º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I, \"I - reincidência\", contém o início do inciso II, \"II - não atendimento às diligências destinadas a esclarecer ou a complementar a\"."
+        },
+        {
+          "onde": "inciso II do § 1º do Art. 7º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O trecho \"instrução do processo licitatório; e\" ficou fora de qualquer bloco, embora complete o inciso II."
+        },
+        {
+          "onde": "alínea b) do inciso II do Art. 18, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea \"b) por decisão judicial que inviabilize a conclusão da apuração administrativa.\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "CAPÍTULO IV, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"CAPÍTULO IV — DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" contém também \"Art. 31. Aplicam-se subsidiariamente\", que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- Termine o bloco do inciso I do § 2º do Art. 7º (pág. 4) antes de \"II - a conduta praticada ser decorrente\" e inicie um bloco novo nesse inciso II.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- No inciso II do Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21767/NORMA-21767_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 153,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- Termine o bloco do inciso I do § 2º do Art. 7º (pág. 4) antes de \"II - a conduta praticada ser decorrente\" e inicie um bloco novo nesse inciso II.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- No inciso II do Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 2º do Art. 7º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes\" contém também os incisos I e II, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 8º, inciso V, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\" não foi incluído em nenhum bloco."
+        },
+        {
+          "onde": "Art. 11, inciso V, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso \"V - de seis meses a um ano, na hipótese de não celebrar o contrato\" não foi incluído em nenhum bloco."
+        },
+        {
+          "onde": "Seção II — Procedimento ordinário, Art. 19, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção II contém o início do Art. 19, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- No § 2º do Art. 7º (pág. 4), termine o bloco do parágrafo antes de \"I - o licitante ou o contratado\" e inicie um bloco próprio nesse inciso; termine o bloco do inciso I antes de \"II - a conduta praticada ser decorrente\" e inicie outro bloco no inciso II.\n- No Art. 8º (pág. 4), inicie um bloco próprio no inciso V, \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\", entre os incisos IV e VI.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No Art. 11 (pág. 5), inicie um bloco próprio no inciso V, \"V - de seis meses a um ano, na hipótese de não celebrar o contrato ou a ata de registro de preços\", entre os incisos IV e VI.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- No inciso II do Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21767/NORMA-21767_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 153,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- No § 2º do Art. 7º (pág. 4), termine o bloco do parágrafo antes de \"I - o licitante ou o contratado\" e inicie um bloco próprio nesse inciso; termine o bloco do inciso I antes de \"II - a conduta praticada ser decorrente\" e inicie outro bloco no inciso II.\n- No Art. 8º (pág. 4), inicie um bloco próprio no inciso V, \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\", entre os incisos IV e VI.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No Art. 11 (pág. 5), inicie um bloco próprio no inciso V, \"V - de seis meses a um ano, na hipótese de não celebrar o contrato ou a ata de registro de preços\", entre os incisos IV e VI.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- No inciso II do Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Seção I — Disposições gerais e comuns`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco da seção contém também `Art. 13.` e os marcadores `§ 1º` e `§ 2º`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 20. A autoridade instrutora intimará`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém também `Parágrafo único. Extrapolado o prazo`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 21. Na hipótese de deferimento`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém também `§ 1º Decorrido o prazo`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- No § 2º do Art. 7º (pág. 4), termine o bloco do parágrafo antes de \"I - o licitante ou o contratado\" e inicie um bloco próprio nesse inciso; termine o bloco do inciso I antes de \"II - a conduta praticada ser decorrente\" e inicie outro bloco no inciso II.\n- No Art. 8º (pág. 4), inicie um bloco próprio no inciso V, \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\", entre os incisos IV e VI.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No Art. 11 (pág. 5), inicie um bloco próprio no inciso V, \"V - de seis meses a um ano, na hipótese de não celebrar o contrato ou a ata de registro de preços\", entre os incisos IV e VI.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- Na Seção I — \"Disposições gerais e comuns\" (pág. 6), termine o bloco da seção antes de \"Art. 13. O processo de responsabilização\"; inicie blocos distintos no Art. 13, em \"§ 1º A autuação do processo de responsabilização\" e em \"§ 2º O processo de responsabilização será conduzido\".\n- No Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No Art. 20 (pág. 7), termine o bloco do artigo antes de \"Parágrafo único. Extrapolado o prazo\" e inicie um bloco próprio no parágrafo único.\n- No Art. 21 (pág. 7), termine o bloco do artigo antes de \"§ 1º Decorrido o prazo\" e inicie um bloco próprio nesse parágrafo.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21767/NORMA-21767_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 156,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- Mantenha no bloco do inciso I do Art. 3º, \"I - garantir a adequada condução das licitações\" (pág. 2), a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º. Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- No § 2º do Art. 7º (pág. 4), termine o bloco do parágrafo antes de \"I - o licitante ou o contratado\" e inicie um bloco próprio nesse inciso; termine o bloco do inciso I antes de \"II - a conduta praticada ser decorrente\" e inicie outro bloco no inciso II.\n- No Art. 8º (pág. 4), inicie um bloco próprio no inciso V, \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\", entre os incisos IV e VI.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No Art. 11 (pág. 5), inicie um bloco próprio no inciso V, \"V - de seis meses a um ano, na hipótese de não celebrar o contrato ou a ata de registro de preços\", entre os incisos IV e VI.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- Na Seção I — \"Disposições gerais e comuns\" (pág. 6), termine o bloco da seção antes de \"Art. 13. O processo de responsabilização\"; inicie blocos distintos no Art. 13, em \"§ 1º A autuação do processo de responsabilização\" e em \"§ 2º O processo de responsabilização será conduzido\".\n- No Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No Art. 20 (pág. 7), termine o bloco do artigo antes de \"Parágrafo único. Extrapolado o prazo\" e inicie um bloco próprio no parágrafo único.\n- No Art. 21 (pág. 7), termine o bloco do artigo antes de \"§ 1º Decorrido o prazo\" e inicie um bloco próprio nesse parágrafo.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3º, inciso I, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso \"I - garantir a adequada condução das licitações e contratos administrativos, com o fito de contribuir para uma boa governança das contratações; e\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Seção II — Sanções e Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"Seção II — Sanções\" contém também o marcador e o texto inicial do \"Art. 6º Serão aplicadas ao responsável...\", que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" até \"resolve:\", antes de \"CAPÍTULO I — das disposições preliminares\".\n- Mantenha no bloco do inciso VI do Art. 2º, \"VI - dar causa à inexecução parcial do contrato\" (pág. 1), a continuação \"ou deixar de cumprir obrigação acessória prevista no contrato;\".\n- No Art. 3º (pág. 2), inicie um bloco próprio no inciso \"I - garantir a adequada condução das licitações e contratos administrativos\" e mantenha nele toda a redação até a conjunção final \"e\".\n- Após a alínea \"a) das fases do processo\" do inciso III do Art. 4º (pág. 3), inicie blocos distintos em \"b) dos princípios do contraditório e da ampla defesa; e\" e em \"c) das vedações ao agente público designado\".\n- Após o inciso VI do Art. 5º (pág. 3), inicie blocos distintos em cada um dos incisos VII, VIII, IX, X, XI e XII, de \"VII - ensejar o retardamento\" até \"XII - praticar ato lesivo\".\n- Termine o bloco de \"Seção II — Sanções\" (pág. 3) antes de \"Art. 6º Serão aplicadas\"; inicie um bloco no Art. 6º e outro no inciso \"I - advertência;\", além dos blocos distintos nos incisos II a IV e em \"Parágrafo único. A aplicação da sanção de declaração de inidoneidade\".\n- No Art. 7º (págs. 3-4), termine o bloco do artigo antes de \"I - danos causados à Administração Pública\" e inicie blocos distintos nos incisos I, II e III; termine o bloco do inciso III antes de \"§ 1º Para os fins desta Portaria\" e inicie um bloco próprio nesse parágrafo.\n- No § 1º do Art. 7º (pág. 4), termine o bloco do inciso I, \"I - reincidência\", antes de \"II - não atendimento às diligências\"; inicie um bloco novo no inciso II e mantenha nele a continuação \"instrução do processo licitatório; e\".\n- No § 2º do Art. 7º (pág. 4), termine o bloco do parágrafo antes de \"I - o licitante ou o contratado\" e inicie um bloco próprio nesse inciso; termine o bloco do inciso I antes de \"II - a conduta praticada ser decorrente\" e inicie outro bloco no inciso II.\n- No Art. 8º (pág. 4), inicie um bloco próprio no inciso V, \"V - o caráter pedagógico da sanção e o respectivo impacto positivo sobre licitações e contratações futuras;\", entre os incisos IV e VI.\n- Termine o bloco do inciso VI do Art. 8º (pág. 4) antes de \"VII - a manutenção do emprego dos trabalhadores\" e inicie um bloco novo nesse inciso VII.\n- No Art. 11 (pág. 5), inicie um bloco próprio no inciso V, \"V - de seis meses a um ano, na hipótese de não celebrar o contrato ou a ata de registro de preços\", entre os incisos IV e VI.\n- No parágrafo único do Art. 11 (pág. 5), inicie blocos distintos nos incisos II, III, IV, V e VI, de \"II - de quatro a seis anos\" até \"VI - de três a cinco anos\", sem mantê-los no bloco do inciso I.\n- Após o inciso II do Art. 12, \"II - de quatro a seis anos\" (pág. 6), inicie blocos distintos em \"III - de três a quatro anos\", \"IV - de três a cinco anos\" e \"V - de quatro a seis anos\".\n- Na Seção I — \"Disposições gerais e comuns\" (pág. 6), termine o bloco da seção antes de \"Art. 13. O processo de responsabilização\"; inicie blocos distintos no Art. 13, em \"§ 1º A autuação do processo de responsabilização\" e em \"§ 2º O processo de responsabilização será conduzido\".\n- No Art. 18 (pág. 7), termine o bloco da alínea \"a) pela celebração de acordo de leniência\" antes de \"b) por decisão judicial que inviabilize\" e inicie um bloco próprio na alínea b).\n- Termine o bloco de \"Seção II — Procedimento ordinário\" (pág. 7) antes de \"Art. 19. No procedimento ordinário\" e inicie um bloco novo no Art. 19.\n- No Art. 20 (pág. 7), termine o bloco do artigo antes de \"Parágrafo único. Extrapolado o prazo\" e inicie um bloco próprio no parágrafo único.\n- No Art. 21 (pág. 7), termine o bloco do artigo antes de \"§ 1º Decorrido o prazo\" e inicie um bloco próprio nesse parágrafo.\n- No CAPÍTULO IV — \"DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\" (pág. 8), termine o bloco do capítulo antes de \"Art. 31. Aplicam-se subsidiariamente\" e inicie um bloco próprio no Art. 31.\n- Após o inciso I do Art. 33 (pág. 9), inicie blocos distintos nos incisos II, III, IV e V, de \"II - pagamento da multa\" até \"V - análise jurídica prévia\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21767/NORMA-21767_ciclo5.json"
+  }
+]

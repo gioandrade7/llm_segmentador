@@ -1,0 +1,55 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 50,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência... resolve:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento, anterior ao CAPÍTULO I, ficou fora de qualquer bloco; não é ruído de página."
+        },
+        {
+          "onde": "Inciso \"V) - Divisão de Pesquisa e Publicações;\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém também as alíneas \"a) Serviço de Desenvolvimento de Pesquisa;\", \"b) Serviço de Administração de Pesquisa;\" e \"c) Serviço de Editoração e Publicações\", que são unidades hierárquicas próprias."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência\" e termina em \"resolve:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- Termine o bloco de \"V) - Divisão de Pesquisa e Publicações;\" imediatamente antes de \"a) Serviço de Desenvolvimento de Pesquisa;\" (pág. 1) e inicie blocos próprios para cada uma das alíneas a), b) e c)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência\" e termina em \"resolve:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- Termine o bloco de \"V) - Divisão de Pesquisa e Publicações;\" imediatamente antes de \"a) Serviço de Desenvolvimento de Pesquisa;\" (pág. 1) e inicie blocos próprios para cada uma das alíneas a), b) e c).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 7º Para o desempenho de suas funções e atividades...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 7º contém também o inciso `I - Programa de Treinamento e Qualificação - PTQ`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência\" e termina em \"resolve:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- Termine o bloco de \"V) - Divisão de Pesquisa e Publicações;\" imediatamente antes de \"a) Serviço de Desenvolvimento de Pesquisa;\" (pág. 1) e inicie blocos próprios para cada uma das alíneas a), b) e c).\n- Termine o bloco de \"Art. 7º Para o desempenho de suas funções e atividades, o Instituto manterá regularmente os seguintes programas:\" imediatamente antes de \"I - Programa de Treinamento e Qualificação - PTQ\" (pág. 2) e inicie um bloco próprio para esse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que abre com \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência\" e termina em \"resolve:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- Termine o bloco de \"V) - Divisão de Pesquisa e Publicações;\" imediatamente antes de \"a) Serviço de Desenvolvimento de Pesquisa;\" (pág. 1) e inicie blocos próprios para cada uma das alíneas a), b) e c).\n- Termine o bloco de \"Art. 7º Para o desempenho de suas funções e atividades, o Instituto manterá regularmente os seguintes programas:\" imediatamente antes de \"I - Programa de Treinamento e Qualificação - PTQ\" (pág. 2) e inicie um bloco próprio para esse inciso.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo3.json"
+  }
+]

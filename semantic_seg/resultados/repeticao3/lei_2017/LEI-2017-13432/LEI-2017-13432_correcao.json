@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 42,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 11. São deveres do detetive particular:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 11 engloba, sem blocos próprios, os incisos I a VII, iniciados por `I - preservar o sigilo das fontes de informação;` e terminados por `VII - prestar contas ao cliente.`"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Art. 11. São deveres do detetive particular:` antes de `I - preservar o sigilo das fontes de informação;` e inicie blocos próprios em cada inciso I, II, III, IV, V, VI e VII desse artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Art. 11. São deveres do detetive particular:` antes de `I - preservar o sigilo das fontes de informação;` e inicie blocos próprios em cada inciso I, II, III, IV, V, VI e VII desse artigo.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo2.json"
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 31,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o preâmbulo que antecede o Art. 1º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 11. Quando não for apurada qualquer falha ou irregularidade...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 11 contém também o `Parágrafo Único. Ao final do semestre...`, que deve constituir bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições legais e regimentais...` (pág. 1), antes do bloco de `Art. 1º`.\n- Termine o bloco de `Art. 11. Quando não for apurada qualquer falha ou irregularidade...` imediatamente antes de `Parágrafo Único. Ao final do semestre...` (pág. 2) e inicie um bloco próprio para esse Parágrafo Único."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20633/NORMA-20633_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 30,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições legais e regimentais...` (pág. 1), antes do bloco de `Art. 1º`.\n- Termine o bloco de `Art. 11. Quando não for apurada qualquer falha ou irregularidade...` imediatamente antes de `Parágrafo Único. Ao final do semestre...` (pág. 2) e inicie um bloco próprio para esse Parágrafo Único.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - se os atos de que resultam receita e despesa...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso I do Parágrafo Único do Art. 5º contém também os incisos II, III e IV, que são unidades irmãs e deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Parágrafo Único do `Art. 5º A Auditoria far-se-á...`, pág. 1, termine o bloco de `I - se os atos de que resultam receita e despesa...` antes de `II - a exatidão dos registros contábeis...` e inicie blocos próprios em `II`, `III - o preenchimento correto...` e `IV - se a aplicação dos recursos...`.\n- Crie um bloco para o preâmbulo iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições legais e regimentais...` (pág. 1), antes do bloco de `Art. 1º`.\n- Termine o bloco de `Art. 11. Quando não for apurada qualquer falha ou irregularidade...` imediatamente antes de `Parágrafo Único. Ao final do semestre...` (pág. 2) e inicie um bloco próprio para esse Parágrafo Único."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20633/NORMA-20633_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 33,
+    "insights_aplicados": "- No Parágrafo Único do `Art. 5º A Auditoria far-se-á...`, pág. 1, termine o bloco de `I - se os atos de que resultam receita e despesa...` antes de `II - a exatidão dos registros contábeis...` e inicie blocos próprios em `II`, `III - o preenchimento correto...` e `IV - se a aplicação dos recursos...`.\n- Crie um bloco para o preâmbulo iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições legais e regimentais...` (pág. 1), antes do bloco de `Art. 1º`.\n- Termine o bloco de `Art. 11. Quando não for apurada qualquer falha ou irregularidade...` imediatamente antes de `Parágrafo Único. Ao final do semestre...` (pág. 2) e inicie um bloco próprio para esse Parágrafo Único.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- No Parágrafo Único do `Art. 5º A Auditoria far-se-á...`, pág. 1, termine o bloco de `I - se os atos de que resultam receita e despesa...` antes de `II - a exatidão dos registros contábeis...` e inicie blocos próprios em `II`, `III - o preenchimento correto...` e `IV - se a aplicação dos recursos...`.\n- Crie um bloco para o preâmbulo iniciado por `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições legais e regimentais...` (pág. 1), antes do bloco de `Art. 1º`.\n- Termine o bloco de `Art. 11. Quando não for apurada qualquer falha ou irregularidade...` imediatamente antes de `Parágrafo Único. Ao final do semestre...` (pág. 2) e inicie um bloco próprio para esse Parágrafo Único."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20633/NORMA-20633_ciclo3.json"
+  }
+]

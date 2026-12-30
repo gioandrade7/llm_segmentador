@@ -1,0 +1,163 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 142,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "todo o texto introdutório anterior ao Art. 1º, incluindo os considerandos e “resolve:”, ficou sem bloco."
+        },
+        {
+          "onde": "Art. 3º, inciso XIII “XIII-desenvolver outras atividades inerentes à sua finalidade.”, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso XIII ficou sem bloco após o inciso XII."
+        },
+        {
+          "onde": "Art. 4º, incisos III a V, iniciados por “III - avaliar...”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também os incisos III, IV e V, sem cortes próprios."
+        },
+        {
+          "onde": "Art. 4º, incisos X e XI, iniciados por “X - manifestar-se...”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos X e XI ficaram sem bloco após o inciso IX."
+        },
+        {
+          "onde": "Art. 6º, incisos XX a XXIV, iniciados por “XX - participar...”, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos XX, XXI, XXII, XXIII e XXIV ficaram sem bloco após o inciso XIX."
+        },
+        {
+          "onde": "Art. 7º, inciso I “I - assegurar a definição...”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 7º contém os incisos I a VI, que deveriam iniciar blocos individuais."
+        },
+        {
+          "onde": "Art. 8º, inciso II “II - levantar, documentar e gerenciar regras de negócio...”, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II ficou sem bloco entre os incisos I e III."
+        },
+        {
+          "onde": "Art. 8º, inciso II “II - levantar, documentar e gerenciar regras de negócio...”, pág. 6",
+          "tipo": "ancora",
+          "descricao": "há um bloco devolvido, mas não localizado, cuja âncora final contém “formatização, infraestrutura e interoperabilidade”, texto divergente do documento, que traz “segurança, infraestrutura e interoperabilidade”."
+        },
+        {
+          "onde": "Art. 12, § 2º, inciso IV “IV - definir guias de estilo...”, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também o inciso IV."
+        },
+        {
+          "onde": "Art. 13, inciso V “V - zelar pela organização...”, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também os incisos V e VI."
+        },
+        {
+          "onde": "Art. 14, inciso I “I - elaborar e administrar...”, pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 14 contém o inciso I, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 14, incisos V a VIII, iniciados por “V - elaborar e manter registro centralizado...”, pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também os incisos V, VI, VII e VIII."
+        },
+        {
+          "onde": "Art. 15, incisos VIII a X, iniciados por “VIII - desenvolver estudos e pesquisas...”, pág. 10",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também os incisos VIII, IX e X."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- Para o Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-6257/NORMA-6257_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 155,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- Para o Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 5º, inciso II, alíneas b) e c), pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas “b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)” e “c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)” ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 5º, inciso III, alíneas a) a d), pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “III - Diretoria de Arquitetura da Informação e de Soluções Especializadas (Disesp)” contém, sem cortes próprios, as alíneas a), b), c) e d)."
+        },
+        {
+          "onde": "Art. 11, § 1º, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém também o marcador e o texto do § 1º, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 12, inciso III, § 1º, § 2º e § 2º, incisos I a III, pág. 8",
+          "tipo": "sem_bloco",
+          "descricao": "Após o inciso III, ficaram fora de qualquer bloco os incisos IV a VI do caput, os §§ 1º e 2º e os incisos I a III do § 2º."
+        },
+        {
+          "onde": "Art. 18, inciso IV e inciso V, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IV contém também o inciso V, cujo marcador aparece na continuidade da mesma linha e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 5º, inciso II (pág. 3), crie blocos próprios para as alíneas “b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)” e “c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)”, após a alínea a).\n- No Art. 5º, inciso III (pág. 3), termine o bloco do inciso antes de “a) Serviço de Soluções de Suporte a Decisão e Inteligência (Sedin)” e inicie blocos próprios em cada alínea a) a d), até “d) Serviço de Integração e Métricas de Sistemas (Seint)”.\n- No Art. 12 (pág. 8), crie blocos próprios para os incisos IV a VI do caput, iniciados em “IV - indexação, pesquisa textual e mineração de textos”, “V - gerenciamento de identidade e acesso...” e “VI - soluções de TI estruturantes”; crie também blocos próprios para “§1º O gerenciamento de acesso...”, “§2º Em complemento ao disposto...” e para os incisos I a III do § 2º.\n- No Art. 11 (pág. 7), termine o bloco do artigo imediatamente antes de “§1º As competências descritas nos incisos II, IV, V, IX, X e XI...” e inicie um bloco próprio nesse parágrafo.\n- No Art. 18 (pág. 11), termine o bloco do inciso IV antes de “V - promover a articulação e o bom relacionamento...” e inicie um bloco próprio no inciso V, ainda que o marcador esteja na mesma linha do texto anterior.\n- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- Para o Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-6257/NORMA-6257_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 160,
+    "insights_aplicados": "- No Art. 5º, inciso II (pág. 3), crie blocos próprios para as alíneas “b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)” e “c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)”, após a alínea a).\n- No Art. 5º, inciso III (pág. 3), termine o bloco do inciso antes de “a) Serviço de Soluções de Suporte a Decisão e Inteligência (Sedin)” e inicie blocos próprios em cada alínea a) a d), até “d) Serviço de Integração e Métricas de Sistemas (Seint)”.\n- No Art. 12 (pág. 8), crie blocos próprios para os incisos IV a VI do caput, iniciados em “IV - indexação, pesquisa textual e mineração de textos”, “V - gerenciamento de identidade e acesso...” e “VI - soluções de TI estruturantes”; crie também blocos próprios para “§1º O gerenciamento de acesso...”, “§2º Em complemento ao disposto...” e para os incisos I a III do § 2º.\n- No Art. 11 (pág. 7), termine o bloco do artigo imediatamente antes de “§1º As competências descritas nos incisos II, IV, V, IX, X e XI...” e inicie um bloco próprio nesse parágrafo.\n- No Art. 18 (pág. 11), termine o bloco do inciso IV antes de “V - promover a articulação e o bom relacionamento...” e inicie um bloco próprio no inciso V, ainda que o marcador esteja na mesma linha do texto anterior.\n- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- Para o Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 4º, inciso VI, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em “VI - realizar os testes necessários...” contém também o inciso VII - efetuar a manutenção de soluções de tecnologia da informação.”"
+        },
+        {
+          "onde": "Art. 8º, inciso XV, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em “XV - manifestar-se quanto aos aspectos técnicos...” contém também “Parágrafo único. No desempenho das competências...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 10, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em “Art. 10. A área de atuação do Serviço de Soluções de Suporte a Decisão e Inteligência...” contém os incisos I a III e o Parágrafo único, todos marcadores de unidades que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 15, pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em “Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria:” contém também os incisos I a V, sem blocos próprios para essas unidades."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 7), termine o bloco do artigo antes de “I - soluções de informações gerenciais;” e inicie blocos próprios em cada inciso I a III; termine o bloco do inciso III antes de “Parágrafo único. Em complemento ao disposto nos arts. 6º e 8º desta Portaria...” e inicie bloco próprio nesse parágrafo.\n- No Art. 15 (pág. 9), termine o bloco do artigo antes de “I - apoiar as subunidades da STI e da Setic na consolidação...” e inicie blocos próprios em cada inciso I a V, incluindo “V - apoiar as subunidades da STI e da Setic no planejamento...”.\n- No Art. 5º, inciso II (pág. 3), crie blocos próprios para as alíneas “b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)” e “c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)”, após a alínea a).\n- No Art. 5º, inciso III (pág. 3), termine o bloco do inciso antes de “a) Serviço de Soluções de Suporte a Decisão e Inteligência (Sedin)” e inicie blocos próprios em cada alínea a) a d), até “d) Serviço de Integração e Métricas de Sistemas (Seint)”.\n- No Art. 12 (pág. 8), crie blocos próprios para os incisos IV a VI do caput, iniciados em “IV - indexação, pesquisa textual e mineração de textos”, “V - gerenciamento de identidade e acesso...” e “VI - soluções de TI estruturantes”; crie também blocos próprios para “§1º O gerenciamento de acesso...”, “§2º Em complemento ao disposto...” e para os incisos I a III do § 2º.\n- No Art. 11 (pág. 7), termine o bloco do artigo imediatamente antes de “§1º As competências descritas nos incisos II, IV, V, IX, X e XI...” e inicie um bloco próprio nesse parágrafo.\n- No Art. 18 (pág. 11), termine o bloco do inciso IV antes de “V - promover a articulação e o bom relacionamento...” e inicie um bloco próprio no inciso V, ainda que o marcador esteja na mesma linha do texto anterior.\n- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 4º (pág. 2), termine o bloco do inciso “VI - realizar os testes necessários...” imediatamente antes de “VII - efetuar a manutenção de soluções de tecnologia da informação...” e inicie bloco próprio no inciso VII.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- No Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”.\n- No Art. 8º (pág. 7), termine o bloco do inciso XV imediatamente antes de “Parágrafo único. No desempenho das competências descritas nos incisos I a XI deste artigo...” e inicie bloco próprio nesse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-6257/NORMA-6257_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 171,
+    "insights_aplicados": "- No Art. 10 (pág. 7), termine o bloco do artigo antes de “I - soluções de informações gerenciais;” e inicie blocos próprios em cada inciso I a III; termine o bloco do inciso III antes de “Parágrafo único. Em complemento ao disposto nos arts. 6º e 8º desta Portaria...” e inicie bloco próprio nesse parágrafo.\n- No Art. 15 (pág. 9), termine o bloco do artigo antes de “I - apoiar as subunidades da STI e da Setic na consolidação...” e inicie blocos próprios em cada inciso I a V, incluindo “V - apoiar as subunidades da STI e da Setic no planejamento...”.\n- No Art. 5º, inciso II (pág. 3), crie blocos próprios para as alíneas “b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)” e “c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)”, após a alínea a).\n- No Art. 5º, inciso III (pág. 3), termine o bloco do inciso antes de “a) Serviço de Soluções de Suporte a Decisão e Inteligência (Sedin)” e inicie blocos próprios em cada alínea a) a d), até “d) Serviço de Integração e Métricas de Sistemas (Seint)”.\n- No Art. 12 (pág. 8), crie blocos próprios para os incisos IV a VI do caput, iniciados em “IV - indexação, pesquisa textual e mineração de textos”, “V - gerenciamento de identidade e acesso...” e “VI - soluções de TI estruturantes”; crie também blocos próprios para “§1º O gerenciamento de acesso...”, “§2º Em complemento ao disposto...” e para os incisos I a III do § 2º.\n- No Art. 11 (pág. 7), termine o bloco do artigo imediatamente antes de “§1º As competências descritas nos incisos II, IV, V, IX, X e XI...” e inicie um bloco próprio nesse parágrafo.\n- No Art. 18 (pág. 11), termine o bloco do inciso IV antes de “V - promover a articulação e o bom relacionamento...” e inicie um bloco próprio no inciso V, ainda que o marcador esteja na mesma linha do texto anterior.\n- Crie um bloco para o preâmbulo da pág. 1, desde “O SECRETÁRIO DE SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO” até “resolve:”, antes do Art. 1º.\n- No Art. 7º (pág. 5), termine o bloco do artigo antes de “I - assegurar a definição e a implementação...” e inicie blocos separados em cada inciso I a VI.\n- No Art. 14 (pág. 9), termine o bloco do artigo antes de “I - elaborar e administrar...” e inicie um bloco próprio nesse inciso; termine também cada inciso IV, V, VI e VII antes do marcador do inciso seguinte, criando blocos próprios para V a VIII.\n- No Art. 4º (pág. 2), termine cada inciso II, III e IV antes do marcador seguinte e inicie blocos próprios em “III - avaliar...”, “IV - negociar...” e “V - prover...”.\n- No Art. 4º (pág. 2), termine o bloco do inciso “VI - realizar os testes necessários...” imediatamente antes de “VII - efetuar a manutenção de soluções de tecnologia da informação...” e inicie bloco próprio no inciso VII.\n- No Art. 12, § 2º (pág. 8), termine o inciso III antes de “IV - definir guias de estilo...” e inicie um bloco novo no inciso IV.\n- No Art. 13 (pág. 8), termine os incisos IV e V antes dos marcadores seguintes e inicie blocos próprios em “V - zelar pela organização...” e “VI - apoiar a equipe de desenvolvimento...”.\n- No Art. 15 (pág. 10), termine os incisos VII, VIII e IX antes dos marcadores seguintes e inicie blocos próprios em “VIII - desenvolver estudos e pesquisas...”, “IX - apoiar os servidores...” e “X - promover a adoção...”.\n- Crie blocos próprios para os incisos sem bloco: Art. 3º, XIII “XIII-desenvolver outras atividades...” (pág. 2); Art. 4º, X “X - manifestar-se...” e XI “XI-desenvolver...” (pág. 3); Art. 6º, XX a XXIV, a partir de “XX - participar...” (pág. 5); e Art. 8º, II “II - levantar, documentar e gerenciar regras de negócio...” (pág. 6).\n- No Art. 8º, inciso II (pág. 6), use como âncora o texto efetivamente presente “II - levantar, documentar e gerenciar regras de negócio e requisitos de soluções de tecnologia da informação, inclusive no que se refere aos aspectos de segurança, infraestrutura e interoperabilidade;”; não use a variante inexistente com “formatização”.\n- No Art. 8º (pág. 7), termine o bloco do inciso XV imediatamente antes de “Parágrafo único. No desempenho das competências descritas nos incisos I a XI deste artigo...” e inicie bloco próprio nesse parágrafo.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-6257/NORMA-6257_ciclo4.json"
+  }
+]

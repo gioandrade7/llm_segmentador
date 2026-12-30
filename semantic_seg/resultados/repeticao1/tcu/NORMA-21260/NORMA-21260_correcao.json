@@ -1,0 +1,157 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO\" e encerrado em \"RESOLVE:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o texto introdutório do documento, anterior ao CAPÍTULO I, ficou sem bloco."
+        },
+        {
+          "onde": "`VII - efeitos generalizados:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também as alíneas `a) os que não estão restritos...` e `b) se estiverem restritos...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "após a alínea `b) quantitativa, considerando sua magnitude...`, págs. 1-2",
+          "tipo": "sem_bloco",
+          "descricao": "o conector `ou,` ficou sem bloco, e os incisos `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` também ficaram sem bloco."
+        },
+        {
+          "onde": "`§ 1º Na hipótese prevista no caput...`, págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 1º do Art. 4º contém também o `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...`."
+        },
+        {
+          "onde": "`Art. 12. Para a emissão da conclusão do parecer prévio...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 12 contém também os incisos `I - os balanços gerais da União;` e `II - a execução orçamentária e a gestão dos recursos públicos federais.`"
+        },
+        {
+          "onde": "`§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 1º do Art. 13 contém também os incisos `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e `II - não tendo sido obtida evidência adequada e suficiente...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições\" e termina em \"RESOLVE:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- No inciso `VII - efeitos generalizados:` (pág. 2), termine o bloco antes de cada alínea `a) os que não estão restritos...` e `b) se estiverem restritos...`, iniciando um bloco próprio para cada alínea.\n- Inclua o conector `ou,` (pág. 2) no fim do bloco da alínea `b) quantitativa, considerando sua magnitude...`; depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21260/NORMA-21260_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições\" e termina em \"RESOLVE:\" (pág. 1), antes de iniciar o bloco de \"CAPÍTULO I\".\n- No inciso `VII - efeitos generalizados:` (pág. 2), termine o bloco antes de cada alínea `a) os que não estão restritos...` e `b) se estiverem restritos...`, iniciando um bloco próprio para cada alínea.\n- Inclua o conector `ou,` (pág. 2) no fim do bloco da alínea `b) quantitativa, considerando sua magnitude...`; depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Alínea `a) os que não estão restritos...`, no inciso `VII - efeitos generalizados:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado na alínea `a)` contém também a alínea irmã `b) se estiverem restritos...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:`, Art. 14, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém os incisos `I - impropriedades;`, `II - irregularidades...` e `III - distorção materialmente relevante...`, sem blocos próprios para esses marcadores."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `VII - efeitos generalizados:` (pág. 2), mantenha um bloco próprio para a alínea `a) os que não estão restritos...` e termine-o imediatamente antes de `b) se estiverem restritos...`; inicie um bloco próprio na alínea `b)` e outro na alínea `c) são fundamentais...`.\n- Inclua o conector `ou,` (pág. 2) no fim do bloco da alínea `b) quantitativa, considerando sua magnitude...`; depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21260/NORMA-21260_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 72,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `VII - efeitos generalizados:` (pág. 2), mantenha um bloco próprio para a alínea `a) os que não estão restritos...` e termine-o imediatamente antes de `b) se estiverem restritos...`; inicie um bloco próprio na alínea `b)` e outro na alínea `c) são fundamentais...`.\n- Inclua o conector `ou,` (pág. 2) no fim do bloco da alínea `b) quantitativa, considerando sua magnitude...`; depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - materialidade: ...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém as alíneas `a) qualitativa, baseado na sua natureza; ou,` e `b) quantitativa, considerando sua magnitude...`, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "`III - embasamento para a opinião sobre a execução orçamentária...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do art. 7º contém também os incisos `IV - embasamento para a opinião sobre os balanços gerais da União;` e `V - monitoramento das deliberações...`, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "`VI - inobservância dos princípios e regras constitucionais...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI do § 2º do art. 14 contém as alíneas `a) aos limites ou condições...` e `b) ao atingimento das metas fiscais...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea c) do inciso VI do § 2º do art. 14 não foi incluída em nenhum bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `III - materialidade: aspecto utilizado para determinar...` (pág. 1), termine o bloco do inciso antes de `a) qualitativa, baseado na sua natureza; ou,`; inicie um bloco próprio nessa alínea e outro em `b) quantitativa, considerando sua magnitude...`, incluindo o conector `ou,` no fim do bloco da alínea b).\n- No inciso `VII - efeitos generalizados:` (pág. 2), mantenha um bloco próprio para a alínea `a) os que não estão restritos...` e termine-o imediatamente antes de `b) se estiverem restritos...`; inicie um bloco próprio na alínea `b)` e outro na alínea `c) são fundamentais...`.\n- Depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No art. 7º, após `III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais;` (pág. 3), termine o bloco desse inciso e inicie blocos próprios em `IV - embasamento para a opinião sobre os balanços gerais da União;` e em `V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores.`\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.\n- No `VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:` do § 2º do Art. 14 (pág. 5), termine o bloco do inciso antes de cada alínea e inicie blocos próprios em `a) aos limites ou condições...`, `b) ao atingimento das metas fiscais...` e `c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21260/NORMA-21260_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 73,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `III - materialidade: aspecto utilizado para determinar...` (pág. 1), termine o bloco do inciso antes de `a) qualitativa, baseado na sua natureza; ou,`; inicie um bloco próprio nessa alínea e outro em `b) quantitativa, considerando sua magnitude...`, incluindo o conector `ou,` no fim do bloco da alínea b).\n- No inciso `VII - efeitos generalizados:` (pág. 2), mantenha um bloco próprio para a alínea `a) os que não estão restritos...` e termine-o imediatamente antes de `b) se estiverem restritos...`; inicie um bloco próprio na alínea `b)` e outro na alínea `c) são fundamentais...`.\n- Depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No art. 7º, após `III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais;` (pág. 3), termine o bloco desse inciso e inicie blocos próprios em `IV - embasamento para a opinião sobre os balanços gerais da União;` e em `V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores.`\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.\n- No `VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:` do § 2º do Art. 14 (pág. 5), termine o bloco do inciso antes de cada alínea e inicie blocos próprios em `a) aos limites ou condições...`, `b) ao atingimento das metas fiscais...` e `c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VII - efeitos generalizados:` e `a) os que não estão restritos...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VII contém o início da alínea `a) os que não estão restritos...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`a) os que não estão restritos a elementos, contas ou itens específicos...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O trecho `itens específicos das demonstrações financeiras ou a operações isoladas da execução orçamentária e gestão dos recursos públicos; ou,` ficou fora de qualquer bloco, embora integre a alínea a)."
+        },
+        {
+          "onde": "`CAPÍTULO V — DA FORMA DE DELIBERAÇÃO` e `Art. 15. A deliberação do Tribunal...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no CAPÍTULO V contém também o marcador e o texto do Art. 15, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `III - materialidade: aspecto utilizado para determinar...` (pág. 1), termine o bloco do inciso antes de `a) qualitativa, baseado na sua natureza; ou,`; inicie um bloco próprio nessa alínea e outro em `b) quantitativa, considerando sua magnitude...`, incluindo o conector `ou,` no fim do bloco da alínea b).\n- No inciso `VII - efeitos generalizados:` (pág. 2), termine o bloco do inciso imediatamente antes de `a) os que não estão restritos a elementos, contas ou itens específicos...`; inicie um bloco próprio em `a)` e mantenha nele todo o texto até imediatamente antes de `b) se estiverem restritos...`, inclusive `itens específicos das demonstrações financeiras ou a operações isoladas da execução orçamentária e gestão dos recursos públicos; ou,`. Inicie também blocos próprios em `b) se estiverem restritos...` e em `c) são fundamentais...`.\n- Depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No art. 7º, após `III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais;` (pág. 3), termine o bloco desse inciso e inicie blocos próprios em `IV - embasamento para a opinião sobre os balanços gerais da União;` e em `V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores.`\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.\n- No `VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:` do § 2º do Art. 14 (pág. 5), termine o bloco do inciso antes de cada alínea e inicie blocos próprios em `a) aos limites ou condições...`, `b) ao atingimento das metas fiscais...` e `c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`.\n- No `CAPÍTULO V — DA FORMA DE DELIBERAÇÃO` (pág. 5), termine o bloco do capítulo imediatamente antes de `Art. 15. A deliberação do Tribunal no processo de apreciação das contas do Presidente da República...` e inicie um bloco próprio nesse artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21260/NORMA-21260_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `III - materialidade: aspecto utilizado para determinar...` (pág. 1), termine o bloco do inciso antes de `a) qualitativa, baseado na sua natureza; ou,`; inicie um bloco próprio nessa alínea e outro em `b) quantitativa, considerando sua magnitude...`, incluindo o conector `ou,` no fim do bloco da alínea b).\n- No inciso `VII - efeitos generalizados:` (pág. 2), termine o bloco do inciso imediatamente antes de `a) os que não estão restritos a elementos, contas ou itens específicos...`; inicie um bloco próprio em `a)` e mantenha nele todo o texto até imediatamente antes de `b) se estiverem restritos...`, inclusive `itens específicos das demonstrações financeiras ou a operações isoladas da execução orçamentária e gestão dos recursos públicos; ou,`. Inicie também blocos próprios em `b) se estiverem restritos...` e em `c) são fundamentais...`.\n- Depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No art. 7º, após `III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais;` (pág. 3), termine o bloco desse inciso e inicie blocos próprios em `IV - embasamento para a opinião sobre os balanços gerais da União;` e em `V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores.`\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente...` e inicie outro bloco em `II - não tendo sido obtida evidência adequada e suficiente...`.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.\n- No `VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:` do § 2º do Art. 14 (pág. 5), termine o bloco do inciso antes de cada alínea e inicie blocos próprios em `a) aos limites ou condições...`, `b) ao atingimento das metas fiscais...` e `c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`.\n- No `CAPÍTULO V — DA FORMA DE DELIBERAÇÃO` (pág. 5), termine o bloco do capítulo imediatamente antes de `Art. 15. A deliberação do Tribunal no processo de apreciação das contas do Presidente da República...` e inicie um bloco próprio nesse artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 1º A Unidade Técnica especializada manifestar-se-á...`, Art. 3º, págs. 2–3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no § 1º do Art. 3º contém também o `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar...`, o `Art. 4º Identificados no relatório preliminar...` e o `§ 1º Na hipótese prevista no caput...`, que são unidades autônomas."
+        },
+        {
+          "onde": "`I - tendo sido obtida evidência de auditoria adequada e suficiente...`, § 1º do Art. 13, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso I está fora de qualquer bloco, embora seja uma unidade hierárquica que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`I - tendo sido obtida evidência de auditoria adequada e suficiente...`, § 1º do Art. 13, pág. 4",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco com essa âncora, mas ela não foi localizada no texto segmentado; o trecho correspondente ficou sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições` e termina em `RESOLVE:` (pág. 1), antes de iniciar o bloco de `CAPÍTULO I`.\n- No inciso `III - materialidade: aspecto utilizado para determinar...` (pág. 1), termine o bloco do inciso antes de `a) qualitativa, baseado na sua natureza; ou,`; inicie um bloco próprio nessa alínea e outro em `b) quantitativa, considerando sua magnitude...`, incluindo o conector `ou,` no fim do bloco da alínea b).\n- No inciso `VII - efeitos generalizados:` (pág. 2), termine o bloco do inciso imediatamente antes de `a) os que não estão restritos a elementos, contas ou itens específicos...`; inicie um bloco próprio em `a)` e mantenha nele todo o texto até imediatamente antes de `b) se estiverem restritos...`, inclusive `itens específicos das demonstrações financeiras ou a operações isoladas da execução orçamentária e gestão dos recursos públicos; ou,`. Inicie também blocos próprios em `b) se estiverem restritos...` e em `c) são fundamentais...`.\n- Depois da alínea `c) são fundamentais...`, inicie blocos próprios para `VIII - adequação da evidência de auditoria...` e `IX - suficiência da evidência de auditoria...` (pág. 2).\n- No `Art. 3º São etapas do processo das contas do Presidente da República...` (pág. 2), termine o bloco do artigo antes de `§ 1º A Unidade Técnica especializada manifestar-se-á...` e inicie um bloco próprio nesse parágrafo; termine esse bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar...` e inicie outro bloco nesse § 2º. Termine o bloco do § 2º antes de `Art. 4º Identificados no relatório preliminar...` e inicie um bloco próprio nesse artigo.\n- No `§ 1º Na hipótese prevista no caput...` do Art. 4º (pág. 2), termine o bloco antes de `§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se pronunciar...` (pág. 3) e inicie um bloco novo nesse parágrafo.\n- No art. 7º, após `III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais;` (pág. 3), termine o bloco desse inciso e inicie blocos próprios em `IV - embasamento para a opinião sobre os balanços gerais da União;` e em `V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores.`\n- No `Art. 12. Para a emissão da conclusão do parecer prévio...` (pág. 4), termine o bloco antes de `I - os balanços gerais da União;` e inicie também um bloco próprio em `II - a execução orçamentária e a gestão dos recursos públicos federais.`\n- No `§ 1º A opinião sobre os balanços gerais da União será com ressalva quando:` do Art. 13 (pág. 4), termine o bloco antes de `I - tendo sido obtida evidência de auditoria adequada e suficiente, as distorções nas demonstrações financeiras, individualmente ou em conjunto, sejam materialmente relevantes, mas não generalizadas; ou` e localize esse inciso como o início de um bloco próprio. Termine-o imediatamente antes de `II - não tendo sido obtida evidência adequada e suficiente...` e inicie outro bloco nesse inciso II.\n- No `§ 1º A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:` do Art. 14 (pág. 5), termine o bloco antes de cada inciso e inicie blocos próprios em `I - impropriedades;`, `II - irregularidades que, pela materialidade e gravidade...` e `III - distorção materialmente relevante com efeito não generalizado...`.\n- No `VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:` do § 2º do Art. 14 (pág. 5), termine o bloco do inciso antes de cada alínea e inicie blocos próprios em `a) aos limites ou condições...`, `b) ao atingimento das metas fiscais...` e `c) ao limite de gastos estabelecido pela Emenda Constitucional 95/2016...`.\n- No `CAPÍTULO V — DA FORMA DE DELIBERAÇÃO` (pág. 5), termine o bloco do capítulo imediatamente antes de `Art. 15. A deliberação do Tribunal no processo de apreciação das contas do Presidente da República...` e inicie um bloco próprio nesse artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21260/NORMA-21260_ciclo5.json"
+  }
+]

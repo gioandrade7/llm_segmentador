@@ -1,0 +1,147 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 106,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Parágrafo único do Art. 1º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III - \"colaboradora\", IV - \"escopo do acordo de leniência\", V - \"valores de ressarcimento\" e VI - \"dano ao Erário\" ficaram sem bloco."
+        },
+        {
+          "onde": "Inciso IV do Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"IV - identificar a existência de débitos\" contém também os incisos V - \"encaminhar os autos\" e VI - \"propor ao Relator\"."
+        },
+        {
+          "onde": "Alínea b) do § 2º do Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea b) - \"trinta dias para as providências\" contém também a alínea c) - \"sessenta dias para as providências\"."
+        },
+        {
+          "onde": "Inciso I do Art. 7º, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"I - exame preliminar\" contém também os incisos II, III, IV e V do Art. 7º."
+        },
+        {
+          "onde": "Art. 10, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 10 contém também o \"Parágrafo único. Ao deliberar nos termos previstos neste artigo\"."
+        },
+        {
+          "onde": "Art. 12, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 12 contém também o inciso I - \"não utilização das informações recebidas contra a proponente\"."
+        },
+        {
+          "onde": "Art. 18, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 18 contém também os incisos I - \"podem ser aproveitados\" e II - \"atendem a critérios de risco\"."
+        },
+        {
+          "onde": "Art. 20, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 20 contém também os incisos I - \"proposta de fiscalização\" e II - \"proposta de juntada da documentação\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - \"colaboradora\", IV - \"escopo do acordo de leniência\", V - \"valores de ressarcimento\" e VI - \"dano ao Erário\".\n- Termine o bloco do inciso IV do Art. 3º - \"identificar a existência de débitos\" imediatamente antes do inciso V - \"encaminhar os autos\" (pág. 4), e inicie blocos próprios para os incisos V e VI - \"propor ao Relator\".\n- Termine o bloco da alínea b) do § 2º do Art. 3º - \"trinta dias para as providências\" imediatamente antes da alínea c) - \"sessenta dias para as providências\" (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - \"exame preliminar\" antes do inciso II - \"avaliação sobre a necessidade\" e inicie blocos próprios para os incisos II, III, IV e V.\n- Termine o bloco do Art. 10 imediatamente antes de \"Parágrafo único. Ao deliberar nos termos previstos neste artigo\" (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - \"não utilização das informações recebidas contra a proponente\" (pág. 7) e inicie um bloco próprio no inciso I.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - \"podem ser aproveitados\" (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - \"proposta de fiscalização\" (pág. 10) e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-26102/NORMA-26102_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 119,
+    "insights_aplicados": "- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - \"colaboradora\", IV - \"escopo do acordo de leniência\", V - \"valores de ressarcimento\" e VI - \"dano ao Erário\".\n- Termine o bloco do inciso IV do Art. 3º - \"identificar a existência de débitos\" imediatamente antes do inciso V - \"encaminhar os autos\" (pág. 4), e inicie blocos próprios para os incisos V e VI - \"propor ao Relator\".\n- Termine o bloco da alínea b) do § 2º do Art. 3º - \"trinta dias para as providências\" imediatamente antes da alínea c) - \"sessenta dias para as providências\" (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - \"exame preliminar\" antes do inciso II - \"avaliação sobre a necessidade\" e inicie blocos próprios para os incisos II, III, IV e V.\n- Termine o bloco do Art. 10 imediatamente antes de \"Parágrafo único. Ao deliberar nos termos previstos neste artigo\" (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - \"não utilização das informações recebidas contra a proponente\" (pág. 7) e inicie um bloco próprio no inciso I.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - \"podem ser aproveitados\" (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - \"proposta de fiscalização\" (pág. 10) e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso III do Art. 7º, \"III - verificação da inclusão...\", pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também os incisos IV - \"estimativa do valor dos danos\" e V - \"nos casos em que não houver processo de controle externo\"."
+        },
+        {
+          "onde": "Inciso III do Art. 12, \"III - até que se efetive a assinatura...\", pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também os incisos IV - \"em caso de não celebração do acordo de leniência\" e V - \"O disposto no inciso anterior\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - \"colaboradora\", IV - \"escopo do acordo de leniência\", V - \"valores de ressarcimento\" e VI - \"dano ao Erário\".\n- Termine o bloco do inciso IV do Art. 3º - \"identificar a existência de débitos\" imediatamente antes do inciso V - \"encaminhar os autos\" (pág. 4), e inicie blocos próprios para os incisos V e VI - \"propor ao Relator\".\n- Termine o bloco da alínea b) do § 2º do Art. 3º - \"trinta dias para as providências\" imediatamente antes da alínea c) - \"sessenta dias para as providências\" (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - \"exame preliminar\" antes do inciso II - \"avaliação sobre a necessidade\" e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - \"verificação da inclusão\" imediatamente antes do inciso IV - \"estimativa do valor dos danos\", e o bloco do inciso IV imediatamente antes do inciso V - \"nos casos em que não houver processo de controle externo\", iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de \"Parágrafo único. Ao deliberar nos termos previstos neste artigo\" (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - \"não utilização das informações recebidas contra a proponente\" (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - \"até que se efetive a assinatura\" imediatamente antes do inciso IV - \"em caso de não celebração do acordo de leniência\" (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - \"O disposto no inciso anterior\", iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - \"podem ser aproveitados\" (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - \"proposta de fiscalização\" (pág. 10) e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-26102/NORMA-26102_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 121,
+    "insights_aplicados": "- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - \"colaboradora\", IV - \"escopo do acordo de leniência\", V - \"valores de ressarcimento\" e VI - \"dano ao Erário\".\n- Termine o bloco do inciso IV do Art. 3º - \"identificar a existência de débitos\" imediatamente antes do inciso V - \"encaminhar os autos\" (pág. 4), e inicie blocos próprios para os incisos V e VI - \"propor ao Relator\".\n- Termine o bloco da alínea b) do § 2º do Art. 3º - \"trinta dias para as providências\" imediatamente antes da alínea c) - \"sessenta dias para as providências\" (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - \"exame preliminar\" antes do inciso II - \"avaliação sobre a necessidade\" e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - \"verificação da inclusão\" imediatamente antes do inciso IV - \"estimativa do valor dos danos\", e o bloco do inciso IV imediatamente antes do inciso V - \"nos casos em que não houver processo de controle externo\", iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de \"Parágrafo único. Ao deliberar nos termos previstos neste artigo\" (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - \"não utilização das informações recebidas contra a proponente\" (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - \"até que se efetive a assinatura\" imediatamente antes do inciso IV - \"em caso de não celebração do acordo de leniência\" (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - \"O disposto no inciso anterior\", iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - \"podem ser aproveitados\" (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - \"proposta de fiscalização\" (pág. 10) e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso III do art. 1º, “a parametrização de metodologia específica”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também o inciso IV, “o procedimento destinado à manifestação do TCU”, sem início de bloco próprio para este último."
+        },
+        {
+          "onde": "Inciso II do parágrafo único do art. 1º, “II - proponente”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso II está explicitamente fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 1º (pág. 2), termine o bloco do inciso III - “a parametrização de metodologia específica” imediatamente antes do inciso IV - “o procedimento destinado à manifestação do TCU” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do art. 1º (pág. 3), inicie um bloco próprio para o inciso II - “proponente: pessoa jurídica que elabora proposta de celebração de acordo de leniência perante a CGU/AGU”.\n- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - “colaboradora”, IV - “escopo do acordo de leniência”, V - “valores de ressarcimento” e VI - “dano ao Erário”.\n- Termine o bloco do inciso IV do Art. 3º - “identificar a existência de débitos” imediatamente antes do inciso V - “encaminhar os autos” (pág. 4), e inicie blocos próprios para os incisos V e VI - “propor ao Relator”.\n- Termine o bloco da alínea b) do § 2º do Art. 3º - “trinta dias para as providências” imediatamente antes da alínea c) - “sessenta dias para as providências” (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - “exame preliminar” antes do inciso II - “avaliação sobre a necessidade” e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - “verificação da inclusão” imediatamente antes do inciso IV - “estimativa do valor dos danos”, e o bloco do inciso IV imediatamente antes do inciso V - “nos casos em que não houver processo de controle externo”, iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de “Parágrafo único. Ao deliberar nos termos previstos neste artigo” (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - “não utilização das informações recebidas contra a proponente” (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - “até que se efetive a assinatura” imediatamente antes do inciso IV - “em caso de não celebração do acordo de leniência” (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - “O disposto no inciso anterior”, iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - “podem ser aproveitados” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - “proposta de fiscalização” (pág. 10) e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-26102/NORMA-26102_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 119,
+    "insights_aplicados": "- No art. 1º (pág. 2), termine o bloco do inciso III - “a parametrização de metodologia específica” imediatamente antes do inciso IV - “o procedimento destinado à manifestação do TCU” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do art. 1º (pág. 3), inicie um bloco próprio para o inciso II - “proponente: pessoa jurídica que elabora proposta de celebração de acordo de leniência perante a CGU/AGU”.\n- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - “colaboradora”, IV - “escopo do acordo de leniência”, V - “valores de ressarcimento” e VI - “dano ao Erário”.\n- Termine o bloco do inciso IV do Art. 3º - “identificar a existência de débitos” imediatamente antes do inciso V - “encaminhar os autos” (pág. 4), e inicie blocos próprios para os incisos V e VI - “propor ao Relator”.\n- Termine o bloco da alínea b) do § 2º do Art. 3º - “trinta dias para as providências” imediatamente antes da alínea c) - “sessenta dias para as providências” (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - “exame preliminar” antes do inciso II - “avaliação sobre a necessidade” e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - “verificação da inclusão” imediatamente antes do inciso IV - “estimativa do valor dos danos”, e o bloco do inciso IV imediatamente antes do inciso V - “nos casos em que não houver processo de controle externo”, iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de “Parágrafo único. Ao deliberar nos termos previstos neste artigo” (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - “não utilização das informações recebidas contra a proponente” (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - “até que se efetive a assinatura” imediatamente antes do inciso IV - “em caso de não celebração do acordo de leniência” (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - “O disposto no inciso anterior”, iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - “podem ser aproveitados” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - “proposta de fiscalização” (pág. 10) e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Parágrafo Único do Art. 6º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Parágrafo Único contém também as alíneas a) \"a relação dos atos ilícitos integrantes do escopo do acordo\" e b) \"os valores de ressarcimento negociados\", que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 25, pág. 11",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 25 contém também o Parágrafo único \"A compensação ou abatimento de que trata o caput\" e o Art. 26 \"Nas ações de controle abrangendo atos e irregularidades\", que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 1º (pág. 2), termine o bloco do inciso III - “a parametrização de metodologia específica” imediatamente antes do inciso IV - “o procedimento destinado à manifestação do TCU” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do art. 1º (pág. 3), inicie um bloco próprio para o inciso II - “proponente: pessoa jurídica que elabora proposta de celebração de acordo de leniência perante a CGU/AGU”.\n- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - “colaboradora”, IV - “escopo do acordo de leniência”, V - “valores de ressarcimento” e VI - “dano ao Erário”.\n- Termine o bloco do inciso IV do Art. 3º - “identificar a existência de débitos” imediatamente antes do inciso V - “encaminhar os autos” (pág. 4), e inicie blocos próprios para os incisos V e VI - “propor ao Relator”.\n- Termine o bloco da alínea b) do § 2º do Art. 3º - “trinta dias para as providências” imediatamente antes da alínea c) - “sessenta dias para as providências” (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - “exame preliminar” antes do inciso II - “avaliação sobre a necessidade” e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - “verificação da inclusão” imediatamente antes do inciso IV - “estimativa do valor dos danos”, e o bloco do inciso IV imediatamente antes do inciso V - “nos casos em que não houver processo de controle externo”, iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de “Parágrafo único. Ao deliberar nos termos previstos neste artigo” (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - “não utilização das informações recebidas contra a proponente” (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - “até que se efetive a assinatura” imediatamente antes do inciso IV - “em caso de não celebração do acordo de leniência” (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - “O disposto no inciso anterior”, iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - “podem ser aproveitados” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - “proposta de fiscalização” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- No Parágrafo Único do Art. 6º (pág. 5), termine o bloco do parágrafo imediatamente antes da alínea a) - “a relação dos atos ilícitos integrantes do escopo do acordo” e inicie blocos próprios para as alíneas a) e b) - “os valores de ressarcimento negociados”.\n- No Art. 25 (pág. 11), termine o bloco do artigo imediatamente antes de “Parágrafo único. A compensação ou abatimento de que trata o caput” e inicie um bloco próprio para o parágrafo único; termine esse bloco imediatamente antes do Art. 26 - “Nas ações de controle abrangendo atos e irregularidades” e inicie um bloco próprio para o Art. 26."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-26102/NORMA-26102_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 119,
+    "insights_aplicados": "- No art. 1º (pág. 2), termine o bloco do inciso III - “a parametrização de metodologia específica” imediatamente antes do inciso IV - “o procedimento destinado à manifestação do TCU” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do art. 1º (pág. 3), inicie um bloco próprio para o inciso II - “proponente: pessoa jurídica que elabora proposta de celebração de acordo de leniência perante a CGU/AGU”.\n- No Parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III - “colaboradora”, IV - “escopo do acordo de leniência”, V - “valores de ressarcimento” e VI - “dano ao Erário”.\n- Termine o bloco do inciso IV do Art. 3º - “identificar a existência de débitos” imediatamente antes do inciso V - “encaminhar os autos” (pág. 4), e inicie blocos próprios para os incisos V e VI - “propor ao Relator”.\n- Termine o bloco da alínea b) do § 2º do Art. 3º - “trinta dias para as providências” imediatamente antes da alínea c) - “sessenta dias para as providências” (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I - “exame preliminar” antes do inciso II - “avaliação sobre a necessidade” e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III - “verificação da inclusão” imediatamente antes do inciso IV - “estimativa do valor dos danos”, e o bloco do inciso IV imediatamente antes do inciso V - “nos casos em que não houver processo de controle externo”, iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de “Parágrafo único. Ao deliberar nos termos previstos neste artigo” (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I - “não utilização das informações recebidas contra a proponente” (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III - “até que se efetive a assinatura” imediatamente antes do inciso IV - “em caso de não celebração do acordo de leniência” (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V - “O disposto no inciso anterior”, iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I - “podem ser aproveitados” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I - “proposta de fiscalização” (pág. 10) e inicie blocos próprios para os incisos I e II.\n- No Parágrafo Único do Art. 6º (pág. 5), termine o bloco do parágrafo imediatamente antes da alínea a) - “a relação dos atos ilícitos integrantes do escopo do acordo” e inicie blocos próprios para as alíneas a) e b) - “os valores de ressarcimento negociados”.\n- No Art. 25 (pág. 11), termine o bloco do artigo imediatamente antes de “Parágrafo único. A compensação ou abatimento de que trata o caput” e inicie um bloco próprio para o parágrafo único; termine esse bloco imediatamente antes do Art. 26 - “Nas ações de controle abrangendo atos e irregularidades” e inicie um bloco próprio para o Art. 26.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso II do Art. 1º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O texto do inciso II — “o procedimento de estimação dos danos decorrentes de fatos revelados...” — ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Inciso II do Art. 2º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II — “relação de processos existentes no TCU” — contém sem cortes o § 1º e as alíneas a) e b), que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º (pág. 3), termine o bloco do inciso II — “relação de processos existentes no TCU” — imediatamente antes de “§ 1º O informe a que se refere o inciso I do caput” e inicie um bloco próprio para o § 1º; dentro dele, inicie blocos próprios nas alíneas a) — “quando do início das negociações” — e b) — “durante as negociações”.\n- No art. 1º (pág. 2), inicie um bloco próprio para o inciso II — “o procedimento de estimação dos danos decorrentes de fatos revelados na negociação de acordos de leniência”.\n- No art. 1º (pág. 2), termine o bloco do inciso III — “a parametrização de metodologia específica” — imediatamente antes do inciso IV — “o procedimento destinado à manifestação do TCU” — e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do art. 1º (pág. 3), inicie um bloco próprio para o inciso II — “proponente: pessoa jurídica que elabora proposta de celebração de acordo de leniência perante a CGU/AGU”.\n- No parágrafo único do Art. 1º (pág. 3), inicie blocos próprios para os incisos III — “colaboradora”, IV — “escopo do acordo de leniência”, V — “valores de ressarcimento” e VI — “dano ao Erário”.\n- Termine o bloco do inciso IV do Art. 3º — “identificar a existência de débitos” — imediatamente antes do inciso V — “encaminhar os autos” — (pág. 4), e inicie blocos próprios para os incisos V e VI — “propor ao Relator”.\n- Termine o bloco da alínea b) do § 2º do Art. 3º — “trinta dias para as providências” — imediatamente antes da alínea c) — “sessenta dias para as providências” — (pág. 4), iniciando um bloco novo na alínea c).\n- No Art. 7º (pág. 6), termine o bloco do inciso I — “exame preliminar” — antes do inciso II — “avaliação sobre a necessidade” — e inicie blocos próprios para os incisos II e III. Termine também o bloco do inciso III — “verificação da inclusão” — imediatamente antes do inciso IV — “estimativa do valor dos danos” — e o bloco do inciso IV imediatamente antes do inciso V — “nos casos em que não houver processo de controle externo” —, iniciando um bloco próprio em cada um desses incisos.\n- Termine o bloco do Art. 10 imediatamente antes de “Parágrafo único. Ao deliberar nos termos previstos neste artigo” (pág. 7) e inicie um bloco próprio para o parágrafo único.\n- Termine o bloco do Art. 12 imediatamente antes do inciso I — “não utilização das informações recebidas contra a proponente” — (pág. 7) e inicie um bloco próprio no inciso I. Na sequência, termine o bloco do inciso III — “até que se efetive a assinatura” — imediatamente antes do inciso IV — “em caso de não celebração do acordo de leniência” — (pág. 8), e termine o bloco do inciso IV imediatamente antes do inciso V — “O disposto no inciso anterior”, iniciando blocos próprios para os incisos IV e V.\n- Termine o bloco do Art. 18 imediatamente antes do inciso I — “podem ser aproveitados” — (pág. 10) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco do Art. 20 imediatamente antes do inciso I — “proposta de fiscalização” — (pág. 10) e inicie blocos próprios para os incisos I e II.\n- No parágrafo único do Art. 6º (pág. 5), termine o bloco do parágrafo imediatamente antes da alínea a) — “a relação dos atos ilícitos integrantes do escopo do acordo” — e inicie blocos próprios para as alíneas a) e b) — “os valores de ressarcimento negociados”.\n- No Art. 25 (pág. 11), termine o bloco do artigo imediatamente antes de “Parágrafo único. A compensação ou abatimento de que trata o caput” e inicie um bloco próprio para o parágrafo único; termine esse bloco imediatamente antes do Art. 26 — “Nas ações de controle abrangendo atos e irregularidades” — e inicie um bloco próprio para o Art. 26."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-26102/NORMA-26102_ciclo5.json"
+  }
+]

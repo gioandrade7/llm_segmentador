@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 18,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso da competência...\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto preambular, incluindo os considerandos e a fórmula \"resolve:\", ficou fora de qualquer bloco antes do Art. 1º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, desde \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso da competência...\" até \"resolve:\", terminando-o imediatamente antes de \"Art. 1º Os procedimentos...\"."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19948/NORMA-19948_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 19,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, desde \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso da competência...\" até \"resolve:\", terminando-o imediatamente antes de \"Art. 1º Os procedimentos...\".",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-19948/NORMA-19948_ciclo2.json"
+  }
+]

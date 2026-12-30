@@ -1,0 +1,113 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 128,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o preâmbulo, incluindo os considerandos e a fórmula \"resolve:\", ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "I - \"consolidar as propostas\", sob o Art. 4º, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também os incisos II, III, IV, V, VI e VII, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "IX - \"organizar o encontro de chefes de SA\", sob o Art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IX contém também os incisos X, XI, XII, XIII, XIV e XV, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "XVII - \"preparar certidões e declarações\", sob o Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XVII contém também os incisos XVIII, XIX, XX, XXI, XXII e XXIII, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "II - \"prestar às autoridades\", sob o Art. 10, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém o inciso III e as alíneas a) a j) subordinadas a ele; cada um desses marcadores deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "VIII - \"cadastrar e conceder acesso\", sob o Art. 16, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VIII contém também os incisos IX e X, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "XIII - \"adotar os procedimentos necessários\", sob o Art. 18, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XIII contém também os incisos XIV, XV, XVI e XVII, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\".\n- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV, XVI e XVII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-5421/NORMA-5421_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 161,
+    "insights_aplicados": "- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\".\n- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV, XVI e XVII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 8º, inciso XVII, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso \"XVII - promover a adoção de práticas de gestão do conhecimento no âmbito da Secretaria-Adjunta de Administração;\" ficou sem bloco entre os incisos XVI e XVIII."
+        },
+        {
+          "onde": "Art. 16, inciso VI, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso \"VI - acompanhar e fiscalizar a execução do contrato de emissão de passagens aéreas, observada delegação de competência específica;\" ficou sem bloco entre os incisos V e VII."
+        },
+        {
+          "onde": "Art. 18, inciso XVI, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso \"XVI - autorizar a saída de veículos automotores\" contém também o inciso XVII, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\".\n- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 8º, inicie um bloco próprio no inciso XVII - \"promover a adoção de práticas de gestão do conhecimento no âmbito da Secretaria-Adjunta de Administração\" (pág. 4), imediatamente após o fim do inciso XVI e antes do inciso XVIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 16, inicie um bloco próprio no inciso VI - \"acompanhar e fiscalizar a execução do contrato de emissão de passagens aéreas\" (pág. 7), imediatamente após o inciso V e antes do inciso VII.\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV e XVI; termine especificamente o bloco de XVI - \"autorizar a saída de veículos automotores\" antes de XVII - \"desenvolver outras atividades inerentes à sua finalidade\" e inicie também um bloco próprio no inciso XVII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-5421/NORMA-5421_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 161,
+    "insights_aplicados": "- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\".\n- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 8º, inicie um bloco próprio no inciso XVII - \"promover a adoção de práticas de gestão do conhecimento no âmbito da Secretaria-Adjunta de Administração\" (pág. 4), imediatamente após o fim do inciso XVI e antes do inciso XVIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 16, inicie um bloco próprio no inciso VI - \"acompanhar e fiscalizar a execução do contrato de emissão de passagens aéreas\" (pág. 7), imediatamente após o inciso V e antes do inciso VII.\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV e XVI; termine especificamente o bloco de XVI - \"autorizar a saída de veículos automotores\" antes de XVII - \"desenvolver outras atividades inerentes à sua finalidade\" e inicie também um bloco próprio no inciso XVII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "alíneas b) e c) do inciso IV do Art. 5º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas \"b) Gerência de Diárias e Passagens (Gdip)\" e \"c) Gerência de Patrimônio, Pessoal, Processos e Documentos (Gprod)\" ficaram fora de qualquer bloco, embora cada alínea deva iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 12, inciso I, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por \"Art. 12. Compete à Comissão Disciplinar Permanente:\" contém, sem corte próprio, o inciso \"I - formalizar processo disciplinar\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 5º, dentro do inciso IV - \"Gerências de Processos:\" (pág. 2), inicie blocos próprios nas alíneas b) \"Gerência de Diárias e Passagens (Gdip)\" e c) \"Gerência de Patrimônio, Pessoal, Processos e Documentos (Gprod)\", imediatamente após o fim das alíneas anteriores.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 8º, inicie um bloco próprio no inciso XVII - \"promover a adoção de práticas de gestão do conhecimento no âmbito da Secretaria-Adjunta de Administração\" (pág. 4), imediatamente após o fim do inciso XVI e antes do inciso XVIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 12, termine o bloco de \"Art. 12. Compete à Comissão Disciplinar Permanente:\" imediatamente antes de \"I - formalizar processo disciplinar\" (pág. 5) e inicie um bloco próprio no inciso I, ainda que o marcador esteja na linha seguinte ou imediatamente após o caput.\n- No Art. 16, inicie um bloco próprio no inciso VI - \"acompanhar e fiscalizar a execução do contrato de emissão de passagens aéreas\" (pág. 7), imediatamente após o inciso V e antes do inciso VII.\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV e XVI; termine especificamente o bloco de XVI - \"autorizar a saída de veículos automotores\" antes de XVII - \"desenvolver outras atividades inerentes à sua finalidade\" e inicie também um bloco próprio no inciso XVII.\n- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\"."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-5421/NORMA-5421_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 164,
+    "insights_aplicados": "- No Art. 4º, termine o bloco de \"I - consolidar as propostas\" imediatamente antes de cada inciso II, III, IV, V, VI e VII (pág. 1) e inicie um bloco próprio em cada marcador; mantenha também blocos próprios para VIII a XV (pág. 2).\n- No Art. 4º, termine o bloco de \"IX - organizar o encontro de chefes de SA\" antes de X - \"disseminar boas práticas administrativas\" (pág. 2) e inicie blocos próprios em X, XI, XII, XIII, XIV e XV.\n- No Art. 5º, dentro do inciso IV - \"Gerências de Processos:\" (pág. 2), inicie blocos próprios nas alíneas b) \"Gerência de Diárias e Passagens (Gdip)\" e c) \"Gerência de Patrimônio, Pessoal, Processos e Documentos (Gprod)\", imediatamente após o fim das alíneas anteriores.\n- No Art. 6º, termine o bloco de \"XVII - preparar certidões e declarações\" antes de XVIII - \"efetuar ações necessárias\" (pág. 3) e inicie blocos próprios em XVIII, XIX, XX, XXI, XXII e XXIII.\n- No Art. 8º, inicie um bloco próprio no inciso XVII - \"promover a adoção de práticas de gestão do conhecimento no âmbito da Secretaria-Adjunta de Administração\" (pág. 4), imediatamente após o fim do inciso XVI e antes do inciso XVIII.\n- No Art. 10, termine o bloco de \"II - prestar às autoridades\" antes de III - \"receber demandas das autoridades\" (pág. 4). Dentro do inciso III, inicie blocos próprios em cada alínea a) \"admissão\" até j) \"concessão de vantagens e benefícios\".\n- No Art. 12, termine o bloco de \"Art. 12. Compete à Comissão Disciplinar Permanente:\" imediatamente antes de \"I - formalizar processo disciplinar\" (pág. 5) e inicie um bloco próprio no inciso I, ainda que o marcador esteja na linha seguinte ou imediatamente após o caput.\n- No Art. 16, inicie um bloco próprio no inciso VI - \"acompanhar e fiscalizar a execução do contrato de emissão de passagens aéreas\" (pág. 7), imediatamente após o inciso V e antes do inciso VII.\n- No Art. 16, termine o bloco de \"VIII - cadastrar e conceder acesso\" antes de IX - \"instruir pedidos de ressarcimento\" (pág. 7) e inicie outro bloco em X - \"desenvolver outras atividades\".\n- No Art. 18, termine o bloco de \"XIII - adotar os procedimentos necessários\" antes de XIV - \"instruir e gerir os processos\" (pág. 8) e inicie blocos próprios em XIV, XV e XVI; termine especificamente o bloco de XVI - \"autorizar a saída de veículos automotores\" antes de XVII - \"desenvolver outras atividades inerentes à sua finalidade\" e inicie também um bloco próprio no inciso XVII.\n- Não deixe sem bloco o preâmbulo iniciado por \"O SECRETÁRIO-ADJUNTO DE ADMINISTRAÇÃO\" (pág. 1): inclua em um bloco inicial todo o texto até \"resolve:\".",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-5421/NORMA-5421_ciclo4.json"
+  }
+]

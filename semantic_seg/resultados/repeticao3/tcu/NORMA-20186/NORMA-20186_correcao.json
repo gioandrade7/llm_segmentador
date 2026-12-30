@@ -1,0 +1,60 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 50,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório que se inicia em “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” e termina em “resolve:” ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso VII do Art. 2º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “VII - lote de concessão florestal” contém também os incisos VIII - “unidade de manejo”, IX - “Plano Anual de Outorga Florestal (PAOF)”, X - “Unidade Responsável” e XI - “Órgão Gestor”, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "inciso IV do Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “IV - para as concessões de que tratam os incisos I e II do art. 78...” contém a alínea “a) em até 30 (trinta) dias antes da publicação dos editais”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, antes do Art. 1º.\n- Termine o bloco do inciso VII - “lote de concessão florestal” do Art. 2º (pág. 2) antes de “VIII - unidade de manejo” e inicie blocos próprios em VIII, IX - “Plano Anual de Outorga Florestal (PAOF)”, X - “Unidade Responsável” e XI - “Órgão Gestor”.\n- Termine o bloco do inciso IV do Art. 7º (pág. 3), após “além dos demais elementos mencionados nesta Instrução Normativa:”, e inicie um bloco próprio em “a) em até 30 (trinta) dias antes da publicação dos editais”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20186/NORMA-20186_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 55,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, antes do Art. 1º.\n- Termine o bloco do inciso VII - “lote de concessão florestal” do Art. 2º (pág. 2) antes de “VIII - unidade de manejo” e inicie blocos próprios em VIII, IX - “Plano Anual de Outorga Florestal (PAOF)”, X - “Unidade Responsável” e XI - “Órgão Gestor”.\n- Termine o bloco do inciso IV do Art. 7º (pág. 3), após “além dos demais elementos mencionados nesta Instrução Normativa:”, e inicie um bloco próprio em “a) em até 30 (trinta) dias antes da publicação dos editais”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 5º O controle das concessões florestais...” contém também o inciso “I - o primeiro estágio terá por objetivo...”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, antes do Art. 1º.\n- Termine o bloco do inciso VII - “lote de concessão florestal” do Art. 2º (pág. 2) antes de “VIII - unidade de manejo” e inicie blocos próprios em VIII, IX - “Plano Anual de Outorga Florestal (PAOF)”, X - “Unidade Responsável” e XI - “Órgão Gestor”.\n- Termine o bloco do inciso IV do Art. 7º (pág. 3), após “além dos demais elementos mencionados nesta Instrução Normativa:”, e inicie um bloco próprio em “a) em até 30 (trinta) dias antes da publicação dos editais”.\n- Termine o bloco de “Art. 5º O controle das concessões florestais será prévio e concomitante...” (pág. 2) imediatamente antes de “I - o primeiro estágio terá por objetivo...” e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20186/NORMA-20186_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 56,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...” até “resolve:”, antes do Art. 1º.\n- Termine o bloco do inciso VII - “lote de concessão florestal” do Art. 2º (pág. 2) antes de “VIII - unidade de manejo” e inicie blocos próprios em VIII, IX - “Plano Anual de Outorga Florestal (PAOF)”, X - “Unidade Responsável” e XI - “Órgão Gestor”.\n- Termine o bloco do inciso IV do Art. 7º (pág. 3), após “além dos demais elementos mencionados nesta Instrução Normativa:”, e inicie um bloco próprio em “a) em até 30 (trinta) dias antes da publicação dos editais”.\n- Termine o bloco de “Art. 5º O controle das concessões florestais será prévio e concomitante...” (pág. 2) imediatamente antes de “I - o primeiro estágio terá por objetivo...” e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20186/NORMA-20186_ciclo3.json"
+  }
+]

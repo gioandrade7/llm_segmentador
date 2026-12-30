@@ -1,0 +1,60 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 30,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "texto documental anterior ao Art. 1º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 4º \"As Auditorias via SIAFI, embora de realização anual...\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 4º contém também o marcador e o texto de \"Parágrafo Único. Verificada a inconveniência de ser a UG auditada...\"."
+        },
+        {
+          "onde": "Inciso III \"III - o preenchimento correto dos documentos do Sistema...\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também o inciso IV \"IV - se a aplicação dos recursos está compatível...\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\" (pág. 1), antes do bloco do Art. 1º.\n- Termine o bloco do Art. 4º \"As Auditorias via SIAFI, embora de realização anual...\" imediatamente antes de \"Parágrafo Único. Verificada a inconveniência de ser a UG auditada...\" (pág. 1) e inicie um bloco próprio nesse parágrafo.\n- Termine o bloco do inciso III \"III - o preenchimento correto dos documentos do Sistema...\" imediatamente antes de \"IV - se a aplicação dos recursos está compatível...\" (pág. 1) e inicie um bloco próprio no inciso IV."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20633/NORMA-20633_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 28,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\" (pág. 1), antes do bloco do Art. 1º.\n- Termine o bloco do Art. 4º \"As Auditorias via SIAFI, embora de realização anual...\" imediatamente antes de \"Parágrafo Único. Verificada a inconveniência de ser a UG auditada...\" (pág. 1) e inicie um bloco próprio nesse parágrafo.\n- Termine o bloco do inciso III \"III - o preenchimento correto dos documentos do Sistema...\" imediatamente antes de \"IV - se a aplicação dos recursos está compatível...\" (pág. 1) e inicie um bloco próprio no inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 5º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"Art. 5º A Auditoria far-se-á com base nas informações constantes do Sistema...\" contém, sem blocos próprios, o \"Parágrafo Único. Devem ser verificados...\" e os incisos I, II, III e IV."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\" (pág. 1), antes do bloco do Art. 1º.\n- Termine o bloco do Art. 4º \"As Auditorias via SIAFI, embora de realização anual...\" imediatamente antes de \"Parágrafo Único. Verificada a inconveniência de ser a UG auditada...\" (pág. 1) e inicie um bloco próprio nesse parágrafo.\n- Termine o bloco do Art. 5º \"A Auditoria far-se-á com base nas informações constantes do Sistema...\" imediatamente antes de \"Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:\" (pág. 1) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco do \"Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:\" imediatamente antes de \"I - se os atos de que resultam receita e despesa...\" (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco do inciso I \"I - se os atos de que resultam receita e despesa...\" imediatamente antes de \"II - a exatidão dos registros contábeis e administrativos da UG;\" (pág. 1) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso II \"II - a exatidão dos registros contábeis e administrativos da UG;\" imediatamente antes de \"III - o preenchimento correto dos documentos do Sistema...\" (pág. 1) e inicie um bloco próprio no inciso III.\n- Termine o bloco do inciso III \"III - o preenchimento correto dos documentos do Sistema...\" imediatamente antes de \"IV - se a aplicação dos recursos está compatível...\" (pág. 1) e inicie um bloco próprio no inciso IV."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20633/NORMA-20633_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 33,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO... resolve:\" (pág. 1), antes do bloco do Art. 1º.\n- Termine o bloco do Art. 4º \"As Auditorias via SIAFI, embora de realização anual...\" imediatamente antes de \"Parágrafo Único. Verificada a inconveniência de ser a UG auditada...\" (pág. 1) e inicie um bloco próprio nesse parágrafo.\n- Termine o bloco do Art. 5º \"A Auditoria far-se-á com base nas informações constantes do Sistema...\" imediatamente antes de \"Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:\" (pág. 1) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco do \"Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:\" imediatamente antes de \"I - se os atos de que resultam receita e despesa...\" (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco do inciso I \"I - se os atos de que resultam receita e despesa...\" imediatamente antes de \"II - a exatidão dos registros contábeis e administrativos da UG;\" (pág. 1) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso II \"II - a exatidão dos registros contábeis e administrativos da UG;\" imediatamente antes de \"III - o preenchimento correto dos documentos do Sistema...\" (pág. 1) e inicie um bloco próprio no inciso III.\n- Termine o bloco do inciso III \"III - o preenchimento correto dos documentos do Sistema...\" imediatamente antes de \"IV - se a aplicação dos recursos está compatível...\" (pág. 1) e inicie um bloco próprio no inciso IV.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20633/NORMA-20633_ciclo3.json"
+  }
+]

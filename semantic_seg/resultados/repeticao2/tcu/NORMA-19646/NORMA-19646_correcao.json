@@ -1,0 +1,116 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 84,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O preâmbulo introdutório da Resolução ficou fora de qualquer bloco antes do primeiro Considerando."
+        },
+        {
+          "onde": "`Considerando o disposto no art. 5º, incisos X, XI e XIV...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por este Considerando contém também os seis Considerandos seguintes, iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`, que são unidades próprias."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 87,
+    "insights_aplicados": "- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IX - usuário interno`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em `IX - usuário interno` contém também os incisos irmãos `X - usuário colaborador`, `XI - usuário externo` e `XII - rótulo`, sem cortes próprios."
+        },
+        {
+          "onde": "`XIII - ciclo de vida da informação`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso XIII está fora de qualquer bloco, embora seja uma unidade da lista de incisos do art. 3º."
+        },
+        {
+          "onde": "`XIII - ciclo de vida da informação`, págs. 3–3",
+          "tipo": "ancora",
+          "descricao": "o segmentador devolveu um bloco para o inciso XIII, mas a âncora desse bloco não foi localizada no texto marcado; consequentemente, a unidade permaneceu sem bloco."
+        },
+        {
+          "onde": "`Art. 13. O impacto da perda de integridade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 13 contém, sem corte antes dele, o inciso `I - baixo`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 84,
+    "insights_aplicados": "- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 7º Salvo manifestação contrária de autoridade competente...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 7º contém, sem cortes próprios, os incisos `I - informações relacionadas...` até `V - outros assuntos...`."
+        },
+        {
+          "onde": "`Art. 13. O impacto da perda de integridade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 13 contém o inciso `I - baixo: quando a perda de integridade...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 7º, pág. 4, termine o bloco de `Art. 7º Salvo manifestação contrária de autoridade competente...` imediatamente antes de `I - informações relacionadas a assuntos de interesse exclusivo...`; inicie blocos próprios em cada inciso de `I` a `V`, terminando cada um imediatamente antes do inciso seguinte.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 88,
+    "insights_aplicados": "- No art. 7º, pág. 4, termine o bloco de `Art. 7º Salvo manifestação contrária de autoridade competente...` imediatamente antes de `I - informações relacionadas a assuntos de interesse exclusivo...`; inicie blocos próprios em cada inciso de `I` a `V`, terminando cada um imediatamente antes do inciso seguinte.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 11. O impacto da indisponibilidade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 11 contém também o inciso `I - baixo`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`I - baixo: quando a perda de integridade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I do art. 13 contém também os incisos `II - médio` e `III - alto`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 11, pág. 5, termine o bloco de `Art. 11. O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso; termine o bloco de `I - baixo` imediatamente antes de `II - médio` e inicie bloco próprio em `II - médio`; termine-o imediatamente antes de `III - alto` e inicie bloco próprio em `III - alto`.\n- No art. 7º, pág. 4, termine o bloco de `Art. 7º Salvo manifestação contrária de autoridade competente...` imediatamente antes de `I - informações relacionadas a assuntos de interesse exclusivo...`; inicie blocos próprios em cada inciso de `I` a `V`, terminando cada um imediatamente antes do inciso seguinte.\n- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 91,
+    "insights_aplicados": "- No art. 11, pág. 5, termine o bloco de `Art. 11. O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso.\n- No art. 13, pág. 5, termine o bloco iniciado em `Art. 13. O impacto da perda de integridade...` imediatamente antes de `I - baixo` e inicie um bloco próprio nesse inciso; termine o bloco de `I - baixo` imediatamente antes de `II - médio` e inicie bloco próprio em `II - médio`; termine-o imediatamente antes de `III - alto` e inicie bloco próprio em `III - alto`.\n- No art. 7º, pág. 4, termine o bloco de `Art. 7º Salvo manifestação contrária de autoridade competente...` imediatamente antes de `I - informações relacionadas a assuntos de interesse exclusivo...`; inicie blocos próprios em cada inciso de `I` a `V`, terminando cada um imediatamente antes do inciso seguinte.\n- No art. 3º, pág. 2, termine o bloco de `IX - usuário interno` imediatamente antes de `X - usuário colaborador`; inicie blocos próprios também em `XI - usuário externo` e em `XII - rótulo`.\n- Inicie um bloco próprio em `XIII - ciclo de vida da informação: compreende etapas e eventos de produção...` (pág. 3) e mantenha-o até imediatamente antes de `XIV - documento de natureza pública`.\n- Inicie um bloco de preâmbulo em `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` (pág. 1), antes do primeiro Considerando.\n- Na pág. 1, termine o bloco de cada Considerando imediatamente antes do Considerando seguinte. Em especial, separe em blocos próprios os Considerandos iniciados por `Considerando o disposto na Lei nº 8.443...`, `Considerando o disposto nos itens 9.1.3...`, `Considerando o disposto no art. 10...`, `Considerando que a Portaria TCU nº 108...`, `Considerando a importância de o Tribunal instituir...` e `Considerando os estudos e os pareceres...`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo5.json"
+  }
+]

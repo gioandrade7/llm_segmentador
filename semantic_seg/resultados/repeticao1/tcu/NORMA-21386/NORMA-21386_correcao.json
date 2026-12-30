@@ -1,0 +1,187 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "todo o texto introdutório, incluindo os considerandos e a expressão \"resolve:\", ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "CAPÍTULO I — \"DAS DISPOSIÇÕES PRELIMINARES\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também o início da unidade autônoma \"Art. 1º O funcionamento do Boletim...\"."
+        },
+        {
+          "onde": "inciso III do Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também o inciso IV — \"IV - deve ser disponibilizado com ferramenta de pesquisa...\"."
+        },
+        {
+          "onde": "§ 2º do Art. 12, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º contém os incisos autônomos I — \"a Adgedam pode definir horário limite...\" — e II — \"é considerado, como agendamento padrão...\"."
+        },
+        {
+          "onde": "Art. 15, inciso I, e incisos II e III, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos II — \"decisões administrativas decisórias...\" — e III — \"outros atos concernentes à vida funcional\" — ficaram fora de bloco."
+        },
+        {
+          "onde": "Parágrafo único do Art. 15, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do parágrafo único contém os incisos I a V da enumeração de assuntos, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 17, inciso II, e inciso III, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III — \"matérias de natureza patrimonial, orçamentária e financeira\" — ficou fora de bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 4º (pág. 1), termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Art. 17 (pág. 4), inicie um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\"."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21386/NORMA-21386_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 66,
+    "insights_aplicados": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 4º (pág. 1), termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Art. 17 (pág. 4), inicie um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2º contém também os incisos I, II e III, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 4º contém os incisos I, II e III sem blocos próprios; apenas o inciso IV foi separado."
+        },
+        {
+          "onde": "Art. 7º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 7º contém os incisos I, II, III e IV, que deveriam iniciar blocos separados."
+        },
+        {
+          "onde": "Art. 11, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém também o marcador e o texto do Parágrafo único."
+        },
+        {
+          "onde": "Art. 14, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 14 contém os incisos I e II, sem cortes antes desses marcadores."
+        },
+        {
+          "onde": "Art. 16, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 16 contém também o inciso I - leis, medidas provisórias, decretos e normas afins."
+        },
+        {
+          "onde": "Inciso II do Art. 16, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"a) atos normativos expedidos pelo TCU...\" contém também as alíneas b) e c), que deveriam ser blocos próprios."
+        },
+        {
+          "onde": "Art. 17, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 17 contém também o inciso I - pareceres dos dirigentes das unidades institucionais."
+        },
+        {
+          "onde": "Inciso III do Art. 17, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também o inciso IV - outros expedientes considerados de interesse geral."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso.\n- No inciso II do Art. 16 (pág. 4), inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\"."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21386/NORMA-21386_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 76,
+    "insights_aplicados": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso.\n- No inciso II do Art. 16 (pág. 4), inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 16, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"Art. 16. Serão publicados...\" contém os incisos \"I - leis...\" e \"II - atos e matérias...\", que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Inciso II do Art. 16, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O texto do inciso II contém também as alíneas \"a) atos normativos...\", \"b) enunciados...\" e \"c) portarias...\", sem blocos próprios para essas alíneas."
+        },
+        {
+          "onde": "Art. 17, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"Art. 17. Poderão, ainda...\" contém o inciso \"I - pareceres dos dirigentes...\", que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Inciso I do Art. 17, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O trecho \"ração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;\" ficou fora de qualquer bloco, embora seja continuação de \"Secretário-Geral de Administração\" no inciso I."
+        },
+        {
+          "onde": "Art. 18, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 18. As unidades institucionais...\" contém também o marcador e o texto do \"§ 1º Os atos exarados...\", que deveria constituir bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso; termine esse bloco antes de \"II - atos e matérias, com publicação obrigatória...\" e inicie outro bloco próprio no inciso II.\n- No inciso II do Art. 16 (pág. 4), termine o bloco do inciso antes de \"a) atos normativos expedidos pelo TCU...\" e inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso, mantendo nele integralmente a continuação \"Secretário-Geral de Administração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;\"; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 18 (pág. 4), termine o bloco do artigo imediatamente antes de \"§ 1º Os atos exarados pelo Presidente...\" e inicie um bloco próprio nesse parágrafo, mesmo que o marcador apareça na mesma linha após o texto do artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21386/NORMA-21386_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 80,
+    "insights_aplicados": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso; termine esse bloco antes de \"II - atos e matérias, com publicação obrigatória...\" e inicie outro bloco próprio no inciso II.\n- No inciso II do Art. 16 (pág. 4), termine o bloco do inciso antes de \"a) atos normativos expedidos pelo TCU...\" e inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso, mantendo nele integralmente a continuação \"Secretário-Geral de Administração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;\"; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 18 (pág. 4), termine o bloco do artigo imediatamente antes de \"§ 1º Os atos exarados pelo Presidente...\" e inicie um bloco próprio nesse parágrafo, mesmo que o marcador apareça na mesma linha após o texto do artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 10, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...\" contém também \"Parágrafo único. Considera-se que a divulgação das pautas...\", sem corte antes do marcador do parágrafo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 10 (pág. 2), termine o bloco do artigo imediatamente antes de \"Parágrafo único. Considera-se que a divulgação das pautas das sessões em BTCU...\" e inicie um bloco próprio para esse parágrafo.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso; termine esse bloco antes de \"II - atos e matérias, com publicação obrigatória...\" e inicie outro bloco próprio no inciso II.\n- No inciso II do Art. 16 (pág. 4), termine o bloco do inciso antes de \"a) atos normativos expedidos pelo TCU...\" e inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso, mantendo nele integralmente a continuação \"Secretário-Geral de Administração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;\"; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 18 (pág. 4), termine o bloco do artigo imediatamente antes de \"§ 1º Os atos exarados pelo Presidente...\" e inicie um bloco próprio nesse parágrafo, mesmo que o marcador apareça na mesma linha após o texto do artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21386/NORMA-21386_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "- Inicie um bloco de preâmbulo em \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele os considerandos até \"resolve:\".\n- Termine o bloco de \"CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES\" (pág. 1) antes de \"Art. 1º O funcionamento do Boletim...\" e inicie um bloco para esse artigo.\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de \"I - autoridades do TCU...\" e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de \"I - é implementado mediante solução...\" e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de \"IV - deve ser disponibilizado com ferramenta de pesquisa...\" e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de \"I - Administrativo;\" e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 10 (pág. 2), termine o bloco do artigo imediatamente antes de \"Parágrafo único. Considera-se que a divulgação das pautas das sessões em BTCU...\" e inicie um bloco próprio para esse parágrafo.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de \"Parágrafo único. Cabe à Adgedam definir...\" e inicie um bloco próprio no Parágrafo único.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de \"I - a Adgedam pode definir horário limite...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de \"I - para os cadernos Administrativos...\" e inicie blocos próprios nos incisos I e II.\n- No Art. 15 (pág. 4), inicie blocos próprios em \"II - decisões administrativas decisórias...\" e \"III - outros atos concernentes à vida funcional.\".\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de \"I - convocações dos Ministros-Substitutos...\" e inicie blocos separados em cada inciso I, II, III, IV e V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de \"I - leis, medidas provisórias, decretos e normas afins...\" e inicie um bloco próprio nesse inciso; termine esse bloco antes de \"II - atos e matérias, com publicação obrigatória...\" e inicie outro bloco próprio no inciso II.\n- No inciso II do Art. 16 (pág. 4), termine o bloco do inciso antes de \"a) atos normativos expedidos pelo TCU...\" e inicie blocos próprios em \"a) atos normativos expedidos pelo TCU...\", \"b) enunciados das súmulas da jurisprudência;\" e \"c) portarias de provimento e vacância de cargos...\".\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de \"I - pareceres dos dirigentes das unidades institucionais...\" e inicie um bloco próprio nesse inciso, mantendo nele integralmente a continuação \"Secretário-Geral de Administração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;\"; inicie também um bloco próprio em \"III - matérias de natureza patrimonial, orçamentária e financeira;\" e termine-o antes de \"IV - outros expedientes considerados de interesse geral.\", iniciando outro bloco nesse inciso IV.\n- No Art. 18 (pág. 4), termine o bloco do artigo imediatamente antes de \"§ 1º Os atos exarados pelo Presidente...\" e inicie um bloco próprio nesse parágrafo, mesmo que o marcador apareça na mesma linha após o texto do artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO II — DO BTCU`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém, sem corte próprio, o início de `Art. 3º O BTCU, instituído pela Portaria nº 173...`."
+        },
+        {
+          "onde": "`I - atos normativos do TCU...`, Art. 15, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso I do Art. 15 contém também os incisos II e III do artigo, o `Parágrafo único` do Art. 15 com seus incisos I a V, o `Art. 16` e o inciso I desse artigo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `CAPÍTULO II — DO BTCU` (pág. 1) antes de `Art. 3º O BTCU, instituído pela Portaria nº 173...` e inicie um bloco próprio para esse artigo.\n- No Art. 15 (pág. 4), termine o bloco de `I - atos normativos do TCU...` antes de `II - decisões administrativas decisórias...` e inicie blocos próprios nos incisos II e III; termine o bloco do inciso III antes de `Parágrafo único. Os atos mencionados no inciso I deste artigo...` e inicie um bloco próprio nesse parágrafo.\n- No Parágrafo único do Art. 15 (pág. 4), termine o bloco introdutório antes de `I - convocações dos Ministros-Substitutos...` e inicie blocos separados em cada inciso I, II, III, IV e V; termine o bloco do inciso V antes de `Art. 16. Serão publicados, também...` e inicie um bloco próprio para o Art. 16.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de `I - leis, medidas provisórias, decretos e normas afins...` e inicie um bloco próprio nesse inciso; termine esse bloco antes de `II - atos e matérias, com publicação obrigatória...` e inicie outro bloco próprio no inciso II.\n- No inciso II do Art. 16 (pág. 4), termine o bloco do inciso antes de `a) atos normativos expedidos pelo TCU...` e inicie blocos próprios em `a) atos normativos expedidos pelo TCU...`, `b) enunciados das súmulas da jurisprudência;` e `c) portarias de provimento e vacância de cargos...`.\n- Inicie um bloco de preâmbulo em `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO` (pág. 1) e mantenha nele os considerandos até `resolve:`.\n- Termine o bloco de `CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES` (pág. 1) antes de `Art. 1º O funcionamento do Boletim...` e inicie um bloco para esse artigo.\n- No Art. 2º (pág. 1), termine o bloco do artigo antes de `I - autoridades do TCU...` e inicie blocos separados em cada inciso I, II e III.\n- No Art. 4º (pág. 1), termine o bloco do artigo antes de `I - é implementado mediante solução...` e inicie blocos próprios nos incisos I, II e III; termine o bloco do inciso III antes de `IV - deve ser disponibilizado com ferramenta de pesquisa...` e inicie um bloco para o inciso IV.\n- No Art. 7º (pág. 2), termine o bloco do artigo antes de `I - Administrativo;` e inicie blocos separados em cada inciso I, II, III e IV.\n- No Art. 10 (pág. 2), termine o bloco do artigo imediatamente antes de `Parágrafo único. Considera-se que a divulgação das pautas das sessões em BTCU...` e inicie um bloco próprio para esse parágrafo.\n- No Art. 11 (pág. 3), termine o bloco do artigo antes de `Parágrafo único. Cabe à Adgedam definir...` e inicie um bloco próprio no Parágrafo único.\n- No § 2º do Art. 12 (pág. 3), termine o bloco do parágrafo antes de `I - a Adgedam pode definir horário limite...` e inicie blocos próprios nos incisos I e II.\n- No Art. 14 (pág. 3), termine o bloco do artigo antes de `I - para os cadernos Administrativos...` e inicie blocos próprios nos incisos I e II.\n- No Art. 17 (pág. 4), termine o bloco do artigo antes de `I - pareceres dos dirigentes das unidades institucionais...` e inicie um bloco próprio nesse inciso, mantendo nele integralmente a continuação `Secretário-Geral de Administração, firmando jurisprudência ou entendimento sobre assuntos de pessoal;`; inicie também um bloco próprio em `III - matérias de natureza patrimonial, orçamentária e financeira;` e termine-o antes de `IV - outros expedientes considerados de interesse geral.`, iniciando outro bloco nesse inciso IV.\n- No Art. 18 (pág. 4), termine o bloco do artigo imediatamente antes de `§ 1º Os atos exarados pelo Presidente...` e inicie um bloco próprio nesse parágrafo, mesmo que o marcador apareça na mesma linha após o texto do artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21386/NORMA-21386_ciclo5.json"
+  }
+]

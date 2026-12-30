@@ -1,0 +1,88 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de `Art. 1º Ao Tribunal de Contas da União compete`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório que começa em `O TRIBUNAL DE CONTAS DA UNIÃO` e termina em `resolve:` ficou sem bloco."
+        },
+        {
+          "onde": "`I - floresta pública`, sob `Art. 2º Para fins do disposto nesta Instrução Normativa`, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém também os incisos II, III e IV, que são unidades próprias."
+        },
+        {
+          "onde": "`VIII - unidade de manejo`, sob `Art. 2º Para fins do disposto nesta Instrução Normativa`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VIII contém também os incisos IX, X e XI, que são unidades próprias."
+        },
+        {
+          "onde": "`V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70`, sob `Art. 7º O órgão gestor encaminhará ao TCU`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém as alíneas a), b) e c), embora cada alínea deva iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` sob o inciso IV do Art. 7º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea e) ficou fora de qualquer bloco, embora seja unidade própria e suceda a alínea d) na lista anunciada pelo inciso IV."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`.\n- Sob o inciso `IV - para as concessões de que tratam os incisos I e II do art. 78` do `Art. 7º` (pág. 4), termine o bloco de `d) em até 5 (cinco) dias após assinatura dos contratos de concessão` antes de `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` e inicie um bloco próprio para essa alínea e)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`.\n- Sob o inciso `IV - para as concessões de que tratam os incisos I e II do art. 78` do `Art. 7º` (pág. 4), termine o bloco de `d) em até 5 (cinco) dias após assinatura dos contratos de concessão` antes de `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` e inicie um bloco próprio para essa alínea e).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º O controle das concessões florestais será prévio e concomitante` e `I - o primeiro estágio terá por objetivo verificar`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no Art. 5º contém também o inciso I, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º As ações conjuntas de fiscalização previstas no inciso I` e `§ 2º O responsável por órgão ou entidade`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º do Art. 12 contém também o § 2º, embora cada parágrafo deva iniciar bloco separado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Sob `Art. 5º O controle das concessões florestais será prévio e concomitante` (págs. 2-3), termine o bloco do artigo imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` e inicie um bloco próprio para esse inciso; mantenha blocos separados para os incisos II a V.\n- Sob `Art. 12 No exercício do controle da gestão de florestas públicas` (pág. 5), termine o bloco de `§ 1º As ações conjuntas de fiscalização previstas no inciso I` imediatamente antes de `§ 2º O responsável por órgão ou entidade da Administração Pública Federal` e inicie um bloco próprio para o § 2º.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`.\n- Sob o inciso `IV - para as concessões de que tratam os incisos I e II do art. 78` do `Art. 7º` (pág. 4), termine o bloco de `d) em até 5 (cinco) dias após assinatura dos contratos de concessão` antes de `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` e inicie um bloco próprio para essa alínea e)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 56,
+    "insights_aplicados": "- Sob `Art. 5º O controle das concessões florestais será prévio e concomitante` (págs. 2-3), termine o bloco do artigo imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` e inicie um bloco próprio para esse inciso; mantenha blocos separados para os incisos II a V.\n- Sob `Art. 12 No exercício do controle da gestão de florestas públicas` (pág. 5), termine o bloco de `§ 1º As ações conjuntas de fiscalização previstas no inciso I` imediatamente antes de `§ 2º O responsável por órgão ou entidade da Administração Pública Federal` e inicie um bloco próprio para o § 2º.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO` até `resolve:`, imediatamente antes de `Art. 1º Ao Tribunal de Contas da União compete`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (págs. 1-2), termine o bloco de `I - floresta pública` antes de `II - manejo florestal sustentável` e inicie blocos separados em `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`.\n- Sob `Art. 2º Para fins do disposto nesta Instrução Normativa` (pág. 2), termine o bloco de `VIII - unidade de manejo` antes de `IX - Plano Anual de Outorga Florestal (PAOF)` e inicie blocos separados em `IX - Plano Anual de Outorga Florestal (PAOF)`, `X - Unidade Responsável` e `XI - Órgão Gestor`.\n- Sob `Art. 7º O órgão gestor encaminhará ao TCU` (pág. 4), termine o bloco de `V - para as concessões das unidades de manejo enquadradas no § 4º do art. 70` antes de `a) lista dos requerimentos` e inicie blocos separados em `a) lista dos requerimentos`, `b) comunicação quando da assinatura` e `c) relatório sintético`.\n- Sob o inciso `IV - para as concessões de que tratam os incisos I e II do art. 78` do `Art. 7º` (pág. 4), termine o bloco de `d) em até 5 (cinco) dias após assinatura dos contratos de concessão` antes de `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` e inicie um bloco próprio para essa alínea e).",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo4.json"
+  }
+]

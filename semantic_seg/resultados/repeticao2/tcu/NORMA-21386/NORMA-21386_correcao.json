@@ -1,0 +1,75 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 78,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do ato, incluindo os considerandos e a expressão “resolve:”, ficou fora de qualquer bloco antes de “CAPÍTULO I”."
+        },
+        {
+          "onde": "§ 2º do Art. 12, “Na aplicação do parágrafo anterior, observa-se que:”, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º contém os incisos “I - a Adgedam pode definir...” e “II - é considerado...”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e terminado em “resolve:”, antes de “CAPÍTULO I”.\n- No § 2º do Art. 12, iniciado por “Na aplicação do parágrafo anterior, observa-se que:” (pág. 3), termine o bloco antes de “I - a Adgedam pode definir horário limite” e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e terminado em “resolve:”, antes de “CAPÍTULO I”.\n- No § 2º do Art. 12, iniciado por “Na aplicação do parágrafo anterior, observa-se que:” (pág. 3), termine o bloco antes de “I - a Adgedam pode definir horário limite” e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - autoridades do TCU`, do Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso I contém também os incisos II e III do Art. 2º, que são unidades próprias."
+        },
+        {
+          "onde": "`III - substitui qualquer outro meio`, do Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso III contém também o inciso IV do Art. 4º."
+        },
+        {
+          "onde": "`Parágrafo único. Os atos mencionados no inciso I deste artigo`, do Art. 15, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único contém os incisos I a V subsequentes, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 16. Serão publicados, também`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 16 contém o inciso I, embora esse inciso inicie uma unidade própria."
+        },
+        {
+          "onde": "`II - atos concernentes à vida funcional dos servidores`, do Art. 17, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso II contém também os incisos III e IV do Art. 17."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e terminado em “resolve:”, antes de “CAPÍTULO I”.\n- No § 2º do Art. 12, iniciado por “Na aplicação do parágrafo anterior, observa-se que:” (pág. 3), termine o bloco antes de “I - a Adgedam pode definir horário limite” e inicie blocos próprios para os incisos I e II.\n- No Art. 2º (pág. 1), termine o bloco de “I - autoridades do TCU” antes de “II - colegiados da Secretaria do Tribunal” e inicie blocos próprios para os incisos II e III.\n- No Art. 4º (pág. 1), termine o bloco de “III - substitui qualquer outro meio” antes de “IV - deve ser disponibilizado” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do Art. 15, iniciado por “Parágrafo único. Os atos mencionados no inciso I deste artigo” (pág. 4), termine o bloco antes de “I - convocações dos Ministros-Substitutos” e inicie blocos próprios para cada um dos incisos I a V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de “I - leis, medidas provisórias” e inicie um bloco próprio para esse inciso.\n- No Art. 17 (pág. 4), termine o bloco de “II - atos concernentes à vida funcional dos servidores” antes de “III - matérias de natureza patrimonial” e inicie blocos próprios para os incisos III e IV."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 81,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e terminado em “resolve:”, antes de “CAPÍTULO I”.\n- No § 2º do Art. 12, iniciado por “Na aplicação do parágrafo anterior, observa-se que:” (pág. 3), termine o bloco antes de “I - a Adgedam pode definir horário limite” e inicie blocos próprios para os incisos I e II.\n- No Art. 2º (pág. 1), termine o bloco de “I - autoridades do TCU” antes de “II - colegiados da Secretaria do Tribunal” e inicie blocos próprios para os incisos II e III.\n- No Art. 4º (pág. 1), termine o bloco de “III - substitui qualquer outro meio” antes de “IV - deve ser disponibilizado” e inicie um bloco próprio para o inciso IV.\n- No parágrafo único do Art. 15, iniciado por “Parágrafo único. Os atos mencionados no inciso I deste artigo” (pág. 4), termine o bloco antes de “I - convocações dos Ministros-Substitutos” e inicie blocos próprios para cada um dos incisos I a V.\n- No Art. 16 (pág. 4), termine o bloco do artigo antes de “I - leis, medidas provisórias” e inicie um bloco próprio para esse inciso.\n- No Art. 17 (pág. 4), termine o bloco de “II - atos concernentes à vida funcional dos servidores” antes de “III - matérias de natureza patrimonial” e inicie blocos próprios para os incisos III e IV.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo3.json"
+  }
+]

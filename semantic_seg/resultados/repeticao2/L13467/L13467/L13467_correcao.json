@@ -1,0 +1,37 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 10,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - os seguintes dispositivos da Consolidação das Leis do Trabalho (CLT)...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso I contém, sem blocos próprios, as alíneas `a) § 3º do art. 58` até `p) § 5º do art. 899`, embora cada alínea seja um marcador hierárquico que deve iniciar bloco."
+        },
+        {
+          "onde": "`II - a alínea a do § 8º do art. 28 da Lei nº 8.212...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso II contém também o inciso irmão `III - o art. 2º da Medida Provisória nº 2.226...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 5º, termine o bloco de `I - os seguintes dispositivos da Consolidação das Leis do Trabalho (CLT)...` antes de cada alínea de `a) § 3º do art. 58` a `p) § 5º do art. 899` (pág. 2) e inicie um bloco próprio em cada alínea.\n- No Art. 5º, termine o bloco de `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` imediatamente antes de `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2) e inicie um bloco novo no inciso III."
+    },
+    "arquivo_blocos": "resultados/repeticao2/L13467/L13467/L13467_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- No Art. 5º, termine o bloco de `I - os seguintes dispositivos da Consolidação das Leis do Trabalho (CLT)...` antes de cada alínea de `a) § 3º do art. 58` a `p) § 5º do art. 899` (pág. 2) e inicie um bloco próprio em cada alínea.\n- No Art. 5º, termine o bloco de `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` imediatamente antes de `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2) e inicie um bloco novo no inciso III.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/L13467/L13467/L13467_ciclo2.json"
+  }
+]

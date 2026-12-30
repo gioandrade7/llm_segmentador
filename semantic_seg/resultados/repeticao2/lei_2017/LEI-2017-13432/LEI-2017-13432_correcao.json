@@ -1,0 +1,50 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 42,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 10. É vedado ao detetive particular:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 10 contém, sem blocos próprios, os incisos I a V e as alíneas a e b do inciso II, embora cada marcador hierárquico deva iniciar uma unidade."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10, pág. 1, termine o bloco introdutório após `Art. 10. É vedado ao detetive particular:` e inicie blocos próprios em `I - aceitar ou captar serviço`, `II - aceitar contrato`, `a) com autorização prévia`, `b) na hipótese de dissídio`, `III - divulgar os meios`, `IV - participar diretamente` e `V - utilizar, em demanda contra o contratante`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 44,
+    "insights_aplicados": "- No Art. 10, pág. 1, termine o bloco introdutório após `Art. 10. É vedado ao detetive particular:` e inicie blocos próprios em `I - aceitar ou captar serviço`, `II - aceitar contrato`, `a) com autorização prévia`, `b) na hipótese de dissídio`, `III - divulgar os meios`, `IV - participar diretamente` e `V - utilizar, em demanda contra o contratante`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - preservar o sigilo das fontes de informação`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I do Art. 11 contém também os incisos II a VII, que são unidades irmãs e devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10, pág. 1, termine o bloco introdutório após `Art. 10. É vedado ao detetive particular:` e inicie blocos próprios em `I - aceitar ou captar serviço`, `II - aceitar contrato`, `a) com autorização prévia`, `b) na hipótese de dissídio`, `III - divulgar os meios`, `IV - participar diretamente` e `V - utilizar, em demanda contra o contratante`.\n- No Art. 11, pág. 1, termine o bloco de `I - preservar o sigilo das fontes de informação;` antes de `II - respeitar o direito à intimidade` e inicie blocos próprios em cada inciso de `II - respeitar o direito à intimidade` até `VII - prestar contas ao cliente`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "- No Art. 10, pág. 1, termine o bloco introdutório após `Art. 10. É vedado ao detetive particular:` e inicie blocos próprios em `I - aceitar ou captar serviço`, `II - aceitar contrato`, `a) com autorização prévia`, `b) na hipótese de dissídio`, `III - divulgar os meios`, `IV - participar diretamente` e `V - utilizar, em demanda contra o contratante`.\n- No Art. 11, pág. 1, termine o bloco de `I - preservar o sigilo das fontes de informação;` antes de `II - respeitar o direito à intimidade` e inicie blocos próprios em cada inciso de `II - respeitar o direito à intimidade` até `VII - prestar contas ao cliente`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo3.json"
+  }
+]

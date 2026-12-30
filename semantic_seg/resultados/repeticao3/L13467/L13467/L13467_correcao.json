@@ -1,0 +1,60 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 24,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`p) § 5º do art. 899;`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "a alínea `p)` está fora de qualquer bloco."
+        },
+        {
+          "onde": "`II - a alínea a do § 8º do art. 28 da Lei nº 8.212...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II do art. 5º está fora de qualquer bloco."
+        },
+        {
+          "onde": "`III - o art. 2º da Medida Provisória nº 2.226...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III do art. 5º está fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, inicie um bloco próprio em `p) § 5º do art. 899;` (pág. 2).\n- No art. 5º, após a alínea `p)`, inicie blocos próprios em `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` e em `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2)."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L13467/L13467/L13467_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 19,
+    "insights_aplicados": "- No art. 5º, inicie um bloco próprio em `p) § 5º do art. 899;` (pág. 2).\n- No art. 5º, após a alínea `p)`, inicie blocos próprios em `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` e em `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Alíneas `h) parágrafo único do art. 372;` até `o) §§ 3º, 4º, 5º e 6º do art. 896;`, no art. 5º, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas h) a o), que são unidades da hierarquia e deveriam iniciar blocos próprios, foram deixadas sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, inicie um bloco próprio em cada uma das alíneas `h) parágrafo único do art. 372;`, `i) art. 384;`, `j) §§ 1º, 3º e 7º do art. 477;`, `k) art. 601;`, `l) art. 604;`, `m) art. 792;`, `n) parágrafo único do art. 878;` e `o) §§ 3º, 4º, 5º e 6º do art. 896;` (pág. 1).\n- No art. 5º, inicie um bloco próprio em `p) § 5º do art. 899;` (pág. 2).\n- No art. 5º, após a alínea `p)`, inicie blocos próprios em `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` e em `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2)."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L13467/L13467/L13467_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- No art. 5º, inicie um bloco próprio em cada uma das alíneas `h) parágrafo único do art. 372;`, `i) art. 384;`, `j) §§ 1º, 3º e 7º do art. 477;`, `k) art. 601;`, `l) art. 604;`, `m) art. 792;`, `n) parágrafo único do art. 878;` e `o) §§ 3º, 4º, 5º e 6º do art. 896;` (pág. 1).\n- No art. 5º, inicie um bloco próprio em `p) § 5º do art. 899;` (pág. 2).\n- No art. 5º, após a alínea `p)`, inicie blocos próprios em `II - a alínea a do § 8º do art. 28 da Lei nº 8.212...` e em `III - o art. 2º da Medida Provisória nº 2.226...` (pág. 2).",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/L13467/L13467/L13467_ciclo3.json"
+  }
+]

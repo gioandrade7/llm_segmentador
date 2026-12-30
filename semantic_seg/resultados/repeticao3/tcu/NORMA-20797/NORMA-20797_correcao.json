@@ -1,0 +1,60 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IX - item não digitalizável`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso IX contém também os incisos irmãos `X - unidade gestora do acesso a base de dados`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`II - acordo de cooperação ou instrumento congênere`, sob o `§2º` do art. 4º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso II contém também os incisos irmãos `III - norma legal ou regulamentar`, `IV - decisão judicial` e `V - decisão fundamentada do relator, do Presidente ou do Tribunal`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 2º, termine o bloco de `IX - item não digitalizável` imediatamente antes de `X - unidade gestora do acesso a base de dados` (pág. 2) e inicie blocos próprios em `X`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`.\n- No §2º do art. 4º, termine o bloco de `II - acordo de cooperação ou instrumento congênere` imediatamente antes de `III - norma legal ou regulamentar` (pág. 3) e inicie blocos próprios em `III`, `IV - decisão judicial` e `V - decisão fundamentada do relator, do Presidente ou do Tribunal`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20797/NORMA-20797_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 63,
+    "insights_aplicados": "- No art. 2º, termine o bloco de `IX - item não digitalizável` imediatamente antes de `X - unidade gestora do acesso a base de dados` (pág. 2) e inicie blocos próprios em `X`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`.\n- No §2º do art. 4º, termine o bloco de `II - acordo de cooperação ou instrumento congênere` imediatamente antes de `III - norma legal ou regulamentar` (pág. 3) e inicie blocos próprios em `III`, `IV - decisão judicial` e `V - decisão fundamentada do relator, do Presidente ou do Tribunal`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 4º A concessão de acesso... deverá ser precedida de:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 4º contém também o inciso `I - manifestação da unidade gestora do acesso...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`§2º Deverá ser requerida manifestação fundamentada... mediante:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do §2º contém os incisos `I - manifestação anterior...` e `II - acordo de cooperação ou instrumento congênere...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 2º, termine o bloco de `IX - item não digitalizável` imediatamente antes de `X - unidade gestora do acesso a base de dados` (pág. 2) e inicie blocos próprios em `X`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`.\n- No art. 4º, termine o bloco de `Art. 4º A concessão de acesso a bases de dados... deverá ser precedida de:` imediatamente antes de `I - manifestação da unidade gestora do acesso a base de dados custodiada ou acessada` (pág. 3) e inicie um bloco próprio no inciso I.\n- No §2º do art. 4º, termine o bloco de `§2º Deverá ser requerida manifestação fundamentada... mediante:` imediatamente antes de `I - manifestação anterior, no mesmo processo` (pág. 3); termine o bloco do inciso I imediatamente antes de `II - acordo de cooperação ou instrumento congênere`; e inicie blocos próprios nos incisos I e II.\n- No §2º do art. 4º, termine o bloco de `II - acordo de cooperação ou instrumento congênere` imediatamente antes de `III - norma legal ou regulamentar` (pág. 3) e inicie blocos próprios em `III`, `IV - decisão judicial` e `V - decisão fundamentada do relator, do Presidente ou do Tribunal`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20797/NORMA-20797_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 66,
+    "insights_aplicados": "- No art. 2º, termine o bloco de `IX - item não digitalizável` imediatamente antes de `X - unidade gestora do acesso a base de dados` (pág. 2) e inicie blocos próprios em `X`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`.\n- No art. 4º, termine o bloco de `Art. 4º A concessão de acesso a bases de dados... deverá ser precedida de:` imediatamente antes de `I - manifestação da unidade gestora do acesso a base de dados custodiada ou acessada` (pág. 3) e inicie um bloco próprio no inciso I.\n- No §2º do art. 4º, termine o bloco de `§2º Deverá ser requerida manifestação fundamentada... mediante:` imediatamente antes de `I - manifestação anterior, no mesmo processo` (pág. 3); termine o bloco do inciso I imediatamente antes de `II - acordo de cooperação ou instrumento congênere`; e inicie blocos próprios nos incisos I e II.\n- No §2º do art. 4º, termine o bloco de `II - acordo de cooperação ou instrumento congênere` imediatamente antes de `III - norma legal ou regulamentar` (pág. 3) e inicie blocos próprios em `III`, `IV - decisão judicial` e `V - decisão fundamentada do relator, do Presidente ou do Tribunal`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20797/NORMA-20797_ciclo3.json"
+  }
+]

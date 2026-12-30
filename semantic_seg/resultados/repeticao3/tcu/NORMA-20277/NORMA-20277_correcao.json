@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 18,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de `Art. 1º Constituem clientela...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório que começa em `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO...` e termina em `resolve:` ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`IV - o Tribunal de Contas da União;`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "A unidade iniciada por `IV - o Tribunal de Contas da União;` contém também os incisos irmãos `V -` até `XVI -`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 4º As Secretarias de Controle Externo nos Estados...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 4º contém o marcador e todo o texto de `Parágrafo único. Os processos referentes às inspeções...`, que é uma unidade própria."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, desde `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO...` até `resolve:`, antes de iniciar `Art. 1º Constituem clientela...`.\n- Na pág. 1, termine o bloco de `IV - o Tribunal de Contas da União;` antes de `V - o Ministério Público da União;` e inicie blocos próprios em cada inciso de `V -` até `XVI - a aplicação de subvenções, auxílios e contribuições.`.\n- Na pág. 1, termine o bloco de `Art. 4º As Secretarias de Controle Externo nos Estados...` imediatamente antes de `Parágrafo único. Os processos referentes às inspeções...` e inicie um bloco próprio no parágrafo único."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20277/NORMA-20277_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 32,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, desde `O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO...` até `resolve:`, antes de iniciar `Art. 1º Constituem clientela...`.\n- Na pág. 1, termine o bloco de `IV - o Tribunal de Contas da União;` antes de `V - o Ministério Público da União;` e inicie blocos próprios em cada inciso de `V -` até `XVI - a aplicação de subvenções, auxílios e contribuições.`.\n- Na pág. 1, termine o bloco de `Art. 4º As Secretarias de Controle Externo nos Estados...` imediatamente antes de `Parágrafo único. Os processos referentes às inspeções...` e inicie um bloco próprio no parágrafo único.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20277/NORMA-20277_ciclo2.json"
+  }
+]

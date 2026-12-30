@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 39,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "texto de abertura “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O preâmbulo do documento ficou fora de qualquer bloco antes de “Seção I”."
+        },
+        {
+          "onde": "inciso “II - superintender os serviços de sistematização...”, págs. 1–2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II do art. 5º contém também os incisos III, IV, V, VI, VII e VIII, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "incisos “V - providenciar a indexação...” e “VI - assessorar a Comissão...”, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos V e VI do art. 6º ficaram fora de qualquer bloco após o inciso IV."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo que se inicia por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais...” e termina em “resolve:” (pág. 1), antes de iniciar “Seção I”.\n- Termine o bloco do inciso “II - superintender os serviços de sistematização...” do art. 5º antes de “III - propor ao Plenário...” (pág. 1). Inicie blocos próprios em cada um dos incisos “III - propor ao Plenário...”, “IV - selecionar, a título de cooperação...”, “V - requisitar ao Presidente...”, “VI - manter contato...” (pág. 1), “VII - exarar parecer...” e “VIII - expedir normas específicas...” (pág. 2).\n- Após o inciso “IV - manter sistema automatizado de informações...” do art. 6º, inicie blocos próprios em “V - providenciar a indexação e a publicação...” e em “VI - assessorar a Comissão de Jurisprudência na organização...” (pág. 2)."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20082/NORMA-20082_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo que se inicia por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais...” e termina em “resolve:” (pág. 1), antes de iniciar “Seção I”.\n- Termine o bloco do inciso “II - superintender os serviços de sistematização...” do art. 5º antes de “III - propor ao Plenário...” (pág. 1). Inicie blocos próprios em cada um dos incisos “III - propor ao Plenário...”, “IV - selecionar, a título de cooperação...”, “V - requisitar ao Presidente...”, “VI - manter contato...” (pág. 1), “VII - exarar parecer...” e “VIII - expedir normas específicas...” (pág. 2).\n- Após o inciso “IV - manter sistema automatizado de informações...” do art. 6º, inicie blocos próprios em “V - providenciar a indexação e a publicação...” e em “VI - assessorar a Comissão de Jurisprudência na organização...” (pág. 2).",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20082/NORMA-20082_ciclo2.json"
+  }
+]

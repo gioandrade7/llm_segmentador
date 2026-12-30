@@ -1,0 +1,152 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 77,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o texto introdutório completo, que termina em “resolve:”, ficou fora de qualquer bloco antes de “CAPÍTULO I”."
+        },
+        {
+          "onde": "`II - colegiados da Secretaria do Tribunal`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II do art. 2º ficou fora de bloco."
+        },
+        {
+          "onde": "`III - unidades institucionais`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III do art. 2º ficou fora de bloco."
+        },
+        {
+          "onde": "`§ 2º Na aplicação do parágrafo anterior, observa-se que:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º contém também o inciso `I - a Adgedam pode definir horário limite...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21386/NORMA-21386_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "I - é implementado mediante solução de tecnologia da informação..., art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os incisos II, III e IV do art. 4º, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "II - Controle Externo - Ações em Curso, art. 7º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II contém também os incisos III e IV do art. 7º, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 16. Serão publicados, também, no caderno Administrativo do BTCU..., pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 16 contém o inciso I - leis, medidas provisórias, decretos e normas afins..., que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo VI contém o marcador e o texto do Art. 20, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21386/NORMA-21386_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 76,
+    "insights_aplicados": "- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” contém também o inciso “I - autoridades do TCU...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 4º O BTCU possui, entre outras, as seguintes particularidades:” contém também o inciso “I - é implementado mediante solução de tecnologia da informação...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 10, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” contém também “Parágrafo único. Considera-se que a divulgação das pautas...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 14, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” contém também o inciso “I - para os cadernos Administrativos...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Parágrafo único do Art. 15, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” contém também o inciso “I - convocações dos Ministros-Substitutos...”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” imediatamente antes de “I - autoridades do TCU...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 4º O BTCU possui, entre outras, as seguintes particularidades:” imediatamente antes de “I - é implementado mediante solução de tecnologia da informação...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” imediatamente antes de “Parágrafo único. Considera-se que a divulgação das pautas...” (pág. 2) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” imediatamente antes de “I - para os cadernos Administrativos...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” imediatamente antes de “I - convocações dos Ministros-Substitutos...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21386/NORMA-21386_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 79,
+    "insights_aplicados": "- Termine o bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” imediatamente antes de “I - autoridades do TCU...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 4º O BTCU possui, entre outras, as seguintes particularidades:” imediatamente antes de “I - é implementado mediante solução de tecnologia da informação...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” imediatamente antes de “Parágrafo único. Considera-se que a divulgação das pautas...” (pág. 2) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” imediatamente antes de “I - para os cadernos Administrativos...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” imediatamente antes de “I - convocações dos Ministros-Substitutos...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...` e `III - outros atos concernentes à vida funcional.`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II e III do art. 15 estão fora de qualquer bloco, embora sejam unidades normativas próprias."
+        },
+        {
+          "onde": "`Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O caput do art. 17 está fora de bloco; os incisos seguintes foram segmentados, mas o artigo que os introduz foi pulado."
+        },
+        {
+          "onde": "`Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...`, pág. 4",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco com âncora iniciada no art. 17, mas essa âncora não foi localizada no texto segmentado, confirmando falha na delimitação desse artigo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” imediatamente antes de “I - autoridades do TCU...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 4º O BTCU possui, entre outras, as seguintes particularidades:” imediatamente antes de “I - é implementado mediante solução de tecnologia da informação...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” imediatamente antes de “Parágrafo único. Considera-se que a divulgação das pautas...” (pág. 2) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” imediatamente antes de “I - para os cadernos Administrativos...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” imediatamente antes de “I - convocações dos Ministros-Substitutos...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - atos normativos do TCU, do Presidente, dos Ministros...” do art. 15 imediatamente antes de “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” (pág. 4) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” do art. 15 imediatamente antes de “III - outros atos concernentes à vida funcional.” (pág. 4) e inicie um bloco próprio no inciso III.\n- Termine o bloco da alínea “c) portarias de provimento e vacância de cargos...” do inciso II do art. 16 imediatamente antes de “Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...” (pág. 4) e inicie um bloco próprio no art. 17.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21386/NORMA-21386_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 78,
+    "insights_aplicados": "- Termine o bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” imediatamente antes de “I - autoridades do TCU...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 4º O BTCU possui, entre outras, as seguintes particularidades:” imediatamente antes de “I - é implementado mediante solução de tecnologia da informação...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação...” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1) e inicie um bloco próprio em cada um dos incisos II, III e IV do art. 4º.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” imediatamente antes de “Parágrafo único. Considera-se que a divulgação das pautas...” (pág. 2) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” imediatamente antes de “I - para os cadernos Administrativos...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” imediatamente antes de “I - convocações dos Ministros-Substitutos...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - atos normativos do TCU, do Presidente, dos Ministros...” do art. 15 imediatamente antes de “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” (pág. 4) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” do art. 15 imediatamente antes de “III - outros atos concernentes à vida funcional.” (pág. 4) e inicie um bloco próprio no inciso III.\n- Termine o bloco da alínea “c) portarias de provimento e vacância de cargos...” do inciso II do art. 16 imediatamente antes de “Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...” (pág. 4) e inicie um bloco próprio no art. 17.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso I do art. 4º, “I - é implementado mediante solução de tecnologia da informação...”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém, sem cortes próprios, os incisos II, III e IV do art. 4º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco do inciso “I - é implementado mediante solução de tecnologia da informação (solução de TI) denominada e-Diário;” do art. 4º imediatamente antes de “II - contempla o diário eletrônico do Tribunal...” (pág. 1); inicie um bloco próprio no inciso II, termine-o antes do inciso III, inicie um bloco próprio no inciso III e termine-o antes do inciso IV, que também deve iniciar bloco próprio.\n- Termine o bloco de “Art. 2º Para os fins desta Portaria, entende-se por:” imediatamente antes de “I - autoridades do TCU...” (pág. 1) e inicie um bloco próprio nesse inciso.\n- Após o inciso “I - autoridades do TCU” do art. 2º (pág. 1), inicie um bloco próprio em “II - colegiados da Secretaria do Tribunal”.\n- Após o inciso “II - colegiados da Secretaria do Tribunal” do art. 2º (pág. 1), inicie um bloco próprio em “III - unidades institucionais”.\n- Termine o bloco do inciso “II - Controle Externo - Ações em Curso;” do art. 7º imediatamente antes de “III - Deliberações dos Colegiados do TCU e dos Relatores...” (pág. 2) e inicie blocos próprios nos incisos III e IV.\n- Termine o bloco de “Art. 10. O caderno Deliberações dos Colegiados do TCU e dos Relatores...” imediatamente antes de “Parágrafo único. Considera-se que a divulgação das pautas...” (pág. 2) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de “Art. 14. O BTCU ficará disponível no Portal TCU, observando-se:” imediatamente antes de “I - para os cadernos Administrativos...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “§ 2º Na aplicação do parágrafo anterior, observa-se que:” imediatamente antes de “I - a Adgedam pode definir horário limite...” (pág. 3) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Parágrafo único. Os atos mencionados no inciso I deste artigo contemplam...” imediatamente antes de “I - convocações dos Ministros-Substitutos...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco de “Art. 16. Serão publicados, também, no caderno Administrativo do BTCU...” imediatamente antes de “I - leis, medidas provisórias, decretos e normas afins...” (pág. 4) e inicie um bloco próprio nesse inciso.\n- Termine o bloco do inciso “I - atos normativos do TCU, do Presidente, dos Ministros...” do art. 15 imediatamente antes de “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” (pág. 4) e inicie um bloco próprio no inciso II.\n- Termine o bloco do inciso “II - decisões administrativas decisórias sobre concessão de vantagens e benefícios...” do art. 15 imediatamente antes de “III - outros atos concernentes à vida funcional.” (pág. 4) e inicie um bloco próprio no inciso III.\n- Termine o bloco da alínea “c) portarias de provimento e vacância de cargos...” do inciso II do art. 16 imediatamente antes de “Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...” (pág. 4) e inicie um bloco próprio no art. 17.\n- Termine o bloco de “CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS” imediatamente antes de “Art. 20. A cada edição do BTCU...” (pág. 5) e inicie um bloco próprio no art. 20.\n- Inicie um bloco inicial para o preâmbulo da pág. 1, aberto por “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:”, antes de iniciar o bloco de “CAPÍTULO I”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21386/NORMA-21386_ciclo5.json"
+  }
+]

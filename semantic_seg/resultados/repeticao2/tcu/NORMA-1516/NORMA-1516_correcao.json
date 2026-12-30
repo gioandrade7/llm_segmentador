@@ -1,0 +1,110 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 51,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo...”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto integral do Art. 1º está fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo...”, pág. 1",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido para o Art. 1º não teve suas âncoras localizadas no texto."
+        },
+        {
+          "onde": "Incisos II a XI do Art. 2º “À Semec... compete:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Após o inciso I, os incisos II a XI aparecem fora de bloco, embora cada inciso seja uma unidade própria."
+        },
+        {
+          "onde": "Incisos I a XV do Art. 4º “Compete às subunidades da Semec:”, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Todos os incisos do Art. 4º estão fora de bloco."
+        },
+        {
+          "onde": "Incisos VI a XV do Art. 5º “Compete à Diraud:”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Após o inciso V, os incisos VI a XV aparecem fora de bloco."
+        },
+        {
+          "onde": "Incisos II a XV do Art. 6º “Compete à Dipron:”, págs. 3–4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém, sem cortes próprios, os incisos II, IV, V, VI, VII, VIII, IX, XI, XII, XIII e XV."
+        },
+        {
+          "onde": "Art. 6º “Compete à Dipron:”, págs. 3–4",
+          "tipo": "sequencia",
+          "descricao": "A enumeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não constam no texto."
+        },
+        {
+          "onde": "Inciso IX do Art. 8º “Compete à Diac:”, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso IX aparece fora de bloco após o bloco do inciso VIII."
+        },
+        {
+          "onde": "Incisos II a IV do Art. 9º “Compete ao Seprod:”, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "Após o inciso I, os incisos II a IV aparecem fora de bloco."
+        },
+        {
+          "onde": "Incisos II a XIII do Art. 10 “Compete à Assessoria:”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém, sem cortes próprios, os incisos II a XIII."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio em Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...” (pág. 1), imediatamente após o preâmbulo que termina em “resolve:”.\n- Em Art. 2º “À Semec... compete:” (pág. 1), inicie blocos próprios em cada inciso II a XI, de “II - apoiar as unidades técnicas...” até “XI - manifestar-se sobre normas...”; não deixe esses incisos fora de bloco.\n- Em Art. 4º “Compete às subunidades da Semec:” (pág. 2), inicie um bloco próprio em cada inciso I a XV, de “I - responder consultas...” até “XV - desempenhar outras atividades...”.\n- Em Art. 5º “Compete à Diraud:” (pág. 3), inicie blocos próprios em cada inciso VI a XV, de “VI - contribuir para que as auditorias...” até “XV - acompanhar o processo de entrega...”.\n- Em Art. 6º “Compete à Dipron:” (págs. 3–4), termine o bloco do inciso I antes de “II - disseminar orientação...” e inicie blocos próprios em todos os incisos seguintes existentes: II, IV, V, VI, VII, VIII, IX, XI, XII, XIII e XV. Preserve a numeração descontínua do texto e não invente os incisos III, X ou XIV.\n- Em Art. 8º “Compete à Diac:” (pág. 5), inicie um bloco próprio em “IX - manifestar-se sobre a colocação em ambiente de produção...”.\n- Em Art. 9º “Compete ao Seprod:” (pág. 5), inicie blocos próprios em “II - desenvolver, dentro dos padrões estabelecidos...”, “III - apoiar o desenvolvimento...” e “IV - manifestar-se, ouvida a unidade desenvolvedora...”.\n- Em Art. 10 “Compete à Assessoria:” (pág. 5), termine o bloco do inciso I antes de “II - instruir processos...” e inicie um bloco próprio em cada inciso II a XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 106,
+    "insights_aplicados": "- Inicie um bloco próprio em Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...” (pág. 1), imediatamente após o preâmbulo que termina em “resolve:”.\n- Em Art. 2º “À Semec... compete:” (pág. 1), inicie blocos próprios em cada inciso II a XI, de “II - apoiar as unidades técnicas...” até “XI - manifestar-se sobre normas...”; não deixe esses incisos fora de bloco.\n- Em Art. 4º “Compete às subunidades da Semec:” (pág. 2), inicie um bloco próprio em cada inciso I a XV, de “I - responder consultas...” até “XV - desempenhar outras atividades...”.\n- Em Art. 5º “Compete à Diraud:” (pág. 3), inicie blocos próprios em cada inciso VI a XV, de “VI - contribuir para que as auditorias...” até “XV - acompanhar o processo de entrega...”.\n- Em Art. 6º “Compete à Dipron:” (págs. 3–4), termine o bloco do inciso I antes de “II - disseminar orientação...” e inicie blocos próprios em todos os incisos seguintes existentes: II, IV, V, VI, VII, VIII, IX, XI, XII, XIII e XV. Preserve a numeração descontínua do texto e não invente os incisos III, X ou XIV.\n- Em Art. 8º “Compete à Diac:” (pág. 5), inicie um bloco próprio em “IX - manifestar-se sobre a colocação em ambiente de produção...”.\n- Em Art. 9º “Compete ao Seprod:” (pág. 5), inicie blocos próprios em “II - desenvolver, dentro dos padrões estabelecidos...”, “III - apoiar o desenvolvimento...” e “IV - manifestar-se, ouvida a unidade desenvolvedora...”.\n- Em Art. 10 “Compete à Assessoria:” (pág. 5), termine o bloco do inciso I antes de “II - instruir processos...” e inicie um bloco próprio em cada inciso II a XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso VIII do Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"VIII - disseminar boas práticas de controle externo...\" contém também os incisos IX, X e XI, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 6º, págs. 3–4",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 6º Compete à Dipron:\" contém o inciso I - \"propor, aperfeiçoar, atualizar e disseminar...\", que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Inciso III do Art. 9º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"III - apoiar o desenvolvimento de soluções de tecnologia da informação...\" contém também o inciso IV - \"manifestar-se, ouvida a unidade desenvolvedora...\", que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Inciso XI do Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"XI - manter arquivo sistemático e atualizado...\" contém também os incisos XII e XIII, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio em Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...” (pág. 1), imediatamente após o preâmbulo que termina em “resolve:”.\n- Em Art. 2º “À Semec... compete:” (pág. 1), inicie blocos próprios em cada inciso II a XI. Em especial, termine o bloco do inciso VIII “disseminar boas práticas de controle externo...” antes de “IX - contribuir para a definição de competências profissionais...” e inicie blocos próprios também em IX, X e XI.\n- Em Art. 4º “Compete às subunidades da Semec:” (pág. 2), inicie um bloco próprio em cada inciso I a XV, de “I - responder consultas...” até “XV - desempenhar outras atividades...”.\n- Em Art. 5º “Compete à Diraud:” (pág. 3), inicie blocos próprios em cada inciso VI a XV, de “VI - contribuir para que as auditorias...” até “XV - acompanhar o processo de entrega...”.\n- Em Art. 6º “Compete à Dipron:” (págs. 3–4), termine o bloco do artigo antes de “I - propor, aperfeiçoar, atualizar e disseminar...” e inicie um bloco próprio nesse inciso. Inicie também blocos próprios em todos os incisos seguintes existentes: II, IV, V, VI, VII, VIII, IX, XI, XII, XIII e XV. Preserve a numeração descontínua do texto e não invente os incisos III, X ou XIV.\n- Em Art. 8º “Compete à Diac:” (pág. 5), inicie um bloco próprio em “IX - manifestar-se sobre a colocação em ambiente de produção...”.\n- Em Art. 9º “Compete ao Seprod:” (pág. 5), inicie blocos próprios em “II - desenvolver, dentro dos padrões estabelecidos...”, “III - apoiar o desenvolvimento...” e “IV - manifestar-se, ouvida a unidade desenvolvedora...”; termine o bloco do inciso III imediatamente antes do inciso IV.\n- Em Art. 10 “Compete à Assessoria:” (pág. 5), termine o bloco do inciso I antes de “II - instruir processos...” e inicie um bloco próprio em cada inciso II a XIII. Em especial, termine o bloco do inciso XI “manter arquivo sistemático e atualizado...” antes de “XII - manter atualizadas as informações...” e inicie blocos próprios em XII e XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 113,
+    "insights_aplicados": "- Inicie um bloco próprio em Art. 1º “A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...” (pág. 1), imediatamente após o preâmbulo que termina em “resolve:”.\n- Em Art. 2º “À Semec... compete:” (pág. 1), inicie blocos próprios em cada inciso II a XI. Em especial, termine o bloco do inciso VIII “disseminar boas práticas de controle externo...” antes de “IX - contribuir para a definição de competências profissionais...” e inicie blocos próprios também em IX, X e XI.\n- Em Art. 4º “Compete às subunidades da Semec:” (pág. 2), inicie um bloco próprio em cada inciso I a XV, de “I - responder consultas...” até “XV - desempenhar outras atividades...”.\n- Em Art. 5º “Compete à Diraud:” (pág. 3), inicie blocos próprios em cada inciso VI a XV, de “VI - contribuir para que as auditorias...” até “XV - acompanhar o processo de entrega...”.\n- Em Art. 6º “Compete à Dipron:” (págs. 3–4), termine o bloco do artigo antes de “I - propor, aperfeiçoar, atualizar e disseminar...” e inicie um bloco próprio nesse inciso. Inicie também blocos próprios em todos os incisos seguintes existentes: II, IV, V, VI, VII, VIII, IX, XI, XII, XIII e XV. Preserve a numeração descontínua do texto e não invente os incisos III, X ou XIV.\n- Em Art. 8º “Compete à Diac:” (pág. 5), inicie um bloco próprio em “IX - manifestar-se sobre a colocação em ambiente de produção...”.\n- Em Art. 9º “Compete ao Seprod:” (pág. 5), inicie blocos próprios em “II - desenvolver, dentro dos padrões estabelecidos...”, “III - apoiar o desenvolvimento...” e “IV - manifestar-se, ouvida a unidade desenvolvedora...”; termine o bloco do inciso III imediatamente antes do inciso IV.\n- Em Art. 10 “Compete à Assessoria:” (pág. 5), termine o bloco do inciso I antes de “II - instruir processos...” e inicie um bloco próprio em cada inciso II a XIII. Em especial, termine o bloco do inciso XI “manter arquivo sistemático e atualizado...” antes de “XII - manter atualizadas as informações...” e inicie blocos próprios em XII e XIII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  }
+]

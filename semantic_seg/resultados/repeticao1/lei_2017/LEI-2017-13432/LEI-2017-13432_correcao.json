@@ -1,0 +1,86 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 12. São direitos do detetive particular:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 12 contém também o inciso `I - exercer a profissão em todo o território nacional...`, que é uma unidade normativa própria e deveria iniciar bloco separado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 42,
+    "insights_aplicados": "- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 11. São deveres do detetive particular:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém, sem cortes próprios, os incisos I a VII, cada qual iniciado por marcador de inciso."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 42,
+    "insights_aplicados": "- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 10. É vedado ao detetive particular:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 10 contém sem cortes próprios os incisos I a V e, dentro do inciso II, as alíneas a e b; todos esses marcadores iniciam unidades que devem constituir blocos distintos."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 10. É vedado ao detetive particular:` imediatamente antes de `I - aceitar ou captar serviço que configure...` (pág. 1) e inicie um bloco próprio no inciso I; termine cada bloco de inciso imediatamente antes do inciso seguinte, iniciando blocos próprios em `II - aceitar contrato...`, `III - divulgar os meios...`, `IV - participar diretamente...` e `V - utilizar...`. No bloco de `II - aceitar contrato...`, termine-o imediatamente antes de `a) com autorização prévia...` e inicie blocos próprios nas alíneas `a)` e `b) na hipótese de dissídio...`.\n- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 47,
+    "insights_aplicados": "- Termine o bloco de `Art. 10. É vedado ao detetive particular:` imediatamente antes de `I - aceitar ou captar serviço que configure...` (pág. 1) e inicie um bloco próprio no inciso I; termine cada bloco de inciso imediatamente antes do inciso seguinte, iniciando blocos próprios em `II - aceitar contrato...`, `III - divulgar os meios...`, `IV - participar diretamente...` e `V - utilizar...`. No bloco de `II - aceitar contrato...`, termine-o imediatamente antes de `a) com autorização prévia...` e inicie blocos próprios nas alíneas `a)` e `b) na hipótese de dissídio...`.\n- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 9º Ao final do prazo pactuado...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 9º contém também os incisos `I - os procedimentos técnicos adotados;`, `II - a conclusão...` e `III - data, identificação completa...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 9º Ao final do prazo pactuado para a execução dos serviços profissionais...` imediatamente antes de `I - os procedimentos técnicos adotados;` (pág. 1) e inicie um bloco próprio no inciso I; termine esse bloco imediatamente antes de `II - a conclusão em face do resultado...` e inicie um bloco próprio no inciso II; termine-o imediatamente antes de `III - data, identificação completa do detetive particular...` e inicie um bloco próprio no inciso III.\n- Termine o bloco de `Art. 10. É vedado ao detetive particular:` imediatamente antes de `I - aceitar ou captar serviço que configure...` (pág. 1) e inicie um bloco próprio no inciso I; termine cada bloco de inciso imediatamente antes do inciso seguinte, iniciando blocos próprios em `II - aceitar contrato...`, `III - divulgar os meios...`, `IV - participar diretamente...` e `V - utilizar...`. No bloco de `II - aceitar contrato...`, termine-o imediatamente antes de `a) com autorização prévia...` e inicie blocos próprios nas alíneas `a)` e `b) na hipótese de dissídio...`.\n- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "- Termine o bloco de `Art. 9º Ao final do prazo pactuado para a execução dos serviços profissionais...` imediatamente antes de `I - os procedimentos técnicos adotados;` (pág. 1) e inicie um bloco próprio no inciso I; termine esse bloco imediatamente antes de `II - a conclusão em face do resultado...` e inicie um bloco próprio no inciso II; termine-o imediatamente antes de `III - data, identificação completa do detetive particular...` e inicie um bloco próprio no inciso III.\n- Termine o bloco de `Art. 10. É vedado ao detetive particular:` imediatamente antes de `I - aceitar ou captar serviço que configure...` (pág. 1) e inicie um bloco próprio no inciso I; termine cada bloco de inciso imediatamente antes do inciso seguinte, iniciando blocos próprios em `II - aceitar contrato...`, `III - divulgar os meios...`, `IV - participar diretamente...` e `V - utilizar...`. No bloco de `II - aceitar contrato...`, termine-o imediatamente antes de `a) com autorização prévia...` e inicie blocos próprios nas alíneas `a)` e `b) na hipótese de dissídio...`.\n- Termine o bloco de `Art. 11. São deveres do detetive particular:` imediatamente antes de `I - preservar o sigilo das fontes de informação;` (pág. 1) e inicie um bloco próprio no inciso I; em seguida, inicie blocos próprios em cada um dos incisos `II - respeitar o direito à intimidade...` até `VII - prestar contas ao cliente.`\n- Termine o bloco de `Art. 12. São direitos do detetive particular:` imediatamente antes de `I - exercer a profissão em todo o território nacional...` (pág. 1) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/lei_2017/LEI-2017-13432/LEI-2017-13432_ciclo5.json"
+  }
+]
