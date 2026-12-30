@@ -96,7 +96,7 @@ Sintaxe:
             - [romano] (ii) acts as—
               - [romano] (I) an investment adviser to any investment c ⟶ under the Investment Company Act of 1940; or
               - [romano] (II) a company that has elected to be a busin
-        - [número] (29)<sup>3</sup> The terms ‘‘commodity pool’’
+        - [número] (29)[3] The terms ‘‘commodity pool’’
       - [letra] (b) No provision in this title shall apply to
       - [letra] (c) CONSIDERATION OF PROMOTION OF EFFICIENCY,
     - [seção] REGISTRATION OF INVESTMENT ADVISERS
@@ -375,7 +375,7 @@ Sintaxe:
       - [letra] (c) Orders of the Commission under this title
       - [letra] (d) No provision of this title imposing any l
       - [letra] (e) DISCLOSURE RULES ON PRIVATE FUNDS.—The Co
-      - [letra] (g)<sup>9</sup> STANDARD OF CONDUCT.—
+      - [letra] (g)[9] STANDARD OF CONDUCT.—
         - [número] (1) IN GENERAL.—The Commission may promulgate
         - [número] (2) RETAIL CUSTOMER DEFINED.—For purposes of
           - [maiúscula] (A) receives personalized investment advice a
@@ -401,7 +401,7 @@ Sintaxe:
         - [número] (1) as regards the rights of any person who, in violation
         - [número] (2) as regards the rights of any person who, not being
     - [seção] ANNUAL REPORTS OF COMMISSION
-    - [seção] PENALTIES<sup>10</sup>
+    - [seção] PENALTIES[10]
     - [seção] HIRING AND LEASING AUTHORITY OF THE COMMISSIO
       - [número] (1) to appoint and fix the compensation of su
       - [número] (2) to lease and allocate such real property
