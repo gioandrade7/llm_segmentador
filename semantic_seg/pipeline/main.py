@@ -45,6 +45,9 @@ def main():
     parser.add_argument("--reasoning-effort", default=utils_llm.AMOSTRAGEM["reasoning_effort"],
                         choices=["minimal", "low", "medium", "high"],
                         help="Esforço de raciocínio nos modelos gpt-5* (padrão: medium).")
+    parser.add_argument("--hierarquia-gabarito", default=None, metavar="GABARITO",
+                        help="Ablação A6: não chama o identificador e usa a hierarquia tirada deste "
+                             "gabarito (avaliacao/hierarquia_gabarito.py).")
     args = parser.parse_args()
 
     registro.iniciar()
@@ -58,11 +61,17 @@ def main():
     # texto fonte — nunca os blocos. É o que impede o auditor de deduzir a
     # estrutura da própria saída que ele julga.
 
-    padrao_dict = identificar_padrao(
-        paginas,
-        model=args.model,
-        n_amostra=args.paginas_amostra,
-    )
+    if args.hierarquia_gabarito:
+        # A6: a hierarquia certa no lugar da do identificador; o resto não muda.
+        from avaliacao.hierarquia_gabarito import hierarquia_do_gabarito
+        padrao_dict = {"hierarquia": hierarquia_do_gabarito(args.hierarquia_gabarito),
+                       "origem": "gabarito", "gabarito": args.hierarquia_gabarito}
+    else:
+        padrao_dict = identificar_padrao(
+            paginas,
+            model=args.model,
+            n_amostra=args.paginas_amostra,
+        )
     # exibir_padrao(padrao_dict)
     print(padrao_dict)
     padrao = padrao_dict.get("hierarquia", "")

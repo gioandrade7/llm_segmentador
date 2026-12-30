@@ -19,6 +19,7 @@ Uso:
     python -m scripts.rodar_rodada --raiz resultados/rodada --grupos lei_2017   # só as leis
     python -m scripts.rodar_rodada --raiz resultados/rodada --documentos NORMA-1516 sec-rules
     python -m scripts.rodar_rodada --raiz resultados/repeticao1 --grupos dou2-2026-12-07   # o DOU, à parte
+    python -m scripts.rodar_rodada --raiz resultados/a6/repeticao1 --hierarquia-do-gabarito  # ablação A6
 """
 
 import argparse
@@ -38,6 +39,8 @@ from pipeline import registro  # noqa: E402  (procedência da rodada)
 DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINAS = os.path.join(DIR, "..", "text_extraction", "out")
 _trava = threading.Lock()
+# Marca, em `extras`, que cada documento recebe o próprio gabarito em `--hierarquia-gabarito` (A6).
+HIERARQUIA_DO_GABARITO = "<hierarquia do gabarito>"
 
 # Documentos de uma página por arquivo em `text_extraction/out/<KEY>/paginas`; o grupo é a própria KEY.
 AVULSOS = ("L13467", "L13709compilado", "edital-sorteio", "estatuto-ufam", "loman", "L2928",
@@ -82,6 +85,9 @@ def comandos(doc: tuple[str, str, str], raiz: str, janela: int, max_ciclos: int,
     prefixo = os.path.join(raiz, grupo, key, key)
     if os.path.exists(f"{prefixo}_avaliacao.json"):
         return prefixo, []
+    if HIERARQUIA_DO_GABARITO in extras:
+        i = extras.index(HIERARQUIA_DO_GABARITO)
+        extras = [*extras[:i], "--hierarquia-gabarito", os.path.join("gabarito", f"{key}.md"), *extras[i + 1:]]
     segmentar = [sys.executable, "-m", "pipeline.main", "--diretorio", paginas, "--saida", f"{prefixo}.json",
                  "--janela-paginas", str(janela), "--max-ciclos", str(max_ciclos),
                  "--paginas-amostra", str(amostra), *extras]
@@ -127,9 +133,12 @@ def main():
     parser.add_argument("--simular", action="store_true", help="lista os comandos sem rodar nada")
     parser.add_argument("--seed", default=None, type=int, help="repassado ao pipeline.main (padrão dele: 42)")
     parser.add_argument("--reasoning-effort", default=None, help="repassado ao pipeline.main (padrão dele: medium)")
+    parser.add_argument("--hierarquia-do-gabarito", action="store_true",
+                        help="ablação A6: cada documento usa a hierarquia do seu gabarito, sem identificador")
     args = parser.parse_args()
     extras = [*(["--seed", str(args.seed)] if args.seed is not None else []),
-              *(["--reasoning-effort", args.reasoning_effort] if args.reasoning_effort else [])]
+              *(["--reasoning-effort", args.reasoning_effort] if args.reasoning_effort else []),
+              *([HIERARQUIA_DO_GABARITO] if args.hierarquia_do_gabarito else [])]
 
     grupos = args.grupos or (None if args.documentos else GRUPOS_PADRAO)
     docs = [d for d in documentos()
