@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 56,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das atribuições... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento, anterior ao Art. 1º, ficou fora de qualquer bloco; não é ruído de página."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo que se inicia em “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das atribuições...” e termina em “resolve:”, na pág. 1, antes de iniciar o bloco do Art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-18793/NORMA-18793_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 57,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo que se inicia em “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das atribuições...” e termina em “resolve:”, na pág. 1, antes de iniciar o bloco do Art. 1º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Crie um bloco para o preâmbulo que se inicia em “O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso das atribuições...” e termina em “resolve:”, na pág. 1, antes de iniciar o bloco do Art. 1º."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-18793/NORMA-18793_ciclo2.json"
+  }
+]

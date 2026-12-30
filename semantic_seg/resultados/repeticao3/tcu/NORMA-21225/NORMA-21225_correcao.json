@@ -1,0 +1,118 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 119,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de “Seção I”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO” e encerrado em “resolve:” não foi incluído em nenhum bloco."
+        },
+        {
+          "onde": "Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 5º As informações produzidas pelo TCU...” contém, sem blocos próprios, os §§ 1º, 2º, 3º e 4º."
+        },
+        {
+          "onde": "incisos III e IV do Art. 6º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos “III - ultrassecreta: 25 (vinte e cinco) anos; e” e “IV - pessoal: 100 (cem) anos.” ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso III do Art. 6º, pág. 2",
+          "tipo": "ancora",
+          "descricao": "Há um bloco não localizado cuja âncora contém “ultrassecrecreta”, mas o texto fonte traz “III - ultrassecreta: 25 (vinte e cinco) anos; e”; a âncora retornada tem grafia divergente e não localiza a unidade."
+        },
+        {
+          "onde": "incisos VI a VIII do Art. 7º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos “VI - prejudicar ou causar risco...”, “VII - pôr em risco...” e “VIII - comprometer atividades...” não foram incluídos em blocos próprios."
+        },
+        {
+          "onde": "Parágrafo único do Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do “Parágrafo único. Para a classificação...” contém também os incisos I e II, que deveriam iniciar blocos separados."
+        },
+        {
+          "onde": "§ 2º do Art. 14, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “§ 2º Quando o sistema de classificação...” contém também o § 3º do Art. 14, sem corte antes dele."
+        },
+        {
+          "onde": "§ 1º do Art. 17, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do “§ 1º Para o cumprimento do disposto no caput...” contém os incisos I, II, III e IV, sem blocos próprios para esses incisos."
+        },
+        {
+          "onde": "Seção VII e Art. 18, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “Seção VII Da Proteção e do Controle da Informação” contém também o marcador e o texto do “Art. 18.”, que deve iniciar outro bloco."
+        },
+        {
+          "onde": "§ 2º do Art. 19, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “§ 2º O consentimento referido...” contém também o inciso I, sem corte antes de “I - à prevenção e diagnóstico médico...”."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso...” até “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”, antes de iniciar o bloco de “Seção I”.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de “§ 1º Classifica-se como pública...” e inicie blocos distintos em cada um dos marcadores “§ 1º”, “§ 2º”, “§ 3º” e “§ 4º”.\n- No Art. 6º (pág. 2), inicie blocos próprios em “III - ultrassecreta: 25 (vinte e cinco) anos; e” e em “IV - pessoal: 100 (cem) anos.”; use a grafia exata “ultrassecreta” para localizar o inciso III.\n- No Art. 7º (pág. 3), inicie blocos próprios em “VI - prejudicar ou causar risco...”, “VII - pôr em risco...” e “VIII - comprometer atividades...”.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de “I - a gravidade do risco...” e inicie outro bloco em “II - o prazo máximo de restrição...”.\n- No Art. 14 (pág. 5), termine o bloco de “§ 2º Quando o sistema de classificação...” imediatamente antes de “§ 3º Quando não fornecidos...” e inicie um bloco novo no § 3º.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos “I - o prazo máximo...”, “II - o prazo máximo de quatro anos...”, “III - a permanência...” e “IV - a possibilidade de danos...”.\n- Na pág. 5, termine o bloco de “Seção VII Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU...” e inicie um bloco novo no Art. 18.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 135,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, de “O TRIBUNAL DE CONTAS DA UNIÃO, no uso...” até “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”, antes de iniciar o bloco de “Seção I”.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de “§ 1º Classifica-se como pública...” e inicie blocos distintos em cada um dos marcadores “§ 1º”, “§ 2º”, “§ 3º” e “§ 4º”.\n- No Art. 6º (pág. 2), inicie blocos próprios em “III - ultrassecreta: 25 (vinte e cinco) anos; e” e em “IV - pessoal: 100 (cem) anos.”; use a grafia exata “ultrassecreta” para localizar o inciso III.\n- No Art. 7º (pág. 3), inicie blocos próprios em “VI - prejudicar ou causar risco...”, “VII - pôr em risco...” e “VIII - comprometer atividades...”.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de “I - a gravidade do risco...” e inicie outro bloco em “II - o prazo máximo de restrição...”.\n- No Art. 14 (pág. 5), termine o bloco de “§ 2º Quando o sistema de classificação...” imediatamente antes de “§ 3º Quando não fornecidos...” e inicie um bloco novo no § 3º.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos “I - o prazo máximo...”, “II - o prazo máximo de quatro anos...”, “III - a permanência...” e “IV - a possibilidade de danos...”.\n- Na pág. 5, termine o bloco de “Seção VII Da Proteção e do Controle da Informação” antes de “Art. 18. Cabe ao TCU...” e inicie um bloco novo no Art. 18.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - assunto sobre o qual versa a informação;`, § 1º do Art. 14, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IV contém também os incisos subsequentes `V - fundamento da classificação; e` e `VI - responsável pela classificação.`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No § 1º do Art. 14 (pág. 5), termine o bloco de `IV - assunto sobre o qual versa a informação;` antes de `V - fundamento da classificação; e` e inicie um bloco próprio no inciso V; termine também o bloco do inciso V antes de `VI - responsável pela classificação.` e inicie outro bloco próprio no inciso VI.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO, no uso...` até `Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:`, antes de iniciar o bloco de `Seção I`.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos distintos em cada um dos marcadores `§ 1º`, `§ 2º`, `§ 3º` e `§ 4º`.\n- No Art. 6º (pág. 2), inicie blocos próprios em `III - ultrassecreta: 25 (vinte e cinco) anos; e` e em `IV - pessoal: 100 (cem) anos.`; use a grafia exata `ultrassecreta` para localizar o inciso III.\n- No Art. 7º (pág. 3), inicie blocos próprios em `VI - prejudicar ou causar risco...`, `VII - pôr em risco...` e `VIII - comprometer atividades...`.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de `I - a gravidade do risco...` e inicie outro bloco em `II - o prazo máximo de restrição...`.\n- No Art. 14 (pág. 5), termine o bloco de `§ 2º Quando o sistema de classificação...` imediatamente antes de `§ 3º Quando não fornecidos...` e inicie um bloco novo no § 3º.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos `I - o prazo máximo...`, `II - o prazo máximo de quatro anos...`, `III - a permanência...` e `IV - a possibilidade de danos...`.\n- Na pág. 5, termine o bloco de `Seção VII Da Proteção e do Controle da Informação` antes de `Art. 18. Cabe ao TCU...` e inicie um bloco novo no Art. 18.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "- No § 1º do Art. 14 (pág. 5), termine o bloco de `IV - assunto sobre o qual versa a informação;` antes de `V - fundamento da classificação; e` e inicie um bloco próprio no inciso V; termine também o bloco do inciso V antes de `VI - responsável pela classificação.` e inicie outro bloco próprio no inciso VI.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO, no uso...` até `Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:`, antes de iniciar o bloco de `Seção I`.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos distintos em cada um dos marcadores `§ 1º`, `§ 2º`, `§ 3º` e `§ 4º`.\n- No Art. 6º (pág. 2), inicie blocos próprios em `III - ultrassecreta: 25 (vinte e cinco) anos; e` e em `IV - pessoal: 100 (cem) anos.`; use a grafia exata `ultrassecreta` para localizar o inciso III.\n- No Art. 7º (pág. 3), inicie blocos próprios em `VI - prejudicar ou causar risco...`, `VII - pôr em risco...` e `VIII - comprometer atividades...`.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de `I - a gravidade do risco...` e inicie outro bloco em `II - o prazo máximo de restrição...`.\n- No Art. 14 (pág. 5), termine o bloco de `§ 2º Quando o sistema de classificação...` imediatamente antes de `§ 3º Quando não fornecidos...` e inicie um bloco novo no § 3º.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos `I - o prazo máximo...`, `II - o prazo máximo de quatro anos...`, `III - a permanência...` e `IV - a possibilidade de danos...`.\n- Na pág. 5, termine o bloco de `Seção VII Da Proteção e do Controle da Informação` antes de `Art. 18. Cabe ao TCU...` e inicie um bloco novo no Art. 18.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 1º do Art. 14, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `§ 1º No momento em que for recebida a informação...` contém também os incisos `I - grau de confidencialidade;`, `II - grupo de pessoas que pode acessar a informação;` e `III - termo final de restrição de acesso...`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "§ 1º do Art. 19, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `§ 1º As informações a que se refere este artigo...` contém o inciso `I - têm o seu acesso restrito...`, que deveria iniciar um bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No § 1º do Art. 14 (pág. 5), termine o bloco do parágrafo antes de `I - grau de confidencialidade;` e inicie um bloco próprio nesse inciso; termine cada bloco de inciso antes do inciso seguinte e inicie blocos distintos em `II - grupo de pessoas que pode acessar a informação;`, `III - termo final de restrição de acesso...`, `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos distintos em cada um dos marcadores `§ 1º`, `§ 2º`, `§ 3º` e `§ 4º`.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos `I - o prazo máximo...`, `II - o prazo máximo de quatro anos...`, `III - a permanência...` e `IV - a possibilidade de danos...`.\n- No Art. 7º (pág. 3), inicie blocos próprios em `VI - prejudicar ou causar risco...`, `VII - pôr em risco...` e `VIII - comprometer atividades...`.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie um bloco próprio nesse inciso.\n- No § 1º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - têm o seu acesso restrito a agentes públicos...` e inicie um bloco próprio nesse inciso; mantenha o inciso `II - podem ter autorizada sua divulgação...` em outro bloco próprio.\n- No Art. 6º (pág. 2), inicie blocos próprios em `III - ultrassecreta: 25 (vinte e cinco) anos; e` e em `IV - pessoal: 100 (cem) anos.`; use a grafia exata `ultrassecreta` para localizar o inciso III.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de `I - a gravidade do risco...` e inicie outro bloco em `II - o prazo máximo de restrição...`.\n- No Art. 14 (pág. 5), termine o bloco de `§ 2º Quando o sistema de classificação...` imediatamente antes de `§ 3º Quando não fornecidos...` e inicie um bloco novo no § 3º.\n- Na pág. 5, termine o bloco de `Seção VII Da Proteção e do Controle da Informação` antes de `Art. 18. Cabe ao TCU...` e inicie um bloco novo no Art. 18.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO, no uso...` até `Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:`, antes de iniciar o bloco de `Seção I`."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 137,
+    "insights_aplicados": "- No § 1º do Art. 14 (pág. 5), termine o bloco do parágrafo antes de `I - grau de confidencialidade;` e inicie um bloco próprio nesse inciso; termine cada bloco de inciso antes do inciso seguinte e inicie blocos distintos em `II - grupo de pessoas que pode acessar a informação;`, `III - termo final de restrição de acesso...`, `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`.\n- No Art. 5º (pág. 2), termine o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos distintos em cada um dos marcadores `§ 1º`, `§ 2º`, `§ 3º` e `§ 4º`.\n- No § 1º do Art. 17 (pág. 5), inicie blocos distintos nos incisos `I - o prazo máximo...`, `II - o prazo máximo de quatro anos...`, `III - a permanência...` e `IV - a possibilidade de danos...`.\n- No Art. 7º (pág. 3), inicie blocos próprios em `VI - prejudicar ou causar risco...`, `VII - pôr em risco...` e `VIII - comprometer atividades...`.\n- No § 2º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie um bloco próprio nesse inciso.\n- No § 1º do Art. 19 (pág. 6), termine o bloco do parágrafo antes de `I - têm o seu acesso restrito a agentes públicos...` e inicie um bloco próprio nesse inciso; mantenha o inciso `II - podem ter autorizada sua divulgação...` em outro bloco próprio.\n- No Art. 6º (pág. 2), inicie blocos próprios em `III - ultrassecreta: 25 (vinte e cinco) anos; e` e em `IV - pessoal: 100 (cem) anos.`; use a grafia exata `ultrassecreta` para localizar o inciso III.\n- No parágrafo único do Art. 7º (pág. 3), termine o bloco do parágrafo antes de `I - a gravidade do risco...` e inicie outro bloco em `II - o prazo máximo de restrição...`.\n- No Art. 14 (pág. 5), termine o bloco de `§ 2º Quando o sistema de classificação...` imediatamente antes de `§ 3º Quando não fornecidos...` e inicie um bloco novo no § 3º.\n- Na pág. 5, termine o bloco de `Seção VII Da Proteção e do Controle da Informação` antes de `Art. 18. Cabe ao TCU...` e inicie um bloco novo no Art. 18.\n- Crie um bloco inicial para o preâmbulo da pág. 1, de `O TRIBUNAL DE CONTAS DA UNIÃO, no uso...` até `Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:`, antes de iniciar o bloco de `Seção I`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo4.json"
+  }
+]

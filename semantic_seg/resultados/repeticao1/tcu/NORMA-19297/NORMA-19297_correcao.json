@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo iniciado por \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Todo o preâmbulo da Portaria, incluindo os considerandos e o trecho final \"resolve:\", ficou fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "`V - deliberar sobre a desativação...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V do Art. 6º contém também os incisos VI e VII, que iniciam unidades próprias."
+        },
+        {
+          "onde": "`II - organizar pauta, convocar e coordenar as reuniões;`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II do Art. 7º contém também os incisos III, IV, V, VI, VII, VIII, IX e X, que iniciam unidades próprias."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco da Portaria no começo do preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele todos os considerandos até imediatamente antes de \"Art. 1º\".\n- Termine o bloco de `V - deliberar sobre a desativação...` do Art. 6º (pág. 3) antes de `VI - deliberar sobre a retirada...` e inicie blocos próprios para os incisos VI e VII.\n- Termine o bloco de `II - organizar pauta, convocar e coordenar as reuniões;` do Art. 7º (pág. 3) antes de `III - assinar expedientes...` e inicie blocos próprios para cada inciso de III a X."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Inicie um bloco da Portaria no começo do preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele todos os considerandos até imediatamente antes de \"Art. 1º\".\n- Termine o bloco de `V - deliberar sobre a desativação...` do Art. 6º (pág. 3) antes de `VI - deliberar sobre a retirada...` e inicie blocos próprios para os incisos VI e VII.\n- Termine o bloco de `II - organizar pauta, convocar e coordenar as reuniões;` do Art. 7º (pág. 3) antes de `III - assinar expedientes...` e inicie blocos próprios para cada inciso de III a X.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Inicie um bloco da Portaria no começo do preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO\" (pág. 1) e mantenha nele todos os considerandos até imediatamente antes de \"Art. 1º\".\n- Termine o bloco de `V - deliberar sobre a desativação...` do Art. 6º (pág. 3) antes de `VI - deliberar sobre a retirada...` e inicie blocos próprios para os incisos VI e VII.\n- Termine o bloco de `II - organizar pauta, convocar e coordenar as reuniões;` do Art. 7º (pág. 3) antes de `III - assinar expedientes...` e inicie blocos próprios para cada inciso de III a X."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  }
+]

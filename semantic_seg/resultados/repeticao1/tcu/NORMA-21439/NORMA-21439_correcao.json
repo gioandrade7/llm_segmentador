@@ -1,0 +1,50 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O preâmbulo, incluindo os considerandos e a fórmula “resolve:”, ficou fora de qualquer bloco antes de “CAPÍTULO I”."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “considerando os pareceres constantes do processo nº TC-030.212/2016-2, resolve:”, antes de iniciar o bloco de “CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21439/NORMA-21439_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “considerando os pareceres constantes do processo nº TC-030.212/2016-2, resolve:”, antes de iniciar o bloco de “CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “Art. 4º O número total de vagas de estágio...” contém também “§1º Fica assegurado às pessoas com deficiência...”, que é um marcador de parágrafo e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “considerando os pareceres constantes do processo nº TC-030.212/2016-2, resolve:”, antes de iniciar o bloco de “CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES”.\n- Termine o bloco de “Art. 4º O número total de vagas de estágio será fixado...” imediatamente antes de “§1º Fica assegurado às pessoas com deficiência...” (pág. 1) e inicie um bloco próprio para esse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21439/NORMA-21439_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 24,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “considerando os pareceres constantes do processo nº TC-030.212/2016-2, resolve:”, antes de iniciar o bloco de “CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES”.\n- Termine o bloco de “Art. 4º O número total de vagas de estágio será fixado...” imediatamente antes de “§1º Fica assegurado às pessoas com deficiência...” (pág. 1) e inicie um bloco próprio para esse parágrafo.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-21439/NORMA-21439_ciclo3.json"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "inicio": "2026-12-15T00:07:04-04:00",
+  "fim": "2026-12-15T00:07:36-04:00",
+  "comando": [
+    "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/pipeline/main.py",
+    "--diretorio",
+    "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/../text_extraction/out/lei_2017/LEI-2017-13422",
+    "--saida",
+    "resultados/repeticao1/lei_2017/LEI-2017-13422/LEI-2017-13422.json",
+    "--janela-paginas",
+    "10",
+    "--max-ciclos",
+    "5",
+    "--paginas-amostra",
+    "5"
+  ],
+  "parametros": {
+    "diretorio": "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/../text_extraction/out/lei_2017/LEI-2017-13422",
+    "extensao": ".md",
+    "saida": "resultados/repeticao1/lei_2017/LEI-2017-13422/LEI-2017-13422.json",
+    "model": "gpt-5.6-terra",
+    "janela_paginas": 10,
+    "max_ciclos": 5,
+    "paginas_amostra": 5,
+    "seed": 42,
+    "reasoning_effort": "medium"
+  },
+  "amostragem": {
+    "seed": 42,
+    "reasoning_effort": "medium",
+    "observacao": "temperatura padrão da API (1) nos modelos gpt-5*, que recusam 0"
+  },
+  "modelos_devolvidos": [
+    "gpt-5.6-terra"
+  ],
+  "commit": "d1c4a35d8742cef12f09fe703d301aca1bb3e891",
+  "branch": "repeticao1",
+  "alteracoes_nao_commitadas": [],
+  "python": "3.12.2",
+  "openai": "2.33.0",
+  "plataforma": "macOS-26.6.2-arm64-arm-64bit"
+}

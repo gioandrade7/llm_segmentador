@@ -1,0 +1,106 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo anterior a “CAPÍTULO I”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais” ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Inciso VII de “Art. 8º Compete ao Curador do Espaço Cultural”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “VII - favorecer o estabelecimento de parceria entre este Tribunal e outras instituições ligadas à cultura” contém também os incisos VIII a XV."
+        },
+        {
+          "onde": "Inciso III de “Art. 9º Compete ao Gestor do Espaço Cultural”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “III - adotar providências administrativas para cumprimento das decisões do Conselho Curador” contém também os incisos IV a X."
+        },
+        {
+          "onde": "Inciso IV de “Art. 11. Compete ao Gestor do Museu do TCU”, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “IV - coordenar e supervisionar as atividades desenvolvidas no Museu” contém também os incisos seguintes, incluindo V, VI, os dois incisos rotulados VII e VIII a XIII."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador VIII, IX, X, XI, XII, XIII, XIV e XV; em especial, não mantenha esses incisos no bloco de “VII - favorecer o estabelecimento de parceria”.\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (pág. 3), inicie um bloco próprio em cada inciso a partir de “V - supervisionar o trabalho de Curadores independentes”, incluindo ambos os trechos que aparecem com marcador VII, e também VIII, IX, X, XI, XII e XIII; não os mantenha no bloco de “IV - coordenar e supervisionar as atividades desenvolvidas no Museu”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 72,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador VIII, IX, X, XI, XII, XIII, XIV e XV; em especial, não mantenha esses incisos no bloco de “VII - favorecer o estabelecimento de parceria”.\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (pág. 3), inicie um bloco próprio em cada inciso a partir de “V - supervisionar o trabalho de Curadores independentes”, incluindo ambos os trechos que aparecem com marcador VII, e também VIII, IX, X, XI, XII e XIII; não os mantenha no bloco de “IV - coordenar e supervisionar as atividades desenvolvidas no Museu”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 7º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 7º Compete ao Presidente do Conselho Curador:” contém também os incisos “I - representar o Conselho junto ao TCU”, “II - convocar reuniões do Conselho Curador” e “III - conduzir as reuniões do Conselho”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador VIII, IX, X, XI, XII, XIII, XIV e XV; em especial, não mantenha esses incisos no bloco de “VII - favorecer o estabelecimento de parceria”.\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (pág. 3), inicie um bloco próprio em cada inciso a partir de “V - supervisionar o trabalho de Curadores independentes”, incluindo ambos os trechos que aparecem com marcador VII, e também VIII, IX, X, XI, XII e XIII; não os mantenha no bloco de “IV - coordenar e supervisionar as atividades desenvolvidas no Museu”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 72,
+    "insights_aplicados": "- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador VIII, IX, X, XI, XII, XIII, XIV e XV; em especial, não mantenha esses incisos no bloco de “VII - favorecer o estabelecimento de parceria”.\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (pág. 3), inicie um bloco próprio em cada inciso a partir de “V - supervisionar o trabalho de Curadores independentes”, incluindo ambos os trechos que aparecem com marcador VII, e também VIII, IX, X, XI, XII e XIII; não os mantenha no bloco de “IV - coordenar e supervisionar as atividades desenvolvidas no Museu”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`XIII - supervisionar as publicações e a produção gráfica do Espaço Cultural;`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XIII contém também os incisos `XIV - indicar obras para integrar, por meio de doação, o acervo do Tribunal de Contas da União;` e `XV - comparecer às reuniões do Conselho Curador.`"
+        },
+        {
+          "onde": "`XII - gerenciar servidores, terceirizados e estagiários com lotação no Museu e;`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XII contém também o inciso `XIII - apresentar à Presidência do Tribunal relatório anual de atividades.`"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (págs. 1 e 2), inicie um bloco próprio em cada inciso I a XV. Em particular, termine o bloco de “XIII - supervisionar as publicações e a produção gráfica do Espaço Cultural;” antes de “XIV - indicar obras para integrar, por meio de doação, o acervo do Tribunal de Contas da União;”, e termine o bloco de XIV antes de “XV - comparecer às reuniões do Conselho Curador.”\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (págs. 2 e 3), inicie um bloco próprio em cada inciso, incluindo ambos os trechos com marcador VII. Em particular, termine o bloco de “XII - gerenciar servidores, terceirizados e estagiários com lotação no Museu e;” antes de “XIII - apresentar à Presidência do Tribunal relatório anual de atividades.” e inicie um bloco próprio nesse inciso XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (págs. 1 e 2), inicie um bloco próprio em cada inciso I a XV. Em particular, termine o bloco de “XIII - supervisionar as publicações e a produção gráfica do Espaço Cultural;” antes de “XIV - indicar obras para integrar, por meio de doação, o acervo do Tribunal de Contas da União;”, e termine o bloco de XIV antes de “XV - comparecer às reuniões do Conselho Curador.”\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (págs. 2 e 3), inicie um bloco próprio em cada inciso, incluindo ambos os trechos com marcador VII. Em particular, termine o bloco de “XII - gerenciar servidores, terceirizados e estagiários com lotação no Museu e;” antes de “XIII - apresentar à Presidência do Tribunal relatório anual de atividades.” e inicie um bloco próprio nesse inciso XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 4º O Espaço Cultural... (pág. 1)",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo Art. 4º contém, sem corte próprio, o marcador “Parágrafo único. As propostas de artistas para exposições no Espaço Cultural...”, que deve iniciar uma unidade autônoma."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Em “Art. 4º Os pedidos de cessão do Espaço Cultural...” (pág. 1), termine o bloco do artigo antes de “Parágrafo único. As propostas de artistas para exposições no Espaço Cultural...” e inicie um bloco próprio no parágrafo único.\n- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (págs. 1 e 2), inicie um bloco próprio em cada inciso I a XV. Em particular, termine o bloco de “XIII - supervisionar as publicações e a produção gráfica do Espaço Cultural;” antes de “XIV - indicar obras para integrar, por meio de doação, o acervo do Tribunal de Contas da União;”, e termine o bloco de XIV antes de “XV - comparecer às reuniões do Conselho Curador.”\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (págs. 2 e 3), inicie um bloco próprio em cada inciso, incluindo ambos os trechos com marcador VII. Em particular, termine o bloco de “XII - gerenciar servidores, terceirizados e estagiários com lotação no Museu e;” antes de “XIII - apresentar à Presidência do Tribunal relatório anual de atividades.” e inicie um bloco próprio nesse inciso XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Em “Art. 4º Os pedidos de cessão do Espaço Cultural...” (pág. 1), termine o bloco do artigo antes de “Parágrafo único. As propostas de artistas para exposições no Espaço Cultural...” e inicie um bloco próprio no parágrafo único.\n- Em “Art. 7º Compete ao Presidente do Conselho Curador:” (pág. 1), termine o bloco do artigo antes de “I - representar o Conselho junto ao TCU” e inicie blocos próprios em cada inciso I, II e III.\n- Crie um bloco inicial para o preâmbulo da pág. 1, iniciado por “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais e legais”, abrangendo os considerandos até “resolve:”, imediatamente antes de “CAPÍTULO I”.\n- Em “Art. 8º Compete ao Curador do Espaço Cultural” (págs. 1 e 2), inicie um bloco próprio em cada inciso I a XV. Em particular, termine o bloco de “XIII - supervisionar as publicações e a produção gráfica do Espaço Cultural;” antes de “XIV - indicar obras para integrar, por meio de doação, o acervo do Tribunal de Contas da União;”, e termine o bloco de XIV antes de “XV - comparecer às reuniões do Conselho Curador.”\n- Em “Art. 9º Compete ao Gestor do Espaço Cultural” (pág. 2), termine o bloco de cada inciso e inicie um bloco próprio em cada marcador IV, V, VI, VII, VIII, IX e X; em especial, não mantenha esses incisos no bloco de “III - adotar providências administrativas”.\n- Em “Art. 11. Compete ao Gestor do Museu do TCU” (págs. 2 e 3), inicie um bloco próprio em cada inciso, incluindo ambos os trechos com marcador VII. Em particular, termine o bloco de “XII - gerenciar servidores, terceirizados e estagiários com lotação no Museu e;” antes de “XIII - apresentar à Presidência do Tribunal relatório anual de atividades.” e inicie um bloco próprio nesse inciso XIII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo5.json"
+  }
+]

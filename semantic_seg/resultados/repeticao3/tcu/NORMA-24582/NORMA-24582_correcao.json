@@ -1,0 +1,112 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 45,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 4º São princípios da integridade no TCU:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 4º contém, sem blocos próprios, os incisos I a VI."
+        },
+        {
+          "onde": "`Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém, sem blocos próprios, os incisos I a VIII."
+        },
+        {
+          "onde": "`VI - comunicar valores e padrões de integridade do Tribunal ao público externo`, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VI do Art. 9º contém também os incisos VII, VIII, IX e X, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos IV e V do Art. 3º ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`II - Corregedoria`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos II, III e IV do Art. 8º ficaram fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`"
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (Art. 5º, pág. 2)",
+          "tipo": "sem_bloco",
+          "descricao": "O trecho de continuação `de Gestão de Riscos do TCU;` ficou fora de qualquer bloco, embora integre o inciso II."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco.\n- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`"
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco.\n- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 6º contém indevidamente os incisos `I - prevenção:`, `II - detecção:` e `III - correção:`, que são unidades próprias e devem iniciar blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - prevenção:` e inicie blocos próprios em cada inciso I, II e III; mantenha também o inciso `IV - responsabilização:` (pág. 3) em bloco próprio.\n- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco.\n- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`"
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "- No Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - prevenção:` e inicie blocos próprios em cada inciso I, II e III; mantenha também o inciso `IV - responsabilização:` (pág. 3) em bloco próprio.\n- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco.\n- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso `V - disponibilização tempestiva e acessível de informações completas, concisas, claras e tempestivas às partes interessadas...`, Art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém também o inciso irmão `VI - observância de requisitos de conduta íntegra, de competência e de desempenho na seleção e desenvolvimento de lideranças.`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI; em especial, termine o bloco de `V - disponibilização tempestiva e acessível...` imediatamente antes de `VI - observância de requisitos de conduta íntegra...`.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - prevenção:` e inicie blocos próprios em cada inciso I, II e III; mantenha também o inciso `IV - responsabilização:` (pág. 3) em bloco próprio.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`\n- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI; em especial, termine o bloco de `V - disponibilização tempestiva e acessível...` imediatamente antes de `VI - observância de requisitos de conduta íntegra...`.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII.\n- No Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - prevenção:` e inicie blocos próprios em cada inciso I, II e III; mantenha também o inciso `IV - responsabilização:` (pág. 3) em bloco próprio.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`\n- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 5º, incisos V a VIII, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `V - promover a cultura de integridade internamente, bem como externamente junto às partes interessadas;` contém também, sem cortes próprios, os incisos `VI - apropriar...`, `VII - estabelecer...` e `VIII - detectar...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, `São princípios da integridade no TCU:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - supremacia do interesse público sobre o interesse privado;` e inicie um bloco próprio em cada inciso I, II, III, IV, V e VI; em especial, termine o bloco de `V - disponibilização tempestiva e acessível...` imediatamente antes de `VI - observância de requisitos de conduta íntegra...`.\n- No Art. 5º, `A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie um bloco próprio em cada inciso I a VIII. Em especial, termine o bloco de `V - promover a cultura de integridade internamente, bem como externamente junto às partes interessadas;` imediatamente antes de `VI - apropriar as informações geradas pelo sistema de integridade...`; termine o bloco do inciso VI imediatamente antes de `VII - estabelecer mecanismos de monitoramento e controle...`; e termine o bloco do inciso VII imediatamente antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, `O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - prevenção:` e inicie blocos próprios em cada inciso I, II e III; mantenha também o inciso `IV - responsabilização:` (pág. 3) em bloco próprio.\n- No Art. 9º, após `VI - comunicar valores e padrões de integridade do Tribunal ao público externo` (pág. 3), inicie blocos próprios em `VII - estimular a divulgação de informações de interesse público;`, `VIII - avaliar periodicamente a suficiência dos canais específicos`, `IX - estimular ações preventivas relativas a conflitos de interesses` e `X - verificar o funcionamento de controles internos` (págs. 3-4).\n- No Art. 3º, após o inciso III (pág. 2), inicie blocos próprios em `IV - estabelecer o direcionamento necessário para a elaboração e a implementação do programa de integridade organizacional;` e `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`\n- No Art. 8º, após `I - Comissão de Ética do TCU (CET);` (pág. 3), inicie blocos próprios em `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam).`\n- No Art. 5º, mantenha no bloco do inciso `II - promover o alinhamento da Política de Integridade às Políticas de Governança e` (pág. 2) toda a continuação `de Gestão de Riscos do TCU;`; não deixe esse trecho sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo5.json"
+  }
+]

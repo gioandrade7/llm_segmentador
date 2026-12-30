@@ -1,0 +1,116 @@
+{
+  "prefixo": "resultados/repeticao1/tcu/NORMA-5421/NORMA-5421",
+  "gabarito": "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/gabarito/NORMA-5421.md",
+  "tolerancia": 0,
+  "posicoes_de": "pos_inicio/pos_fim gravados",
+  "ciclos": [
+    {
+      "ciclo": 1,
+      "blocos": 128,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 128,
+      "fronteiras_gabarito": 164,
+      "acertos": 128,
+      "precisao": 1.0,
+      "revocacao": 0.7804878048780488,
+      "f1": 0.8767123287671234,
+      "fins": {
+        "previstos": 128,
+        "gabarito": 164,
+        "fins_nao_localizados": 0,
+        "acertos": 128,
+        "precisao": 1.0,
+        "revocacao": 0.7804878048780488,
+        "f1": 0.8767123287671234
+      },
+      "blocos_exatos": {
+        "acertos": 122,
+        "precisao": 0.953125,
+        "revocacao": 0.7439024390243902,
+        "f1": 0.8356164383561643
+      },
+      "cobertura": 0.966820479015601
+    },
+    {
+      "ciclo": 2,
+      "blocos": 161,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 161,
+      "fronteiras_gabarito": 164,
+      "acertos": 161,
+      "precisao": 1.0,
+      "revocacao": 0.9817073170731707,
+      "f1": 0.9907692307692307,
+      "fins": {
+        "previstos": 161,
+        "gabarito": 164,
+        "fins_nao_localizados": 0,
+        "acertos": 161,
+        "precisao": 1.0,
+        "revocacao": 0.9817073170731707,
+        "f1": 0.9907692307692307
+      },
+      "blocos_exatos": {
+        "acertos": 160,
+        "precisao": 0.9937888198757764,
+        "revocacao": 0.975609756097561,
+        "f1": 0.9846153846153846
+      },
+      "cobertura": 0.9889035376840255
+    },
+    {
+      "ciclo": 3,
+      "blocos": 161,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 161,
+      "fronteiras_gabarito": 164,
+      "acertos": 161,
+      "precisao": 1.0,
+      "revocacao": 0.9817073170731707,
+      "f1": 0.9907692307692307,
+      "fins": {
+        "previstos": 161,
+        "gabarito": 164,
+        "fins_nao_localizados": 0,
+        "acertos": 161,
+        "precisao": 1.0,
+        "revocacao": 0.9817073170731707,
+        "f1": 0.9907692307692307
+      },
+      "blocos_exatos": {
+        "acertos": 160,
+        "precisao": 0.9937888198757764,
+        "revocacao": 0.975609756097561,
+        "f1": 0.9846153846153846
+      },
+      "cobertura": 0.9952757635684465
+    },
+    {
+      "ciclo": 4,
+      "blocos": 164,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 164,
+      "fronteiras_gabarito": 164,
+      "acertos": 164,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "fins": {
+        "previstos": 164,
+        "gabarito": 164,
+        "fins_nao_localizados": 0,
+        "acertos": 164,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "blocos_exatos": {
+        "acertos": 164,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "cobertura": 1.0
+    }
+  ]
+}

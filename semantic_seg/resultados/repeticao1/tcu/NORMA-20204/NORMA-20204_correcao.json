@@ -1,0 +1,111 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento ficou fora de qualquer bloco antes de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20204/NORMA-20204_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 39,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Seção I “ACOMPANHAMENTO”, Art. 4º e suas subdivisões, págs. 1–2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Seção I / ACOMPANHAMENTO” contém, sem cortes próprios, o Art. 4º, os incisos I e II, as alíneas a) e b), os itens 1. e 2. da alínea a) do inciso I e o § 1º do Art. 4º. Todos esses marcadores identificam unidades que devem iniciar blocos distintos."
+        },
+        {
+          "onde": "Art. 10. “A qualquer momento, se verificados indícios ou evidências de irregularidade grave...”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 10 está fora de qualquer bloco, embora seja uma unidade normativa iniciada por marcador de artigo."
+        },
+        {
+          "onde": "Bloco não localizado do Art. 10, pág. 3",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido para o Art. 10 não foi localizado porque sua âncora inicial traz “indícios ou evidências ou irregularidade”, enquanto o texto fonte contém “indícios ou evidências de irregularidade”."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; sua alínea “a) proposta técnica...”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; a alínea “b) pré-contrato assinado.”; “II- Segunda Etapa:”; suas alíneas “a) contrato assinado...” e “b) justificativas técnicas...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20204/NORMA-20204_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 44,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; sua alínea “a) proposta técnica...”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; a alínea “b) pré-contrato assinado.”; “II- Segunda Etapa:”; suas alíneas “a) contrato assinado...” e “b) justificativas técnicas...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 2º “Para os fins do disposto nesta Instrução Normativa, consideram-se:”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2º contém, sem blocos próprios, os incisos “I- pré-contrato:”, “II- contrato:”, “III- empresa estatal:” e “IV- unidade responsável:”."
+        },
+        {
+          "onde": "Inciso “I- Primeira Etapa:”, do Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também a alínea “a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Inciso “I- projeto básico ou estudo de viabilidade técnica...”, do Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também a alínea “a) projeto de engenharia e estudos demonstrando a solução técnica adotada...”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- No “Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:” (pág. 1), inicie blocos próprios para cada inciso: “I- pré-contrato:”, “II- contrato:”, “III- empresa estatal:” e “IV- unidade responsável:”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; “a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; “b) pré-contrato assinado.”; “II- Segunda Etapa:”; “a) contrato assinado e a comprovação de publicação...”; “b) justificativas técnicas de alterações...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- No “Art. 5º A empresa estatal deverá manter arquivados documentos técnicos...” (pág. 2), inicie um bloco próprio para o inciso “I- projeto básico ou estudo de viabilidade técnica...” e termine-o antes da alínea “a) projeto de engenharia e estudos demonstrando a solução técnica adotada...”, que também deve iniciar bloco próprio; mantenha blocos próprios para as alíneas seguintes até “f) cronograma físico-financeiro...”.\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20204/NORMA-20204_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 45,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- No “Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:” (pág. 1), inicie blocos próprios para cada inciso: “I- pré-contrato:”, “II- contrato:”, “III- empresa estatal:” e “IV- unidade responsável:”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; “a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; “b) pré-contrato assinado.”; “II- Segunda Etapa:”; “a) contrato assinado e a comprovação de publicação...”; “b) justificativas técnicas de alterações...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- No “Art. 5º A empresa estatal deverá manter arquivados documentos técnicos...” (pág. 2), inicie um bloco próprio para o inciso “I- projeto básico ou estudo de viabilidade técnica...” e termine-o antes da alínea “a) projeto de engenharia e estudos demonstrando a solução técnica adotada...”, que também deve iniciar bloco próprio; mantenha blocos próprios para as alíneas seguintes até “f) cronograma físico-financeiro...”.\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO I — DISPOSIÇÕES PRELIMINARES`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também `Art. 1º Ao Tribunal de Contas da União compete apreciar...`, que é unidade normativa própria e deve iniciar bloco separado."
+        },
+        {
+          "onde": "`Art. 3º O controle desses contratos será realizado...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém os marcadores `§ 1º O controle previsto no caput...` e `§ 2º A unidade responsável autuará anualmente...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- No “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES” (pág. 1), termine o bloco do capítulo imediatamente antes de “Art. 1º Ao Tribunal de Contas da União compete apreciar...” e inicie um bloco próprio para esse artigo.\n- No “Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:” (pág. 1), inicie blocos próprios para cada inciso: “I- pré-contrato:”, “II- contrato:”, “III- empresa estatal:” e “IV- unidade responsável:”.\n- No “Art. 3º O controle desses contratos será realizado...” (pág. 1), termine o bloco do artigo antes de “§ 1º O controle previsto no caput deste artigo...” e inicie blocos próprios para “§ 1º” e para “§ 2º A unidade responsável autuará anualmente...”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; “a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; “b) pré-contrato assinado.”; “II- Segunda Etapa:”; “a) contrato assinado e a comprovação de publicação...”; “b) justificativas técnicas de alterações...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- No “Art. 5º A empresa estatal deverá manter arquivados documentos técnicos...” (pág. 2), inicie um bloco próprio para o inciso “I- projeto básico ou estudo de viabilidade técnica...” e termine-o antes da alínea “a) projeto de engenharia e estudos demonstrando a solução técnica adotada...”, que também deve iniciar bloco próprio; mantenha blocos próprios para as alíneas seguintes até “f) cronograma físico-financeiro...”.\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20204/NORMA-20204_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "- Inicie um bloco próprio para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES”.\n- No “CAPÍTULO I — DISPOSIÇÕES PRELIMINARES” (pág. 1), termine o bloco do capítulo imediatamente antes de “Art. 1º Ao Tribunal de Contas da União compete apreciar...” e inicie um bloco próprio para esse artigo.\n- No “Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:” (pág. 1), inicie blocos próprios para cada inciso: “I- pré-contrato:”, “II- contrato:”, “III- empresa estatal:” e “IV- unidade responsável:”.\n- No “Art. 3º O controle desses contratos será realizado...” (pág. 1), termine o bloco do artigo antes de “§ 1º O controle previsto no caput deste artigo...” e inicie blocos próprios para “§ 1º” e para “§ 2º A unidade responsável autuará anualmente...”.\n- Na “Seção I — ACOMPANHAMENTO” (pág. 1), termine o bloco da seção antes de “Art. 4º O acompanhamento dos processos de contratação...” e inicie blocos próprios para cada marcador interno do Art. 4º: o Art. 4º; “I- Primeira Etapa:”; “a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:”; os itens “1. planilha de preços...” e “2. cronograma físico-financeiro...”; “b) pré-contrato assinado.”; “II- Segunda Etapa:”; “a) contrato assinado e a comprovação de publicação...”; “b) justificativas técnicas de alterações...”; e “§ 1º Caso haja necessidade de aprofundamento da fiscalização...” (pág. 2).\n- No “Art. 5º A empresa estatal deverá manter arquivados documentos técnicos...” (pág. 2), inicie um bloco próprio para o inciso “I- projeto básico ou estudo de viabilidade técnica...” e termine-o antes da alínea “a) projeto de engenharia e estudos demonstrando a solução técnica adotada...”, que também deve iniciar bloco próprio; mantenha blocos próprios para as alíneas seguintes até “f) cronograma físico-financeiro...”.\n- Inicie um bloco próprio no texto exato “Art. 10. A qualquer momento, se verificados indícios ou evidências de irregularidade grave...” (pág. 3), preservando “de irregularidade” na âncora inicial e terminando-o antes de “Art. 11.”.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20204/NORMA-20204_ciclo5.json"
+  }
+]

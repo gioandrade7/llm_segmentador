@@ -1,0 +1,237 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 149,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 1.º Esta Lei dispõe...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a IV, iniciados por “I – fixação de padrões...” e terminados em “IV – valorização dos servidores...”, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 2.º São princípios...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém também os incisos III e IV, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 4.º A carreira dos servidores...`, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I (“I – Analista Municipal I”) contém os incisos II a V, o § 1.º e os incisos I a V internos ao § 1.º."
+        },
+        {
+          "onde": "`Art. 10. Para fins de enquadramento...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I (“I – férias”) contém também os incisos II a XVII, que devem ser blocos independentes."
+        },
+        {
+          "onde": "`Art. 20. É vedado ao servidor público...`, pág. 8",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a III, iniciados por “I – ter mais de dez faltas injustificadas...” e terminados em “III – estar cumprindo pena...”, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 22. Durante todo o período de atividade...`, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I (“I – aferir os resultados alcançados...”) contém os incisos II a IV."
+        },
+        {
+          "onde": "`Art. 25. É habilitado à promoção...` (redação dada pela Lei n. 3346), pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 25 com a redação dada pela Lei n. 3346 contém também o “Parágrafo único. Completado o interstício...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 28. Fica o Poder Executivo autorizado...`, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I do § 1.º contém os incisos II a V."
+        },
+        {
+          "onde": "`Art. 29. Extinguem-se...`, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IV (“IV – a gratificação prevista no art. 17...”) contém os incisos V a VII."
+        },
+        {
+          "onde": "`ANEXO X — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL COMPLETO – TÉCNICO MUNICIPAL II`, págs. 52-54",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação da tabela do Anexo X, iniciada por “AUXILIAR DE TOPOGRAFIA” na pág. 53 e terminada em “OPERADOR DE MÁQUINAS” na pág. 54, ficou fora de bloco."
+        },
+        {
+          "onde": "`ANEXO XI — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL INCOMPLETO – TÉCNICO MUNICIPAL III`, págs. 56-58",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação da tabela do Anexo XI, iniciada por “AUXILIAR DE SERVIÇOS GERAIS” na pág. 56 e terminada em “PINTOR” na pág. 58, ficou fora de bloco."
+        },
+        {
+          "onde": "`ANEXO VII — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL SUPERIOR – ANALISTA MUNICIPAL I`, pág. 17",
+          "tipo": "ancora",
+          "descricao": "Após o cabeçalho do Anexo VII aparecem tabelas identificadas como “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” e “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO”, pertencentes ao Anexo VI; a ordem de leitura da extração está incorreta."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe os incisos I a V; inicie também um bloco em `§ 1.º A denominação dos cargos...` e blocos próprios nos incisos I a V desse parágrafo.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/L2928/L2928/L2928_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 185,
+    "insights_aplicados": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe os incisos I a V; inicie também um bloco em `§ 1.º A denominação dos cargos...` e blocos próprios nos incisos I a V desse parágrafo.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II – Analista Municipal II`, Art. 4.º, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém também os incisos III, IV e V, sem cortes próprios."
+        },
+        {
+          "onde": "`IX – licença-médica`, Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IX contém também os incisos X a XVII, que são marcadores de unidades distintas."
+        },
+        {
+          "onde": "`Seção I — Das Disposições Gerais`, Capítulo VII, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção I contém o marcador e o texto de `Art. 18. O desenvolvimento do servidor público...`, sem corte antes do artigo."
+        },
+        {
+          "onde": "`VI – as gratificações vinculadas...`, Art. 29, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o inciso VII, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`(Redação dada pela Lei n. 3509, de 17.06.2025)`, pág. 16",
+          "tipo": "sem_bloco",
+          "descricao": "A nota de redação que conclui o conteúdo do ANEXO IV ficou fora de qualquer bloco, embora seja continuação do anexo anterior."
+        },
+        {
+          "onde": "`ANEXO VI`, págs. 16-17",
+          "tipo": "sem_bloco",
+          "descricao": "O marcador do ANEXO VI e as tabelas subsequentes de Técnico Municipal II e Técnico Municipal III aparecem fora de bloco; há ainda um bloco devolvido para esse trecho cuja âncora não foi localizada."
+        },
+        {
+          "onde": "Págs. 16-17, entre `ANEXO VI` e `ANEXO VII`",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido com início em `ANEXO VI` não teve a âncora localizada, embora texto equivalente apareça no documento. Além disso, tabelas de Técnico Municipal III surgem após o cabeçalho de ANEXO VII, indicando ordenação inconsistente da extração."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`, e inicie também blocos próprios em `IV – Técnico Municipal II` e `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em particular, separe `IX – licença-médica`, `X – missão ou estudo`, `XI – provas de competições esportivas`, `XII – faltas abonadas`, `XIII – disponibilidade ou cessão`, `XIV – exame para admissão`, `XV – licença para acompanhamento`, `XVI – luto` e `XVII – casamento`.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/L2928/L2928/L2928_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 181,
+    "insights_aplicados": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`, e inicie também blocos próprios em `IV – Técnico Municipal II` e `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em particular, separe `IX – licença-médica`, `X – missão ou estudo`, `XI – provas de competições esportivas`, `XII – faltas abonadas`, `XIII – disponibilidade ou cessão`, `XIV – exame para admissão`, `XV – licença para acompanhamento`, `XVI – luto` e `XVII – casamento`.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III – Técnico Municipal I; IV – Técnico Municipal II; V – Técnico Municipal III`, Art. 4.º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado em `III – Técnico Municipal I` contém também os marcadores dos incisos IV e V, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`III – serviço militar obrigatório; IV – júri...` até `XVII – casamento`, Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém os incisos IV a XVII, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, pág. 10",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado na primeira redação do Art. 25 contém um novo marcador de artigo, correspondente à redação posterior do mesmo artigo."
+        },
+        {
+          "onde": "continuação da `TABELA DE ENQUADRAMENTO` do `ANEXO I`, pág. 14",
+          "tipo": "sem_bloco",
+          "descricao": "as linhas da tabela das referências 10 a 13 ficaram fora de qualquer bloco, embora sejam continuação do ANEXO I."
+        },
+        {
+          "onde": "pág. 17, após o cabeçalho `ANEXO VII` e antes da tabela de cargos de `ANALISTA MUNICIPAL I`",
+          "tipo": "ancora",
+          "descricao": "há indício de erro de extração/ordem de leitura: após o marcador do ANEXO VII foram emitidas tabelas de remuneração de Técnico Municipal III e Quadro Suplementar, pertencentes ao contexto do ANEXO VI, antes de começar a tabela própria do ANEXO VII."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`; termine também o bloco de `III – Técnico Municipal I` antes de `IV – Técnico Municipal II` e inicie um bloco próprio em `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em especial, termine `III – serviço militar obrigatório` antes de `IV – júri e outros serviços obrigatórios por lei` e separe individualmente os incisos IV a XVII.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` (pág. 10), trate a segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, como novo bloco de artigo, encerrando antes dela o bloco da redação anterior.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO I — TABELA DE ENQUADRAMENTO` (págs. 13-14), mantenha no bloco desse anexo a continuação da tabela na pág. 14, incluindo as referências 10 a 13, até o marcador `ANEXO II`.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/L2928/L2928/L2928_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 186,
+    "insights_aplicados": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`; termine também o bloco de `III – Técnico Municipal I` antes de `IV – Técnico Municipal II` e inicie um bloco próprio em `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em especial, termine `III – serviço militar obrigatório` antes de `IV – júri e outros serviços obrigatórios por lei` e separe individualmente os incisos IV a XVII.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 25. É habilitado à promoção...` (pág. 10), trate a segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, como novo bloco de artigo, encerrando antes dela o bloco da redação anterior.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO I — TABELA DE ENQUADRAMENTO` (págs. 13-14), mantenha no bloco desse anexo a continuação da tabela na pág. 14, incluindo as referências 10 a 13, até o marcador `ANEXO II`.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III – Técnico Municipal I`, Art. 4.º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos `IV – Técnico Municipal II` e `V – Técnico Municipal III` ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`XI – provas de competições esportivas...`, Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XI contém também os incisos XII a XVII, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Seção II — Da Função Gratificada`, Capítulo VI, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco da Seção II contém o marcador e o texto de `Art. 14. A gratificação correspondente...`."
+        },
+        {
+          "onde": "`III – no respectivo interstício...`, Art. 21, págs. 8-9",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV e V, sem cortes próprios."
+        },
+        {
+          "onde": "`Art. 23. É habilitado à progressão...`, págs. 9-10",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém também o marcador `Parágrafo único. A progressão por tempo de serviço...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "após `DAVID ANTÔNIO ABISAI PEREIRA DE ALMEIDA — Prefeito de Manaus`, págs. 12-13",
+          "tipo": "sem_bloco",
+          "descricao": "a nota `Este texto não substitui...` e as informações de alterações, revogações e remissões ficaram sem bloco antes do ANEXO I."
+        },
+        {
+          "onde": "`ANEXO I — TABELA DE ENQUADRAMENTO`, pág. 14",
+          "tipo": "sem_bloco",
+          "descricao": "parte da última linha da tabela, incluindo `dia` na referência 13, ficou sem bloco."
+        },
+        {
+          "onde": "`ANEXO X — ... TÉCNICO MUNICIPAL II (QUADRO SUPLEMENTAR)`, págs. 54-56",
+          "tipo": "sem_bloco",
+          "descricao": "o segundo marcador ANEXO X e toda a tabela do Quadro Suplementar ficaram sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`; termine também o bloco de `III – Técnico Municipal I` antes de `IV – Técnico Municipal II`; e inicie bloco próprio em `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em especial, termine `III – serviço militar obrigatório` antes de `IV – júri e outros serviços obrigatórios por lei` e separe individualmente os incisos IV a XVII.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 21. Na contagem dos interstícios...` (págs. 8-9), termine o bloco de `III – no respectivo interstício... mandato classista` antes de `IV – o período em que o servidor estiver preso...`; termine também o inciso IV antes de `V – o período transcorrido entre a exoneração...`, iniciando blocos próprios nos incisos IV e V.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 23. É habilitado à progressão por tempo de serviço...` (págs. 9-10), termine o bloco do artigo imediatamente antes de `Parágrafo único. A progressão por tempo de serviço...` e inicie um bloco próprio no parágrafo.\n- Em `Art. 25. É habilitado à promoção...` (pág. 10), trate a segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, como novo bloco de artigo, encerrando antes dela o bloco da redação anterior.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Em `Seção II — Da Função Gratificada`, do Capítulo VI (pág. 7), termine o bloco da seção imediatamente antes de `Art. 14. A gratificação correspondente...` e inicie um bloco próprio no artigo.\n- Mantenha, no bloco de fecho iniciado em `Manaus, 07 de julho de 2022.` (págs. 12-13), a assinatura do Prefeito, a nota `Este texto não substitui...` e as informações subsequentes de alterações, revogações e remissões, até o marcador `ANEXO I`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO I — TABELA DE ENQUADRAMENTO` (págs. 13-14), mantenha no bloco desse anexo toda a continuação da tabela na pág. 14, incluindo as referências 10 a 13 e o trecho final `dia` da referência 13, até o marcador `ANEXO II`.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do primeiro `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`; em seguida, inicie bloco próprio no segundo marcador `ANEXO X — ... TÉCNICO MUNICIPAL II (QUADRO SUPLEMENTAR)` (págs. 54-56) e mantenha nele toda a tabela do quadro suplementar até `ANEXO XI`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/L2928/L2928/L2928_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 186,
+    "insights_aplicados": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`; termine também o bloco de `III – Técnico Municipal I` antes de `IV – Técnico Municipal II`; e inicie bloco próprio em `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco em cada inciso de `I – férias` até `XVII – casamento`; em especial, termine `III – serviço militar obrigatório` antes de `IV – júri e outros serviços obrigatórios por lei` e separe individualmente os incisos IV a XVII.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 21. Na contagem dos interstícios...` (págs. 8-9), termine o bloco de `III – no respectivo interstício... mandato classista` antes de `IV – o período em que o servidor estiver preso...`; termine também o inciso IV antes de `V – o período transcorrido entre a exoneração...`, iniciando blocos próprios nos incisos IV e V.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 23. É habilitado à progressão por tempo de serviço...` (págs. 9-10), termine o bloco do artigo imediatamente antes de `Parágrafo único. A progressão por tempo de serviço...` e inicie um bloco próprio no parágrafo.\n- Em `Art. 25. É habilitado à promoção...` (pág. 10), trate a segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, como novo bloco de artigo, encerrando antes dela o bloco da redação anterior.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Em `Seção II — Da Função Gratificada`, do Capítulo VI (pág. 7), termine o bloco da seção imediatamente antes de `Art. 14. A gratificação correspondente...` e inicie um bloco próprio no artigo.\n- Mantenha, no bloco de fecho iniciado em `Manaus, 07 de julho de 2022.` (págs. 12-13), a assinatura do Prefeito, a nota `Este texto não substitui...` e as informações subsequentes de alterações, revogações e remissões, até o marcador `ANEXO I`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO I — TABELA DE ENQUADRAMENTO` (págs. 13-14), mantenha no bloco desse anexo toda a continuação da tabela na pág. 14, incluindo as referências 10 a 13 e o trecho final `dia` da referência 13, até o marcador `ANEXO II`.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do primeiro `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`; em seguida, inicie bloco próprio no segundo marcador `ANEXO X — ... TÉCNICO MUNICIPAL II (QUADRO SUPLEMENTAR)` (págs. 54-56) e mantenha nele toda a tabela do quadro suplementar até `ANEXO XI`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VII – licença-adotante`, do Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso VII contém também os incisos VIII a XVII, de `VIII – licença-paternidade` até `XVII – casamento`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "incisos II e III do Art. 26, pág. 10",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos `II – a obtenção de carga horária mínima...` e `III – a forma de comprovação...` ficaram fora de qualquer bloco; ambos são unidades hierárquicas e devem ser segmentados individualmente."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Em `Art. 1.º Esta Lei dispõe...` (pág. 1), inicie blocos próprios em cada inciso, de `I – fixação de padrões...` até `IV – valorização dos servidores...`.\n- Em `Art. 2.º São princípios...` (pág. 1), termine cada inciso antes do próximo e inicie blocos distintos em `II – racionalização...`, `III – incentivo...` e `IV – desenvolvimento...`.\n- Em `Art. 4.º A carreira dos servidores...` (págs. 3-4), separe todos os incisos I a V: termine o bloco de `II – Analista Municipal II` antes de `III – Técnico Municipal I`; termine também o bloco de `III – Técnico Municipal I` antes de `IV – Técnico Municipal II`; e inicie bloco próprio em `V – Técnico Municipal III`.\n- Em `§ 1.º A denominação dos cargos...`, do Art. 4.º (págs. 3-4), inicie um bloco próprio no parágrafo e em cada um dos incisos I a V.\n- Em `Art. 10. Para fins de enquadramento...` (pág. 6), inicie um bloco próprio em cada inciso de `I – férias` até `XVII – casamento`. Em especial, termine o bloco de `VII – licença-adotante` antes de `VIII – licença-paternidade` e separe individualmente os incisos VIII a XVII.\n- Em `Seção I — Das Disposições Gerais`, do Capítulo VII (pág. 8), termine o bloco da seção imediatamente antes de `Art. 18. O desenvolvimento do servidor público...` e inicie um bloco próprio no artigo.\n- Em `Art. 20. É vedado ao servidor público...` (pág. 8), inicie blocos próprios nos incisos `I – ter mais de dez faltas...`, `II – ter sofrido pena...` e `III – estar cumprindo pena...`.\n- Em `Art. 21. Na contagem dos interstícios...` (págs. 8-9), termine o bloco de `III – no respectivo interstício... mandato classista` antes de `IV – o período em que o servidor estiver preso...`; termine também o inciso IV antes de `V – o período transcorrido entre a exoneração...`, iniciando blocos próprios nos incisos IV e V.\n- Em `Art. 22. Durante todo o período de atividade...` (pág. 9), separe os incisos I a IV, iniciando blocos em `II – instruir os processos...`, `III – valorizar o servidor...` e `IV – aprimorar o desempenho...`.\n- Em `Art. 23. É habilitado à progressão por tempo de serviço...` (págs. 9-10), termine o bloco do artigo imediatamente antes de `Parágrafo único. A progressão por tempo de serviço...` e inicie um bloco próprio no parágrafo.\n- Em `Art. 25. É habilitado à promoção...` (pág. 10), trate a segunda ocorrência de `Art. 25. É habilitado à promoção por qualificação profissional...`, seguida de `(Redação dada pela Lei n. 3346, de 18.06.2024)`, como novo bloco de artigo, encerrando antes dela o bloco da redação anterior.\n- Em `Art. 25. É habilitado à promoção...` com a redação dada pela Lei n. 3346 (pág. 10), termine o bloco do artigo antes de `Parágrafo único. Completado o interstício...` e inicie novo bloco nesse parágrafo.\n- Em `Art. 26. Ato do Poder Executivo disporá...` (pág. 10), inicie blocos próprios em `II – a obtenção de carga horária mínima de trezentas e sessenta horas...` e `III – a forma de comprovação e validação da qualificação profissional apresentada.`.\n- Em `Art. 28. Fica o Poder Executivo autorizado...` (pág. 11), separe os incisos I a V do § 1.º em blocos próprios.\n- Em `Art. 29. Extinguem-se...` (pág. 11), termine cada inciso antes do seguinte e inicie blocos próprios nos incisos V, VI e VII; em especial, termine `VI – as gratificações vinculadas... Lei Municipal n. 1.421...` antes de `VII – as gratificações vinculadas... Leis Municipais n. 1.466...`.\n- Em `Seção II — Da Função Gratificada`, do Capítulo VI (pág. 7), termine o bloco da seção imediatamente antes de `Art. 14. A gratificação correspondente...` e inicie um bloco próprio no artigo.\n- Mantenha, no bloco de fecho iniciado em `Manaus, 07 de julho de 2022.` (págs. 12-13), a assinatura do Prefeito, a nota `Este texto não substitui...` e as informações subsequentes de alterações, revogações e remissões, até o marcador `ANEXO I`.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no mesmo bloco do ANEXO IV, como continuação de sua tabela.\n- Ao encontrar `ANEXO I — TABELA DE ENQUADRAMENTO` (págs. 13-14), mantenha no bloco desse anexo toda a continuação da tabela na pág. 14, incluindo as referências 10 a 13 e o trecho final `dia` da referência 13, até o marcador `ANEXO II`.\n- Ao encontrar `ANEXO VI` (pág. 16), inicie um bloco próprio no marcador e mantenha nele a tabela que se segue até o próximo marcador de anexo.\n- Mantenha no bloco do primeiro `ANEXO X — ... TÉCNICO MUNICIPAL II` a continuação da tabela nas págs. 53-54, de `AUXILIAR DE TOPOGRAFIA` até `OPERADOR DE MÁQUINAS`; em seguida, inicie bloco próprio no segundo marcador `ANEXO X — ... TÉCNICO MUNICIPAL II (QUADRO SUPLEMENTAR)` (págs. 54-56) e mantenha nele toda a tabela do quadro suplementar até `ANEXO XI`.\n- Mantenha no bloco do `ANEXO XI — ... TÉCNICO MUNICIPAL III` a continuação da tabela nas págs. 56-58, de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR`."
+    },
+    "arquivo_blocos": "resultados/repeticao1/L2928/L2928/L2928_ciclo5.json"
+  }
+]

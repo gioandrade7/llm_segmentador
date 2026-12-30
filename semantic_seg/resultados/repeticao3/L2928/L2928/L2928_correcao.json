@@ -1,0 +1,292 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 152,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 1.º, incisos I a IV, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "os quatro incisos aparecem fora de qualquer bloco, embora cada inciso romano deva iniciar uma unidade própria."
+        },
+        {
+          "onde": "Art. 2.º, incisos I a IV, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "os quatro incisos aparecem fora de qualquer bloco, embora cada inciso romano deva iniciar uma unidade própria."
+        },
+        {
+          "onde": "§ 1.º do Art. 4.º, inciso I, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso I contém também os incisos II a V, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém os incisos I a XVII sem cortes entre eles, embora cada inciso romano deva constituir um bloco próprio."
+        },
+        {
+          "onde": "CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "o marcador de capítulo aparece fora de bloco, entre o término dos incisos do Art. 10 e a Seção I."
+        },
+        {
+          "onde": "CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA, pág. 6",
+          "tipo": "ancora",
+          "descricao": "o segmentador devolveu um bloco para este capítulo, mas sua âncora não foi localizada; no texto marcado o capítulo permanece sem bloco."
+        },
+        {
+          "onde": "Art. 20, inciso I, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também os incisos II e III."
+        },
+        {
+          "onde": "Art. 21, inciso II, pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também os incisos III, IV e V."
+        },
+        {
+          "onde": "Art. 24, pág. 10",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém os incisos I a III sem blocos próprios para os incisos."
+        },
+        {
+          "onde": "Art. 26, inciso I, pág. 10",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também os incisos II e III."
+        },
+        {
+          "onde": "Art. 29, inciso IV, pág. 11",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também os incisos V, VI e VII."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie blocos distintos para os incisos I, II, III e IV do Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos” (pág. 1).\n- Inicie blocos distintos para os incisos I, II, III e IV do Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos” (pág. 1).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 4).\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos II, III, IV e V (pág. 9).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11)."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L2928/L2928/L2928_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 164,
+    "insights_aplicados": "- Inicie blocos distintos para os incisos I, II, III e IV do Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos” (pág. 1).\n- Inicie blocos distintos para os incisos I, II, III e IV do Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos” (pág. 1).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 4).\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos II, III, IV e V (pág. 9).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 1.º, incisos I a IV, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 1.º Esta Lei dispõe...” contém os marcadores e textos dos incisos I, II, III e IV sem blocos próprios."
+        },
+        {
+          "onde": "Art. 2.º, inciso IV, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso “IV – desenvolvimento na carreira...” está fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 3.º, após o primeiro inciso XVII, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do primeiro inciso XVII contém também o segundo inciso XVII, o inciso XVIII e o inciso XIX, sem cortes nos respectivos marcadores."
+        },
+        {
+          "onde": "Art. 4.º, incisos II a V, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O bloco do inciso I contém, sem blocos próprios, os incisos II, III, IV e V."
+        },
+        {
+          "onde": "Art. 9.º-A, § 1.º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do primeiro “§ 1.º A comissão formalizada...” contém também o segundo “§ 1.º O Setor de Pessoal...”, correspondente à redação posterior."
+        },
+        {
+          "onde": "Art. 10, incisos VII a XVII, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos VII a XVII, de “VII – licença-adotante” a “XVII – casamento”, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 21, incisos I a V, pág. 8-9",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 21 contém os marcadores dos incisos I, II, III, IV e V sem cortes próprios."
+        },
+        {
+          "onde": "Art. 23, parágrafo único, pág. 9-10",
+          "tipo": "sem_bloco",
+          "descricao": "O “Parágrafo único. A progressão por tempo de serviço...” ficou fora de bloco na transição de página."
+        },
+        {
+          "onde": "Art. 28, inciso IV, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também o inciso IV, iniciado por “IV – ato regulamentador da gratificação...”."
+        },
+        {
+          "onde": "Continuações dos Anexos VI, X e XI, págs. 17, 53-54 e 61",
+          "tipo": "sem_bloco",
+          "descricao": "Conteúdo documental de tabelas e quadros dos anexos ficou fora de bloco em quebras de página: a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” (pág. 17), a continuação do Anexo X com cargos como “AUXILIAR DE TOPOGRAFIA” (págs. 53-54) e o encerramento do Anexo XI com a tabela de “PINTOR” e a redação final (pág. 61)."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 4).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII, inclusive os incisos VII a XVII que começam em “VII – licença-adotante” (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8-9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9-10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º, inclusive no inciso “IV – ato regulamentador da gratificação...” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” (pág. 17), a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53-54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078...)” (pág. 61), até o próximo marcador de Anexo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L2928/L2928/L2928_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 174,
+    "insights_aplicados": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V (pág. 4).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII, inclusive os incisos VII a XVII que começam em “VII – licença-adotante” (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8-9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9-10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º, inclusive no inciso “IV – ato regulamentador da gratificação...” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” (pág. 17), a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53-54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078...)” (pág. 61), até o próximo marcador de Anexo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 1.º, incisos III e IV, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso IV – “valorização dos servidores...” ficou fora de bloco após o inciso III."
+        },
+        {
+          "onde": "Art. 2.º, após o inciso II, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III – “incentivo e valorização...” e IV – “desenvolvimento na carreira...” ficaram fora de bloco."
+        },
+        {
+          "onde": "Art. 4.º, após o inciso I, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II a V da lista de cargos ficaram fora de bloco."
+        },
+        {
+          "onde": "§ 1.º do Art. 4.º, após o inciso I, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso II – “os cargos cuja escolaridade exigida...” ficou fora de bloco."
+        },
+        {
+          "onde": "Art. 10, inciso VII, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VII – “licença-adotante” contém também os incisos VIII a XVII, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 17, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 17 contém o marcador “Parágrafo único. Servidores ocupantes de cargo de direção...”, sem corte para bloco próprio."
+        },
+        {
+          "onde": "Art. 22, após o inciso II, pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III – “valorizar o servidor público...” e IV – “aprimorar o desempenho...” ficaram fora de bloco."
+        },
+        {
+          "onde": "Art. 27, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 27 contém os incisos I e II sem cortes próprios, inclusive o inciso II – “promoção por qualificação profissional baseada...”."
+        },
+        {
+          "onde": "Anexo V, antes de “ANEXO VI”, pág. 16",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no segundo “ANEXO V” contém o marcador autônomo “ANEXO VI”, que deveria iniciar outro bloco."
+        },
+        {
+          "onde": "Tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO”, pág. 17",
+          "tipo": "sem_bloco",
+          "descricao": "A tabela, que continua o conteúdo do Anexo VI iniciado na página anterior, ficou fora de bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – valorização dos servidores...” (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “III – incentivo e valorização...” e “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive os incisos II a V que seguem “I – Analista Municipal I” (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive “II – os cargos cuja escolaridade exigida...” (pág. 4).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII, inclusive os incisos VII a XVII que começam em “VII – licença-adotante” (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 17, termine o bloco do artigo antes de “Parágrafo único. Servidores ocupantes de cargo de direção ou função gratificada...” e inicie um bloco próprio para esse parágrafo único (pág. 8).\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8-9).\n- No Art. 22, que começa “Durante todo o período de atividade”, inicie blocos separados nos incisos I, II, III e IV, inclusive “III – valorizar o servidor público...” e “IV – aprimorar o desempenho...” (pág. 9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9-10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 27, que começa “É vedada a concessão de:”, termine o bloco do artigo antes de cada inciso e inicie blocos próprios nos incisos I e II (pág. 11).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º, inclusive no inciso “IV – ato regulamentador da gratificação...” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- No segundo “ANEXO V”, que começa “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL II”, termine o bloco imediatamente antes do marcador “ANEXO VI” e inicie um novo bloco nesse marcador (pág. 16).\n- No bloco iniciado por “ANEXO VI” na pág. 16, mantenha também a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” da pág. 17, até o próximo marcador “ANEXO VI — QUADRO SUPLEMENTAR”.\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53-54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078...)” (pág. 61), até o próximo marcador de Anexo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L2928/L2928/L2928_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 178,
+    "insights_aplicados": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – valorização dos servidores...” (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “III – incentivo e valorização...” e “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive os incisos II a V que seguem “I – Analista Municipal I” (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive “II – os cargos cuja escolaridade exigida...” (pág. 4).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII, inclusive os incisos VII a XVII que começam em “VII – licença-adotante” (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 17, termine o bloco do artigo antes de “Parágrafo único. Servidores ocupantes de cargo de direção ou função gratificada...” e inicie um bloco próprio para esse parágrafo único (pág. 8).\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8-9).\n- No Art. 22, que começa “Durante todo o período de atividade”, inicie blocos separados nos incisos I, II, III e IV, inclusive “III – valorizar o servidor público...” e “IV – aprimorar o desempenho...” (pág. 9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9-10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 27, que começa “É vedada a concessão de:”, termine o bloco do artigo antes de cada inciso e inicie blocos próprios nos incisos I e II (pág. 11).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º, inclusive no inciso “IV – ato regulamentador da gratificação...” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- No segundo “ANEXO V”, que começa “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL II”, termine o bloco imediatamente antes do marcador “ANEXO VI” e inicie um novo bloco nesse marcador (pág. 16).\n- No bloco iniciado por “ANEXO VI” na pág. 16, mantenha também a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” da pág. 17, até o próximo marcador “ANEXO VI — QUADRO SUPLEMENTAR”.\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53-54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078...)” (pág. 61), até o próximo marcador de Anexo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "CAPÍTULO V — DO ENQUADRAMENTO e Art. 8.º, págs. 4–5",
+          "tipo": "ancora",
+          "descricao": "O bloco iniciado por “CAPÍTULO V / DO ENQUADRAMENTO / Art. 8.º...” foi devolvido sem âncora localizada, e o texto correspondente ficou sem bloco até o § 1.º do art. 8.º."
+        },
+        {
+          "onde": "Art. 10, incisos VI a XVII, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos “VI – licença-maternidade” até “XVII – casamento” ficaram fora de bloco, após o inciso V."
+        },
+        {
+          "onde": "Art. 25, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo primeiro “Art. 25. É habilitado à promoção por qualificação profissional...” contém também a segunda redação iniciada por outro marcador “Art. 25. É habilitado à promoção...”, seguida de “(Redação dada pela Lei n. 3346...)”."
+        },
+        {
+          "onde": "Art. 28, § 1.º, inciso II, pág. 11",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso “II – ato que irá regulamentar a promoção por qualificação profissional” ficou fora de bloco entre os incisos I e III."
+        },
+        {
+          "onde": "Anexo I, última linha da tabela, pág. 14",
+          "tipo": "sem_bloco",
+          "descricao": "As células finais da linha 13, iniciadas por “a partir de 36 anos e 1 dia”, ficaram fora do bloco do ANEXO I."
+        },
+        {
+          "onde": "ANEXO IV, nota “(Redação dada pela Lei n. 3509, de 17.06.2025)”, págs. 15–16",
+          "tipo": "sem_bloco",
+          "descricao": "A nota de redação que encerra o conteúdo do ANEXO IV ficou fora de bloco antes do ANEXO V."
+        },
+        {
+          "onde": "ANEXO IX, continuação iniciada por “MESTRE DE OBRAS”, págs. 35–39",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação da tabela do primeiro ANEXO IX, incluindo “MESTRE DE OBRAS”, “OPERADOR DE COMPUTADOR”, “PROGRAMADOR” e as especialidades seguintes até “SEGURANÇA DO TRABALHO”, ficou fora de bloco."
+        },
+        {
+          "onde": "ANEXO XI, nota final “(Redação dada pela Lei n. 3078, de 21.06.2023)”, pág. 61",
+          "tipo": "sem_bloco",
+          "descricao": "A nota de redação final do ANEXO XI ficou fora de bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – valorização dos servidores...” (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “III – incentivo e valorização...” e “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive os incisos II a V que seguem “I – Analista Municipal I” (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive “II – os cargos cuja escolaridade exigida...” (pág. 4).\n- Localize e inicie um bloco em “CAPÍTULO V — DO ENQUADRAMENTO” (pág. 4); mantenha no mesmo bloco o Art. 8.º, que começa “Ato do Poder Executivo promoverá...”, até imediatamente antes do § 1.º do art. 8.º (pág. 5).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII. Inicie especificamente um novo bloco no inciso “VI – licença-maternidade” e continue separando os incisos VII a XVII, mesmo quando vários deles vierem na mesma linha após o inciso V (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 17, termine o bloco do artigo antes de “Parágrafo único. Servidores ocupantes de cargo de direção ou função gratificada...” e inicie um bloco próprio para esse parágrafo único (pág. 8).\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8–9).\n- No Art. 22, que começa “Durante todo o período de atividade”, inicie blocos separados nos incisos I, II, III e IV, inclusive “III – valorizar o servidor público...” e “IV – aprimorar o desempenho...” (pág. 9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9–10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 25, termine o bloco da primeira redação imediatamente antes da segunda ocorrência de “Art. 25. É habilitado à promoção por qualificação profissional...”, e inicie um bloco próprio nessa segunda redação, incluindo “(Redação dada pela Lei n. 3346, de 18.06.2024)” (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 27, que começa “É vedada a concessão de:”, termine o bloco do artigo antes de cada inciso e inicie blocos próprios nos incisos I e II (pág. 11).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º. Não deixe fora de bloco o inciso “II – ato que irá regulamentar a promoção por qualificação profissional” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- No ANEXO I, mantenha no bloco do anexo toda a tabela até o fim da linha 13, inclusive as células “a partir de 36 anos e 1 dia” na pág. 14, e só então inicie o bloco do ANEXO II.\n- Mantenha no bloco do ANEXO IV a nota “(Redação dada pela Lei n. 3509, de 17.06.2025)” que sucede suas tabelas, até o próximo marcador “ANEXO V” (págs. 15–16).\n- No segundo “ANEXO V”, que começa “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL II”, termine o bloco imediatamente antes do marcador “ANEXO VI” e inicie um novo bloco nesse marcador (pág. 16).\n- No bloco iniciado por “ANEXO VI” na pág. 16, mantenha também a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” da pág. 17, até o próximo marcador “ANEXO VI — QUADRO SUPLEMENTAR”.\n- No primeiro ANEXO IX, iniciado por “REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL MÉDIO — TÉCNICO MUNICIPAL I”, mantenha no mesmo bloco toda a continuação da tabela iniciada por “MESTRE DE OBRAS”, incluindo as especialidades seguintes até “SEGURANÇA DO TRABALHO”, antes do próximo marcador “ANEXO IX” (págs. 35–39).\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53–54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078, de 21.06.2023)” (pág. 61), até o próximo marcador de Anexo ou até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L2928/L2928/L2928_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 176,
+    "insights_aplicados": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – valorização dos servidores...” (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “III – incentivo e valorização...” e “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive os incisos II a V que seguem “I – Analista Municipal I” (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive “II – os cargos cuja escolaridade exigida...” (pág. 4).\n- Localize e inicie um bloco em “CAPÍTULO V — DO ENQUADRAMENTO” (pág. 4); mantenha no mesmo bloco o Art. 8.º, que começa “Ato do Poder Executivo promoverá...”, até imediatamente antes do § 1.º do art. 8.º (pág. 5).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII. Inicie especificamente um novo bloco no inciso “VI – licença-maternidade” e continue separando os incisos VII a XVII, mesmo quando vários deles vierem na mesma linha após o inciso V (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 17, termine o bloco do artigo antes de “Parágrafo único. Servidores ocupantes de cargo de direção ou função gratificada...” e inicie um bloco próprio para esse parágrafo único (pág. 8).\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8–9).\n- No Art. 22, que começa “Durante todo o período de atividade”, inicie blocos separados nos incisos I, II, III e IV, inclusive “III – valorizar o servidor público...” e “IV – aprimorar o desempenho...” (pág. 9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9–10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 25, termine o bloco da primeira redação imediatamente antes da segunda ocorrência de “Art. 25. É habilitado à promoção por qualificação profissional...”, e inicie um bloco próprio nessa segunda redação, incluindo “(Redação dada pela Lei n. 3346, de 18.06.2024)” (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III (pág. 10).\n- No Art. 27, que começa “É vedada a concessão de:”, termine o bloco do artigo antes de cada inciso e inicie blocos próprios nos incisos I e II (pág. 11).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º. Não deixe fora de bloco o inciso “II – ato que irá regulamentar a promoção por qualificação profissional” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, termine o bloco do inciso IV antes do inciso V e inicie blocos próprios nos incisos V, VI e VII (pág. 11).\n- No ANEXO I, mantenha no bloco do anexo toda a tabela até o fim da linha 13, inclusive as células “a partir de 36 anos e 1 dia” na pág. 14, e só então inicie o bloco do ANEXO II.\n- Mantenha no bloco do ANEXO IV a nota “(Redação dada pela Lei n. 3509, de 17.06.2025)” que sucede suas tabelas, até o próximo marcador “ANEXO V” (págs. 15–16).\n- No segundo “ANEXO V”, que começa “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL II”, termine o bloco imediatamente antes do marcador “ANEXO VI” e inicie um novo bloco nesse marcador (pág. 16).\n- No bloco iniciado por “ANEXO VI” na pág. 16, mantenha também a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” da pág. 17, até o próximo marcador “ANEXO VI — QUADRO SUPLEMENTAR”.\n- No primeiro ANEXO IX, iniciado por “REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL MÉDIO — TÉCNICO MUNICIPAL I”, mantenha no mesmo bloco toda a continuação da tabela iniciada por “MESTRE DE OBRAS”, incluindo as especialidades seguintes até “SEGURANÇA DO TRABALHO”, antes do próximo marcador “ANEXO IX” (págs. 35–39).\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53–54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078, de 21.06.2023)” (pág. 61), até o próximo marcador de Anexo ou até o fim do documento.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3.º, após “XII – Referência”, págs. 2–3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso “XIII – Classe: faixa de vencimentos indicadora...” ficou fora de qualquer bloco antes do início do bloco do inciso XIV."
+        },
+        {
+          "onde": "CAPÍTULO V — DO ENQUADRAMENTO, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém também “Art. 8.º Ato do Poder Executivo promoverá...”, embora o artigo deva iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 10, incisos VI a XVII, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VI contém também os incisos VII a XVII, que aparecem sucessivamente sem cortes próprios."
+        },
+        {
+          "onde": "Art. 24, incisos I a III, pág. 10",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos “I – não depender de vaga”, “II – referência atual...” e “III – obtenção de desempenho satisfatório...” ficaram fora de bloco."
+        },
+        {
+          "onde": "Art. 26, inciso III, pág. 10",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso “III – a forma de comprovação e validação da qualificação profissional apresentada” ficou fora de bloco."
+        },
+        {
+          "onde": "Art. 29, incisos III e IV, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também “IV – a gratificação prevista no art. 17 da Lei Municipal n. 1.870...”, sem corte antes do inciso IV."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1.º, que começa “Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remuneração”, termine o bloco do artigo antes de cada inciso e inicie blocos distintos para os incisos I, II, III e IV, inclusive “IV – valorização dos servidores...” (pág. 1).\n- No Art. 2.º, que começa “São princípios do PCCR dos servidores públicos efetivos”, inicie blocos distintos para os incisos I, II, III e IV, inclusive “III – incentivo e valorização...” e “IV – desenvolvimento na carreira baseado...” (pág. 1).\n- No Art. 3.º, depois do inciso XII “XII – Referência”, inicie um bloco próprio no inciso “XIII – Classe: faixa de vencimentos indicadora...” e mantenha-o até imediatamente antes do inciso XIV (págs. 2–3).\n- No Art. 3.º, depois do primeiro inciso “XVII – Tabela Remuneratória”, inicie blocos próprios no segundo marcador “XVII – Tabela de Vencimentos”, no inciso XVIII e no inciso XIX (pág. 3).\n- No Art. 4.º, que começa “A carreira dos servidores da Área Não Específica é integrada”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive os incisos II a V que seguem “I – Analista Municipal I” (pág. 3).\n- No § 1.º do Art. 4.º, que começa “A denominação dos cargos dos servidores”, termine cada inciso antes do próximo e inicie blocos próprios nos incisos I a V, inclusive “II – os cargos cuja escolaridade exigida...” (pág. 4).\n- Localize e inicie um bloco em “CAPÍTULO V — DO ENQUADRAMENTO” (pág. 4), terminando-o imediatamente antes de “Art. 8.º Ato do Poder Executivo promoverá...”; inicie bloco próprio no Art. 8.º e mantenha-o até imediatamente antes do § 1.º do art. 8.º (pág. 5).\n- No Art. 9.º-A, se houver duas redações sucessivas do § 1.º, inicie um novo bloco no segundo marcador “§ 1.º O Setor de Pessoal de cada órgão...” (pág. 5), sem o incorporar ao bloco do § 1.º anterior.\n- No Art. 10, que começa “Para fins de enquadramento, será considerado como efetivo exercício”, inicie um bloco para cada inciso romano I a XVII. Inicie especificamente um novo bloco no inciso “VI – licença-maternidade” e continue separando os incisos VII a XVII, mesmo quando vários deles vierem na mesma linha após o inciso V (pág. 6).\n- Localize e inicie um bloco no marcador “CAPÍTULO VI — DA RETRIBUIÇÃO PECUNIÁRIA” (pág. 6), imediatamente antes de “Seção I — Da Remuneração”.\n- No Art. 17, termine o bloco do artigo antes de “Parágrafo único. Servidores ocupantes de cargo de direção ou função gratificada...” e inicie um bloco próprio para esse parágrafo único (pág. 8).\n- No Art. 20, que começa “É vedado ao servidor público da Área Não Específica”, inicie blocos separados nos incisos I, II e III (pág. 8).\n- No Art. 21, que começa “Na contagem dos interstícios mínimos necessários”, inicie blocos separados nos incisos I, II, III, IV e V (págs. 8–9).\n- No Art. 22, que começa “Durante todo o período de atividade”, inicie blocos separados nos incisos I, II, III e IV, inclusive “III – valorizar o servidor público...” e “IV – aprimorar o desempenho...” (pág. 9).\n- No Art. 23, inicie um bloco no marcador “Parágrafo único. A progressão por tempo de serviço dar-se-á...” e mantenha nele toda a continuação após a quebra de página (págs. 9–10).\n- No Art. 24, que começa “A progressão por tempo de serviço possui os seguintes requisitos”, inicie blocos separados nos incisos I, II e III; não deixe esses incisos fora de bloco (pág. 10).\n- No Art. 25, termine o bloco da primeira redação imediatamente antes da segunda ocorrência de “Art. 25. É habilitado à promoção por qualificação profissional...”, e inicie um bloco próprio nessa segunda redação, incluindo “(Redação dada pela Lei n. 3346, de 18.06.2024)” (pág. 10).\n- No Art. 26, que começa “Ato do Poder Executivo disporá sobre à promoção por qualificação profissional”, inicie blocos separados nos incisos I, II e III e não deixe o inciso “III – a forma de comprovação e validação...” fora de bloco (pág. 10).\n- No Art. 27, que começa “É vedada a concessão de:”, termine o bloco do artigo antes de cada inciso e inicie blocos próprios nos incisos I e II (pág. 11).\n- No Art. 28, que começa “Fica o Poder Executivo autorizado a regulamentar”, inicie blocos separados nos incisos I, II, III, IV e V do § 1.º. Não deixe fora de bloco o inciso “II – ato que irá regulamentar a promoção por qualificação profissional” (pág. 11).\n- No Art. 29, que começa “Extinguem-se, para os servidores públicos da Área Não Específica”, inicie blocos próprios em todos os incisos I a VII. Em especial, termine o bloco do inciso III antes de “IV – a gratificação prevista no art. 17...” e mantenha também cortes antes dos incisos V, VI e VII (pág. 11).\n- No ANEXO I, mantenha no bloco do anexo toda a tabela até o fim da linha 13, inclusive as células “a partir de 36 anos e 1 dia” na pág. 14, e só então inicie o bloco do ANEXO II.\n- Mantenha no bloco do ANEXO IV a nota “(Redação dada pela Lei n. 3509, de 17.06.2025)” que sucede suas tabelas, até o próximo marcador “ANEXO V” (págs. 15–16).\n- No segundo “ANEXO V”, que começa “QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL II”, termine o bloco imediatamente antes do marcador “ANEXO VI” e inicie um novo bloco nesse marcador (pág. 16).\n- No bloco iniciado por “ANEXO VI” na pág. 16, mantenha também a tabela “TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO” da pág. 17, até o próximo marcador “ANEXO VI — QUADRO SUPLEMENTAR”.\n- No primeiro ANEXO IX, iniciado por “REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL MÉDIO — TÉCNICO MUNICIPAL I”, mantenha no mesmo bloco toda a continuação da tabela iniciada por “MESTRE DE OBRAS”, incluindo as especialidades seguintes até “SEGURANÇA DO TRABALHO”, antes do próximo marcador “ANEXO IX” (págs. 35–39).\n- Não deixe conteúdo substantivo de anexo fora de bloco nas quebras de página: mantenha no bloco do anexo corrente a continuação do Anexo X iniciada por “AUXILIAR DE TOPOGRAFIA” (págs. 53–54) e o encerramento do Anexo XI que inclui “PINTOR” e “(Redação dada pela Lei n. 3078, de 21.06.2023)” (pág. 61), até o próximo marcador de Anexo ou até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/repeticao3/L2928/L2928/L2928_ciclo5.json"
+  }
+]

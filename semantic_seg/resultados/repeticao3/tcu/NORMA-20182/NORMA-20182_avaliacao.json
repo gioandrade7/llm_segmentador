@@ -1,0 +1,89 @@
+{
+  "prefixo": "resultados/repeticao3/tcu/NORMA-20182/NORMA-20182",
+  "gabarito": "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/gabarito/NORMA-20182.md",
+  "tolerancia": 0,
+  "posicoes_de": "pos_inicio/pos_fim gravados",
+  "ciclos": [
+    {
+      "ciclo": 1,
+      "blocos": 102,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 102,
+      "fronteiras_gabarito": 131,
+      "acertos": 102,
+      "precisao": 1.0,
+      "revocacao": 0.7786259541984732,
+      "f1": 0.8755364806866952,
+      "fins": {
+        "previstos": 102,
+        "gabarito": 131,
+        "fins_nao_localizados": 0,
+        "acertos": 102,
+        "precisao": 1.0,
+        "revocacao": 0.7786259541984732,
+        "f1": 0.8755364806866952
+      },
+      "blocos_exatos": {
+        "acertos": 99,
+        "precisao": 0.9705882352941176,
+        "revocacao": 0.7557251908396947,
+        "f1": 0.8497854077253219
+      },
+      "cobertura": 0.9182845040593011
+    },
+    {
+      "ciclo": 2,
+      "blocos": 122,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 122,
+      "fronteiras_gabarito": 131,
+      "acertos": 122,
+      "precisao": 1.0,
+      "revocacao": 0.9312977099236641,
+      "f1": 0.9644268774703557,
+      "fins": {
+        "previstos": 122,
+        "gabarito": 131,
+        "fins_nao_localizados": 0,
+        "acertos": 122,
+        "precisao": 1.0,
+        "revocacao": 0.9312977099236641,
+        "f1": 0.9644268774703557
+      },
+      "blocos_exatos": {
+        "acertos": 119,
+        "precisao": 0.9754098360655737,
+        "revocacao": 0.9083969465648855,
+        "f1": 0.9407114624505928
+      },
+      "cobertura": 1.0
+    },
+    {
+      "ciclo": 3,
+      "blocos": 131,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 131,
+      "fronteiras_gabarito": 131,
+      "acertos": 131,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "fins": {
+        "previstos": 131,
+        "gabarito": 131,
+        "fins_nao_localizados": 0,
+        "acertos": 131,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "blocos_exatos": {
+        "acertos": 131,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "cobertura": 1.0
+    }
+  ]
+}

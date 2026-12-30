@@ -1,0 +1,52 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 35,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de `Seção I`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o texto introdutório \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências... resolve:\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 5º Compete à Comissão de Jurisprudência:`, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém integralmente os incisos `I - manter a atualização...` até `VIII - expedir normas específicas...`, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`IV - manter sistema automatizado de informações...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV também contém os incisos `V - providenciar a indexação...` e `VI - assessorar a Comissão...`, que devem ser blocos próprios."
+        },
+        {
+          "onde": "`Art. 13. O Relator sorteado submeterá...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo também contém `Parágrafo único. Se admitida a preliminar de conveniência e oportunidade...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Seção V — Das Disposições Gerais`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco da seção contém também `Art. 16. Ficarão vagos, com nota de cancelamento...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe sem bloco o preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais... resolve:\" (pág. 1); inicie um bloco para esse texto introdutório antes de `Seção I`.\n- Termine o bloco de `Art. 5º Compete à Comissão de Jurisprudência:` antes de `I - manter a atualização e publicação...` (pág. 1) e inicie blocos próprios em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` (pág. 1), bem como em `VII - exarar parecer...` e `VIII - expedir normas específicas...` (pág. 2).\n- Termine o bloco de `IV - manter sistema automatizado de informações...` antes de `V - providenciar a indexação...` (pág. 2) e inicie blocos próprios em `V - providenciar a indexação...` e `VI - assessorar a Comissão...`.\n- Termine o bloco de `Art. 13. O Relator sorteado submeterá...` antes de `Parágrafo único. Se admitida a preliminar de conveniência e oportunidade...` (pág. 3) e inicie um bloco para o parágrafo único.\n- Termine o bloco de `Seção V — Das Disposições Gerais` antes de `Art. 16. Ficarão vagos, com nota de cancelamento...` (pág. 3) e inicie um bloco para o artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20082/NORMA-20082_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "- Não deixe sem bloco o preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas competências constitucionais... resolve:\" (pág. 1); inicie um bloco para esse texto introdutório antes de `Seção I`.\n- Termine o bloco de `Art. 5º Compete à Comissão de Jurisprudência:` antes de `I - manter a atualização e publicação...` (pág. 1) e inicie blocos próprios em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` (pág. 1), bem como em `VII - exarar parecer...` e `VIII - expedir normas específicas...` (pág. 2).\n- Termine o bloco de `IV - manter sistema automatizado de informações...` antes de `V - providenciar a indexação...` (pág. 2) e inicie blocos próprios em `V - providenciar a indexação...` e `VI - assessorar a Comissão...`.\n- Termine o bloco de `Art. 13. O Relator sorteado submeterá...` antes de `Parágrafo único. Se admitida a preliminar de conveniência e oportunidade...` (pág. 3) e inicie um bloco para o parágrafo único.\n- Termine o bloco de `Seção V — Das Disposições Gerais` antes de `Art. 16. Ficarão vagos, com nota de cancelamento...` (pág. 3) e inicie um bloco para o artigo.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20082/NORMA-20082_ciclo2.json"
+  }
+]

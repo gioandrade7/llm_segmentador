@@ -1,0 +1,133 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`PORTARIA-SEMEC Nº 2, DE 31 de março de 2019`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco da Portaria contém também `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...`, que é uma unidade própria."
+        },
+        {
+          "onde": "`III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...`, Art. 2º, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos IV a XI do Art. 2º, iniciados por `IV - propor e realizar fiscalizações...` e terminados por `XI - manifestar-se sobre normas...`, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...`, Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II contém também a alínea `a) Serviço de Avaliação da Qualidade (Serav).`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`IV - Assessoria.`, Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também `Parágrafo único. A Secretaria conta, ainda...`, marcador de parágrafo que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`IX - disseminar métodos, técnicas e normas processuais e de fiscalização;`, Art. 4º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos X a XV do Art. 4º, iniciados por `X - articular com o Instituto Serzedello Corrêa...` e terminados por `XV - desempenhar outras atividades...`, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`V - propor e realizar fiscalizações de iniciativa da Semec...`, Art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém os incisos VI a XV do Art. 5º, embora cada inciso seja uma unidade própria."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "A numeração dos incisos apresenta saltos: `II` é seguido de `IV`, `IX` é seguido de `XI` e `XIII` é seguido de `XV`, sem os incisos III, X e XIV no texto segmentado."
+        },
+        {
+          "onde": "`VIII - acompanhar, propor normas, disseminar orientações...`, Art. 6º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VIII contém também os incisos IX, XI, XII, XIII e XV do Art. 6º, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...`, Art. 9º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os incisos II, III e IV do Art. 9º, embora cada inciso seja uma unidade própria."
+        },
+        {
+          "onde": "`IX - comunicar à Secretaria de Comunicação (Secom)...`, Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IX contém também os incisos X a XIII do Art. 10, embora cada inciso seja uma unidade própria."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 107,
+    "insights_aplicados": "- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 6º contém, sem blocos próprios, os incisos `I - propor...`, `II - disseminar...` e `IV - participar...`."
+        },
+        {
+          "onde": "Art. 6º, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "a numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        },
+        {
+          "onde": "`Art. 9º Compete ao Seprod:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 9º contém também o inciso `I - identificar oportunidades de aprimoramento...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`X - apoiar a realização de eventos de disseminação...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso X do Art. 10 contém também os incisos XI, XII e XIII, sem cortes próprios antes desses marcadores."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar, atualizar e disseminar...` e inicie blocos próprios para cada inciso do Art. 6º, inclusive `I`, `II` e `IV`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` e inicie um bloco próprio para o inciso I.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII.\n- Termine o bloco de `X - apoiar a realização de eventos de disseminação e de divulgação de trabalhos da Semec...` no Art. 10 (pág. 5) antes de `XI - manter arquivo sistemático e atualizado...` e inicie blocos próprios para os incisos XI, XII e XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 111,
+    "insights_aplicados": "- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar, atualizar e disseminar...` e inicie blocos próprios para cada inciso do Art. 6º, inclusive `I`, `II` e `IV`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` e inicie um bloco próprio para o inciso I.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII.\n- Termine o bloco de `X - apoiar a realização de eventos de disseminação e de divulgação de trabalhos da Semec...` no Art. 10 (pág. 5) antes de `XI - manter arquivo sistemático e atualizado...` e inicie blocos próprios para os incisos XI, XII e XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º Compete à Diraud:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo Art. 5º contém também os incisos `I - desenvolver, aperfeiçoar...` e `II - desenvolver, aperfeiçoar...`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 5º Compete à Diraud:` imediatamente antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas...` (pág. 2) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar, atualizar e disseminar...` e inicie blocos próprios para cada inciso do Art. 6º, inclusive `I`, `II` e `IV`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` e inicie um bloco próprio para o inciso I.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII.\n- Termine o bloco de `X - apoiar a realização de eventos de disseminação e de divulgação de trabalhos da Semec...` no Art. 10 (pág. 5) antes de `XI - manter arquivo sistemático e atualizado...` e inicie blocos próprios para os incisos XI, XII e XIII."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 112,
+    "insights_aplicados": "- Termine o bloco de `Art. 5º Compete à Diraud:` imediatamente antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas...` (pág. 2) e inicie blocos próprios para os incisos I e II.\n- Termine o bloco de `PORTARIA-SEMEC Nº 2, DE 31 de março de 2019` imediatamente antes de `Art. 1º A estrutura e as competências da Secretaria de Métodos e Suporte ao Controle Externo (Semec)...` (pág. 1) e inicie um bloco próprio para o Art. 1º.\n- Após `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação...` no Art. 2º (pág. 1), inicie blocos próprios para cada inciso de `IV - propor e realizar fiscalizações...` até `XI - manifestar-se sobre normas...`.\n- Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron)...` no Art. 3º (pág. 2) antes de `a) Serviço de Avaliação da Qualidade (Serav).` e inicie um bloco para essa alínea.\n- Termine o bloco de `IV - Assessoria.` no Art. 3º (pág. 2) antes de `Parágrafo único. A Secretaria conta, ainda...` e inicie um bloco para o parágrafo único.\n- Após `IX - disseminar métodos, técnicas e normas processuais e de fiscalização;` no Art. 4º (pág. 2), inicie blocos próprios para cada inciso de `X - articular com o Instituto Serzedello Corrêa...` até `XV - desempenhar outras atividades...`.\n- Termine o bloco de `V - propor e realizar fiscalizações de iniciativa da Semec...` no Art. 5º (pág. 3) antes de `VI - contribuir para que as auditorias...` e inicie um bloco para cada inciso até `XV - acompanhar o processo de entrega...`.\n- Termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar, atualizar e disseminar...` e inicie blocos próprios para cada inciso do Art. 6º, inclusive `I`, `II` e `IV`.\n- Preserve e segmente, caso estejam presentes no texto fonte, os incisos III, X e XIV do Art. 6º: a sequência exibida salta de II para IV, de IX para XI e de XIII para XV (págs. 3-4).\n- Termine o bloco de `VIII - acompanhar, propor normas, disseminar orientações...` no Art. 6º (pág. 4) antes de `IX - atuar, em articulação com a Diac...` e inicie blocos próprios para os incisos IX, XI, XII, XIII e XV.\n- Termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` e inicie um bloco próprio para o inciso I.\n- Termine o bloco de `I - identificar oportunidades de aprimoramento do uso da tecnologia da informação...` no Art. 9º (pág. 5) antes de `II - desenvolver, dentro dos padrões estabelecidos...` e inicie um bloco para cada inciso até o IV.\n- Termine o bloco de `IX - comunicar à Secretaria de Comunicação (Secom)...` no Art. 10 (pág. 5) antes de `X - apoiar a realização de eventos...` e inicie um bloco para cada inciso até o XIII.\n- Termine o bloco de `X - apoiar a realização de eventos de disseminação e de divulgação de trabalhos da Semec...` no Art. 10 (pág. 5) antes de `XI - manter arquivo sistemático e atualizado...` e inicie blocos próprios para os incisos XI, XII e XIII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo4.json"
+  }
+]

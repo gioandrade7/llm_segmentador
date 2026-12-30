@@ -1,0 +1,80 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 102,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo iniciado por \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais, legais e regimentais;\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento, incluindo os considerandos e a fórmula \"resolve:\", ficou fora de qualquer bloco antes de \"CAPÍTULO I\"."
+        },
+        {
+          "onde": "Art. 3º, inciso \"I - primeiro estágio:\", págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém as alíneas \"a) ato justificativo\", \"b) comprovante\", \"c) estudos de viabilidade\", \"d) relatório\" e \"e) Programa de Exploração da Rodovia\", além dos itens 1 a 10 subordinados à alínea c, sem blocos próprios."
+        },
+        {
+          "onde": "Art. 3º, inciso \"V - quinto estágio:\", alínea \"d) cópia da proposta econômico-financeira\", pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea d contém, sem cortes próprios, os itens \"1. matriz de tráfego\", \"2. discriminação de todas as receitas\", \"3. discriminação e cronograma\" e \"4. fluxo de caixa da concessão\"."
+        },
+        {
+          "onde": "Art. 3º, inciso IV, alínea \"b) fase de julgamento das propostas econômico-financeiras\", item \"4. decisões proferidas em recursos\", pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O item 4 ficou fora de qualquer bloco, embora seja uma unidade iniciada por marcador numérico."
+        },
+        {
+          "onde": "Art. 7º, inciso \"IV - aplicação de penalidades regulamentares e contratuais à concessionária;\", pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também os incisos V a XIV, de \"V - intervenção em concessionária\" até \"XIV - prorrogação do prazo contratual\", sem cortes antes desses marcadores."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais, legais e regimentais;\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I\".\n- No Art. 3º, termine o bloco de \"I - primeiro estágio:\" antes de cada alínea \"a) ato justificativo\", \"b) comprovante\", \"c) estudos de viabilidade técnica e econômica\", \"d) relatório de estudos\" e \"e) Programa de Exploração da Rodovia\" (pág. 2), iniciando um bloco para cada uma; dentro de \"c) estudos de viabilidade técnica e econômica\", inicie também blocos próprios em cada item de \"1. objeto, área e prazo da concessão\" até \"10. fluxo de caixa projetado do empreendimento\" (pág. 2). Mantenha igualmente as alíneas \"f) relatório sintético\" e \"g) exigências contratuais\" como blocos próprios (pág. 3).\n- No Art. 3º, alínea \"d) cópia da proposta econômico-financeira apresentada pela licitante vencedora\", inicie blocos próprios nos itens \"1. matriz de tráfego\", \"2. discriminação de todas as receitas esperadas\", \"3. discriminação e cronograma econômico-financeiro\" e \"4. fluxo de caixa da concessão\" (pág. 4).\n- Inicie um bloco no item \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;\" do Art. 3º, inciso IV, alínea b (pág. 4).\n- No Art. 7º, termine o bloco de \"IV - aplicação de penalidades regulamentares e contratuais à concessionária;\" antes de \"V - intervenção em concessionária de rodovia federal\" (pág. 6) e inicie blocos próprios em cada inciso de V a XIV, até \"XIV - prorrogação do prazo contratual.\" (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20182/NORMA-20182_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 122,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais, legais e regimentais;\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I\".\n- No Art. 3º, termine o bloco de \"I - primeiro estágio:\" antes de cada alínea \"a) ato justificativo\", \"b) comprovante\", \"c) estudos de viabilidade técnica e econômica\", \"d) relatório de estudos\" e \"e) Programa de Exploração da Rodovia\" (pág. 2), iniciando um bloco para cada uma; dentro de \"c) estudos de viabilidade técnica e econômica\", inicie também blocos próprios em cada item de \"1. objeto, área e prazo da concessão\" até \"10. fluxo de caixa projetado do empreendimento\" (pág. 2). Mantenha igualmente as alíneas \"f) relatório sintético\" e \"g) exigências contratuais\" como blocos próprios (pág. 3).\n- No Art. 3º, alínea \"d) cópia da proposta econômico-financeira apresentada pela licitante vencedora\", inicie blocos próprios nos itens \"1. matriz de tráfego\", \"2. discriminação de todas as receitas esperadas\", \"3. discriminação e cronograma econômico-financeiro\" e \"4. fluxo de caixa da concessão\" (pág. 4).\n- Inicie um bloco no item \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;\" do Art. 3º, inciso IV, alínea b (pág. 4).\n- No Art. 7º, termine o bloco de \"IV - aplicação de penalidades regulamentares e contratuais à concessionária;\" antes de \"V - intervenção em concessionária de rodovia federal\" (pág. 6) e inicie blocos próprios em cada inciso de V a XIV, até \"XIV - prorrogação do prazo contratual.\" (pág. 6).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3º, inciso IV, alínea \"a) fase de julgamento das propostas técnicas, quando houver:\" (pág. 3)",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea contém também os itens \"1. questionamentos...\" a \"4. decisões proferidas em recursos...\", que são itens subordinados e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 5º (pág. 5)",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém os §§ 1º, 2º, 3º e 4º, embora cada parágrafo deva iniciar seu próprio bloco."
+        },
+        {
+          "onde": "Art. 7º, antes de \"I - aprovação de solicitação de revisão...\" (pág. 5)",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém o inciso I, que deveria iniciar um bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais, legais e regimentais;\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I\".\n- No Art. 3º, termine o bloco de \"I - primeiro estágio:\" antes de cada alínea \"a) ato justificativo\", \"b) comprovante\", \"c) estudos de viabilidade técnica e econômica\", \"d) relatório de estudos\" e \"e) Programa de Exploração da Rodovia\" (pág. 2), iniciando um bloco para cada uma; dentro de \"c) estudos de viabilidade técnica e econômica\", inicie também blocos próprios em cada item de \"1. objeto, área e prazo da concessão\" até \"10. fluxo de caixa projetado do empreendimento\" (pág. 2). Mantenha igualmente as alíneas \"f) relatório sintético\" e \"g) exigências contratuais\" como blocos próprios (pág. 3).\n- No Art. 3º, inciso IV, alínea \"a) fase de julgamento das propostas técnicas, quando houver:\" (pág. 3), termine o bloco da alínea antes de cada item de \"1. questionamentos, comunicações e esclarecimentos\" até \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas técnicas;\", iniciando um bloco próprio para cada item.\n- No Art. 3º, alínea \"d) cópia da proposta econômico-financeira apresentada pela licitante vencedora\", inicie blocos próprios nos itens \"1. matriz de tráfego\", \"2. discriminação de todas as receitas esperadas\", \"3. discriminação e cronograma econômico-financeiro\" e \"4. fluxo de caixa da concessão\" (pág. 4).\n- Inicie um bloco no item \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;\" do Art. 3º, inciso IV, alínea b (pág. 4).\n- No Art. 5º, termine o bloco iniciado em \"Art. 5° A unidade técnica responsável\" antes de \"§ 1º Findo o quarto estágio\" (pág. 5) e inicie blocos próprios em \"§ 1º\", \"§ 2º Recebido o contrato\", \"§ 3° A unidade técnica competente\" e \"§ 4° O órgão ou a entidade federal concedente\".\n- No Art. 7º, termine o bloco iniciado em \"Art. 7º O órgão, a entidade federal concedente\" antes de \"I - aprovação de solicitação de revisão\" (pág. 5) e inicie um bloco próprio para esse inciso.\n- No Art. 7º, termine o bloco de \"IV - aplicação de penalidades regulamentares e contratuais à concessionária;\" antes de \"V - intervenção em concessionária de rodovia federal\" (pág. 6) e inicie blocos próprios em cada inciso de V a XIV, até \"XIV - prorrogação do prazo contratual.\" (pág. 6)."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20182/NORMA-20182_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 131,
+    "insights_aplicados": "- Crie um bloco inicial para o preâmbulo que começa em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de suas competências constitucionais, legais e regimentais;\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I\".\n- No Art. 3º, termine o bloco de \"I - primeiro estágio:\" antes de cada alínea \"a) ato justificativo\", \"b) comprovante\", \"c) estudos de viabilidade técnica e econômica\", \"d) relatório de estudos\" e \"e) Programa de Exploração da Rodovia\" (pág. 2), iniciando um bloco para cada uma; dentro de \"c) estudos de viabilidade técnica e econômica\", inicie também blocos próprios em cada item de \"1. objeto, área e prazo da concessão\" até \"10. fluxo de caixa projetado do empreendimento\" (pág. 2). Mantenha igualmente as alíneas \"f) relatório sintético\" e \"g) exigências contratuais\" como blocos próprios (pág. 3).\n- No Art. 3º, inciso IV, alínea \"a) fase de julgamento das propostas técnicas, quando houver:\" (pág. 3), termine o bloco da alínea antes de cada item de \"1. questionamentos, comunicações e esclarecimentos\" até \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas técnicas;\", iniciando um bloco próprio para cada item.\n- No Art. 3º, alínea \"d) cópia da proposta econômico-financeira apresentada pela licitante vencedora\", inicie blocos próprios nos itens \"1. matriz de tráfego\", \"2. discriminação de todas as receitas esperadas\", \"3. discriminação e cronograma econômico-financeiro\" e \"4. fluxo de caixa da concessão\" (pág. 4).\n- Inicie um bloco no item \"4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;\" do Art. 3º, inciso IV, alínea b (pág. 4).\n- No Art. 5º, termine o bloco iniciado em \"Art. 5° A unidade técnica responsável\" antes de \"§ 1º Findo o quarto estágio\" (pág. 5) e inicie blocos próprios em \"§ 1º\", \"§ 2º Recebido o contrato\", \"§ 3° A unidade técnica competente\" e \"§ 4° O órgão ou a entidade federal concedente\".\n- No Art. 7º, termine o bloco iniciado em \"Art. 7º O órgão, a entidade federal concedente\" antes de \"I - aprovação de solicitação de revisão\" (pág. 5) e inicie um bloco próprio para esse inciso.\n- No Art. 7º, termine o bloco de \"IV - aplicação de penalidades regulamentares e contratuais à concessionária;\" antes de \"V - intervenção em concessionária de rodovia federal\" (pág. 6) e inicie blocos próprios em cada inciso de V a XIV, até \"XIV - prorrogação do prazo contratual.\" (pág. 6).",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20182/NORMA-20182_ciclo3.json"
+  }
+]

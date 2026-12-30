@@ -1,0 +1,80 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 64,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo que começa por “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” e segue até “RESOLVE:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "“CAPÍTULO I — DAS DISPOSIÇÕES GERAIS”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O marcador de capítulo e seu título ficaram fora de bloco; além disso, o bloco devolvido com âncora iniciada em “CAPÍTULO I ... Art. 1º” não foi localizado."
+        },
+        {
+          "onde": "Art. 7º, inciso I “conjuntura econômica, orçamentária e financeira”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Após o inciso I, os incisos II a V do art. 7º ficaram sem bloco próprio."
+        },
+        {
+          "onde": "Art. 12. “Para a emissão da conclusão do parecer prévio...”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 12 contém os incisos I “os balanços gerais da União” e II “a execução orçamentária e a gestão dos recursos públicos federais”, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 13, § 1º “A opinião sobre os balanços gerais da União será com ressalva quando:”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém também o inciso I “tendo sido obtida evidência de auditoria adequada e suficiente...”, sem corte antes dele."
+        },
+        {
+          "onde": "Art. 14, § 1º “A opinião sobre a execução dos orçamentos será com ressalvas quando forem detectadas:”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém os incisos I “impropriedades”, II “irregularidades que...” e III “distorção materialmente relevante...”, que deveriam estar em blocos separados."
+        },
+        {
+          "onde": "Art. 14, § 2º, após o inciso III “distorções materialmente relevantes...”, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos IV, V e VI do § 2º ficaram fora de bloco, embora sejam unidades marcadas."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, iniciado em “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” e encerrado imediatamente antes de “CAPÍTULO I”.\n- Inicie um bloco próprio em “CAPÍTULO I — DAS DISPOSIÇÕES GERAIS” (pág. 1) e encerre-o imediatamente antes de “Art. 1º Esta Resolução disciplina”. Não use uma âncora que una esse capítulo ao art. 1º.\n- No art. 7º (pág. 3), após o bloco de “I - conjuntura econômica, orçamentária e financeira”, inicie blocos próprios em “II - resultados da atuação governamental”, “III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais”, “IV - embasamento para a opinião sobre os balanços gerais da União” e “V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores”.\n- No art. 12 (pág. 4), termine o bloco do artigo antes de “I - os balanços gerais da União” e inicie blocos próprios nos incisos I e II.\n- No § 1º do art. 13 (pág. 4), termine o bloco do parágrafo antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente” e inicie ali um bloco próprio.\n- No § 1º do art. 14 (pág. 5), termine o bloco do parágrafo antes de “I - impropriedades” e inicie blocos próprios em cada um dos incisos I, II e III.\n- No § 2º do art. 14 (pág. 5), inicie blocos próprios em “IV - aplicações em ações e serviços públicos de saúde”, “V - execução orçamentária e financeira das ações decorrentes de emendas parlamentares individuais” e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:”."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, iniciado em “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” e encerrado imediatamente antes de “CAPÍTULO I”.\n- Inicie um bloco próprio em “CAPÍTULO I — DAS DISPOSIÇÕES GERAIS” (pág. 1) e encerre-o imediatamente antes de “Art. 1º Esta Resolução disciplina”. Não use uma âncora que una esse capítulo ao art. 1º.\n- No art. 7º (pág. 3), após o bloco de “I - conjuntura econômica, orçamentária e financeira”, inicie blocos próprios em “II - resultados da atuação governamental”, “III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais”, “IV - embasamento para a opinião sobre os balanços gerais da União” e “V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores”.\n- No art. 12 (pág. 4), termine o bloco do artigo antes de “I - os balanços gerais da União” e inicie blocos próprios nos incisos I e II.\n- No § 1º do art. 13 (pág. 4), termine o bloco do parágrafo antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente” e inicie ali um bloco próprio.\n- No § 1º do art. 14 (pág. 5), termine o bloco do parágrafo antes de “I - impropriedades” e inicie blocos próprios em cada um dos incisos I, II e III.\n- No § 2º do art. 14 (pág. 5), inicie blocos próprios em “IV - aplicações em ações e serviços públicos de saúde”, “V - execução orçamentária e financeira das ações decorrentes de emendas parlamentares individuais” e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:”.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - processo de apreciação das contas do Presidente da República`, Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém também os incisos II e III e as alíneas a) e b) do inciso III, que são unidades hierárquicas próprias e devem iniciar blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, iniciado em “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” e encerrado imediatamente antes de “CAPÍTULO I”.\n- Inicie um bloco próprio em “CAPÍTULO I — DAS DISPOSIÇÕES GERAIS” (pág. 1) e encerre-o imediatamente antes de “Art. 1º Esta Resolução disciplina”. Não use uma âncora que una esse capítulo ao art. 1º.\n- No art. 2º (pág. 1), termine o bloco de “I - processo de apreciação das contas do Presidente da República” imediatamente antes de “II - padrões profissionais de auditoria do setor público” e inicie um bloco próprio no inciso II.\n- No art. 2º (pág. 1), termine o bloco de “II - padrões profissionais de auditoria do setor público” imediatamente antes de “III - materialidade” e inicie um bloco próprio no inciso III.\n- No inciso III do art. 2º (pág. 1), termine o bloco de “III - materialidade” imediatamente antes de “a) qualitativa” e inicie blocos próprios nas alíneas “a) qualitativa” e “b) quantitativa”.\n- No art. 7º (pág. 3), após o bloco de “I - conjuntura econômica, orçamentária e financeira”, inicie blocos próprios em “II - resultados da atuação governamental”, “III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais”, “IV - embasamento para a opinião sobre os balanços gerais da União” e “V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores”.\n- No art. 12 (pág. 4), termine o bloco do artigo antes de “I - os balanços gerais da União” e inicie blocos próprios nos incisos I e II.\n- No § 1º do art. 13 (pág. 4), termine o bloco do parágrafo antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente” e inicie ali um bloco próprio.\n- No § 1º do art. 14 (pág. 5), termine o bloco do parágrafo antes de “I - impropriedades” e inicie blocos próprios em cada um dos incisos I, II e III.\n- No § 2º do art. 14 (pág. 5), inicie blocos próprios em “IV - aplicações em ações e serviços públicos de saúde”, “V - execução orçamentária e financeira das ações decorrentes de emendas parlamentares individuais” e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:”."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 77,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, iniciado em “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” e encerrado imediatamente antes de “CAPÍTULO I”.\n- Inicie um bloco próprio em “CAPÍTULO I — DAS DISPOSIÇÕES GERAIS” (pág. 1) e encerre-o imediatamente antes de “Art. 1º Esta Resolução disciplina”. Não use uma âncora que una esse capítulo ao art. 1º.\n- No art. 2º (pág. 1), termine o bloco de “I - processo de apreciação das contas do Presidente da República” imediatamente antes de “II - padrões profissionais de auditoria do setor público” e inicie um bloco próprio no inciso II.\n- No art. 2º (pág. 1), termine o bloco de “II - padrões profissionais de auditoria do setor público” imediatamente antes de “III - materialidade” e inicie um bloco próprio no inciso III.\n- No inciso III do art. 2º (pág. 1), termine o bloco de “III - materialidade” imediatamente antes de “a) qualitativa” e inicie blocos próprios nas alíneas “a) qualitativa” e “b) quantitativa”.\n- No art. 7º (pág. 3), após o bloco de “I - conjuntura econômica, orçamentária e financeira”, inicie blocos próprios em “II - resultados da atuação governamental”, “III - embasamento para a opinião sobre a execução orçamentária e gestão dos recursos públicos federais”, “IV - embasamento para a opinião sobre os balanços gerais da União” e “V - monitoramento das deliberações constantes dos pareceres prévios de exercícios anteriores”.\n- No art. 12 (pág. 4), termine o bloco do artigo antes de “I - os balanços gerais da União” e inicie blocos próprios nos incisos I e II.\n- No § 1º do art. 13 (pág. 4), termine o bloco do parágrafo antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente” e inicie ali um bloco próprio.\n- No § 1º do art. 14 (pág. 5), termine o bloco do parágrafo antes de “I - impropriedades” e inicie blocos próprios em cada um dos incisos I, II e III.\n- No § 2º do art. 14 (pág. 5), inicie blocos próprios em “IV - aplicações em ações e serviços públicos de saúde”, “V - execução orçamentária e financeira das ações decorrentes de emendas parlamentares individuais” e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais relativos à gestão fiscal responsável, em especial quanto:”.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo3.json"
+  }
+]

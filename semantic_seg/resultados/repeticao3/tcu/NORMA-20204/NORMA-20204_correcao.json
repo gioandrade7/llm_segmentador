@@ -1,0 +1,42 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 40,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento ficou sem bloco antes de “CAPÍTULO I”."
+        },
+        {
+          "onde": "“I- Primeira Etapa:”, art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também a alínea “a) proposta técnica...” e o item “1. planilha de preços...”, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "“I- projeto básico ou estudo de viabilidade técnica...”, art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém as alíneas “a)” a “f)”, cada uma das quais deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71...” até imediatamente antes de “CAPÍTULO I” (pág. 1).\n- No art. 4º (pág. 1), termine o bloco de “I- Primeira Etapa:” antes de “a) proposta técnica da empresa escolhida...” e inicie um bloco nessa alínea; termine-o antes de “1. planilha de preços do contrato...” e inicie outro bloco nesse item.\n- No art. 5º (pág. 2), termine o bloco de “I- projeto básico ou estudo de viabilidade técnica...” antes de cada alínea subsequente e inicie blocos próprios em “a) projeto de engenharia...”, “b) estimativa de custo...”, “c) memória justificativa dos quantitativos...”, “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "- Inicie um bloco para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência prevista no art. 71...” até imediatamente antes de “CAPÍTULO I” (pág. 1).\n- No art. 4º (pág. 1), termine o bloco de “I- Primeira Etapa:” antes de “a) proposta técnica da empresa escolhida...” e inicie um bloco nessa alínea; termine-o antes de “1. planilha de preços do contrato...” e inicie outro bloco nesse item.\n- No art. 5º (pág. 2), termine o bloco de “I- projeto básico ou estudo de viabilidade técnica...” antes de cada alínea subsequente e inicie blocos próprios em “a) projeto de engenharia...”, “b) estimativa de custo...”, “c) memória justificativa dos quantitativos...”, “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo2.json"
+  }
+]

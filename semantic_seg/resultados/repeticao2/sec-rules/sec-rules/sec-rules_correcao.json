@@ -1,0 +1,367 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 316,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`(1) ‘‘Assignment’’`, SEC. 202(a), pág. 2",
+          "tipo": "ancora",
+          "descricao": "o bloco devolvido para esta unidade não foi localizado; o texto da unidade ficou sem bloco junto aos cabeçalhos/rodapés da pág. 2."
+        },
+        {
+          "onde": "`(16) ‘‘Person’’ means a natural person or a company.`, SEC. 202(a), págs. 5–6",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(16)` contém também os marcadores irmãos `(17)` e `(18)`, bem como seus textos."
+        },
+        {
+          "onde": "`(24) ‘‘Foreign financial regulatory authority’’`, SEC. 202(a), pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(24)` contém também os marcadores irmãos `(25)` e `(26)` e os subparágrafos `(A)` e `(B)` de `(26)`."
+        },
+        {
+          "onde": "`(4) any investment adviser that is a charitable organization`, SEC. 203(b), pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(4)` contém os subparágrafos `(A)`, `(B)` e `(C)` sem blocos próprios."
+        },
+        {
+          "onde": "`(A) any investment adviser that is registered with the Commodity Futures Trading Commission`, SEC. 203(b)(6), págs. 8–9",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(A)` contém os incisos `(i)` e `(ii)`; o bloco de `(B)` contém ainda o parágrafo irmão `(7)` e seus subparágrafos `(A)` e `(B)`."
+        },
+        {
+          "onde": "`(B) companies that have submitted to the Secretary of Agriculture`, SEC. 203(b)(8), pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(B)` contém os incisos `(i)` e `(ii)` sem cortes próprios."
+        },
+        {
+          "onde": "`(7) is subject to any order of the Commission`, SEC. 203(e), pág. 13",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(7)` contém também o parágrafo irmão `(8)` e os subparágrafos `(A)`, `(B)` e `(C)` de `(8)`."
+        },
+        {
+          "onde": "`(g) Any successor to the business of an investment adviser`, SEC. 203, pág. 14",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(g)` contém também a subseção irmã `(h) Any person registered under this section may ... withdraw from registration`."
+        },
+        {
+          "onde": "`(A) IN GENERAL.—In any proceeding instituted pursuant to subsection (e) or (f)`, SEC. 203(i)(1), pág. 14",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(A)` contém os incisos `(i)` a `(iv)`; o bloco de `(B) CEASE-AND-DESIST PROCEEDINGS` contém também os incisos `(i)` e `(ii)`."
+        },
+        {
+          "onde": "`(B) COVERED PERSONS.—An investment adviser described in this subparagraph`, SEC. 203A(a)(2), págs. 19–20",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(B)` contém os incisos `(i)` e `(ii)`, e o inciso `(ii)` contém as subcláusulas `(I)` e `(II)` sem que todas iniciem blocos próprios."
+        },
+        {
+          "onde": "`(d) STATE ASSISTANCE.—Upon request of the securities commissioner`, SEC. 203A, pág. 21",
+          "tipo": "englobante",
+          "descricao": "após o texto de `(d)`, o mesmo bloco contém a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, a subseção `(a)` e o início da subseção `(b)`, incluindo `(1)` e `(A)`."
+        },
+        {
+          "onde": "`(f) DATA STANDARDS FOR REPORTS FILED UNDER THIS SECTION`, SEC. 204, pág. 25",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(f)` contém também a rubrica e `SEC. 204A. PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`, além da rubrica e `SEC. 205. INVESTMENT ADVISORY CONTRACTS`."
+        },
+        {
+          "onde": "`(B) PROPRIETARY INFORMATION.—For purposes of this paragraph`, SEC. 204(b)(10), pág. 23",
+          "tipo": "englobante",
+          "descricao": "o bloco de `(B)` contém os incisos `(i)` a `(v)` sem blocos próprios."
+        },
+        {
+          "onde": "`(e) MONEY PENALTIES IN CIVIL ACTIONS.—`, SEC. 209, pág. 29",
+          "tipo": "englobante",
+          "descricao": "o bloco da subseção `(e)` contém o parágrafo `(1) AUTHORITY OF COMMISSION` sem corte antes dele; além disso, o bloco de `(C) THIRD TIER` contém as subcláusulas `(I)` e `(II)`."
+        },
+        {
+          "onde": "`SEC. 218. ... HIRING AND LEASING AUTHORITY OF THE COMMISSION`, pág. 37",
+          "tipo": "englobante",
+          "descricao": "o bloco da seção 218 contém os parágrafos `(1)` e `(2)` sem blocos próprios."
+        },
+        {
+          "onde": "`SEPARABILITY OF PROVISIONS` e `SHORT TITLE`, pág. 37",
+          "tipo": "sem_bloco",
+          "descricao": "as rubricas das seções 219 e 220 ficaram sem bloco antes de `SEC. 219.` e `SEC. 220.`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie blocos próprios em `(25)`, `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e), pág. 13, termine `(7) is subject to any order of the Commission` antes de `(8) has been found by a foreign financial regulatory authority`; inicie também blocos próprios em `(8)(A)`, `(8)(B)` e `(8)(C)`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A)(i)` a `(A)(iv)` e em `(B)(i)` e `(B)(ii)`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `SEPARABILITY OF PROVISIONS` e `SHORT TITLE`, na pág. 37, antes de `SEC. 219.` e `SEC. 220.`, respectivamente."
+    },
+    "arquivo_blocos": "resultados/repeticao2/sec-rules/sec-rules/sec-rules_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 339,
+    "insights_aplicados": "- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie blocos próprios em `(25)`, `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e), pág. 13, termine `(7) is subject to any order of the Commission` antes de `(8) has been found by a foreign financial regulatory authority`; inicie também blocos próprios em `(8)(A)`, `(8)(B)` e `(8)(C)`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A)(i)` a `(A)(iv)` e em `(B)(i)` e `(B)(ii)`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `SEPARABILITY OF PROVISIONS` e `SHORT TITLE`, na pág. 37, antes de `SEC. 219.` e `SEC. 220.`, respectivamente.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Notas de rodapé 2 a 10, págs. 5, 8, 15, 21, 26 e 37",
+          "tipo": "sem_bloco",
+          "descricao": "Há texto editorial substantivo das notas de rodapé em trechos marcados como sem bloco; essas notas devem permanecer associadas à unidade legislativa imediatamente anterior, enquanto cabeçalhos, rodapés e paginação continuam sendo ruído."
+        },
+        {
+          "onde": "SEC. 203(e)(2), pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(2) has been convicted...` contém sem cortes próprios os subparágrafos `(A)` a `(D)`."
+        },
+        {
+          "onde": "SEC. 203(e)(6) a (8), págs. 12–13",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(B) such person has reasonably discharged...` contém também `(7)`, `(8)` e os subparágrafos `(A)` a `(C)` de `(8)`."
+        },
+        {
+          "onde": "SEC. 203(g)–(i)(1)(A), págs. 14–15",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(g) Any successor...` contém `(h)` e a rubrica `(i) MONEY PENALTIES...`; além disso, o bloco de `(1) AUTHORITY OF COMMISSION` contém `(A) IN GENERAL` sem corte próprio."
+        },
+        {
+          "onde": "SEC. 203(i)(2)(C), pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(C) THIRD TIER` contém as cláusulas `(i)` e `(ii)` sem blocos próprios."
+        },
+        {
+          "onde": "SEC. 203(k)(2)–(3)(A), pág. 16",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(2) HEARING` contém também `(3) TEMPORARY ORDER` e `(A) IN GENERAL`."
+        },
+        {
+          "onde": "SEC. 203A(a)(2)(B) e 203A(b)(1), págs. 19–20",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(B) COVERED PERSONS` contém `(i) is required to be registered...`; o bloco de `(1) IN GENERAL` da subseção (b) contém também `(A) that is registered...`."
+        },
+        {
+          "onde": "Transição da SEC. 203A(d) para a SEC. 204, págs. 21–22",
+          "tipo": "englobante",
+          "descricao": "O bloco de `SEC. 203A(d) STATE ASSISTANCE` contém a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, `(a) IN GENERAL`, `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, `(1) IN GENERAL` e `(A) to maintain such records`."
+        },
+        {
+          "onde": "SEC. 204(b)(7)–(8), 204(c)–(e), págs. 23–25",
+          "tipo": "englobante",
+          "descricao": "Faltam cortes antes de `(8) COMMISSION CONFIDENTIALITY OF REPORTS` e de seus itens internos; o bloco de `(11) ANNUAL REPORT TO CONGRESS` também contém as subseções `(c)`, `(d)` e `(e)` e diversos itens delas sem cortes próprios."
+        },
+        {
+          "onde": "SEC. 205(a)–(b), págs. 25–26",
+          "tipo": "englobante",
+          "descricao": "Os blocos de `(a)` e `(b)` contêm, respectivamente, os parágrafos `(1)` a `(3)` e o parágrafo `(1)` sem cortes próprios."
+        },
+        {
+          "onde": "Rubricas e seções das págs. 27–38",
+          "tipo": "englobante",
+          "descricao": "Diversas rubricas compartilham bloco com a seção que introduzem: `EXEMPTIONS`/`SEC. 206A.`, `MATERIAL MISSTATEMENTS`/`SEC. 207.`, `HEARINGS`/`SEC. 212.`, `COURT REVIEW OF ORDERS`/`SEC. 213.`, `JURISDICTION OF OFFENSES AND SUITS`/`SEC. 214.`, `VALIDITY OF CONTRACTS`/`SEC. 215.`, `HIRING AND LEASING AUTHORITY OF THE COMMISSION`/`SEC. 218.`, `SEPARABILITY OF PROVISIONS`/`SEC. 219.`, `SHORT TITLE`/`SEC. 220.`, `EFFECTIVE DATE`/`SEC. 221.`, e as seções `SEC. 223.` e `SEC. 224.` com suas rubricas."
+        },
+        {
+          "onde": "SEC. 214(b), pág. 36, e SEC. 222(c)–(d), pág. 38",
+          "tipo": "englobante",
+          "descricao": "O bloco de `SEC. 214(b)` contém `(1)` e `(2)` sem cortes próprios; na SEC. 222, o texto de `(c)(1)` contém `(2)`, `(d)`, `(d)(1)` e a continuação de `(d)(1)` sem os blocos correspondentes."
+        },
+        {
+          "onde": "Pág. 21, continuação da nota 8 e início da SEC. 204",
+          "tipo": "ancora",
+          "descricao": "A ordem de leitura mistura a continuação da nota de rodapé da SEC. 203A(d) com o início e o texto da SEC. 204: a SEC. 204 aparece antes da continuação da nota 8, embora esta pertença à seção anterior. Trata-se de desordem de extração/paginação."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie blocos próprios em `(25)`, `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e)(2), pág. 11, inicie blocos próprios em `(A) involves the purchase or sale`, `(B) arises out of the conduct`, `(C) involves the larceny` e `(D) involves the violation`.\n- Na SEC. 203(e), págs. 12–13, termine o bloco de `(6)(B) such person has reasonably discharged...` antes de `(7) is subject to any order of the Commission`; inicie blocos próprios em `(7)`, `(8) has been found by a foreign financial regulatory authority`, `(8)(A) made or caused to be made`, `(8)(B) violated any foreign statute` e `(8)(C) aided, abetted, counseled`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`; termine também `(h)` antes de `(i) MONEY PENALTIES IN ADMINISTRATIVE PROCEEDINGS` e inicie bloco próprio nessa subseção.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A) IN GENERAL`, `(A)(i)` a `(A)(iv)` e em `(B)(i)` e `(B)(ii)`.\n- Na SEC. 203(i)(2)(C), pág. 15, inicie blocos próprios em `(i) the act or omission described` e `(ii) such act or omission directly or indirectly resulted`.\n- Na SEC. 203(k), pág. 16, termine `(2) HEARING` antes de `(3) TEMPORARY ORDER`; inicie também blocos próprios em `(3)` e em `(3)(A) IN GENERAL`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Na SEC. 203A(b)(1), pág. 20, inicie um bloco próprio em `(A) that is registered under section 203`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 204(b), pág. 23, termine `(7)(B) CONFIDENTIALITY` antes de `(8) COMMISSION CONFIDENTIALITY OF REPORTS`; inicie blocos próprios em `(8)`, `(8)(A) to withhold information from Congress`, `(8)(B) prevent the Commission from complying with`, `(8)(B)(i)` e `(8)(B)(ii)`.\n- Na SEC. 204, págs. 24–25, termine `(11) ANNUAL REPORT TO CONGRESS` antes de `(c) FILING DEPOSITORIES`; inicie blocos próprios em `(c)`, `(c)(1)`, `(c)(2)`, `(d) ACCESS TO DISCIPLINARY AND OTHER INFORMATION`, `(d)(1)`, `(d)(1)(A)`, `(d)(1)(B)`, `(d)(2)`, `(d)(3)`, `(e) RECORDS OF PERSONS WITH CUSTODY OR USE` e `(e)(1) IN GENERAL`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 205, págs. 25–26, inicie blocos próprios em `(a)(1) provides for compensation`, `(a)(2) fails to provide`, `(a)(3) fails to provide`, `(b) Paragraph (1) of subsection (a) shall not` e `(b)(1) be construed to prohibit`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 214(b), pág. 36, inicie blocos próprios em `(1) conduct within the United States` e `(2) conduct occurring outside the United States`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `EXEMPTIONS`, `MATERIAL MISSTATEMENTS`, `HEARINGS`, `COURT REVIEW OF ORDERS`, `JURISDICTION OF OFFENSES AND SUITS`, `VALIDITY OF CONTRACTS`, `HIRING AND LEASING AUTHORITY OF THE COMMISSION`, `SEPARABILITY OF PROVISIONS`, `SHORT TITLE` e `EFFECTIVE DATE`, antes das respectivas seções `SEC. 206A.`, `SEC. 207.`, `SEC. 212.`, `SEC. 213.`, `SEC. 214.`, `SEC. 215.`, `SEC. 218.`, `SEC. 219.`, `SEC. 220.` e `SEC. 221.` nas págs. 27–37.\n- Inicie blocos próprios nas rubricas de `SEC. 223.` e `SEC. 224.`, pág. 38, separando cada rubrica de sua seção.\n- Na SEC. 222, pág. 38, inicie blocos próprios em `(c)(2) is in compliance`, `(d) NATIONAL DE MINIMIS STANDARD`, `(d)(1) does not have a place of business` e `(d)(2) during the preceding 12-month period`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior — incluindo as notas 2 a 10 — e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído."
+    },
+    "arquivo_blocos": "resultados/repeticao2/sec-rules/sec-rules/sec-rules_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 341,
+    "insights_aplicados": "- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie blocos próprios em `(25)`, `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e)(2), pág. 11, inicie blocos próprios em `(A) involves the purchase or sale`, `(B) arises out of the conduct`, `(C) involves the larceny` e `(D) involves the violation`.\n- Na SEC. 203(e), págs. 12–13, termine o bloco de `(6)(B) such person has reasonably discharged...` antes de `(7) is subject to any order of the Commission`; inicie blocos próprios em `(7)`, `(8) has been found by a foreign financial regulatory authority`, `(8)(A) made or caused to be made`, `(8)(B) violated any foreign statute` e `(8)(C) aided, abetted, counseled`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`; termine também `(h)` antes de `(i) MONEY PENALTIES IN ADMINISTRATIVE PROCEEDINGS` e inicie bloco próprio nessa subseção.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A) IN GENERAL`, `(A)(i)` a `(A)(iv)` e em `(B)(i)` e `(B)(ii)`.\n- Na SEC. 203(i)(2)(C), pág. 15, inicie blocos próprios em `(i) the act or omission described` e `(ii) such act or omission directly or indirectly resulted`.\n- Na SEC. 203(k), pág. 16, termine `(2) HEARING` antes de `(3) TEMPORARY ORDER`; inicie também blocos próprios em `(3)` e em `(3)(A) IN GENERAL`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Na SEC. 203A(b)(1), pág. 20, inicie um bloco próprio em `(A) that is registered under section 203`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 204(b), pág. 23, termine `(7)(B) CONFIDENTIALITY` antes de `(8) COMMISSION CONFIDENTIALITY OF REPORTS`; inicie blocos próprios em `(8)`, `(8)(A) to withhold information from Congress`, `(8)(B) prevent the Commission from complying with`, `(8)(B)(i)` e `(8)(B)(ii)`.\n- Na SEC. 204, págs. 24–25, termine `(11) ANNUAL REPORT TO CONGRESS` antes de `(c) FILING DEPOSITORIES`; inicie blocos próprios em `(c)`, `(c)(1)`, `(c)(2)`, `(d) ACCESS TO DISCIPLINARY AND OTHER INFORMATION`, `(d)(1)`, `(d)(1)(A)`, `(d)(1)(B)`, `(d)(2)`, `(d)(3)`, `(e) RECORDS OF PERSONS WITH CUSTODY OR USE` e `(e)(1) IN GENERAL`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 205, págs. 25–26, inicie blocos próprios em `(a)(1) provides for compensation`, `(a)(2) fails to provide`, `(a)(3) fails to provide`, `(b) Paragraph (1) of subsection (a) shall not` e `(b)(1) be construed to prohibit`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 214(b), pág. 36, inicie blocos próprios em `(1) conduct within the United States` e `(2) conduct occurring outside the United States`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `EXEMPTIONS`, `MATERIAL MISSTATEMENTS`, `HEARINGS`, `COURT REVIEW OF ORDERS`, `JURISDICTION OF OFFENSES AND SUITS`, `VALIDITY OF CONTRACTS`, `HIRING AND LEASING AUTHORITY OF THE COMMISSION`, `SEPARABILITY OF PROVISIONS`, `SHORT TITLE` e `EFFECTIVE DATE`, antes das respectivas seções `SEC. 206A.`, `SEC. 207.`, `SEC. 212.`, `SEC. 213.`, `SEC. 214.`, `SEC. 215.`, `SEC. 218.`, `SEC. 219.`, `SEC. 220.` e `SEC. 221.` nas págs. 27–37.\n- Inicie blocos próprios nas rubricas de `SEC. 223.` e `SEC. 224.`, pág. 38, separando cada rubrica de sua seção.\n- Na SEC. 222, pág. 38, inicie blocos próprios em `(c)(2) is in compliance`, `(d) NATIONAL DE MINIMIS STANDARD`, `(d)(1) does not have a place of business` e `(d)(2) during the preceding 12-month period`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior — incluindo as notas 2 a 10 — e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "SEC. 201., pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `(1) their advice, counsel...` contém também os marcadores irmãos `(2) their advice, counsel...` e `(3) the foregoing transactions occur...`, sem blocos próprios."
+        },
+        {
+          "onde": "SEC. 202(a)(2), pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(2) ‘‘Bank’’ means` contém os subparágrafos `(A)`, `(B)`, `(C)` e `(D)` sem cortes próprios."
+        },
+        {
+          "onde": "SEC. 202(a)(11), págs. 3–4",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(11) ‘‘Investment adviser’’ means` contém os subparágrafos `(A)` até `(H)` sem que esses marcadores iniciem blocos."
+        },
+        {
+          "onde": "SEC. 202(a)(24)–(25), pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "O texto de `(25) ‘‘Supervised person’’ means...` está fora de bloco; além disso, seu marcador sucede o bloco de `(24) ‘‘Foreign financial regulatory authority’’` sem corte anterior."
+        },
+        {
+          "onde": "SEC. 203(b)(7)(C), pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "O subparágrafo `(C) applicants that are affiliated with 1 or more licensed small business investment companies...` está dentro de trecho sem bloco."
+        },
+        {
+          "onde": "SEC. 203(e)(3), pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(3) has been convicted during the 10-year period...` contém os itens `(A) any crime...` e `(B) a substantially equivalent crime...` sem blocos próprios."
+        },
+        {
+          "onde": "SEC. 203(e)(6), pág. 12",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(6) has willfully aided, abetted...` contém tanto `(A) there have been established procedures...` quanto `(B) such person has reasonably discharged...`, sem corte entre eles."
+        },
+        {
+          "onde": "SEC. 203(e)(8)–(9), págs. 12–13",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(8) has been found by a foreign financial regulatory authority...` contém `(A)`, `(B)` e `(C)` sem blocos próprios; o bloco de `(9) is subject to any final order...` também contém `(A) bars such person...` sem corte."
+        },
+        {
+          "onde": "SEC. 203(i)(1)(B), pág. 14",
+          "tipo": "englobante",
+          "descricao": "O subparágrafo `(B) CEASE-AND-DESIST PROCEEDINGS` e seus itens `(i)` e `(ii)` permanecem no bloco de `(A)(iv) has failed reasonably to supervise...`."
+        },
+        {
+          "onde": "SEC. 203(k)(4), pág. 17",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(4) REVIEW OF TEMPORARY ORDERS` contém `(A) COMMISSION REVIEW`, `(B) JUDICIAL REVIEW` e os itens `(B)(i)` e `(B)(ii)` sem cortes próprios."
+        },
+        {
+          "onde": "SEC. 203(l), pág. 18",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(1) IN GENERAL` contém também `(2) ADVISERS OF SBICS` e `(3) ADVISERS OF RBICS`, sem blocos separados."
+        },
+        {
+          "onde": "SEC. 203A(b)(1)(A), pág. 20",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(1) IN GENERAL` contém o subparágrafo `(A) that is registered under section 203...` sem corte antes dele."
+        },
+        {
+          "onde": "pág. 21, transição entre a nota 8 de SEC. 203A(d) e SEC. 204",
+          "tipo": "ancora",
+          "descricao": "A ordem de leitura mistura a continuação da nota editorial 8 — incluindo `SEC. 307... CONTINUED STATE AUTHORITY` e seus itens `(a)`, `(b)` e `(c)` — com a rubrica `ANNUAL AND OTHER REPORTS`, a SEC. 204 e seus itens. A continuação da nota aparece intercalada dentro do texto da SEC. 204."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Na SEC. 201, pág. 1, termine cada bloco imediatamente antes dos itens irmãos seguintes e inicie blocos próprios em `(1) their advice, counsel...`, `(2) their advice, counsel...` e `(3) the foregoing transactions occur...`.\n- Na SEC. 202(a)(2), pág. 2, inicie blocos próprios em `(A) a banking institution organized...`, `(B) a member bank...`, `(C) any other banking institution...` e `(D) a receiver, conservator...`.\n- Na SEC. 202(a)(11), págs. 3–4, inicie blocos próprios em cada subparágrafo `(A)` até `(H)`, começando por `(A) a bank...` e terminando em `(H) such other persons...`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie um bloco próprio em `(25) ‘‘Supervised person’’`.\n- Na SEC. 203(b)(7), pág. 9, inicie um bloco próprio em `(C) applicants that are affiliated with 1 or more licensed small business investment companies...`.\n- Na SEC. 203(e)(3), pág. 11, inicie blocos próprios em `(A) any crime that is punishable...` e `(B) a substantially equivalent crime...`.\n- Na SEC. 203(e)(6), pág. 12, inicie blocos próprios em `(A) there have been established procedures...` e `(B) such person has reasonably discharged...`.\n- Na SEC. 203(e), págs. 12–13, inicie blocos próprios em `(8) has been found by a foreign financial regulatory authority`, `(8)(A) made or caused to be made`, `(8)(B) violated any foreign statute`, `(8)(C) aided, abetted, counseled`, `(9) is subject to any final order...` e `(9)(A) bars such person...`.\n- Na SEC. 203(i)(1), pág. 14, termine `(A)(iv) has failed reasonably to supervise...` antes de `(B) CEASE-AND-DESIST PROCEEDINGS`; inicie blocos próprios em `(B)`, `(B)(i) is violating or has violated...` e `(B)(ii) is or was a cause...`.\n- Na SEC. 203(k)(4), pág. 17, inicie blocos próprios em `(A) COMMISSION REVIEW`, `(B) JUDICIAL REVIEW`, `(B)(i) 10 days after...` e `(B)(ii) 10 days after the Commission renders...`.\n- Na SEC. 203(l), pág. 18, termine `(1) IN GENERAL` antes de `(2) ADVISERS OF SBICS`; inicie também blocos próprios em `(2) ADVISERS OF SBICS` e `(3) ADVISERS OF RBICS`.\n- Na SEC. 203A(b)(1), pág. 20, inicie um bloco próprio em `(A) that is registered under section 203...`.\n- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, inicie blocos próprios em `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e)(2), pág. 11, inicie blocos próprios em `(A) involves the purchase or sale`, `(B) arises out of the conduct`, `(C) involves the larceny` e `(D) involves the violation`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`; termine também `(h)` antes de `(i) MONEY PENALTIES IN ADMINISTRATIVE PROCEEDINGS` e inicie bloco próprio nessa subseção.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A) IN GENERAL` e `(A)(i)` a `(A)(iv)`.\n- Na SEC. 203(i)(2)(C), pág. 15, inicie blocos próprios em `(i) the act or omission described` e `(ii) such act or omission directly or indirectly resulted`.\n- Na SEC. 203(k), pág. 16, termine `(2) HEARING` antes de `(3) TEMPORARY ORDER`; inicie também blocos próprios em `(3)` e em `(3)(A) IN GENERAL`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 204(b), pág. 23, termine `(7)(B) CONFIDENTIALITY` antes de `(8) COMMISSION CONFIDENTIALITY OF REPORTS`; inicie blocos próprios em `(8)`, `(8)(A) to withhold information from Congress`, `(8)(B) prevent the Commission from complying with`, `(8)(B)(i)` e `(8)(B)(ii)`.\n- Na SEC. 204, págs. 24–25, termine `(11) ANNUAL REPORT TO CONGRESS` antes de `(c) FILING DEPOSITORIES`; inicie blocos próprios em `(c)`, `(c)(1)`, `(c)(2)`, `(d) ACCESS TO DISCIPLINARY AND OTHER INFORMATION`, `(d)(1)`, `(d)(1)(A)`, `(d)(1)(B)`, `(d)(2)`, `(d)(3)`, `(e) RECORDS OF PERSONS WITH CUSTODY OR USE` e `(e)(1) IN GENERAL`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 205, págs. 25–26, inicie blocos próprios em `(a)(1) provides for compensation`, `(a)(2) fails to provide`, `(a)(3) fails to provide`, `(b) Paragraph (1) of subsection (a) shall not` e `(b)(1) be construed to prohibit`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 214(b), pág. 36, inicie blocos próprios em `(1) conduct within the United States` e `(2) conduct occurring outside the United States`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `EXEMPTIONS`, `MATERIAL MISSTATEMENTS`, `HEARINGS`, `COURT REVIEW OF ORDERS`, `JURISDICTION OF OFFENSES AND SUITS`, `VALIDITY OF CONTRACTS`, `HIRING AND LEASING AUTHORITY OF THE COMMISSION`, `SEPARABILITY OF PROVISIONS`, `SHORT TITLE` e `EFFECTIVE DATE`, antes das respectivas seções `SEC. 206A.`, `SEC. 207.`, `SEC. 212.`, `SEC. 213.`, `SEC. 214.`, `SEC. 215.`, `SEC. 218.`, `SEC. 219.`, `SEC. 220.` e `SEC. 221.` nas págs. 27–37.\n- Inicie blocos próprios nas rubricas de `SEC. 223.` e `SEC. 224.`, pág. 38, separando cada rubrica de sua seção.\n- Na SEC. 222, pág. 38, inicie blocos próprios em `(c)(2) is in compliance`, `(d) NATIONAL DE MINIMIS STANDARD`, `(d)(1) does not have a place of business` e `(d)(2) during the preceding 12-month period`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior — incluindo as notas 2 a 10 — e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído."
+    },
+    "arquivo_blocos": "resultados/repeticao2/sec-rules/sec-rules/sec-rules_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 367,
+    "insights_aplicados": "- Na SEC. 201, pág. 1, termine cada bloco imediatamente antes dos itens irmãos seguintes e inicie blocos próprios em `(1) their advice, counsel...`, `(2) their advice, counsel...` e `(3) the foregoing transactions occur...`.\n- Na SEC. 202(a)(2), pág. 2, inicie blocos próprios em `(A) a banking institution organized...`, `(B) a member bank...`, `(C) any other banking institution...` e `(D) a receiver, conservator...`.\n- Na SEC. 202(a)(11), págs. 3–4, inicie blocos próprios em cada subparágrafo `(A)` até `(H)`, começando por `(A) a bank...` e terminando em `(H) such other persons...`.\n- Na SEC. 202(a), pág. 6, termine `(24) ‘‘Foreign financial regulatory authority’’` antes de `(25) ‘‘Supervised person’’`; inicie um bloco próprio em `(25) ‘‘Supervised person’’`.\n- Na SEC. 203(b)(7), pág. 9, inicie um bloco próprio em `(C) applicants that are affiliated with 1 or more licensed small business investment companies...`.\n- Na SEC. 203(e)(3), pág. 11, inicie blocos próprios em `(A) any crime that is punishable...` e `(B) a substantially equivalent crime...`.\n- Na SEC. 203(e)(6), pág. 12, inicie blocos próprios em `(A) there have been established procedures...` e `(B) such person has reasonably discharged...`.\n- Na SEC. 203(e), págs. 12–13, inicie blocos próprios em `(8) has been found by a foreign financial regulatory authority`, `(8)(A) made or caused to be made`, `(8)(B) violated any foreign statute`, `(8)(C) aided, abetted, counseled`, `(9) is subject to any final order...` e `(9)(A) bars such person...`.\n- Na SEC. 203(i)(1), pág. 14, termine `(A)(iv) has failed reasonably to supervise...` antes de `(B) CEASE-AND-DESIST PROCEEDINGS`; inicie blocos próprios em `(B)`, `(B)(i) is violating or has violated...` e `(B)(ii) is or was a cause...`.\n- Na SEC. 203(k)(4), pág. 17, inicie blocos próprios em `(A) COMMISSION REVIEW`, `(B) JUDICIAL REVIEW`, `(B)(i) 10 days after...` e `(B)(ii) 10 days after the Commission renders...`.\n- Na SEC. 203(l), pág. 18, termine `(1) IN GENERAL` antes de `(2) ADVISERS OF SBICS`; inicie também blocos próprios em `(2) ADVISERS OF SBICS` e `(3) ADVISERS OF RBICS`.\n- Na SEC. 203A(b)(1), pág. 20, inicie um bloco próprio em `(A) that is registered under section 203...`.\n- Localize e crie um bloco para `(1) ‘‘Assignment’’ includes any direct or indirect transfer ...` da SEC. 202(a), na pág. 2, ignorando os cabeçalhos, rodapés e demais ruídos de página intercalados.\n- Termine o bloco de `(16) ‘‘Person’’ means a natural person or a company.` imediatamente antes de `(17) The term ‘‘person associated with an investment adviser’’` (pág. 5); inicie também blocos próprios em `(17)` e `(18) ‘‘Security’’ means`.\n- Na SEC. 202(a), pág. 6, inicie blocos próprios em `(26)`, `(26)(A)` e `(26)(B)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded` e `(C) a trust or other donative instrument`.\n- Na SEC. 203(b)(6), págs. 8–9, inicie blocos próprios em `(i) an investment company registered`, `(ii) a company which has elected`, `(7) any investment adviser, other than any entity`, `(7)(A) small business investment companies` e `(7)(B) entities that have received`.\n- Na SEC. 203(b)(8)(B), pág. 9, inicie blocos próprios em `(i) have received from the Secretary of Agriculture` e `(ii) are affiliated with 1 or more rural business investment companies`.\n- Na SEC. 203(e)(2), pág. 11, inicie blocos próprios em `(A) involves the purchase or sale`, `(B) arises out of the conduct`, `(C) involves the larceny` e `(D) involves the violation`.\n- Termine a SEC. 203(g), pág. 14, antes de `(h) Any person registered under this section may ... withdraw from registration` e inicie um bloco novo em `(h)`; termine também `(h)` antes de `(i) MONEY PENALTIES IN ADMINISTRATIVE PROCEEDINGS` e inicie bloco próprio nessa subseção.\n- Na SEC. 203(i)(1), pág. 14, inicie blocos próprios em `(A) IN GENERAL` e `(A)(i)` a `(A)(iv)`.\n- Na SEC. 203(i)(2)(C), pág. 15, inicie blocos próprios em `(i) the act or omission described` e `(ii) such act or omission directly or indirectly resulted`.\n- Na SEC. 203(k), pág. 16, termine `(2) HEARING` antes de `(3) TEMPORARY ORDER`; inicie também blocos próprios em `(3)` e em `(3)(A) IN GENERAL`.\n- Na SEC. 203A(a)(2)(B), págs. 19–20, inicie blocos próprios em `(i) is required to be registered`, `(ii) has assets under management between`, `(I) the amount specified` e `(II) $100,000,000`.\n- Termine a SEC. 203A(d) antes da rubrica `ANNUAL AND OTHER REPORTS` (pág. 21); inicie blocos próprios na rubrica, em `SEC. 204.`, em `(a) IN GENERAL`, em `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, em `(b)(1) IN GENERAL` e em `(b)(1)(A) to maintain such records`.\n- Na SEC. 204(b)(10)(B), pág. 23, inicie blocos próprios em `(i) the investment or trading strategies` até `(v) any additional information`.\n- Na SEC. 204(b), pág. 23, termine `(7)(B) CONFIDENTIALITY` antes de `(8) COMMISSION CONFIDENTIALITY OF REPORTS`; inicie blocos próprios em `(8)`, `(8)(A) to withhold information from Congress`, `(8)(B) prevent the Commission from complying with`, `(8)(B)(i)` e `(8)(B)(ii)`.\n- Na SEC. 204, págs. 24–25, termine `(11) ANNUAL REPORT TO CONGRESS` antes de `(c) FILING DEPOSITORIES`; inicie blocos próprios em `(c)`, `(c)(1)`, `(c)(2)`, `(d) ACCESS TO DISCIPLINARY AND OTHER INFORMATION`, `(d)(1)`, `(d)(1)(A)`, `(d)(1)(B)`, `(d)(2)`, `(d)(3)`, `(e) RECORDS OF PERSONS WITH CUSTODY OR USE` e `(e)(1) IN GENERAL`.\n- Termine a SEC. 204(f), pág. 25, antes de `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`; inicie blocos próprios nessa rubrica, em `SEC. 204A.`, em `INVESTMENT ADVISORY CONTRACTS` e em `SEC. 205.`.\n- Na SEC. 205, págs. 25–26, inicie blocos próprios em `(a)(1) provides for compensation`, `(a)(2) fails to provide`, `(a)(3) fails to provide`, `(b) Paragraph (1) of subsection (a) shall not` e `(b)(1) be construed to prohibit`.\n- Na SEC. 209(e), pág. 29, inicie um bloco próprio em `(1) AUTHORITY OF COMMISSION`; na SEC. 209(e)(2)(C), pág. 30, inicie blocos próprios em `(I) the violation described` e `(II) such violation directly or indirectly resulted`.\n- Na SEC. 214(b), pág. 36, inicie blocos próprios em `(1) conduct within the United States` e `(2) conduct occurring outside the United States`.\n- Na SEC. 218, pág. 37, inicie blocos próprios em `(1) to appoint and fix the compensation` e `(2) to lease and allocate such real property`.\n- Inicie blocos próprios nas rubricas `EXEMPTIONS`, `MATERIAL MISSTATEMENTS`, `HEARINGS`, `COURT REVIEW OF ORDERS`, `JURISDICTION OF OFFENSES AND SUITS`, `VALIDITY OF CONTRACTS`, `HIRING AND LEASING AUTHORITY OF THE COMMISSION`, `SEPARABILITY OF PROVISIONS`, `SHORT TITLE` e `EFFECTIVE DATE`, antes das respectivas seções `SEC. 206A.`, `SEC. 207.`, `SEC. 212.`, `SEC. 213.`, `SEC. 214.`, `SEC. 215.`, `SEC. 218.`, `SEC. 219.`, `SEC. 220.` e `SEC. 221.` nas págs. 27–37.\n- Inicie blocos próprios nas rubricas de `SEC. 223.` e `SEC. 224.`, pág. 38, separando cada rubrica de sua seção.\n- Na SEC. 222, pág. 38, inicie blocos próprios em `(c)(2) is in compliance`, `(d) NATIONAL DE MINIMIS STANDARD`, `(d)(1) does not have a place of business` e `(d)(2) during the preceding 12-month period`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior — incluindo as notas 2 a 10 — e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`(4) any investment adviser that is a charitable organization...`, SEC. 203(b), pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(4)` contém, sem cortes próprios, os subparágrafos `(A) any such charitable organization`, `(B) a fund that is excluded...` e `(C) a trust or other donative instrument...`."
+        },
+        {
+          "onde": "`(3) DETERMINATION OF PUBLIC INTEREST`, SEC. 203(i), pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `(A) whether the act or omission...` também contém os itens irmãos `(B) the harm to other persons...`, `(C) the extent to which...` e `(D) whether such person previously has been found...`, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`(k) CEASE-AND-DESIST PROCEEDINGS`, SEC. 203, pág. 16",
+          "tipo": "englobante",
+          "descricao": "O bloco da subseção `(k)` contém também o parágrafo `(1) AUTHORITY OF THE COMMISSION`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`(2) TREATMENT OF MID-SIZED INVESTMENT ADVISERS`, SEC. 203A(a), pág. 19",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(2)` contém o subparágrafo `(A) IN GENERAL` sem corte antes dele."
+        },
+        {
+          "onde": "`ANNUAL AND OTHER REPORTS` até `(A) the amount of assets under management...`, págs. 21–22",
+          "tipo": "englobante",
+          "descricao": "Após a SEC. 203A(d), uma única unidade engloba a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, as subseções `(a)` e `(b)`, os parágrafos `(1)`, `(2)` e `(3)` de 204(b), e os subparágrafos visíveis de 204(b)(1) e 204(b)(3), sem os cortes exigidos pelos marcadores."
+        },
+        {
+          "onde": "`(7) INFORMATION SHARING`, SEC. 204(b), pág. 22",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(7)` contém o subparágrafo `(A) IN GENERAL` sem corte próprio antes de `(A)`."
+        },
+        {
+          "onde": "`(8)(B)(i) a request for information from any other Federal department...`, SEC. 204(b), pág. 23",
+          "tipo": "sem_bloco",
+          "descricao": "O trecho substantivo `other Federal department or agency or any self-regulatory organization requesting the report or information for purposes within the scope of its jurisdiction; or` ficou fora de bloco entre as partes da unidade `(8)(B)(i)`."
+        },
+        {
+          "onde": "`(f) AIDING AND ABETTING`, SEC. 209, pág. 31",
+          "tipo": "sem_bloco",
+          "descricao": "O texto material da subseção `(f)`, iniciado por `For purposes of any action brought by the Commission...`, está marcado como sem bloco, em vez de pertencer a um bloco iniciado em `(f)`."
+        },
+        {
+          "onde": "`(h) OTHER MATTERS`, SEC. 211, pág. 34",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(h)` contém os itens irmãos `(1) facilitate the provision...` e `(2) examine and, where appropriate...` sem cortes próprios."
+        },
+        {
+          "onde": "`(c) LIMITATION ON CAPITAL AND BOND REQUIREMENTS`, SEC. 222, pág. 37",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(c)` contém os parágrafos `(1) is registered or licensed...` e `(2) is in compliance...` sem que esses marcadores iniciem blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded from the definition...` e `(C) a trust or other donative instrument...`.\n- Na SEC. 203(i)(3), pág. 15, inicie blocos próprios em `(B) the harm to other persons...`, `(C) the extent to which any person was unjustly enriched...` e `(D) whether such person previously has been found...`, além dos blocos próprios já existentes para os demais subparágrafos.\n- Na SEC. 203(k), pág. 16, termine o bloco de `(k) CEASE-AND-DESIST PROCEEDINGS` imediatamente antes de `(1) AUTHORITY OF THE COMMISSION` e inicie um bloco próprio em `(1)`.\n- Na SEC. 203A(a)(2), pág. 19, termine o bloco de `(2) TREATMENT OF MID-SIZED INVESTMENT ADVISERS` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Após a SEC. 203A(d), págs. 21–22, separe em blocos próprios a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, `(a) IN GENERAL`, `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, `(1) IN GENERAL`, `(1)(A) to maintain such records...`, `(1)(B) to provide or make available...`, `(2) TREATMENT OF RECORDS`, `(3) REQUIRED INFORMATION` e `(3)(A) the amount of assets under management...`; aplique o mesmo corte a cada marcador subsequente da hierarquia de SEC. 204, mesmo quando a paginação ou a diagramação o colocar na mesma linha do texto anterior.\n- Na SEC. 204(b)(7), pág. 22, termine o bloco de `(7) INFORMATION SHARING` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Na SEC. 204(b)(8)(B)(i), pág. 23, mantenha no bloco iniciado em `(i) a request for information from any...` toda a continuação após a quebra de página, inclusive `other Federal department or agency or any self-regulatory organization requesting the report or information for purposes within the scope of its jurisdiction; or`; ignore os cabeçalhos, rodapés e o marcador de página intercalados.\n- Na SEC. 209, pág. 31, inicie um bloco próprio em `(f) AIDING AND ABETTING.—` e inclua nele todo o texto seguinte iniciado por `For purposes of any action brought by the Commission...`; não deixe essa unidade fora de bloco.\n- Na SEC. 211(h), pág. 34, inicie blocos próprios em `(1) facilitate the provision of simple and clear disclosures...` e `(2) examine and, where appropriate, promulgate rules...`.\n- Na SEC. 222(c), pág. 37, inicie blocos próprios em `(1) is registered or licensed as such...` e `(2) is in compliance with the applicable net capital or bonding requirements...`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído."
+    },
+    "arquivo_blocos": "resultados/repeticao2/sec-rules/sec-rules/sec-rules_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 354,
+    "insights_aplicados": "- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded from the definition...` e `(C) a trust or other donative instrument...`.\n- Na SEC. 203(i)(3), pág. 15, inicie blocos próprios em `(B) the harm to other persons...`, `(C) the extent to which any person was unjustly enriched...` e `(D) whether such person previously has been found...`, além dos blocos próprios já existentes para os demais subparágrafos.\n- Na SEC. 203(k), pág. 16, termine o bloco de `(k) CEASE-AND-DESIST PROCEEDINGS` imediatamente antes de `(1) AUTHORITY OF THE COMMISSION` e inicie um bloco próprio em `(1)`.\n- Na SEC. 203A(a)(2), pág. 19, termine o bloco de `(2) TREATMENT OF MID-SIZED INVESTMENT ADVISERS` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Após a SEC. 203A(d), págs. 21–22, separe em blocos próprios a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, `(a) IN GENERAL`, `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, `(1) IN GENERAL`, `(1)(A) to maintain such records...`, `(1)(B) to provide or make available...`, `(2) TREATMENT OF RECORDS`, `(3) REQUIRED INFORMATION` e `(3)(A) the amount of assets under management...`; aplique o mesmo corte a cada marcador subsequente da hierarquia de SEC. 204, mesmo quando a paginação ou a diagramação o colocar na mesma linha do texto anterior.\n- Na SEC. 204(b)(7), pág. 22, termine o bloco de `(7) INFORMATION SHARING` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Na SEC. 204(b)(8)(B)(i), pág. 23, mantenha no bloco iniciado em `(i) a request for information from any...` toda a continuação após a quebra de página, inclusive `other Federal department or agency or any self-regulatory organization requesting the report or information for purposes within the scope of its jurisdiction; or`; ignore os cabeçalhos, rodapés e o marcador de página intercalados.\n- Na SEC. 209, pág. 31, inicie um bloco próprio em `(f) AIDING AND ABETTING.—` e inclua nele todo o texto seguinte iniciado por `For purposes of any action brought by the Commission...`; não deixe essa unidade fora de bloco.\n- Na SEC. 211(h), pág. 34, inicie blocos próprios em `(1) facilitate the provision of simple and clear disclosures...` e `(2) examine and, where appropriate, promulgate rules...`.\n- Na SEC. 222(c), pág. 37, inicie blocos próprios em `(1) is registered or licensed as such...` e `(2) is in compliance with the applicable net capital or bonding requirements...`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`(26) The term ‘‘separately identifiable department or division’’...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `(26)` contém também o subparágrafo `(A) that is under the direct supervision...`, sem corte antes de `(A)`."
+        },
+        {
+          "onde": "SEC. 203(i)(2)(C) `THIRD TIER`, pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `(C) THIRD TIER` contém os incisos `(i) the act or omission...` e `(ii) such act or omission...`, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "SEC. 203A(a)(2)(B) `COVERED PERSONS`, pág. 19",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(B) COVERED PERSONS` contém o inciso `(i) is required to be registered...`, sem corte antes de `(i)`."
+        },
+        {
+          "onde": "SEC. 203A(b)(1) `IN GENERAL`, pág. 20",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `(1) IN GENERAL` contém também o subparágrafo `(A) that is registered under section 203...`, que aparece na mesma linha sem corte próprio."
+        },
+        {
+          "onde": "SEC. 204, págs. 21–22",
+          "tipo": "englobante",
+          "descricao": "O bloco precedente, iniciado em SEC. 203A(d), contém a rubrica `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, `(a) IN GENERAL`, `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, `(1) IN GENERAL`, `(A) to maintain such records...` e a continuação de SEC. 204 até `(A) the amount of assets under management...`, sem blocos próprios nesses marcadores."
+        },
+        {
+          "onde": "SEC. 204(e) e SEC. 204(f), págs. 24–25",
+          "tipo": "englobante",
+          "descricao": "O bloco de `(e) RECORDS OF PERSONS WITH CUSTODY OR USE` contém `(1) IN GENERAL` sem corte; o bloco de `(f) DATA STANDARDS FOR REPORTS FILED UNDER THIS SECTION` contém igualmente `(1) REQUIREMENT` e `(2) CONSISTENCY` sem blocos próprios."
+        },
+        {
+          "onde": "Fim de SEC. 204(f)(2) e SEC. 205(b), págs. 25–26",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em SEC. 204(f)(2) contém as unidades posteriores `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`, `SEC. 204A.`, `INVESTMENT ADVISORY CONTRACTS`, `SEC. 205.`, `(a)` e `(b)`; além disso, o bloco de SEC. 205(b) contém `(1) be construed...`, e o bloco de `(2) apply to an investment advisory contract with—` contém `(A) an investment company...` e `(B) any other person...`, sem cortes próprios."
+        },
+        {
+          "onde": "Nota de rodapé 8 e início de SEC. 204, págs. 21–22",
+          "tipo": "ancora",
+          "descricao": "A extração intercala a continuação da nota editorial 8 (`(b) PRESERVATION OF FEES` e `(c) AVAILABILITY OF PREEMPTION...`) depois do início e de itens de SEC. 204, embora a nota pertença a SEC. 203A(d). Essa ordem impede manter integralmente a nota no bloco da unidade anterior sem reordenar o texto."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Na SEC. 204, págs. 21–25, inicie blocos próprios, mesmo quando os marcadores estiverem na mesma linha ou em listas diagramadas, em `ANNUAL AND OTHER REPORTS`, `SEC. 204.`, `(a) IN GENERAL`, `(b) RECORDS AND REPORTS OF PRIVATE FUNDS`, `(1) IN GENERAL`, `(A) to maintain such records...`, `(B) to provide or make available...`, `(2) TREATMENT OF RECORDS`, `(3) REQUIRED INFORMATION`, `(3)(A) the amount of assets under management...`, e em cada marcador subsequente da hierarquia de SEC. 204. Em especial, separe `(e) RECORDS OF PERSONS WITH CUSTODY OR USE`, `(e)(1) IN GENERAL`, `(f) DATA STANDARDS FOR REPORTS FILED UNDER THIS SECTION`, `(f)(1) REQUIREMENT` e `(f)(2) CONSISTENCY`.\n- Ao terminar SEC. 204(f)(2), pág. 25, inicie blocos próprios para a rubrica `PREVENTION OF MISUSE OF NONPUBLIC INFORMATION`, para `SEC. 204A.`, para a rubrica `INVESTMENT ADVISORY CONTRACTS`, para `SEC. 205.`, para `(a)` e para `(b)`; não mantenha essas unidades dentro do bloco de SEC. 204(f)(2).\n- Na SEC. 205(b), págs. 25–26, inicie blocos próprios em `(1) be construed to prohibit...`, `(2) apply to an investment advisory contract with—`, `(A) an investment company registered...` e `(B) any other person...`.\n- Na SEC. 203(i)(2)(C), pág. 15, termine o bloco de `(C) THIRD TIER` antes de `(i) the act or omission described...` e inicie blocos próprios em `(i)` e em `(ii) such act or omission directly or indirectly...`.\n- Na SEC. 203A(b)(1), pág. 20, termine o bloco de `(1) IN GENERAL` imediatamente antes de `(A) that is registered under section 203...` e inicie um bloco próprio em `(A)`.\n- Na SEC. 203A(a)(2)(B), pág. 19, termine o bloco de `(B) COVERED PERSONS` imediatamente antes de `(i) is required to be registered...` e inicie um bloco próprio em `(i)`.\n- Na SEC. 202(a)(26), pág. 6, termine o bloco de `(26) The term ‘‘separately identifiable department or division’’...` imediatamente antes de `(A) that is under the direct supervision...` e inicie um bloco próprio em `(A)`.\n- Na SEC. 203(b)(4), pág. 8, inicie blocos próprios em `(A) any such charitable organization`, `(B) a fund that is excluded from the definition...` e `(C) a trust or other donative instrument...`.\n- Na SEC. 203(i)(3), pág. 15, inicie blocos próprios em `(B) the harm to other persons...`, `(C) the extent to which any person was unjustly enriched...` e `(D) whether such person previously has been found...`, além dos blocos próprios já existentes para os demais subparágrafos.\n- Na SEC. 203(k), pág. 16, termine o bloco de `(k) CEASE-AND-DESIST PROCEEDINGS` imediatamente antes de `(1) AUTHORITY OF THE COMMISSION` e inicie um bloco próprio em `(1)`.\n- Na SEC. 203A(a)(2), pág. 19, termine o bloco de `(2) TREATMENT OF MID-SIZED INVESTMENT ADVISERS` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Na SEC. 204(b)(7), pág. 22, termine o bloco de `(7) INFORMATION SHARING` imediatamente antes de `(A) IN GENERAL` e inicie um bloco próprio em `(A)`.\n- Na SEC. 204(b)(8)(B)(i), pág. 23, mantenha no bloco iniciado em `(i) a request for information from any...` toda a continuação após a quebra de página, inclusive `other Federal department or agency or any self-regulatory organization requesting the report or information for purposes within the scope of its jurisdiction; or`; ignore os cabeçalhos, rodapés e o marcador de página intercalados.\n- Na SEC. 209, pág. 31, inicie um bloco próprio em `(f) AIDING AND ABETTING.—` e inclua nele todo o texto seguinte iniciado por `For purposes of any action brought by the Commission...`; não deixe essa unidade fora de bloco.\n- Na SEC. 211(h), pág. 34, inicie blocos próprios em `(1) facilitate the provision of simple and clear disclosures...` e `(2) examine and, where appropriate, promulgate rules...`.\n- Na SEC. 222(c), pág. 37, inicie blocos próprios em `(1) is registered or licensed as such...` e `(2) is in compliance with the applicable net capital or bonding requirements...`.\n- Mantenha cada nota de rodapé editorial associada ao bloco da unidade imediatamente anterior e descarte apenas cabeçalhos, rodapés, carimbos, caminhos de arquivo e números de página como ruído."
+    },
+    "arquivo_blocos": "resultados/repeticao2/sec-rules/sec-rules/sec-rules_ciclo5.json"
+  }
+]

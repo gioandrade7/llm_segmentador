@@ -1,0 +1,52 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 33,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de “CAPÍTULO I”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto “O TRIBUNAL DE CONTAS DA UNIÃO... resolve:” ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 3º “O ISC conta com a seguinte estrutura”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 3º contém os incisos I a V e as alíneas a) a d), que são marcadores de unidades próprias e deveriam iniciar blocos separados."
+        },
+        {
+          "onde": "incisos VI e VII do Art. 6º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos “VI - administrar e zelar...” e “VII - elaborar e revisar...” ficaram fora de bloco após o inciso V."
+        },
+        {
+          "onde": "Art. 7º “Para o desempenho de suas funções e atividades”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 7º contém também o inciso “I - Programa de Treinamento e Qualificação - PTQ...”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "CAPÍTULO V “DISPOSIÇÕES GERAIS”, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Capítulo V contém o início do “Art. 12. O Serviço de Documentação...”, que deveria ser um bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco inicial próprio, na pág. 1, o preâmbulo que abre com “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...” e termina em “resolve:”, antes de iniciar o bloco “CAPÍTULO I”.\n- Na pág. 1, termine o bloco de “Art. 3º O ISC conta com a seguinte estrutura” antes de “I - Assessoria;” e inicie um bloco próprio para cada inciso I a V. Inicie também blocos próprios para cada alínea a) a d) que abre “Serviço de...”, sem mantê-las no bloco do inciso ou do art. 3º.\n- Na pág. 2, termine o bloco de “V - administrar e gerir os recursos...” antes de “VI - administrar e zelar...” e inicie blocos próprios para os incisos VI e VII do art. 6º.\n- Na pág. 2, termine o bloco de “Art. 7º Para o desempenho de suas funções e atividades...” antes de “I - Programa de Treinamento e Qualificação - PTQ...” e inicie um bloco próprio para esse inciso.\n- Na pág. 2, termine o bloco “CAPÍTULO V — DISPOSIÇÕES GERAIS” antes de “Art. 12. O Serviço de Documentação...” e inicie um bloco próprio para o art. 12."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20055/NORMA-20055_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Inclua em um bloco inicial próprio, na pág. 1, o preâmbulo que abre com “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...” e termina em “resolve:”, antes de iniciar o bloco “CAPÍTULO I”.\n- Na pág. 1, termine o bloco de “Art. 3º O ISC conta com a seguinte estrutura” antes de “I - Assessoria;” e inicie um bloco próprio para cada inciso I a V. Inicie também blocos próprios para cada alínea a) a d) que abre “Serviço de...”, sem mantê-las no bloco do inciso ou do art. 3º.\n- Na pág. 2, termine o bloco de “V - administrar e gerir os recursos...” antes de “VI - administrar e zelar...” e inicie blocos próprios para os incisos VI e VII do art. 6º.\n- Na pág. 2, termine o bloco de “Art. 7º Para o desempenho de suas funções e atividades...” antes de “I - Programa de Treinamento e Qualificação - PTQ...” e inicie um bloco próprio para esse inciso.\n- Na pág. 2, termine o bloco “CAPÍTULO V — DISPOSIÇÕES GERAIS” antes de “Art. 12. O Serviço de Documentação...” e inicie um bloco próprio para o art. 12.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-20055/NORMA-20055_ciclo2.json"
+  }
+]

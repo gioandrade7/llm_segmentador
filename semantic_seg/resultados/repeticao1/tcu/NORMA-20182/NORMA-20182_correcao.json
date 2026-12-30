@@ -1,0 +1,212 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 104,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo e `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "todo o preâmbulo e o marcador do Capítulo I ficaram fora de qualquer bloco antes do Art. 1º."
+        },
+        {
+          "onde": "`CAPÍTULO I — DISPOSIÇÕES PRELIMINARES`, pág. 1",
+          "tipo": "ancora",
+          "descricao": "foi devolvido um bloco não localizado cuja âncora de início é o Capítulo I, mas esse marcador aparece no texto fora de bloco e a âncora final informada inclui texto anterior ao próprio capítulo."
+        },
+        {
+          "onde": "`Art. 2º`, págs. 1–2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 2º contém, sem blocos próprios, os incisos `I - concessão de serviço público` e `II - concessão de serviço público precedida da execução de obra pública`."
+        },
+        {
+          "onde": "`II - segundo estágio`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II do Art. 3º contém também as alíneas `a)` a `e)`, que devem iniciar blocos independentes."
+        },
+        {
+          "onde": "`III - terceiro estágio`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III do Art. 3º contém também a alínea `a) questionamentos, comunicações e esclarecimentos...`, sem corte antes dela."
+        },
+        {
+          "onde": "`IV - quarto estágio`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV do Art. 3º contém a alínea `a) fase de julgamento das propostas técnicas` e o marcador do item `1.` sem que essas unidades iniciem blocos próprios."
+        },
+        {
+          "onde": "`1. questionamentos, comunicações e esclarecimentos ... propostas técnicas`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "o texto do item 1 da alínea `a)` do inciso IV do Art. 3º não entrou em bloco."
+        },
+        {
+          "onde": "`2. discriminação de todas as receitas esperadas` a `4. fluxo de caixa da concessão...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os itens 2, 3 e 4 da alínea `d)` do inciso V do Art. 3º ficaram fora de bloco."
+        },
+        {
+          "onde": "`b) a análise conclusiva dos recursos ... fase de habilitação`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco da alínea `b)` do inciso III do Art. 4º contém também o inciso `IV - quarto estágio` e as alíneas `a)` e `b)` desse inciso, sem cortes nos respectivos marcadores."
+        },
+        {
+          "onde": "`Art. 5º`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém os §§ 1º, 2º, 3º e 4º, embora cada parágrafo deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`IX - ação judicial movida pela concessionária...` a `XIV - prorrogação do prazo contratual`, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos IX, X, XI, XII, XIII e XIV do Art. 7º ficaram fora de bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie um bloco em `a) questionamentos, comunicações e esclarecimentos ... fase de habilitação`.\n- No inciso `IV - quarto estágio` do Art. 3º (pág. 3), inicie blocos próprios em `a) fase de julgamento das propostas técnicas` e em `1. questionamentos, comunicações e esclarecimentos ... propostas técnicas`; não deixe o texto deste item sem bloco.\n- Na alínea `d) cópia da proposta econômico-financeira...` do inciso V do Art. 3º (pág. 4), inicie blocos próprios nos itens `2. discriminação de todas as receitas esperadas`, `3. discriminação e cronograma...` e `4. fluxo de caixa da concessão...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20182/NORMA-20182_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 128,
+    "insights_aplicados": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie um bloco em `a) questionamentos, comunicações e esclarecimentos ... fase de habilitação`.\n- No inciso `IV - quarto estágio` do Art. 3º (pág. 3), inicie blocos próprios em `a) fase de julgamento das propostas técnicas` e em `1. questionamentos, comunicações e esclarecimentos ... propostas técnicas`; não deixe o texto deste item sem bloco.\n- Na alínea `d) cópia da proposta econômico-financeira...` do inciso V do Art. 3º (pág. 4), inicie blocos próprios nos itens `2. discriminação de todas as receitas esperadas`, `3. discriminação e cronograma...` e `4. fluxo de caixa da concessão...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`5. declaração dos licitantes quanto a recebimento de todos os documentos da licitação...` e `6. compromisso do licitante de informar ao órgão concedente...`, no inciso III do Art. 3º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "os itens 5 e 6 estão fora de qualquer bloco, embora sejam itens sucessivos da alínea `c) relatório de julgamento da fase de habilitação`."
+        },
+        {
+          "onde": "`Seção II — Execução Contratual`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pela Seção II contém também o marcador e todo o texto do `Art. 6º Na fase de execução contratual...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie um bloco em `a) questionamentos, comunicações e esclarecimentos ... fase de habilitação`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie blocos próprios nos itens `5. declaração dos licitantes quanto a recebimento de todos os documentos da licitação...` e `6. compromisso do licitante de informar ao órgão concedente...`, após o item `4. qualificação econômico-financeira`.\n- No inciso `IV - quarto estágio` do Art. 3º (pág. 3), inicie blocos próprios em `a) fase de julgamento das propostas técnicas` e em `1. questionamentos, comunicações e esclarecimentos ... propostas técnicas`; não deixe o texto deste item sem bloco.\n- Na alínea `d) cópia da proposta econômico-financeira...` do inciso V do Art. 3º (pág. 4), inicie blocos próprios nos itens `2. discriminação de todas as receitas esperadas`, `3. discriminação e cronograma...` e `4. fluxo de caixa da concessão...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20182/NORMA-20182_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 19,
+    "insights_aplicados": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie um bloco em `a) questionamentos, comunicações e esclarecimentos ... fase de habilitação`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), inicie blocos próprios nos itens `5. declaração dos licitantes quanto a recebimento de todos os documentos da licitação...` e `6. compromisso do licitante de informar ao órgão concedente...`, após o item `4. qualificação econômico-financeira`.\n- No inciso `IV - quarto estágio` do Art. 3º (pág. 3), inicie blocos próprios em `a) fase de julgamento das propostas técnicas` e em `1. questionamentos, comunicações e esclarecimentos ... propostas técnicas`; não deixe o texto deste item sem bloco.\n- Na alínea `d) cópia da proposta econômico-financeira...` do inciso V do Art. 3º (pág. 4), inicie blocos próprios nos itens `2. discriminação de todas as receitas esperadas`, `3. discriminação e cronograma...` e `4. fluxo de caixa da concessão...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso I do Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea contém os itens `1.` a `10.`, embora cada item seja uma unidade de nível próprio e deva iniciar bloco."
+        },
+        {
+          "onde": "Alínea `g) exigências contratuais e legais impostas por organismos internacionais...`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea g) está explicitamente fora de qualquer bloco."
+        },
+        {
+          "onde": "Inciso `II - segundo estágio:` do Art. 3º, págs. 3–8",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém suas alíneas a) a e), todos os incisos III, IV e V do Art. 3º com suas subdivisões, e ainda os Arts. 4º a 15, seções, capítulos, parágrafos e a assinatura final, sem cortes nos respectivos marcadores."
+        },
+        {
+          "onde": "Inciso `III - terceiro estágio:` do Art. 3º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O inciso III está incorporado ao bloco do inciso II, juntamente com as alíneas a) a d) e os itens 1. a 6. da alínea c)."
+        },
+        {
+          "onde": "Inciso `IV - quarto estágio:` do Art. 3º, págs. 3–4",
+          "tipo": "englobante",
+          "descricao": "O inciso IV está incorporado ao bloco anterior, incluindo as alíneas a) e b) e os itens 1. a 4. de cada uma."
+        },
+        {
+          "onde": "Inciso `V - quinto estágio:` do Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O inciso V está incorporado ao bloco anterior, incluindo as alíneas a) a d) e os itens 1. a 4. da alínea d)."
+        },
+        {
+          "onde": "Art. 4º até Art. 7º, págs. 4–6",
+          "tipo": "englobante",
+          "descricao": "Os Arts. 4º, 5º, 6º e 7º, seus incisos, alíneas, parágrafos e a Seção II não iniciam blocos próprios, permanecendo no bloco iniciado em `II - segundo estágio:`."
+        },
+        {
+          "onde": "CAPÍTULO III, Arts. 8º a 10, págs. 6–7",
+          "tipo": "englobante",
+          "descricao": "O Capítulo III, seus artigos, incisos e parágrafos estão incorporados ao bloco iniciado no inciso II do Art. 3º."
+        },
+        {
+          "onde": "CAPÍTULO IV, Arts. 11 a 15 e `VALMIR CAMPELO — Presidente do Tribunal`, págs. 7–8",
+          "tipo": "englobante",
+          "descricao": "O Capítulo IV, seus artigos e parágrafos não iniciam blocos próprios; além disso, a assinatura final, que constitui fecho, permanece no bloco do Art. 15."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- Na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso I do Art. 3º (pág. 2), inicie blocos próprios em cada item de `1. objeto, área e prazo da concessão` até `10. fluxo de caixa projetado do empreendimento`.\n- Na alínea `f) relatório sintético sobre os estudos de impacto ambiental disponíveis...` do inciso I do Art. 3º (pág. 3), termine o bloco antes de `g) exigências contratuais e legais impostas por organismos internacionais...` e inicie um bloco próprio nessa alínea.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), termine o bloco anterior antes de `III - terceiro estágio:` e inicie blocos próprios no inciso, nas alíneas `a)`, `b)`, `c)` e `d)`, e nos itens `1.` a `6.` da alínea `c)`.\n- No inciso `IV - quarto estágio` do Art. 3º (págs. 3–4), inicie blocos próprios no inciso, nas alíneas `a) fase de julgamento das propostas técnicas...` e `b) fase de julgamento das propostas econômico-financeiras:`, e em cada item `1.` a `4.` subordinado a essas duas alíneas.\n- No inciso `V - quinto estágio` do Art. 3º (pág. 4), inicie blocos próprios no inciso, em cada alínea `a)` a `d)`, e nos itens `1.` a `4.` da alínea `d) cópia da proposta econômico-financeira apresentada...`.\n- No Art. 4º (págs. 4–5), termine o bloco do item `4. fluxo de caixa da concessão...` antes de `Art. 4° O dirigente...`; depois, inicie blocos próprios no Art. 4º, nos incisos `I -` a `V -`, nas alíneas de cada inciso e em `Parágrafo único. Para fins do devido exame...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 6º (pág. 5), inicie um bloco próprio em `Parágrafo único. A atuação da unidade técnica...`.\n- No Art. 7º (págs. 5–6), inicie blocos próprios em todos os incisos, de `I - aprovação de solicitação de revisão...` até `XIV - prorrogação do prazo contratual`, e em cada um dos §§ 1º, 2º e 3º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.\n- No `CAPÍTULO III — RODOVIAS FEDERAIS DELEGADAS...` (págs. 6–7), inicie um bloco próprio no capítulo, nos Arts. 8º, 9º e 10, nos incisos I a IV do Art. 8º, nos incisos I e II e nos §§ 1º e 2º do Art. 9º.\n- No `CAPÍTULO IV — DISPOSIÇÕES FINAIS` (págs. 7–8), inicie um bloco próprio no capítulo, nos Arts. 11 a 15 e em cada um dos §§ 1º a 4º do Art. 11.\n- Após `Art. 15. Esta Instrução Normativa entra em vigor na data de sua publicação.` (pág. 8), termine o bloco do artigo e inicie um único bloco de fecho em `VALMIR CAMPELO`, incluindo `Presidente do Tribunal` até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20182/NORMA-20182_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- Na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso I do Art. 3º (pág. 2), inicie blocos próprios em cada item de `1. objeto, área e prazo da concessão` até `10. fluxo de caixa projetado do empreendimento`.\n- Na alínea `f) relatório sintético sobre os estudos de impacto ambiental disponíveis...` do inciso I do Art. 3º (pág. 3), termine o bloco antes de `g) exigências contratuais e legais impostas por organismos internacionais...` e inicie um bloco próprio nessa alínea.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), termine o bloco anterior antes de `III - terceiro estágio:` e inicie blocos próprios no inciso, nas alíneas `a)`, `b)`, `c)` e `d)`, e nos itens `1.` a `6.` da alínea `c)`.\n- No inciso `IV - quarto estágio` do Art. 3º (págs. 3–4), inicie blocos próprios no inciso, nas alíneas `a) fase de julgamento das propostas técnicas...` e `b) fase de julgamento das propostas econômico-financeiras:`, e em cada item `1.` a `4.` subordinado a essas duas alíneas.\n- No inciso `V - quinto estágio` do Art. 3º (pág. 4), inicie blocos próprios no inciso, em cada alínea `a)` a `d)`, e nos itens `1.` a `4.` da alínea `d) cópia da proposta econômico-financeira apresentada...`.\n- No Art. 4º (págs. 4–5), termine o bloco do item `4. fluxo de caixa da concessão...` antes de `Art. 4° O dirigente...`; depois, inicie blocos próprios no Art. 4º, nos incisos `I -` a `V -`, nas alíneas de cada inciso e em `Parágrafo único. Para fins do devido exame...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 6º (pág. 5), inicie um bloco próprio em `Parágrafo único. A atuação da unidade técnica...`.\n- No Art. 7º (págs. 5–6), inicie blocos próprios em todos os incisos, de `I - aprovação de solicitação de revisão...` até `XIV - prorrogação do prazo contratual`, e em cada um dos §§ 1º, 2º e 3º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.\n- No `CAPÍTULO III — RODOVIAS FEDERAIS DELEGADAS...` (págs. 6–7), inicie um bloco próprio no capítulo, nos Arts. 8º, 9º e 10, nos incisos I a IV do Art. 8º, nos incisos I e II e nos §§ 1º e 2º do Art. 9º.\n- No `CAPÍTULO IV — DISPOSIÇÕES FINAIS` (págs. 7–8), inicie um bloco próprio no capítulo, nos Arts. 11 a 15 e em cada um dos §§ 1º a 4º do Art. 11.\n- Após `Art. 15. Esta Instrução Normativa entra em vigor na data de sua publicação.` (pág. 8), termine o bloco do artigo e inicie um único bloco de fecho em `VALMIR CAMPELO`, incluindo `Presidente do Tribunal` até o fim do documento.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "alínea `c) relatório de julgamento da fase de habilitação...`, inciso `III - terceiro estágio`, Art. 3º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os itens `3. qualificação técnica;` a `6. compromisso do licitante...` ficaram sem bloco. Cada item é uma unidade da hierarquia e deve iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 4º, págs. 4–5",
+          "tipo": "sem_bloco",
+          "descricao": "Ficaram sem bloco as alíneas `b)` a `d)` do inciso `II - segundo estágio`, o inciso `III - terceiro estágio` e suas alíneas `a)` e `b)`, bem como o inciso `IV - quarto estágio` e suas alíneas `a)` e `b)`."
+        },
+        {
+          "onde": "inciso `V - quinto estágio`, Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no item `4. decisões proferidas em recursos...` contém, sem cortes próprios, o inciso `V - quinto estágio`, as alíneas `a)` a `d)` e os itens `1.` a `4.` da alínea `d)`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- Na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso I do Art. 3º (pág. 2), inicie blocos próprios em cada item de `1. objeto, área e prazo da concessão` até `10. fluxo de caixa projetado do empreendimento`.\n- Na alínea `f) relatório sintético sobre os estudos de impacto ambiental disponíveis...` do inciso I do Art. 3º (pág. 3), termine o bloco antes de `g) exigências contratuais e legais impostas por organismos internacionais...` e inicie um bloco próprio nessa alínea.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), termine o bloco anterior antes de `III - terceiro estágio:` e inicie blocos próprios no inciso, nas alíneas `a)`, `b)`, `c)` e `d)`, e nos itens `1.` a `6.` da alínea `c)`, inclusive em `3. qualificação técnica;` até `6. compromisso do licitante...`.\n- No inciso `IV - quarto estágio` do Art. 3º (págs. 3–4), inicie blocos próprios no inciso, nas alíneas `a) fase de julgamento das propostas técnicas...` e `b) fase de julgamento das propostas econômico-financeiras:`, e em cada item `1.` a `4.` subordinado a essas duas alíneas.\n- No inciso `V - quinto estágio` do Art. 3º (pág. 4), termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` antes de `V - quinto estágio:`; inicie blocos próprios no inciso, em cada alínea `a)` a `d)`, e nos itens `1.` a `4.` da alínea `d) cópia da proposta econômico-financeira apresentada...`.\n- No Art. 4º (págs. 4–5), termine o bloco do item `4. fluxo de caixa da concessão...` antes de `Art. 4° O dirigente...`; depois, inicie blocos próprios no Art. 4º, nos incisos `I -` a `V -`, nas alíneas de cada inciso e em `Parágrafo único. Para fins do devido exame...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 6º (pág. 5), inicie um bloco próprio em `Parágrafo único. A atuação da unidade técnica...`.\n- No Art. 7º (págs. 5–6), inicie blocos próprios em todos os incisos, de `I - aprovação de solicitação de revisão...` até `XIV - prorrogação do prazo contratual`, e em cada um dos §§ 1º, 2º e 3º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.\n- No `CAPÍTULO III — RODOVIAS FEDERAIS DELEGADAS...` (págs. 6–7), inicie um bloco próprio no capítulo, nos Arts. 8º, 9º e 10, nos incisos I a IV do Art. 8º, nos incisos I e II e nos §§ 1º e 2º do Art. 9º.\n- No `CAPÍTULO IV — DISPOSIÇÕES FINAIS` (págs. 7–8), inicie um bloco próprio no capítulo, nos Arts. 11 a 15 e em cada um dos §§ 1º a 4º do Art. 11.\n- Após `Art. 15. Esta Instrução Normativa entra em vigor na data de sua publicação.` (pág. 8), termine o bloco do artigo e inicie um único bloco de fecho em `VALMIR CAMPELO`, incluindo `Presidente do Tribunal` até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20182/NORMA-20182_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 113,
+    "insights_aplicados": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), com âncoras em ordem correta.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- Na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso I do Art. 3º (pág. 2), inicie blocos próprios em cada item de `1. objeto, área e prazo da concessão` até `10. fluxo de caixa projetado do empreendimento`.\n- Na alínea `f) relatório sintético sobre os estudos de impacto ambiental disponíveis...` do inciso I do Art. 3º (pág. 3), termine o bloco antes de `g) exigências contratuais e legais impostas por organismos internacionais...` e inicie um bloco próprio nessa alínea.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), termine o bloco anterior antes de `III - terceiro estágio:` e inicie blocos próprios no inciso, nas alíneas `a)`, `b)`, `c)` e `d)`, e nos itens `1.` a `6.` da alínea `c)`, inclusive em `3. qualificação técnica;` até `6. compromisso do licitante...`.\n- No inciso `IV - quarto estágio` do Art. 3º (págs. 3–4), inicie blocos próprios no inciso, nas alíneas `a) fase de julgamento das propostas técnicas...` e `b) fase de julgamento das propostas econômico-financeiras:`, e em cada item `1.` a `4.` subordinado a essas duas alíneas.\n- No inciso `V - quinto estágio` do Art. 3º (pág. 4), termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` antes de `V - quinto estágio:`; inicie blocos próprios no inciso, em cada alínea `a)` a `d)`, e nos itens `1.` a `4.` da alínea `d) cópia da proposta econômico-financeira apresentada...`.\n- No Art. 4º (págs. 4–5), termine o bloco do item `4. fluxo de caixa da concessão...` antes de `Art. 4° O dirigente...`; depois, inicie blocos próprios no Art. 4º, nos incisos `I -` a `V -`, nas alíneas de cada inciso e em `Parágrafo único. Para fins do devido exame...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 6º (pág. 5), inicie um bloco próprio em `Parágrafo único. A atuação da unidade técnica...`.\n- No Art. 7º (págs. 5–6), inicie blocos próprios em todos os incisos, de `I - aprovação de solicitação de revisão...` até `XIV - prorrogação do prazo contratual`, e em cada um dos §§ 1º, 2º e 3º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.\n- No `CAPÍTULO III — RODOVIAS FEDERAIS DELEGADAS...` (págs. 6–7), inicie um bloco próprio no capítulo, nos Arts. 8º, 9º e 10, nos incisos I a IV do Art. 8º, nos incisos I e II e nos §§ 1º e 2º do Art. 9º.\n- No `CAPÍTULO IV — DISPOSIÇÕES FINAIS` (págs. 7–8), inicie um bloco próprio no capítulo, nos Arts. 11 a 15 e em cada um dos §§ 1º a 4º do Art. 11.\n- Após `Art. 15. Esta Instrução Normativa entra em vigor na data de sua publicação.` (pág. 8), termine o bloco do artigo e inicie um único bloco de fecho em `VALMIR CAMPELO`, incluindo `Presidente do Tribunal` até o fim do documento.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO I — DISPOSIÇÕES PRELIMINARES`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no capítulo contém também `Art. 1º A fiscalização, realizada pelo Tribunal de Contas da União...`, que é marcador de artigo e deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`I - primeiro estágio:`, Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso contém as alíneas `a)`, `b)` e `c)` e, dentro desta última, os itens `1.` a `10.`, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`II - iniciativa própria do Tribunal de Contas da União...`, Art. 8º, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também `III - denúncia encaminhada por qualquer cidadão...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 9º O órgão delegante encaminhará...`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém também `I - convênio de delegação...`, que é um inciso e deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Não deixe o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO`, fora de bloco; em seguida, inicie um bloco próprio em `CAPÍTULO I — DISPOSIÇÕES PRELIMINARES` (pág. 1), termine-o imediatamente antes de `Art. 1º A fiscalização...` e inicie um bloco próprio nesse artigo.\n- No `Art. 2º` (págs. 1–2), termine o bloco do artigo antes de `I - concessão de serviço público` e inicie blocos próprios em `I -`, `II -` e `III - convênio de delegação`.\n- No inciso `I - primeiro estágio:` do Art. 3º (pág. 2), inicie blocos próprios em cada alínea `a)` a `e)`; na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...`, inicie também blocos próprios em cada item de `1. objeto, área e prazo da concessão` até `10. fluxo de caixa projetado do empreendimento`.\n- Na alínea `f) relatório sintético sobre os estudos de impacto ambiental disponíveis...` do inciso I do Art. 3º (pág. 3), termine o bloco antes de `g) exigências contratuais e legais impostas por organismos internacionais...` e inicie um bloco próprio nessa alínea.\n- No inciso `II - segundo estágio` do Art. 3º (pág. 3), inicie um bloco em cada alínea `a)` a `e)`, desde `a) edital de licitação elaborado...` até `e) impugnações apresentadas...`.\n- No inciso `III - terceiro estágio` do Art. 3º (pág. 3), termine o bloco anterior antes de `III - terceiro estágio:` e inicie blocos próprios no inciso, nas alíneas `a)`, `b)`, `c)` e `d)`, e nos itens `1.` a `6.` da alínea `c)`, inclusive em `3. qualificação técnica;` até `6. compromisso do licitante...`.\n- No inciso `IV - quarto estágio` do Art. 3º (págs. 3–4), inicie blocos próprios no inciso, nas alíneas `a) fase de julgamento das propostas técnicas...` e `b) fase de julgamento das propostas econômico-financeiras:`, e em cada item `1.` a `4.` subordinado a essas duas alíneas.\n- No inciso `V - quinto estágio` do Art. 3º (pág. 4), termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` antes de `V - quinto estágio:`; inicie blocos próprios no inciso, em cada alínea `a)` a `d)`, e nos itens `1.` a `4.` da alínea `d) cópia da proposta econômico-financeira apresentada...`.\n- No Art. 4º (págs. 4–5), termine o bloco do item `4. fluxo de caixa da concessão...` antes de `Art. 4° O dirigente...`; depois, inicie blocos próprios no Art. 4º, nos incisos `I -` a `V -`, nas alíneas de cada inciso e em `Parágrafo único. Para fins do devido exame...`.\n- No Art. 4º (pág. 4), termine a alínea `b) a análise conclusiva dos recursos ... fase de habilitação` antes de `IV - quarto estágio`; depois, inicie blocos próprios em `IV - quarto estágio`, `a) a divulgação do resultado final ... propostas técnicas` e `b) a análise conclusiva dos recursos ... propostas técnicas`.\n- No Art. 5º (pág. 5), termine o bloco do artigo antes de `§ 1º Findo o quarto estágio` e inicie blocos próprios em cada um dos §§ 1º, 2º, 3º e 4º.\n- Na `Seção II — Execução Contratual` (pág. 5), termine o bloco da seção imediatamente antes de `Art. 6º Na fase de execução contratual...` e inicie um bloco próprio no artigo.\n- No Art. 6º (pág. 5), inicie um bloco próprio em `Parágrafo único. A atuação da unidade técnica...`.\n- No Art. 7º (págs. 5–6), inicie blocos próprios em todos os incisos, de `I - aprovação de solicitação de revisão...` até `XIV - prorrogação do prazo contratual`, e em cada um dos §§ 1º, 2º e 3º.\n- No Art. 7º (pág. 6), inicie blocos próprios em `IX - ação judicial movida pela concessionária...`, `X - anulação do contrato...`, `XI - falência ou extinção...`, `XII - subconcessão...`, `XIII - transferência da concessão...` e `XIV - prorrogação do prazo contratual`; não deixe esses incisos fora de bloco.\n- No `CAPÍTULO III — RODOVIAS FEDERAIS DELEGADAS...` (págs. 6–7), inicie um bloco próprio no capítulo, nos Arts. 8º, 9º e 10, nos incisos I a IV do Art. 8º, nos incisos I e II e nos §§ 1º e 2º do Art. 9º; em especial, termine o bloco de `II - iniciativa própria do Tribunal de Contas da União...` antes de `III - denúncia encaminhada por qualquer cidadão...` e termine o bloco de `Art. 9º O órgão delegante encaminhará...` antes de `I - convênio de delegação...`.\n- No `CAPÍTULO IV — DISPOSIÇÕES FINAIS` (págs. 7–8), inicie um bloco próprio no capítulo, nos Arts. 11 a 15 e em cada um dos §§ 1º a 4º do Art. 11.\n- Após `Art. 15. Esta Instrução Normativa entra em vigor na data de sua publicação.` (pág. 8), termine o bloco do artigo e inicie um único bloco de fecho em `VALMIR CAMPELO`, incluindo `Presidente do Tribunal` até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20182/NORMA-20182_ciclo5.json"
+  }
+]

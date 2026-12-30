@@ -1,0 +1,78 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência... resolve:\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório que antecede \"CAPÍTULO I — NATUREZA E FUNÇÕES\" ficou fora de qualquer bloco; não é ruído de página nem remissão isolada."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I — NATUREZA E FUNÇÕES\"."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20055/NORMA-20055_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 52,
+    "insights_aplicados": "- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em \"O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...\" e termina em \"resolve:\" (pág. 1), imediatamente antes de \"CAPÍTULO I — NATUREZA E FUNÇÕES\".",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO I — NATUREZA E FUNÇÕES`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo capítulo contém também `Art. 1º O Instituto Serzedello Corrêa...`, que é uma unidade hierárquica própria e deveria iniciar bloco separado."
+        },
+        {
+          "onde": "`Art. 7º Para o desempenho de suas funções e atividades...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 7º contém, sem corte próprio, o inciso `I - Programa de Treinamento e Qualificação - PTQ...`; cada inciso deve iniciar seu próprio bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para `Art. 7º Para o desempenho de suas funções e atividades...` (pág. 2) e termine-o imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...`; inicie um novo bloco no inciso I.\n- Inicie um bloco para `CAPÍTULO I — NATUREZA E FUNÇÕES` (pág. 1), contendo apenas o título do capítulo, e inicie outro bloco em `Art. 1º O Instituto Serzedello Corrêa...`.\n- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em `O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...` e termina em `resolve:` (pág. 1), imediatamente antes de `CAPÍTULO I — NATUREZA E FUNÇÕES`."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20055/NORMA-20055_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 50,
+    "insights_aplicados": "- Inicie um bloco próprio para `Art. 7º Para o desempenho de suas funções e atividades...` (pág. 2) e termine-o imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...`; inicie um novo bloco no inciso I.\n- Inicie um bloco para `CAPÍTULO I — NATUREZA E FUNÇÕES` (pág. 1), contendo apenas o título do capítulo, e inicie outro bloco em `Art. 1º O Instituto Serzedello Corrêa...`.\n- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em `O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...` e termina em `resolve:` (pág. 1), imediatamente antes de `CAPÍTULO I — NATUREZA E FUNÇÕES`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - Programa de Treinamento e Qualificação - PTQ...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também os incisos `II - Programa de Aperfeiçoamento e Desenvolvimento - PAD...` e `III - Programa de Competência Técnica - PCT...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`VI - administrar e zelar pela conservação...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos VI e VII do art. 6º estão fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio para `Art. 7º Para o desempenho de suas funções e atividades...` (pág. 2) e termine-o imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...`; inicie um novo bloco no inciso I.\n- Inicie um bloco para `CAPÍTULO I — NATUREZA E FUNÇÕES` (pág. 1), contendo apenas o título do capítulo, e inicie outro bloco em `Art. 1º O Instituto Serzedello Corrêa...`.\n- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em `O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...` e termina em `resolve:` (pág. 1), imediatamente antes de `CAPÍTULO I — NATUREZA E FUNÇÕES`.\n- Termine o bloco de `I - Programa de Treinamento e Qualificação - PTQ...` (pág. 2) imediatamente antes de `II - Programa de Aperfeiçoamento e Desenvolvimento - PAD...` e inicie um bloco próprio no inciso II.\n- Termine o bloco de `II - Programa de Aperfeiçoamento e Desenvolvimento - PAD...` (pág. 2) imediatamente antes de `III - Programa de Competência Técnica - PCT...` e inicie um bloco próprio no inciso III.\n- Termine o bloco de `V - administrar e gerir os recursos que lhes forem descentralizados...` (pág. 2) imediatamente antes de `VI - administrar e zelar pela conservação...`; inicie um bloco próprio no inciso VI e termine-o imediatamente antes de `VII - elaborar e revisar...`, que também deve iniciar um bloco próprio."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20055/NORMA-20055_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Inicie um bloco próprio para `Art. 7º Para o desempenho de suas funções e atividades...` (pág. 2) e termine-o imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...`; inicie um novo bloco no inciso I.\n- Inicie um bloco para `CAPÍTULO I — NATUREZA E FUNÇÕES` (pág. 1), contendo apenas o título do capítulo, e inicie outro bloco em `Art. 1º O Instituto Serzedello Corrêa...`.\n- Crie um bloco próprio, sem marcador hierárquico, para o preâmbulo que se inicia em `O TRIBUNAL DE CONTAS DA UNIÃO, no exercício da competência...` e termina em `resolve:` (pág. 1), imediatamente antes de `CAPÍTULO I — NATUREZA E FUNÇÕES`.\n- Termine o bloco de `I - Programa de Treinamento e Qualificação - PTQ...` (pág. 2) imediatamente antes de `II - Programa de Aperfeiçoamento e Desenvolvimento - PAD...` e inicie um bloco próprio no inciso II.\n- Termine o bloco de `II - Programa de Aperfeiçoamento e Desenvolvimento - PAD...` (pág. 2) imediatamente antes de `III - Programa de Competência Técnica - PCT...` e inicie um bloco próprio no inciso III.\n- Termine o bloco de `V - administrar e gerir os recursos que lhes forem descentralizados...` (pág. 2) imediatamente antes de `VI - administrar e zelar pela conservação...`; inicie um bloco próprio no inciso VI e termine-o imediatamente antes de `VII - elaborar e revisar...`, que também deve iniciar um bloco próprio.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20055/NORMA-20055_ciclo4.json"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 79,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo que abre com “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o preâmbulo e os considerandos até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:” ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 7º “Salvo manifestação contrária de autoridade competente...”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 7º contém também o inciso I, “I - informações relacionadas a assuntos de interesse exclusivo...”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 13. “O impacto da perda de integridade das informações...”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 13 contém os incisos I, II e III, iniciados por “I - baixo”, “II - médio” e “III - alto”, que deveriam ser blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...”, imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” (pág. 4) e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 13, “O impacto da perda de integridade das informações...”, antes de cada um dos incisos “I - baixo”, “II - médio” e “III - alto” (pág. 5), iniciando um bloco próprio para cada inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19646/NORMA-19646_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...”, imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” (pág. 4) e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 13, “O impacto da perda de integridade das informações...”, antes de cada um dos incisos “I - baixo”, “II - médio” e “III - alto” (pág. 5), iniciando um bloco próprio para cada inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3º, págs. 2–3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “Art. 3º Para os efeitos desta Resolução...” contém, sem blocos próprios, os incisos I a XV, de “I - informação...” até “XV - documento de domínio público...”, embora cada inciso deva iniciar bloco."
+        },
+        {
+          "onde": "Art. 11, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “Art. 11. O impacto da indisponibilidade...” contém também o inciso “I - baixo...”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV, incluindo “XIII - ciclo de vida da informação...”, “XIV - documento de natureza pública...” e “XV - documento de domínio público...”.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...”, imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” (pág. 4) e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 13, “O impacto da perda de integridade das informações...”, antes de cada um dos incisos “I - baixo”, “II - médio” e “III - alto” (pág. 5), iniciando um bloco próprio para cada inciso."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19646/NORMA-19646_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 82,
+    "insights_aplicados": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV, incluindo “XIII - ciclo de vida da informação...”, “XIV - documento de natureza pública...” e “XV - documento de domínio público...”.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...”, imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” (pág. 4) e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 13, “O impacto da perda de integridade das informações...”, antes de cada um dos incisos “I - baixo”, “II - médio” e “III - alto” (pág. 5), iniciando um bloco próprio para cada inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`XI - usuário externo...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso XI contém também o marcador e o texto do inciso XII, “XII - rótulo: identificação física ou eletrônica da classificação atribuída à informação:”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV. Em especial, encerre o bloco de “XI - usuário externo...” imediatamente antes de “XII - rótulo...” (pág. 2), iniciando um bloco próprio para o inciso XII.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...” (pág. 4), imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” e inicie ali um bloco próprio para o inciso I.\n- No Art. 13, “O impacto da perda de integridade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios para cada um dos incisos I, II e III."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19646/NORMA-19646_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 73,
+    "insights_aplicados": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV. Em especial, encerre o bloco de “XI - usuário externo...” imediatamente antes de “XII - rótulo...” (pág. 2), iniciando um bloco próprio para o inciso XII.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- Termine o bloco do Art. 7º, “Salvo manifestação contrária de autoridade competente...” (pág. 4), imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” e inicie ali um bloco próprio para o inciso I.\n- No Art. 13, “O impacto da perda de integridade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios para cada um dos incisos I, II e III.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - processos administrativos disciplinares e sindicâncias;`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V do Art. 6º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`VI - dados funcionais e pessoais cuja divulgação comprometa...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso VI do Art. 6º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`VII - outros assuntos considerados pelo gestor da informação...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso VII do Art. 6º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Parágrafo único. O Presidente, os Ministros e os Auditores podem indicar...`, págs. 4–5",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único do Art. 6º contém indevidamente o Art. 7º, seus incisos I a V e o parágrafo único do Art. 7º, que são unidades autônomas."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV. Em especial, encerre o bloco de “XI - usuário externo...” imediatamente antes de “XII - rótulo...” (pág. 2), iniciando um bloco próprio para o inciso XII.\n- No Art. 6º, após o bloco de “IV - denúncias formuladas...” (pág. 4), inicie blocos próprios para “V - processos administrativos disciplinares e sindicâncias;”, “VI - dados funcionais e pessoais cuja divulgação comprometa...” e “VII - outros assuntos considerados pelo gestor da informação...”. Em seguida, inicie outro bloco para “Parágrafo único. O Presidente, os Ministros e os Auditores podem indicar...” e termine esse bloco imediatamente antes de “Art. 7º Salvo manifestação contrária de autoridade competente...”.\n- No Art. 7º, “Salvo manifestação contrária de autoridade competente...” (pág. 4), termine o bloco do artigo imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” e inicie blocos próprios para cada inciso, de I a V. Após o inciso V, inicie um bloco próprio para “Parágrafo único. É permitida a elaboração de extratos de documentos restritos...”.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- No Art. 13, “O impacto da perda de integridade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios para cada um dos incisos I, II e III."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19646/NORMA-19646_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 83,
+    "insights_aplicados": "- Inclua em um bloco de abertura o preâmbulo da pág. 1, desde “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,” até “Considerando os estudos e os pareceres constantes do processo TC 015.158/2009-6, resolve:”.\n- No Art. 3º, “Para os efeitos desta Resolução...” (págs. 2–3), termine o bloco do artigo imediatamente antes de “I - informação...” e inicie um bloco próprio para cada inciso, de I a XV. Em especial, encerre o bloco de “XI - usuário externo...” imediatamente antes de “XII - rótulo...” (pág. 2), iniciando um bloco próprio para o inciso XII.\n- No Art. 6º, após o bloco de “IV - denúncias formuladas...” (pág. 4), inicie blocos próprios para “V - processos administrativos disciplinares e sindicâncias;”, “VI - dados funcionais e pessoais cuja divulgação comprometa...” e “VII - outros assuntos considerados pelo gestor da informação...”. Em seguida, inicie outro bloco para “Parágrafo único. O Presidente, os Ministros e os Auditores podem indicar...” e termine esse bloco imediatamente antes de “Art. 7º Salvo manifestação contrária de autoridade competente...”.\n- No Art. 7º, “Salvo manifestação contrária de autoridade competente...” (pág. 4), termine o bloco do artigo imediatamente antes de “I - informações relacionadas a assuntos de interesse exclusivo...” e inicie blocos próprios para cada inciso, de I a V. Após o inciso V, inicie um bloco próprio para “Parágrafo único. É permitida a elaboração de extratos de documentos restritos...”.\n- No Art. 11, “O impacto da indisponibilidade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie ali um bloco próprio para o inciso I.\n- No Art. 13, “O impacto da perda de integridade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios para cada um dos incisos I, II e III.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-19646/NORMA-19646_ciclo5.json"
+  }
+]

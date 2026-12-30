@@ -1,0 +1,182 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo anterior a “TÍTULO I”, págs. 1-2",
+          "tipo": "sem_bloco",
+          "descricao": "O cabeçalho da instrução normativa, a ementa, os considerandos e “RESOLVE:” ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "“§ 2º O acesso a peças processuais...”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º do Art. 5º contém também “CAPÍTULO II”, seus subtítulos, o “Art. 6º”, o “Parágrafo Único” e as alíneas a) e b)."
+        },
+        {
+          "onde": "“III - verificação da inclusão...”, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do Art. 7º contém também o inciso IV."
+        },
+        {
+          "onde": "“CAPÍTULO III”, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do Capítulo III contém também o Art. 12."
+        },
+        {
+          "onde": "“III - até que se efetive a assinatura...”, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do Art. 12 contém também os incisos IV e V."
+        },
+        {
+          "onde": "“CAPÍTULO IV”, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do Capítulo IV contém também o Art. 13 e os §§ 1º e 2º desse artigo."
+        },
+        {
+          "onde": "“Art. 18. As unidades técnicas especializadas verificarão...”, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 18 contém também os incisos I e II."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- Termine o bloco de “§ 2º O acesso a peças processuais...” (pág. 5) antes de “CAPÍTULO II” e inicie blocos próprios em “CAPÍTULO II”, “Art. 6º”, “Parágrafo Único”, “a)” e “b)” (págs. 5-6).\n- Termine o bloco de “III - verificação da inclusão...” imediatamente antes de “IV - estimativa do valor dos danos...” (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de “CAPÍTULO III” imediatamente antes de “Art. 12.” (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de “III - até que se efetive a assinatura...” imediatamente antes de “IV - em caso de não celebração...” (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de “CAPÍTULO IV” imediatamente antes de “Art. 13.” (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de “Art. 18. As unidades técnicas especializadas verificarão...” imediatamente antes de “I - podem ser aproveitados...” (pág. 10) e inicie blocos próprios nos incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 117,
+    "insights_aplicados": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- Termine o bloco de “§ 2º O acesso a peças processuais...” (pág. 5) antes de “CAPÍTULO II” e inicie blocos próprios em “CAPÍTULO II”, “Art. 6º”, “Parágrafo Único”, “a)” e “b)” (págs. 5-6).\n- Termine o bloco de “III - verificação da inclusão...” imediatamente antes de “IV - estimativa do valor dos danos...” (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de “CAPÍTULO III” imediatamente antes de “Art. 12.” (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de “III - até que se efetive a assinatura...” imediatamente antes de “IV - em caso de não celebração...” (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de “CAPÍTULO IV” imediatamente antes de “Art. 13.” (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de “Art. 18. As unidades técnicas especializadas verificarão...” imediatamente antes de “I - podem ser aproveitados...” (pág. 10) e inicie blocos próprios nos incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 1º, inciso II, págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “II - o procedimento de estimação dos danos...” contém também os incisos III e IV, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 3º, inciso III, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “III - adotar as medidas necessárias...” contém também os incisos IV e V, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 8º, § 2º, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "O § 2º iniciado por “§ 2º Quando as irregularidades e os danos apurados...” não foi incluído em nenhum bloco."
+        },
+        {
+          "onde": "CAPÍTULO VI / Art. 25, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL...” contém o marcador e o texto do “Art. 25.”, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- Termine o bloco de “§ 2º O acesso a peças processuais...” (pág. 5) antes de “CAPÍTULO II” e inicie blocos próprios em “CAPÍTULO II”, “Art. 6º”, “Parágrafo Único”, “a)” e “b)” (págs. 5-6).\n- Termine o bloco de “III - verificação da inclusão...” imediatamente antes de “IV - estimativa do valor dos danos...” (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de “CAPÍTULO III” imediatamente antes de “Art. 12.” (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de “III - até que se efetive a assinatura...” imediatamente antes de “IV - em caso de não celebração...” (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de “CAPÍTULO IV” imediatamente antes de “Art. 13.” (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de “Art. 18. As unidades técnicas especializadas verificarão...” imediatamente antes de “I - podem ser aproveitados...” (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de “II - o procedimento de estimação dos danos...” imediatamente antes de “III - a parametrização de metodologia específica...” (pág. 2) e inicie blocos próprios nos incisos III e IV, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de “III - adotar as medidas necessárias à identificação...” imediatamente antes de “IV - identificar a existência de débitos...” (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Inicie um bloco próprio em “§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...” (pág. 6).\n- Termine o bloco de “CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...” imediatamente antes de “Art. 25.” (pág. 11) e inicie um bloco próprio no artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 111,
+    "insights_aplicados": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- Termine o bloco de “§ 2º O acesso a peças processuais...” (pág. 5) antes de “CAPÍTULO II” e inicie blocos próprios em “CAPÍTULO II”, “Art. 6º”, “Parágrafo Único”, “a)” e “b)” (págs. 5-6).\n- Termine o bloco de “III - verificação da inclusão...” imediatamente antes de “IV - estimativa do valor dos danos...” (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de “CAPÍTULO III” imediatamente antes de “Art. 12.” (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de “III - até que se efetive a assinatura...” imediatamente antes de “IV - em caso de não celebração...” (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de “CAPÍTULO IV” imediatamente antes de “Art. 13.” (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de “Art. 18. As unidades técnicas especializadas verificarão...” imediatamente antes de “I - podem ser aproveitados...” (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de “II - o procedimento de estimação dos danos...” imediatamente antes de “III - a parametrização de metodologia específica...” (pág. 2) e inicie blocos próprios nos incisos III e IV, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de “III - adotar as medidas necessárias à identificação...” imediatamente antes de “IV - identificar a existência de débitos...” (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Inicie um bloco próprio em “§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...” (pág. 6).\n- Termine o bloco de “CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...” imediatamente antes de “Art. 25.” (pág. 11) e inicie um bloco próprio no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`a) quando do início das negociações...`, sob o § 1º do Art. 2º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "a alínea `a)` está fora de qualquer bloco, embora seja uma unidade hierárquica própria."
+        },
+        {
+          "onde": "`a) quando do início das negociações...`, pág. 3",
+          "tipo": "ancora",
+          "descricao": "foi devolvido um bloco não localizado para essa alínea; a âncora informada diverge do texto fonte, que termina em `um resumo dos fatos relatados;`."
+        },
+        {
+          "onde": "`IV - o procedimento destinado à manifestação do TCU...`, Art. 1º, págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também o inciso V, que se inicia por `V - o procedimento de recebimento de informações e evidências...`."
+        },
+        {
+          "onde": "`III - adotar as medidas necessárias à identificação...`, Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV e V."
+        },
+        {
+          "onde": "`Parágrafo Único: A comunicação de que trata o caput...`, Art. 6º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do parágrafo único contém as alíneas `a)` e `b)`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 13. A documentação compartilhada...`, pág. 8",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 13 contém os §§ 1º e 2º sem cortes próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- No § 1º do Art. 2º, inicie um bloco próprio em `a) quando do início das negociações...` (pág. 3), termine-o antes de `b) durante as negociações...` e use como âncora o texto efetivamente presente, que termina em `um resumo dos fatos relatados;`.\n- Termine o bloco de `IV - o procedimento destinado à manifestação do TCU...` do Art. 1º imediatamente antes de `V - o procedimento de recebimento de informações e evidências...` (pág. 3) e inicie um bloco próprio no inciso V.\n- Termine o bloco de `III - adotar as medidas necessárias à identificação...` imediatamente antes de `IV - identificar a existência de débitos...` (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de `Parágrafo Único: A comunicação de que trata o caput...` do Art. 6º (pág. 5) antes de `a) a relação dos atos ilícitos...` e inicie blocos próprios em `a)` e `b)`.\n- Termine o bloco de `Art. 13. A documentação compartilhada...` imediatamente antes de `§ 1º A unidade técnica responsável...` (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de `§ 2º O acesso a peças processuais...` (pág. 5) antes de `CAPÍTULO II` e inicie blocos próprios em `CAPÍTULO II`, `Art. 6º`, `Parágrafo Único`, `a)` e `b)` (págs. 5-6).\n- Termine o bloco de `III - verificação da inclusão...` imediatamente antes de `IV - estimativa do valor dos danos...` (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de `CAPÍTULO III` imediatamente antes de `Art. 12.` (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de `III - até que se efetive a assinatura...` imediatamente antes de `IV - em caso de não celebração...` (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de `Art. 18. As unidades técnicas especializadas verificarão...` imediatamente antes de `I - podem ser aproveitados...` (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de `II - o procedimento de estimação dos danos...` imediatamente antes de `III - a parametrização de metodologia específica...` (pág. 2) e inicie blocos próprios nos incisos III e IV, terminando cada um antes do inciso irmão seguinte.\n- Inicie um bloco próprio em `§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...` (pág. 6).\n- Termine o bloco de `CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...` imediatamente antes de `Art. 25.` (pág. 11) e inicie um bloco próprio no artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 112,
+    "insights_aplicados": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- No § 1º do Art. 2º, inicie um bloco próprio em `a) quando do início das negociações...` (pág. 3), termine-o antes de `b) durante as negociações...` e use como âncora o texto efetivamente presente, que termina em `um resumo dos fatos relatados;`.\n- Termine o bloco de `IV - o procedimento destinado à manifestação do TCU...` do Art. 1º imediatamente antes de `V - o procedimento de recebimento de informações e evidências...` (pág. 3) e inicie um bloco próprio no inciso V.\n- Termine o bloco de `III - adotar as medidas necessárias à identificação...` imediatamente antes de `IV - identificar a existência de débitos...` (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de `Parágrafo Único: A comunicação de que trata o caput...` do Art. 6º (pág. 5) antes de `a) a relação dos atos ilícitos...` e inicie blocos próprios em `a)` e `b)`.\n- Termine o bloco de `Art. 13. A documentação compartilhada...` imediatamente antes de `§ 1º A unidade técnica responsável...` (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de `§ 2º O acesso a peças processuais...` (pág. 5) antes de `CAPÍTULO II` e inicie blocos próprios em `CAPÍTULO II`, `Art. 6º`, `Parágrafo Único`, `a)` e `b)` (págs. 5-6).\n- Termine o bloco de `III - verificação da inclusão...` imediatamente antes de `IV - estimativa do valor dos danos...` (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de `CAPÍTULO III` imediatamente antes de `Art. 12.` (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de `III - até que se efetive a assinatura...` imediatamente antes de `IV - em caso de não celebração...` (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de `Art. 18. As unidades técnicas especializadas verificarão...` imediatamente antes de `I - podem ser aproveitados...` (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Termine o bloco de `II - o procedimento de estimação dos danos...` imediatamente antes de `III - a parametrização de metodologia específica...` (pág. 2) e inicie blocos próprios nos incisos III e IV, terminando cada um antes do inciso irmão seguinte.\n- Inicie um bloco próprio em `§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...` (pág. 6).\n- Termine o bloco de `CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...` imediatamente antes de `Art. 25.` (pág. 11) e inicie um bloco próprio no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 1º ... especialmente em relação aos acordos de leniência ... e aos seguintes procedimentos:`, págs. 2-3",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 1º contém sem blocos próprios os incisos I, II, III e IV; apenas o inciso V foi iniciado separadamente."
+        },
+        {
+          "onde": "`III - colaboradora: pessoa jurídica signatária de acordo de leniência;`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do Parágrafo único do Art. 1º contém também os incisos IV, V e VI."
+        },
+        {
+          "onde": "`b) trinta dias para as providências previstas nos incisos III e IV; e`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea b) do § 2º do Art. 3º contém também a alínea c) e o § 3º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- No Art. 1º, encerre o bloco do artigo imediatamente antes de `I - o procedimento de recebimento de informações compartilhadas...` (pág. 2) e crie blocos próprios para os incisos I, II, III, IV e V, encerrando cada inciso imediatamente antes do seguinte; o inciso V inicia na pág. 3.\n- No Parágrafo único do Art. 1º, encerre cada inciso imediatamente antes do inciso seguinte e crie blocos próprios para `I - acordo de leniência...`, `II - proponente...`, `III - colaboradora...`, `IV - escopo do acordo de leniência...`, `V - valores de ressarcimento...` e `VI - dano ao Erário...` (pág. 3).\n- No § 1º do Art. 2º, inicie um bloco próprio em `a) quando do início das negociações...` (pág. 3), termine-o antes de `b) durante as negociações...` e use como âncora o texto efetivamente presente, que termina em `um resumo dos fatos relatados;`.\n- No § 2º do Art. 3º, encerre o bloco de `b) trinta dias para as providências previstas nos incisos III e IV; e` imediatamente antes de `c) sessenta dias para as providências previstas no inciso V.` (pág. 4), crie um bloco próprio para a alínea c) e encerre-o antes de `§ 3º A pesquisa mencionada no inciso III...`.\n- Termine o bloco de `III - adotar as medidas necessárias à identificação...` imediatamente antes de `IV - identificar a existência de débitos...` (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de `Parágrafo Único: A comunicação de que trata o caput...` do Art. 6º (pág. 5) antes de `a) a relação dos atos ilícitos...` e inicie blocos próprios em `a)` e `b)`.\n- Termine o bloco de `Art. 13. A documentação compartilhada...` imediatamente antes de `§ 1º A unidade técnica responsável...` (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de `§ 2º O acesso a peças processuais...` (pág. 5) antes de `CAPÍTULO II` e inicie blocos próprios em `CAPÍTULO II`, `Art. 6º`, `Parágrafo Único`, `a)` e `b)` (págs. 5-6).\n- Termine o bloco de `III - verificação da inclusão...` imediatamente antes de `IV - estimativa do valor dos danos...` (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de `CAPÍTULO III` imediatamente antes de `Art. 12.` (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de `III - até que se efetive a assinatura...` imediatamente antes de `IV - em caso de não celebração...` (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de `Art. 18. As unidades técnicas especializadas verificarão...` imediatamente antes de `I - podem ser aproveitados...` (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Inicie um bloco próprio em `§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...` (pág. 6).\n- Termine o bloco de `CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...` imediatamente antes de `Art. 25.` (pág. 11) e inicie um bloco próprio no artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 111,
+    "insights_aplicados": "- Crie um bloco inicial para o texto documental anterior a “TÍTULO I” (págs. 1-2), abrangendo o cabeçalho “INSTRUÇÃO NORMATIVA - TCU Nº 95”, a ementa, os considerandos e “RESOLVE:”.\n- No Art. 1º, encerre o bloco do artigo imediatamente antes de `I - o procedimento de recebimento de informações compartilhadas...` (pág. 2) e crie blocos próprios para os incisos I, II, III, IV e V, encerrando cada inciso imediatamente antes do seguinte; o inciso V inicia na pág. 3.\n- No Parágrafo único do Art. 1º, encerre cada inciso imediatamente antes do inciso seguinte e crie blocos próprios para `I - acordo de leniência...`, `II - proponente...`, `III - colaboradora...`, `IV - escopo do acordo de leniência...`, `V - valores de ressarcimento...` e `VI - dano ao Erário...` (pág. 3).\n- No § 1º do Art. 2º, inicie um bloco próprio em `a) quando do início das negociações...` (pág. 3), termine-o antes de `b) durante as negociações...` e use como âncora o texto efetivamente presente, que termina em `um resumo dos fatos relatados;`.\n- No § 2º do Art. 3º, encerre o bloco de `b) trinta dias para as providências previstas nos incisos III e IV; e` imediatamente antes de `c) sessenta dias para as providências previstas no inciso V.` (pág. 4), crie um bloco próprio para a alínea c) e encerre-o antes de `§ 3º A pesquisa mencionada no inciso III...`.\n- Termine o bloco de `III - adotar as medidas necessárias à identificação...` imediatamente antes de `IV - identificar a existência de débitos...` (pág. 4) e inicie blocos próprios nos incisos IV e V, terminando cada um antes do inciso irmão seguinte.\n- Termine o bloco de `Parágrafo Único: A comunicação de que trata o caput...` do Art. 6º (pág. 5) antes de `a) a relação dos atos ilícitos...` e inicie blocos próprios em `a)` e `b)`.\n- Termine o bloco de `Art. 13. A documentação compartilhada...` imediatamente antes de `§ 1º A unidade técnica responsável...` (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de `§ 2º O acesso a peças processuais...` (pág. 5) antes de `CAPÍTULO II` e inicie blocos próprios em `CAPÍTULO II`, `Art. 6º`, `Parágrafo Único`, `a)` e `b)` (págs. 5-6).\n- Termine o bloco de `III - verificação da inclusão...` imediatamente antes de `IV - estimativa do valor dos danos...` (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de `CAPÍTULO III` imediatamente antes de `Art. 12.` (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de `III - até que se efetive a assinatura...` imediatamente antes de `IV - em caso de não celebração...` (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de `Art. 18. As unidades técnicas especializadas verificarão...` imediatamente antes de `I - podem ser aproveitados...` (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Inicie um bloco próprio em `§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...` (pág. 6).\n- Termine o bloco de `CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...` imediatamente antes de `Art. 25.` (pág. 11) e inicie um bloco próprio no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - o procedimento de estimação dos danos...`, Art. 1º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém também os incisos irmãos `III - a parametrização de metodologia específica...` e `IV - o procedimento destinado à manifestação do TCU...`, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`V - o procedimento de recebimento de informações e evidências...`, Art. 1º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso V contém o marcador `Parágrafo único: Para os fins desta instrução normativa, consideram-se:` e todos os seus incisos I a VI, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`IV - identificar a existência de débitos já calculados...`, Art. 3º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também o inciso irmão `V - encaminhar os autos à apreciação do Relator...`, sem corte antes dele."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1º, encerre cada bloco de inciso imediatamente antes do inciso seguinte: crie blocos próprios para `I - o procedimento de recebimento de informações compartilhadas...`, `II - o procedimento de estimação dos danos...`, `III - a parametrização de metodologia específica...`, `IV - o procedimento destinado à manifestação do TCU...` e `V - o procedimento de recebimento de informações e evidências...` (págs. 2-3). Encerre especificamente o inciso II antes de `III - a parametrização...`, o III antes de `IV - o procedimento destinado...`, o IV antes de `V - o procedimento de recebimento...` e o V antes de `Parágrafo único: Para os fins desta instrução normativa, consideram-se:`.\n- No `Parágrafo único: Para os fins desta instrução normativa, consideram-se:` do Art. 1º (pág. 3), inicie um bloco próprio no parágrafo e encerre-o antes de `I - acordo de leniência...`; crie blocos próprios para os incisos `I - acordo de leniência...`, `II - proponente...`, `III - colaboradora...`, `IV - escopo do acordo de leniência...`, `V - valores de ressarcimento...` e `VI - dano ao Erário...`, encerrando cada um imediatamente antes do seguinte.\n- No Art. 3º, encerre o bloco de `III - adotar as medidas necessárias à identificação...` imediatamente antes de `IV - identificar a existência de débitos...` (pág. 4), inicie bloco próprio no inciso IV e encerre-o imediatamente antes de `V - encaminhar os autos à apreciação do Relator...`; inicie bloco próprio no inciso V e encerre-o antes de `VI - propor ao Relator...`.\n- Crie um bloco inicial para o texto documental anterior a `TÍTULO I` (págs. 1-2), abrangendo o cabeçalho `INSTRUÇÃO NORMATIVA - TCU Nº 95`, a ementa, os considerandos e `RESOLVE:`.\n- No § 1º do Art. 2º, inicie um bloco próprio em `a) quando do início das negociações...` (pág. 3), termine-o antes de `b) durante as negociações...` e use como âncora o texto efetivamente presente, que termina em `um resumo dos fatos relatados;`.\n- No § 2º do Art. 3º, encerre o bloco de `b) trinta dias para as providências previstas nos incisos III e IV; e` imediatamente antes de `c) sessenta dias para as providências previstas no inciso V.` (pág. 4), crie um bloco próprio para a alínea c) e encerre-o antes de `§ 3º A pesquisa mencionada no inciso III...`.\n- Termine o bloco de `Parágrafo Único: A comunicação de que trata o caput...` do Art. 6º (pág. 5) antes de `a) a relação dos atos ilícitos...` e inicie blocos próprios em `a)` e `b)`.\n- Termine o bloco de `Art. 13. A documentação compartilhada...` imediatamente antes de `§ 1º A unidade técnica responsável...` (pág. 8) e inicie blocos próprios no Art. 13, no § 1º e no § 2º.\n- Termine o bloco de `§ 2º O acesso a peças processuais...` (pág. 5) antes de `CAPÍTULO II` e inicie blocos próprios em `CAPÍTULO II`, `Art. 6º`, `Parágrafo Único`, `a)` e `b)` (págs. 5-6).\n- Termine o bloco de `III - verificação da inclusão...` imediatamente antes de `IV - estimativa do valor dos danos...` (pág. 6) e inicie um bloco próprio no inciso IV.\n- Termine o bloco de `CAPÍTULO III` imediatamente antes de `Art. 12.` (pág. 7) e inicie um bloco próprio no artigo.\n- Termine o bloco de `III - até que se efetive a assinatura...` imediatamente antes de `IV - em caso de não celebração...` (pág. 8) e inicie blocos próprios nos incisos IV e V.\n- Termine o bloco de `Art. 18. As unidades técnicas especializadas verificarão...` imediatamente antes de `I - podem ser aproveitados...` (pág. 10) e inicie blocos próprios nos incisos I e II.\n- Inicie um bloco próprio em `§ 2º Quando as irregularidades e os danos apurados forem referentes a processo(s) de controle externo em andamento...` (pág. 6).\n- Termine o bloco de `CAPÍTULO VI DA SEXTA AÇÃO OPERACIONAL MECANISMOS DE COMPENSAÇÃO...` imediatamente antes de `Art. 25.` (pág. 11) e inicie um bloco próprio no artigo."
+    },
+    "arquivo_blocos": "resultados/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo5.json"
+  }
+]

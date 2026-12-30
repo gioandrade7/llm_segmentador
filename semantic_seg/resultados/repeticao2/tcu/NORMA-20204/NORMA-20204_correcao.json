@@ -1,0 +1,117 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 38,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto introdutório do documento está fora de qualquer bloco antes de “CAPÍTULO I”."
+        },
+        {
+          "onde": "inciso “I- Primeira Etapa:”, do Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém, sem blocos próprios, a alínea “a) proposta técnica...”, o item “1. planilha de preços...” e o item “2. cronograma físico-financeiro...”."
+        },
+        {
+          "onde": "alínea “d) memória justificativa dos custos unitários...”, do inciso I do Art. 5º, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas d), e) e f), bem como os incisos II, III, IV e V do Art. 5º, estão fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”"
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20204/NORMA-20204_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II- Segunda Etapa:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também as alíneas `a) contrato assinado e a comprovação...` e `b) justificativas técnicas de alterações...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 9º A fiscalização dos pré-contratos...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 9º contém também o marcador e o texto do `§ 1º Mediante solicitação da unidade responsável...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), termine o bloco do inciso “II- Segunda Etapa:” imediatamente antes de “a) contrato assinado e a comprovação de publicação...”; inicie um bloco para essa alínea e termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20204/NORMA-20204_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), termine o bloco do inciso “II- Segunda Etapa:” imediatamente antes de “a) contrato assinado e a comprovação de publicação...”; inicie um bloco para essa alínea e termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:” contém também o inciso “I- pré-contrato: acordo de vontades celebrado...”, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "II- Segunda Etapa:, Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso “II- Segunda Etapa:” contém as alíneas “a) contrato assinado...” e “b) justificativas técnicas de alterações...”, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 5º A empresa estatal deverá manter arquivados...” contém também o inciso “I- projeto básico ou estudo de viabilidade técnica...”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 2º (pág. 1), termine o bloco do artigo imediatamente antes de “I- pré-contrato: acordo de vontades celebrado...” e inicie um bloco próprio para esse inciso.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), termine o bloco do inciso “II- Segunda Etapa:” imediatamente antes de “a) contrato assinado e a comprovação de publicação...”; inicie um bloco para essa alínea, termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), termine o bloco de “Art. 5º A empresa estatal deverá manter arquivados...” imediatamente antes de “I- projeto básico ou estudo de viabilidade técnica...” e inicie um bloco próprio para esse inciso.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20204/NORMA-20204_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 2º (pág. 1), termine o bloco do artigo imediatamente antes de “I- pré-contrato: acordo de vontades celebrado...” e inicie um bloco próprio para esse inciso.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), termine o bloco do inciso “II- Segunda Etapa:” imediatamente antes de “a) contrato assinado e a comprovação de publicação...”; inicie um bloco para essa alínea, termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), termine o bloco de “Art. 5º A empresa estatal deverá manter arquivados...” imediatamente antes de “I- projeto básico ou estudo de viabilidade técnica...” e inicie um bloco próprio para esse inciso.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`b) pré-contrato assinado.`, Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea b) contém também o inciso `II- Segunda Etapa:` e as alíneas `a) contrato assinado...` e `b) justificativas técnicas...`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 2º (pág. 1), termine o bloco do artigo imediatamente antes de “I- pré-contrato: acordo de vontades celebrado...” e inicie um bloco próprio para esse inciso.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), mantenha a alínea “b) pré-contrato assinado.” em bloco próprio e termine esse bloco imediatamente antes de “II- Segunda Etapa:”. Inicie um bloco próprio para o inciso “II- Segunda Etapa:”, termine-o imediatamente antes de “a) contrato assinado e a comprovação de publicação...”, inicie um bloco para essa alínea e termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), termine o bloco de “Art. 5º A empresa estatal deverá manter arquivados...” imediatamente antes de “I- projeto básico ou estudo de viabilidade técnica...” e inicie um bloco próprio para esse inciso.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20204/NORMA-20204_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 47,
+    "insights_aplicados": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 2º (pág. 1), termine o bloco do artigo imediatamente antes de “I- pré-contrato: acordo de vontades celebrado...” e inicie um bloco próprio para esse inciso.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), mantenha a alínea “b) pré-contrato assinado.” em bloco próprio e termine esse bloco imediatamente antes de “II- Segunda Etapa:”. Inicie um bloco próprio para o inciso “II- Segunda Etapa:”, termine-o imediatamente antes de “a) contrato assinado e a comprovação de publicação...”, inicie um bloco para essa alínea e termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco para a alínea b).\n- No Art. 5º (pág. 2), termine o bloco de “Art. 5º A empresa estatal deverá manter arquivados...” imediatamente antes de “I- projeto básico ou estudo de viabilidade técnica...” e inicie um bloco próprio para esse inciso.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso “II- Segunda Etapa:”, Art. 4º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso “II- Segunda Etapa:” contém também as alíneas “a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;” e “b) justificativas técnicas de alterações no escopo e no preço...”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco introdutório autônomo para o preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no exercício de sua competência... resolve:” (pág. 1), antes de iniciar o bloco de “CAPÍTULO I”.\n- No Art. 2º (pág. 1), termine o bloco do artigo imediatamente antes de “I- pré-contrato: acordo de vontades celebrado...” e inicie um bloco próprio para esse inciso.\n- No Art. 4º (pág. 1), termine o bloco do inciso “I- Primeira Etapa:” imediatamente antes da alínea “a) proposta técnica da empresa escolhida...”; inicie um bloco para essa alínea, termine-o antes de “1. planilha de preços do contrato...” e inicie blocos próprios para os itens 1 e 2.\n- No Art. 4º (pág. 1), termine o bloco da alínea “b) pré-contrato assinado.” imediatamente antes de “II- Segunda Etapa:” e inicie um bloco próprio para esse inciso. Termine o bloco de “II- Segunda Etapa:” imediatamente antes de “a) contrato assinado e a comprovação de publicação...”, inicie um bloco próprio para essa alínea e termine-o imediatamente antes de “b) justificativas técnicas de alterações...”, iniciando outro bloco próprio para a alínea b).\n- No Art. 5º (pág. 2), termine o bloco de “Art. 5º A empresa estatal deverá manter arquivados...” imediatamente antes de “I- projeto básico ou estudo de viabilidade técnica...” e inicie um bloco próprio para esse inciso.\n- No Art. 5º (pág. 2), inicie blocos próprios em cada uma das alíneas “d) memória justificativa dos custos unitários...”, “e) composição do BDI...” e “f) cronograma físico-financeiro...”, e em cada um dos incisos “II- justificativa técnica...”, “III- BDI e taxa de encargos sociais...”, “IV- comprovação da regularidade fiscal...” e “V- pareceres técnicos e jurídicos.”\n- No Art. 9º (pág. 3), termine o bloco do artigo imediatamente antes de “§ 1º Mediante solicitação da unidade responsável...” e inicie um bloco próprio para esse parágrafo."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-20204/NORMA-20204_ciclo5.json"
+  }
+]

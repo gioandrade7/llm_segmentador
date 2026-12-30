@@ -1,0 +1,121 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 41,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - fraude`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso III do Art. 2º contém também os incisos IV, V, VI e VII, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "`IV - atuação em conformidade com normas éticas`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos V e VI do Art. 4º estão fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 5º A integridade no TCU orienta-se`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém os incisos I a VIII, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "`CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Capítulo V contém o Art. 8º e, dentro dele, os incisos I a IV e os §§ 1º e 2º, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`III - tratar de forma sistêmica assuntos relacionados com a integridade do TCU`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso III do Art. 9º contém também os incisos IV, V, VI, VII, VIII e IX."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º, termine o bloco de `III - fraude: ato intencional...` imediatamente antes de `IV - corrupção` (pág. 1) e inicie blocos próprios para cada um dos incisos IV, V, VI e VII.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2), sem manter esses incisos no bloco do artigo.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a IX.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-24582/NORMA-24582_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 61,
+    "insights_aplicados": "- No Art. 2º, termine o bloco de `III - fraude: ato intencional...` imediatamente antes de `IV - corrupção` (pág. 1) e inicie blocos próprios para cada um dos incisos IV, V, VI e VII.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2), sem manter esses incisos no bloco do artigo.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a IX.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º Para os efeitos desta Resolução, entende-se por:` e `I - integridade...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso `II - programa de integridade: conjunto de ações organizacionais...` ficou sem bloco próprio."
+        },
+        {
+          "onde": "`Art. 3º São objetivos da política de integridade:` e `I - definir os princípios...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `II - estabelecer modelo de integridade organizacional...` até `V - alinhar as unidades envolvidas...` ficaram sem blocos próprios."
+        },
+        {
+          "onde": "`VI - apropriar as informações geradas pelo sistema de integridade...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também os incisos `VII - estabelecer mecanismos de monitoramento...` e `VIII - detectar e tratar os riscos de integridade.`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `I - integridade: adesão e alinhamento...` imediatamente antes de `II - programa de integridade...` (pág. 1), e mantenha blocos separados de `III - fraude...` até `VII - alta administração...`.\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a IX.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-24582/NORMA-24582_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `I - integridade: adesão e alinhamento...` imediatamente antes de `II - programa de integridade...` (pág. 1), e mantenha blocos separados de `III - fraude...` até `VII - alta administração...`.\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a IX.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - risco de integridade: vulnerabilidade que possa favorecer...`, Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso V contém também os incisos `VI - partes interessadas...` e `VII - alta administração...`, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`VIII - avaliar periodicamente a suficiência dos canais específicos...`, Art. 9º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VIII contém também o inciso `IX - estimular ações preventivas relativas a conflitos de interesses...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `V - risco de integridade: vulnerabilidade que possa favorecer...` imediatamente antes de `VI - partes interessadas...` e termine o bloco de `VI - partes interessadas...` imediatamente antes de `VII - alta administração...` (pág. 1).\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a X; em especial, termine o bloco de `VIII - avaliar periodicamente a suficiência dos canais específicos...` imediatamente antes de `IX - estimular ações preventivas relativas a conflitos de interesses...`.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-24582/NORMA-24582_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 64,
+    "insights_aplicados": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `V - risco de integridade: vulnerabilidade que possa favorecer...` imediatamente antes de `VI - partes interessadas...` e termine o bloco de `VI - partes interessadas...` imediatamente antes de `VII - alta administração...` (pág. 1).\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie também blocos próprios em cada inciso I a IV e nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a X; em especial, termine o bloco de `VIII - avaliar periodicamente a suficiência dos canais específicos...` imediatamente antes de `IX - estimular ações preventivas relativas a conflitos de interesses...`.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 8º, incisos I a IV, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `I - Comissão de Ética do TCU (CET);`, `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)...` ficaram sem bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `V - risco de integridade: vulnerabilidade que possa favorecer...` imediatamente antes de `VI - partes interessadas...` e termine o bloco de `VI - partes interessadas...` imediatamente antes de `VII - alta administração...` (pág. 1).\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie blocos próprios em `I - Comissão de Ética do TCU (CET);`, `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)...`, e também nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a X; em especial, termine o bloco de `VIII - avaliar periodicamente a suficiência dos canais específicos...` imediatamente antes de `IX - estimular ações preventivas relativas a conflitos de interesses...`.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-24582/NORMA-24582_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "- No Art. 2º, inicie blocos próprios para todos os incisos I a VII: em especial, termine o bloco de `V - risco de integridade: vulnerabilidade que possa favorecer...` imediatamente antes de `VI - partes interessadas...` e termine o bloco de `VI - partes interessadas...` imediatamente antes de `VII - alta administração...` (pág. 1).\n- No Art. 3º, inicie um bloco próprio para cada inciso I a V, começando em `I - definir os princípios e diretrizes...` (pág. 2); termine cada inciso imediatamente antes do inciso seguinte, inclusive entre `I` e `II - estabelecer modelo de integridade organizacional...`.\n- No Art. 5º, inicie um bloco próprio para cada inciso I a VIII, começando em `I - definir formalmente as competências...` (pág. 2); em especial, termine o bloco de `VI - apropriar as informações geradas pelo sistema de integridade...` antes de `VII - estabelecer mecanismos de monitoramento...` e inicie outro bloco em `VIII - detectar e tratar os riscos de integridade.`.\n- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), termine o bloco do capítulo antes de `Art. 8º As ações destinadas...`; no Art. 8º, inicie blocos próprios em `I - Comissão de Ética do TCU (CET);`, `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)...`, e também nos marcadores `§ 1º` e `§ 2º`.\n- No Art. 9º, termine o bloco de `III - tratar de forma sistêmica...` antes de `IV - realizar gestão dos riscos de integridade` (pág. 3) e inicie blocos próprios para cada inciso IV a X; em especial, termine o bloco de `VIII - avaliar periodicamente a suficiência dos canais específicos...` imediatamente antes de `IX - estimular ações preventivas relativas a conflitos de interesses...`.\n- No Art. 4º, inicie blocos próprios em `V - disponibilização tempestiva...` e `VI - observância de requisitos...` (pág. 2), para que esses incisos não fiquem sem bloco.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-24582/NORMA-24582_ciclo5.json"
+  }
+]

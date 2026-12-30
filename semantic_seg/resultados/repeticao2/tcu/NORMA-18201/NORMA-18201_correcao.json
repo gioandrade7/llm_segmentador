@@ -1,0 +1,133 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 107,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo que abre com `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "todo o preâmbulo, incluindo os considerandos e `resolve:`, ficou fora de qualquer bloco antes de `CAPÍTULO I`."
+        },
+        {
+          "onde": "`VII - classificação da informação:`, após `VI - custodiante:`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos VII a XI do art. 3º ficaram sem bloco."
+        },
+        {
+          "onde": "`I - quando a informação for armazenada...`, após o art. 5º, págs. 2-3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos I a IV do art. 5º ficaram sem bloco."
+        },
+        {
+          "onde": "`Parágrafo único. É facultado aplicar provisoriamente...`, art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do parágrafo único do art. 5º contém, sem cortes próprios, os incisos I e II."
+        },
+        {
+          "onde": "`II - secreta: quinze anos;`, após `I - reservada: cinco anos;`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos II e III do § 2º do art. 9º ficaram sem bloco."
+        },
+        {
+          "onde": "`I - devem ter o seu acesso restrito...`, § 1º do art. 10, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I do § 1º do art. 10 contém, sem cortes próprios, os incisos II e III."
+        },
+        {
+          "onde": "`III - ao cumprimento de ordem judicial;`, § 2º do art. 10, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III do § 2º do art. 10 ficou sem bloco."
+        },
+        {
+          "onde": "`IV - que envolvam segredo de justiça; ou`, art. 11, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos IV e V do art. 11 ficaram sem bloco."
+        },
+        {
+          "onde": "`Art. 12. A classificação da informação é de competência:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 12 contém, sem cortes próprios, os incisos I, II e III."
+        },
+        {
+          "onde": "`II - grau de sigilo, de acordo com o art. 9º...`, art. 14, págs. 5-6",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos II, III e IV do art. 14 ficaram sem bloco."
+        },
+        {
+          "onde": "`Art. 21. Até a implementação dos ajustes necessários...`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 21 contém, sem cortes próprios, os incisos I e II."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;` e `IV - fundamento da classificação;`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 118,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;` e `IV - fundamento da classificação;`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 9º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `Art. 9º São consideradas imprescindíveis...` contém, sem blocos próprios, os incisos I a V, de `I - pôr em risco a defesa...` até `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`."
+        },
+        {
+          "onde": "§ 6º do art. 9º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 6º contém também os incisos I e II, iniciados por `I - a gravidade do risco...` e `II - o prazo máximo de restrição...`, sem cortes próprios."
+        },
+        {
+          "onde": "Após o inciso I do art. 12, págs. 5-6",
+          "tipo": "sem_bloco",
+          "descricao": "O texto dos incisos II e III do art. 12, do parágrafo único do art. 12, do CAPÍTULO IV, do art. 13, do art. 14 e de seu inciso I está fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 14, págs. 5-6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `IV - fundamento da classificação;` contém ainda os incisos V e VI do art. 14, iniciados por `V - indicação do prazo...` e `VI - identificação do responsável pela classificação.`, sem blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No art. 9º (pág. 3), termine o bloco introdutório antes de `I - pôr em risco a defesa e a soberania nacionais...` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, até `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 6º do art. 9º (pág. 4), termine o bloco do parágrafo antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado;` e inicie blocos próprios para os incisos I e II.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III; em seguida, inicie também um bloco próprio para `Parágrafo único. Após manifestação sobre classificação da informação...`.\n- Na pág. 5, inicie blocos próprios para `CAPÍTULO IV`, para `Art. 13. Compete às autoridades...`, para `Art. 14. A classificação da informação sigilosa...` e para `I - hipótese de sigilo, de acordo com o § 3º do art. 8º desta resolução;`.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;`, `IV - fundamento da classificação;`, `V - indicação do prazo e do termo final de restrição de acesso...` e `VI - identificação do responsável pela classificação.`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 131,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No art. 9º (pág. 3), termine o bloco introdutório antes de `I - pôr em risco a defesa e a soberania nacionais...` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, até `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 6º do art. 9º (pág. 4), termine o bloco do parágrafo antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado;` e inicie blocos próprios para os incisos I e II.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III; em seguida, inicie também um bloco próprio para `Parágrafo único. Após manifestação sobre classificação da informação...`.\n- Na pág. 5, inicie blocos próprios para `CAPÍTULO IV`, para `Art. 13. Compete às autoridades...`, para `Art. 14. A classificação da informação sigilosa...` e para `I - hipótese de sigilo, de acordo com o § 3º do art. 8º desta resolução;`.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;`, `IV - fundamento da classificação;`, `V - indicação do prazo e do termo final de restrição de acesso...` e `VI - identificação do responsável pela classificação.`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 3º do art. 8º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `§ 3º São consideradas sigilosas as informações:` contém, sem blocos próprios, os incisos `I - imprescindíveis à segurança da sociedade ou do Estado;`, `II - pessoais relativas à intimidade, vida privada, honra e imagem da pessoa; ou` e `III - protegidas por sigilo estabelecido em legislação específica.`"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No § 3º do art. 8º (pág. 3), termine o bloco do parágrafo antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` e inicie blocos próprios para os incisos I, II e III.\n- No art. 9º (pág. 3), termine o bloco introdutório antes de `I - pôr em risco a defesa e a soberania nacionais...` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, até `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 6º do art. 9º (pág. 4), termine o bloco do parágrafo antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado;` e inicie blocos próprios para os incisos I e II.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III; em seguida, inicie também um bloco próprio para `Parágrafo único. Após manifestação sobre classificação da informação...`.\n- Na pág. 5, inicie blocos próprios para `CAPÍTULO IV`, para `Art. 13. Compete às autoridades...`, para `Art. 14. A classificação da informação sigilosa...` e para `I - hipótese de sigilo, de acordo com o § 3º do art. 8º desta resolução;`.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;`, `IV - fundamento da classificação;`, `V - indicação do prazo e do termo final de restrição de acesso...` e `VI - identificação do responsável pela classificação.`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II."
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "- Crie um bloco para o preâmbulo da pág. 1, iniciado por `O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,` e encerrado antes de `CAPÍTULO I`.\n- No art. 3º (pág. 2), inicie blocos próprios para cada um dos incisos `VII - classificação da informação:`, `VIII - tratamento da informação:`, `IX - grupo de acesso implícito:`, `X - grupo de acesso explícito:` e `XI - documento eletrônico:`.\n- No art. 5º (págs. 2-3), inicie blocos próprios para os incisos I a IV, de `I - quando a informação for armazenada...` até `IV- quando da publicação das informações...`.\n- No parágrafo único do art. 5º (pág. 3), termine o bloco introdutório antes de `I - documentos não classificados pela origem...` e inicie blocos próprios para os incisos I e II.\n- No § 3º do art. 8º (pág. 3), termine o bloco do parágrafo antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` e inicie blocos próprios para os incisos I, II e III.\n- No art. 9º (pág. 3), termine o bloco introdutório antes de `I - pôr em risco a defesa e a soberania nacionais...` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, até `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`.\n- No § 2º do art. 9º (pág. 4), inicie blocos próprios para `II - secreta: quinze anos;` e `III - ultrassecreta: vinte e cinco anos; e`.\n- No § 6º do art. 9º (pág. 4), termine o bloco do parágrafo antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado;` e inicie blocos próprios para os incisos I e II.\n- No § 1º do art. 10 (pág. 4), termine o bloco de `I - devem ter o seu acesso restrito...` antes de `II - podem ter autorizada sua divulgação...` e inicie também um bloco próprio em `III - devem ter restrição de acesso...`.\n- No § 2º do art. 10 (pág. 5), inicie um bloco próprio em `III - ao cumprimento de ordem judicial;`.\n- No art. 11 (pág. 5), inicie blocos próprios para `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU...`.\n- No art. 12 (pág. 5), termine o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie blocos próprios para cada um dos incisos I, II e III; em seguida, inicie também um bloco próprio para `Parágrafo único. Após manifestação sobre classificação da informação...`.\n- Na pág. 5, inicie blocos próprios para `CAPÍTULO IV`, para `Art. 13. Compete às autoridades...`, para `Art. 14. A classificação da informação sigilosa...` e para `I - hipótese de sigilo, de acordo com o § 3º do art. 8º desta resolução;`.\n- No art. 14 (págs. 5-6), inicie blocos próprios para `II - grau de sigilo...`, `III - assunto sobre o qual versa a informação;`, `IV - fundamento da classificação;`, `V - indicação do prazo e do termo final de restrição de acesso...` e `VI - identificação do responsável pela classificação.`.\n- No art. 21 (pág. 7), termine o bloco do artigo antes de `I - sigilosas:` e inicie blocos próprios para os incisos I e II.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo4.json"
+  }
+]

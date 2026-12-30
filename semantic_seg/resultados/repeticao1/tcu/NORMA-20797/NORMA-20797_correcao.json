@@ -1,0 +1,117 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 69,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "preâmbulo antes de \"considerando o dever de preservar o sigilo...\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O texto \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso X de \"Art. 2º\", pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por \"X - unidade gestora do acesso a base de dados\" contém também os incisos XI e XII, que são unidades irmãs e deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "incisos IV e V do § 2º de \"Art. 4º\", pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos \"IV - decisão judicial;\" e \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" ficaram fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º de \"Art. 4º\", inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20797/NORMA-20797_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º de \"Art. 4º\", inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 2º do Art. 4º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º contém, sem cortes próprios, os incisos I - \"manifestação anterior...\" e II - \"acordo de cooperação...\"."
+        },
+        {
+          "onde": "I do caput do Art. 5º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em I - \"solicitação da unidade interessada...\" contém também os incisos II - \"manifestação da unidade gestora...\" e III - \"autorização do relator...\"."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; depois, termine o bloco do inciso I imediatamente antes de \"II - acordo de cooperação ou instrumento congênere\" (pág. 3).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º do Art. 4º, inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\"; depois, termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20797/NORMA-20797_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 69,
+    "insights_aplicados": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; depois, termine o bloco do inciso I imediatamente antes de \"II - acordo de cooperação ou instrumento congênere\" (pág. 3).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º do Art. 4º, inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\"; depois, termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso V do Art. 2º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"V - controles administrativos\" contém também os incisos VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável e X - unidade gestora do acesso a base de dados, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- No Art. 2º, termine o bloco do inciso \"V - controles administrativos\" imediatamente antes de \"VI - informação\" e inicie blocos próprios em cada um dos incisos VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável e X - unidade gestora do acesso a base de dados (pág. 2).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; depois, termine o bloco do inciso I imediatamente antes de \"II - acordo de cooperação ou instrumento congênere\" (pág. 3).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º do Art. 4º, inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\"; depois, termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20797/NORMA-20797_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- No Art. 2º, termine o bloco do inciso \"V - controles administrativos\" imediatamente antes de \"VI - informação\" e inicie blocos próprios em cada um dos incisos VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável e X - unidade gestora do acesso a base de dados (pág. 2).\n- Termine o bloco do inciso \"X - unidade gestora do acesso a base de dados\" imediatamente antes de \"XI - unidade interessada\" e inicie blocos próprios em \"XI - unidade interessada\" e \"XII - unidade responsável por base de dados\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; depois, termine o bloco do inciso I imediatamente antes de \"II - acordo de cooperação ou instrumento congênere\" (pág. 3).\n- Após o inciso \"III - norma legal ou regulamentar;\" do § 2º do Art. 4º, inicie blocos próprios em \"IV - decisão judicial;\" e em \"V - decisão fundamentada do relator, do Presidente ou do Tribunal\" (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\"; depois, termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso VII do Art. 2º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"VII - informação sigilosa\" contém também o inciso autônomo \"VIII - interessado externo\"."
+        },
+        {
+          "onde": "§ 3º do Art. 5º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em \"§ 3º O acesso a base de dados classificada\" contém também os parágrafos autônomos § 4º, § 5º, § 6º, § 7º e § 8º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- No Art. 2º, termine o bloco de cada inciso imediatamente antes do inciso romano seguinte e crie blocos próprios para VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável, X - unidade gestora do acesso a base de dados, XI - unidade interessada e XII - unidade responsável por base de dados; em especial, termine o bloco de \"VII - informação sigilosa\" imediatamente antes de \"VIII - interessado externo\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; termine o bloco de cada inciso imediatamente antes do inciso seguinte e crie blocos próprios para os incisos I, II - acordo de cooperação ou instrumento congênere, III - norma legal ou regulamentar, IV - decisão judicial e V - decisão fundamentada do relator, do Presidente ou do Tribunal (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\" e termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4).\n- No Art. 5º, termine o bloco de \"§ 3º O acesso a base de dados classificada\" imediatamente antes de \"§ 4º Em trabalhos realizados por mais de uma unidade técnica\" e crie blocos próprios para cada um dos §§ 4º, 5º, 6º, 7º e 8º (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20797/NORMA-20797_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 71,
+    "insights_aplicados": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- No Art. 2º, termine o bloco de cada inciso imediatamente antes do inciso romano seguinte e crie blocos próprios para VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável, X - unidade gestora do acesso a base de dados, XI - unidade interessada e XII - unidade responsável por base de dados; em especial, termine o bloco de \"VII - informação sigilosa\" imediatamente antes de \"VIII - interessado externo\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; termine o bloco de cada inciso imediatamente antes do inciso seguinte e crie blocos próprios para os incisos I, II - acordo de cooperação ou instrumento congênere, III - norma legal ou regulamentar, IV - decisão judicial e V - decisão fundamentada do relator, do Presidente ou do Tribunal (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\" e termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4).\n- No Art. 5º, termine o bloco de \"§ 3º O acesso a base de dados classificada\" imediatamente antes de \"§ 4º Em trabalhos realizados por mais de uma unidade técnica\" e crie blocos próprios para cada um dos §§ 4º, 5º, 6º, 7º e 8º (pág. 4).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Considerando \"a necessidade de aprimorar procedimentos...\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do último Considerando contém também o início da unidade \"Art. 1º O armazenamento, a concessão de acesso e o compartilhamento...\"."
+        },
+        {
+          "onde": "Art. 1º, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "a continuação do texto do Art. 1º, iniciada em \"acesso nos graus de confidencialidade...\", ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Crie um bloco próprio para o preâmbulo \"O PRESIDENTE DO TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares,\" antes do primeiro Considerando (pág. 1).\n- Termine o bloco do Considerando \"considerando a necessidade de aprimorar procedimentos para o uso de bases de dados...\" imediatamente antes de \"Art. 1º O armazenamento, a concessão de acesso e o compartilhamento...\" (pág. 1) e inicie ali um bloco próprio para o Art. 1º, incluindo todo o seu texto até antes de \"§ 1º\".\n- No Art. 2º, termine o bloco de cada inciso imediatamente antes do inciso romano seguinte e crie blocos próprios para VI - informação, VII - informação sigilosa, VIII - interessado externo, IX - item não digitalizável, X - unidade gestora do acesso a base de dados, XI - unidade interessada e XII - unidade responsável por base de dados; em especial, termine o bloco de \"VII - informação sigilosa\" imediatamente antes de \"VIII - interessado externo\" (pág. 2).\n- No § 2º do Art. 4º, termine o bloco introdutório imediatamente antes de \"I - manifestação anterior, no mesmo processo\"; termine o bloco de cada inciso imediatamente antes do inciso seguinte e crie blocos próprios para os incisos I, II - acordo de cooperação ou instrumento congênere, III - norma legal ou regulamentar, IV - decisão judicial e V - decisão fundamentada do relator, do Presidente ou do Tribunal (pág. 3).\n- No Art. 5º, termine o bloco de \"I - solicitação da unidade interessada\" imediatamente antes de \"II - manifestação da unidade gestora do acesso a base de dados custodiada\" e termine o bloco do inciso II imediatamente antes de \"III - autorização do relator\" (pág. 4).\n- No Art. 5º, termine o bloco de \"§ 3º O acesso a base de dados classificada\" imediatamente antes de \"§ 4º Em trabalhos realizados por mais de uma unidade técnica\" e crie blocos próprios para cada um dos §§ 4º, 5º, 6º, 7º e 8º (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/repeticao1/tcu/NORMA-20797/NORMA-20797_ciclo5.json"
+  }
+]
