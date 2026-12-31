@@ -1,0 +1,151 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 116,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - colaboradora: pessoa jurídica signatária de acordo de leniência;`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também os incisos IV, V e VI do Parágrafo único do Art. 1º, sem cortes próprios."
+        },
+        {
+          "onde": "`II - avaliação sobre a necessidade de complementação de informações e documentos`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II do Art. 7º contém também os incisos III, IV e V, que são unidades autônomas."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 115,
+    "insights_aplicados": "- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º As informações e elementos enviados ao TCU...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 3º contém, sem blocos próprios, os incisos `I - instaurar processo de controle externo...` até `VI - propor ao Relator...`, embora cada inciso seja marcador de unidade."
+        },
+        {
+          "onde": "`TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, pág. 12",
+          "tipo": "englobante",
+          "descricao": "O bloco do TÍTULO III contém também o marcador e o texto do `Art. 28. O disposto na presente instrução normativa...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos `I - instaurar processo de controle externo`, `II - preservar a cadeia de custódia`, `III - adotar as medidas necessárias à identificação`, `IV - identificar a existência de débitos`, `V - encaminhar os autos à apreciação do Relator` e `VI - propor ao Relator`.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos `I - instaurar processo de controle externo`, `II - preservar a cadeia de custódia`, `III - adotar as medidas necessárias à identificação`, `IV - identificar a existência de débitos`, `V - encaminhar os autos à apreciação do Relator` e `VI - propor ao Relator`.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 1º ... especialmente em relação aos acordos de leniência ... e aos seguintes procedimentos:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 1º contém, sem cortes próprios, os incisos `I - o procedimento de recebimento...`, `II - o procedimento de estimação...`, `III - a parametrização...` e `IV - o procedimento destinado à manifestação...`."
+        },
+        {
+          "onde": "`II - relação de processos existentes no TCU, fornecida pela proponente do acordo.`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso II do Art. 2º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`§ 2º Ficam estabelecidos os seguintes prazos máximos...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `b) trinta dias...` e `c) sessenta dias...` do § 2º do Art. 3º ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`Parágrafo Único: A comunicação de que trata o caput deverá vir acompanhada de documentação contendo:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único do Art. 6º contém as alíneas `a) a relação dos atos ilícitos...` e `b) os valores de ressarcimento negociados...`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`I - exame preliminar a respeito da suficiência das informações...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I do Art. 7º contém também o inciso `II - avaliação sobre a necessidade de complementação...`."
+        },
+        {
+          "onde": "`Art. 18. As unidades técnicas especializadas verificarão... se as informações e documentos encaminhados pela CGU/AGU:`, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 18 contém o inciso `I - podem ser aproveitados em processos de controle externo...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`CAPÍTULO V DA QUINTA AÇÃO OPERACIONAL ... Art. 24. Após a celebração do acordo...`, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do CAPÍTULO V contém o Art. 24, sem corte antes do marcador do artigo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1º, encerre o bloco introdutório antes de `I - o procedimento de recebimento de informações compartilhadas pela CGU/AGU` (pág. 2) e inicie blocos próprios em cada um dos incisos I, II, III e IV; mantenha o corte próprio já existente antes do inciso V (pág. 3).\n- No Art. 2º, inicie um bloco próprio em `II - relação de processos existentes no TCU, fornecida pela proponente do acordo.` (pág. 3).\n- No § 2º do Art. 3º, inicie blocos próprios em `b) trinta dias para as providências previstas nos incisos III e IV;` e `c) sessenta dias para as providências previstas no inciso V.` (pág. 4).\n- No Parágrafo Único do Art. 6º, encerre o bloco do parágrafo antes de `a) a relação dos atos ilícitos integrantes do escopo do acordo` (pág. 5) e inicie blocos próprios nas alíneas a) e `b) os valores de ressarcimento negociados e de sanções imputadas`.\n- No Art. 7º, encerre o bloco do inciso `I - exame preliminar a respeito da suficiência das informações` antes de `II - avaliação sobre a necessidade de complementação de informações e documentos` (pág. 6) e inicie um bloco próprio no inciso II.\n- No Art. 18, encerre o bloco introdutório antes de `I - podem ser aproveitados em processos de controle externo em andamento` (pág. 10) e inicie um bloco próprio nesse inciso.\n- No `CAPÍTULO V DA QUINTA AÇÃO OPERACIONAL`, encerre o bloco do capítulo antes de `Art. 24. Após a celebração do acordo de leniência` (pág. 11) e inicie um bloco próprio no artigo.\n- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 117,
+    "insights_aplicados": "- No Art. 1º, encerre o bloco introdutório antes de `I - o procedimento de recebimento de informações compartilhadas pela CGU/AGU` (pág. 2) e inicie blocos próprios em cada um dos incisos I, II, III e IV; mantenha o corte próprio já existente antes do inciso V (pág. 3).\n- No Art. 2º, inicie um bloco próprio em `II - relação de processos existentes no TCU, fornecida pela proponente do acordo.` (pág. 3).\n- No § 2º do Art. 3º, inicie blocos próprios em `b) trinta dias para as providências previstas nos incisos III e IV;` e `c) sessenta dias para as providências previstas no inciso V.` (pág. 4).\n- No Parágrafo Único do Art. 6º, encerre o bloco do parágrafo antes de `a) a relação dos atos ilícitos integrantes do escopo do acordo` (pág. 5) e inicie blocos próprios nas alíneas a) e `b) os valores de ressarcimento negociados e de sanções imputadas`.\n- No Art. 7º, encerre o bloco do inciso `I - exame preliminar a respeito da suficiência das informações` antes de `II - avaliação sobre a necessidade de complementação de informações e documentos` (pág. 6) e inicie um bloco próprio no inciso II.\n- No Art. 18, encerre o bloco introdutório antes de `I - podem ser aproveitados em processos de controle externo em andamento` (pág. 10) e inicie um bloco próprio nesse inciso.\n- No `CAPÍTULO V DA QUINTA AÇÃO OPERACIONAL`, encerre o bloco do capítulo antes de `Art. 24. Após a celebração do acordo de leniência` (pág. 11) e inicie um bloco próprio no artigo.\n- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - o procedimento de estimação dos danos decorrentes de fatos revelados na negociação de acordos de leniência...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II do Art. 1º está marcado como texto sem bloco."
+        },
+        {
+          "onde": "`IV - escopo do acordo de leniência...`, seguido de `V - valores de ressarcimento...` e `VI - dano ao Erário...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso IV do parágrafo único do Art. 1º contém também os incisos V e VI, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`IV - identificar a existência de débitos...`, `V - encaminhar os autos...` e `VI - propor ao Relator...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos IV, V e VI do Art. 3º estão marcados como texto sem bloco."
+        },
+        {
+          "onde": "`§ 2º No caso do inciso I, o Tribunal efetuará o acompanhamento do pagamento das parcelas do dano...`, pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "o § 2º do Art. 15 está marcado como texto sem bloco."
+        },
+        {
+          "onde": "`II - o procedimento de estimação dos danos decorrentes de fatos revelados na negociação de acordos...`, págs. 2–2",
+          "tipo": "ancora",
+          "descricao": "o segmentador devolveu um bloco para esse inciso, mas sua âncora não foi localizada no texto marcado."
+        },
+        {
+          "onde": "`§ 2º No caso do inciso I, o Tribunal efetuará o acompanhamento do pagamento das parcelas do dano...`, págs. 9–9",
+          "tipo": "ancora",
+          "descricao": "o segmentador devolveu um bloco para esse parágrafo, mas sua âncora não foi localizada no texto marcado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 1º, encerre o bloco introdutório antes de `I - o procedimento de recebimento de informações compartilhadas pela CGU/AGU` (pág. 2) e inicie blocos próprios em cada um dos incisos I, II, III e IV; mantenha o corte próprio já existente antes do inciso V (pág. 3).\n- No Art. 2º, inicie um bloco próprio em `II - relação de processos existentes no TCU, fornecida pela proponente do acordo.` (pág. 3).\n- No § 2º do Art. 3º, inicie blocos próprios em `b) trinta dias para as providências previstas nos incisos III e IV;` e `c) sessenta dias para as providências previstas no inciso V.` (pág. 4).\n- No Parágrafo Único do Art. 6º, encerre o bloco do parágrafo antes de `a) a relação dos atos ilícitos integrantes do escopo do acordo` (pág. 5) e inicie blocos próprios nas alíneas a) e `b) os valores de ressarcimento negociados e de sanções imputadas`.\n- No Art. 7º, encerre o bloco do inciso `I - exame preliminar a respeito da suficiência das informações` antes de `II - avaliação sobre a necessidade de complementação de informações e documentos` (pág. 6) e inicie um bloco próprio no inciso II.\n- No Art. 18, encerre o bloco introdutório antes de `I - podem ser aproveitados em processos de controle externo em andamento` (pág. 10) e inicie um bloco próprio nesse inciso.\n- No `CAPÍTULO V DA QUINTA AÇÃO OPERACIONAL`, encerre o bloco do capítulo antes de `Art. 24. Após a celebração do acordo de leniência` (pág. 11) e inicie um bloco próprio no artigo.\n- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`.\n- No Art. 15, encerre o bloco do `§ 1º O Tribunal não aplicará medida sancionadora...` antes de `§ 2º No caso do inciso I, o Tribunal efetuará o acompanhamento do pagamento das parcelas do dano` (pág. 9) e inicie um bloco próprio no § 2º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 122,
+    "insights_aplicados": "- No Art. 1º, encerre o bloco introdutório antes de `I - o procedimento de recebimento de informações compartilhadas pela CGU/AGU` (pág. 2) e inicie blocos próprios em cada um dos incisos I, II, III e IV; mantenha o corte próprio já existente antes do inciso V (pág. 3).\n- No Art. 2º, inicie um bloco próprio em `II - relação de processos existentes no TCU, fornecida pela proponente do acordo.` (pág. 3).\n- No § 2º do Art. 3º, inicie blocos próprios em `b) trinta dias para as providências previstas nos incisos III e IV;` e `c) sessenta dias para as providências previstas no inciso V.` (pág. 4).\n- No Parágrafo Único do Art. 6º, encerre o bloco do parágrafo antes de `a) a relação dos atos ilícitos integrantes do escopo do acordo` (pág. 5) e inicie blocos próprios nas alíneas a) e `b) os valores de ressarcimento negociados e de sanções imputadas`.\n- No Art. 7º, encerre o bloco do inciso `I - exame preliminar a respeito da suficiência das informações` antes de `II - avaliação sobre a necessidade de complementação de informações e documentos` (pág. 6) e inicie um bloco próprio no inciso II.\n- No Art. 18, encerre o bloco introdutório antes de `I - podem ser aproveitados em processos de controle externo em andamento` (pág. 10) e inicie um bloco próprio nesse inciso.\n- No `CAPÍTULO V DA QUINTA AÇÃO OPERACIONAL`, encerre o bloco do capítulo antes de `Art. 24. Após a celebração do acordo de leniência` (pág. 11) e inicie um bloco próprio no artigo.\n- No Art. 3º, encerre o bloco introdutório antes de `I - instaurar processo de controle externo do tipo \"acordo de leniência\"` (pág. 4) e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No `TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS`, encerre o bloco do título antes de `Art. 28. O disposto na presente instrução normativa aplica-se...` (pág. 12) e inicie um bloco próprio no artigo.\n- No Parágrafo único do Art. 1º, encerre o bloco do inciso `III - colaboradora: pessoa jurídica signatária de acordo de leniência;` antes de `IV - escopo do acordo de leniência` (pág. 3) e inicie blocos próprios em `IV - escopo do acordo de leniência`, `V - valores de ressarcimento` e `VI - dano ao Erário`.\n- No Art. 7º, encerre o bloco do inciso `II - avaliação sobre a necessidade de complementação de informações e documentos` antes de `III - verificação da inclusão` (pág. 6) e inicie blocos próprios em `III - verificação da inclusão`, `IV - estimativa do valor dos danos` e `V - nos casos em que não houver processo de controle externo autuado no TCU`.\n- No Art. 15, encerre o bloco do `§ 1º O Tribunal não aplicará medida sancionadora...` antes de `§ 2º No caso do inciso I, o Tribunal efetuará o acompanhamento do pagamento das parcelas do dano` (pág. 9) e inicie um bloco próprio no § 2º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-26102/NORMA-26102_ciclo5.json"
+  }
+]

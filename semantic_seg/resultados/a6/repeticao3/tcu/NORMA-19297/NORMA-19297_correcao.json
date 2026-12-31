@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - assinar expedientes em nome do Comitê;`, Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso III contém também os incisos IV a X do Art. 7º, embora cada inciso seja uma unidade própria e deva iniciar bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Encerre o bloco do inciso `III - assinar expedientes em nome do Comitê;` do Art. 7º (pág. 3) antes de `IV - zelar pelo cumprimento...` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X, até `X - promover avaliação periódica dos conteúdos do portal...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Encerre o bloco do inciso `III - assinar expedientes em nome do Comitê;` do Art. 7º (pág. 3) antes de `IV - zelar pelo cumprimento...` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X, até `X - promover avaliação periódica dos conteúdos do portal...`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  }
+]

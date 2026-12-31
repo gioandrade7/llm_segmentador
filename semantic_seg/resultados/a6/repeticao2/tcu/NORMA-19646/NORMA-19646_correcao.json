@@ -1,0 +1,127 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 76,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2° Esta resolução integra a Política Corporativa...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco de Art. 2° contém também o marcador e o texto de `§ 1º As autoridades do Tribunal...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 7º Salvo manifestação contrária...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 7º contém, sem blocos próprios, os incisos `I - informações relacionadas...` até `V - outros assuntos...`, embora cada inciso deva iniciar um bloco."
+        },
+        {
+          "onde": "`§ 2º Compete à Secretaria de Tecnologia da Informação...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º do Art. 16 contém também o marcador e o texto de `§ 3º As informações produzidas ou recebidas...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...`, págs. 6–7",
+          "tipo": "sem_bloco",
+          "descricao": "todo o Art. 17 está fora de bloco. O texto citado entre aspas, incluindo os §§ 3º a 8º da norma alterada, pertence ao bloco do próprio Art. 17 e não deve ser segmentado internamente."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º Para os efeitos desta Resolução...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 3º contém, sem blocos próprios, os incisos I a XII, de `I - informação...` até `XII - rótulo...`; cada inciso é uma unidade da hierarquia e deve iniciar seu próprio bloco."
+        },
+        {
+          "onde": "`Art. 6º Observados os dispositivos legais...`, págs. 3–4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 6º contém os incisos I a VII e o `Parágrafo único. O Presidente, os Ministros...`, sem cortes antes dessas unidades. Todos esses marcadores devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 11. O impacto da indisponibilidade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém também o inciso `I - baixo...`, que deveria iniciar um bloco próprio, como já ocorre com os incisos II e III."
+        },
+        {
+          "onde": "`Art. 13. O impacto da perda de integridade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 13 contém também o inciso `I - baixo...`, que deveria iniciar um bloco próprio, como já ocorre com os incisos II e III."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º `Para os efeitos desta Resolução...` (pág. 2), termine o bloco do artigo antes de `I - informação...` e inicie um bloco próprio para cada inciso, de `I - informação...` até `XII - rótulo...`.\n- No Art. 6º `Observados os dispositivos legais...` (págs. 3–4), termine o bloco do artigo antes de `I - informações relativas a despesas...` e inicie blocos próprios para cada inciso, de `I - informações relativas...` até `VII - outros assuntos...`; inicie também um bloco próprio em `Parágrafo único. O Presidente, os Ministros...`.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No Art. 11 `O impacto da indisponibilidade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 13 `O impacto da perda de integridade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 81,
+    "insights_aplicados": "- No Art. 3º `Para os efeitos desta Resolução...` (pág. 2), termine o bloco do artigo antes de `I - informação...` e inicie um bloco próprio para cada inciso, de `I - informação...` até `XII - rótulo...`.\n- No Art. 6º `Observados os dispositivos legais...` (págs. 3–4), termine o bloco do artigo antes de `I - informações relativas a despesas...` e inicie blocos próprios para cada inciso, de `I - informações relativas...` até `VII - outros assuntos...`; inicie também um bloco próprio em `Parágrafo único. O Presidente, os Ministros...`.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No Art. 11 `O impacto da indisponibilidade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 13 `O impacto da perda de integridade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`X - usuário colaborador: prestador de serviço terceirizado...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso X contém também os marcadores e os textos completos dos incisos `XI - usuário externo...` e `XII - rótulo...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º `Para os efeitos desta Resolução...` (pág. 2), termine o bloco do artigo antes de `I - informação...` e inicie um bloco próprio para cada inciso, de `I - informação...` até `XII - rótulo...`; especificamente, termine o bloco de `X - usuário colaborador...` antes de `XI - usuário externo...` e termine o bloco de `XI - usuário externo...` antes de `XII - rótulo...`.\n- No Art. 6º `Observados os dispositivos legais...` (págs. 3–4), termine o bloco do artigo antes de `I - informações relativas a despesas...` e inicie blocos próprios para cada inciso, de `I - informações relativas...` até `VII - outros assuntos...`; inicie também um bloco próprio em `Parágrafo único. O Presidente, os Ministros...`.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No Art. 11 `O impacto da indisponibilidade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 13 `O impacto da perda de integridade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 80,
+    "insights_aplicados": "- No Art. 3º `Para os efeitos desta Resolução...` (pág. 2), termine o bloco do artigo antes de `I - informação...` e inicie um bloco próprio para cada inciso, de `I - informação...` até `XII - rótulo...`; especificamente, termine o bloco de `X - usuário colaborador...` antes de `XI - usuário externo...` e termine o bloco de `XI - usuário externo...` antes de `XII - rótulo...`.\n- No Art. 6º `Observados os dispositivos legais...` (págs. 3–4), termine o bloco do artigo antes de `I - informações relativas a despesas...` e inicie blocos próprios para cada inciso, de `I - informações relativas...` até `VII - outros assuntos...`; inicie também um bloco próprio em `Parágrafo único. O Presidente, os Ministros...`.\n- No Art. 7º `Salvo manifestação contrária de autoridade competente...` (pág. 4), inicie blocos próprios em cada inciso, de `I - informações relacionadas a assuntos de interesse exclusivo...` até `V - outros assuntos que, a juízo do gestor...`; não mantenha os incisos no bloco do artigo.\n- No Art. 11 `O impacto da indisponibilidade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 13 `O impacto da perda de integridade das informações...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - baixo...` e inicie um bloco próprio para esse inciso.\n- No Art. 2° `Esta resolução integra a Política Corporativa...` (pág. 1), termine o bloco imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, `Compete à Secretaria de Tecnologia da Informação...` (pág. 6), termine o bloco antes de `§ 3º As informações produzidas ou recebidas...` e inicie um bloco próprio para o § 3º.\n- Crie um bloco para `Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...` (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores `Art. 9º` e `§§ 3º` a `8º` que estão dentro da citação.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 11. \"O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:\" (pág. 5)",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém, sem cortes próprios, os incisos \"I - baixo\", \"II - médio\" e \"III - alto\", embora cada inciso seja uma unidade da hierarquia e deva iniciar bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º \"Para os efeitos desta Resolução...\" (pág. 2), termine o bloco do artigo antes de \"I - informação...\" e inicie um bloco próprio para cada inciso, de \"I - informação...\" até \"XV - documento de domínio público...\"; termine cada bloco imediatamente antes do inciso seguinte.\n- No Art. 6º \"Observados os dispositivos legais...\" (págs. 3–4), termine o bloco do artigo antes de \"I - informações relativas a despesas...\" e inicie blocos próprios para cada inciso, de \"I - informações relativas...\" até \"VII - outros assuntos...\"; inicie também um bloco próprio em \"Parágrafo único. O Presidente, os Ministros...\".\n- No Art. 7º \"Salvo manifestação contrária de autoridade competente...\" (pág. 4), inicie blocos próprios em cada inciso, de \"I - informações relacionadas a assuntos de interesse exclusivo...\" até \"V - outros assuntos que, a juízo do gestor...\"; não mantenha os incisos no bloco do artigo.\n- No Art. 11 \"O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:\" (pág. 5), termine o bloco do artigo imediatamente antes de \"I - baixo...\" e inicie blocos próprios em \"I - baixo...\", \"II - médio...\" e \"III - alto...\", terminando cada inciso antes do seguinte.\n- No Art. 13 \"O impacto da perda de integridade das informações...\" (pág. 5), termine o bloco do artigo imediatamente antes de \"I - baixo...\" e inicie um bloco próprio para esse inciso.\n- No Art. 2º \"Esta resolução integra a Política Corporativa...\" (pág. 1), termine o bloco imediatamente antes de \"§ 1º As autoridades do Tribunal...\" e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, \"Compete à Secretaria de Tecnologia da Informação...\" (pág. 6), termine o bloco antes de \"§ 3º As informações produzidas ou recebidas...\" e inicie um bloco próprio para o § 3º.\n- Crie um bloco para \"Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...\" (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores \"Art. 9º\" e \"§§ 3º\" a \"8º\" que estão dentro da citação."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 80,
+    "insights_aplicados": "- No Art. 3º \"Para os efeitos desta Resolução...\" (pág. 2), termine o bloco do artigo antes de \"I - informação...\" e inicie um bloco próprio para cada inciso, de \"I - informação...\" até \"XV - documento de domínio público...\"; termine cada bloco imediatamente antes do inciso seguinte.\n- No Art. 6º \"Observados os dispositivos legais...\" (págs. 3–4), termine o bloco do artigo antes de \"I - informações relativas a despesas...\" e inicie blocos próprios para cada inciso, de \"I - informações relativas...\" até \"VII - outros assuntos...\"; inicie também um bloco próprio em \"Parágrafo único. O Presidente, os Ministros...\".\n- No Art. 7º \"Salvo manifestação contrária de autoridade competente...\" (pág. 4), inicie blocos próprios em cada inciso, de \"I - informações relacionadas a assuntos de interesse exclusivo...\" até \"V - outros assuntos que, a juízo do gestor...\"; não mantenha os incisos no bloco do artigo.\n- No Art. 11 \"O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:\" (pág. 5), termine o bloco do artigo imediatamente antes de \"I - baixo...\" e inicie blocos próprios em \"I - baixo...\", \"II - médio...\" e \"III - alto...\", terminando cada inciso antes do seguinte.\n- No Art. 13 \"O impacto da perda de integridade das informações...\" (pág. 5), termine o bloco do artigo imediatamente antes de \"I - baixo...\" e inicie um bloco próprio para esse inciso.\n- No Art. 2º \"Esta resolução integra a Política Corporativa...\" (pág. 1), termine o bloco imediatamente antes de \"§ 1º As autoridades do Tribunal...\" e inicie um bloco próprio para esse parágrafo.\n- No § 2º do Art. 16, \"Compete à Secretaria de Tecnologia da Informação...\" (pág. 6), termine o bloco antes de \"§ 3º As informações produzidas ou recebidas...\" e inicie um bloco próprio para o § 3º.\n- Crie um bloco para \"Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...\" (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores \"Art. 9º\" e \"§§ 3º\" a \"8º\" que estão dentro da citação.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 2º do Art. 15, “Todos os usuários sujeitos a esta norma...” (pág. 6)",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no § 2º contém também os parágrafos autônomos § 3º (“No caso de dúvida...”) e § 4º (“Os controles administrativos...”), sem cortes próprios."
+        },
+        {
+          "onde": "Art. 17, após a aspa final da redação citada do art. 9º, antes de “Art. 18. Fica alterado...” (pág. 7)",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 17 inclui o Art. 18, que é uma unidade autônoma e deve iniciar bloco próprio; somente o texto entre as aspas da alteração do art. 9º deve permanecer no bloco do Art. 17."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º “Para os efeitos desta Resolução...” (pág. 2), termine o bloco do artigo antes de “I - informação...” e inicie um bloco próprio para cada inciso, de “I - informação...” até “XV - documento de domínio público...”, terminando cada bloco imediatamente antes do inciso seguinte.\n- No Art. 6º “Observados os dispositivos legais...” (págs. 3–4), termine o bloco do artigo antes de “I - informações relativas a despesas...” e inicie blocos próprios para cada inciso, de “I - informações relativas...” até “VII - outros assuntos...”; inicie também um bloco próprio em “Parágrafo único. O Presidente, os Ministros...”.\n- No Art. 7º “Salvo manifestação contrária de autoridade competente...” (pág. 4), termine o bloco do artigo antes de “I - informações relacionadas...” e inicie blocos próprios em cada inciso, de “I - informações relacionadas a assuntos de interesse exclusivo...” até “V - outros assuntos que, a juízo do gestor...”.\n- No Art. 11 “O impacto da indisponibilidade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios em “I - baixo...”, “II - médio...” e “III - alto...”, terminando cada inciso antes do seguinte.\n- No Art. 13 “O impacto da perda de integridade das informações...” (pág. 5), termine o bloco do artigo imediatamente antes de “I - baixo...” e inicie blocos próprios em “I - baixo...”, “II - médio...” e “III - alto...”, terminando cada inciso antes do seguinte.\n- No Art. 2º “Esta resolução integra a Política Corporativa...” (pág. 1), termine o bloco imediatamente antes de “§ 1º As autoridades do Tribunal...” e inicie um bloco próprio para esse parágrafo.\n- No Art. 15, inicie um bloco próprio em cada parágrafo: “§ 2º Todos os usuários sujeitos a esta norma...” (pág. 6), “§ 3º No caso de dúvida quanto aos controles...” e “§ 4º Os controles administrativos e tecnológicos...”; termine cada bloco imediatamente antes do parágrafo seguinte.\n- No § 2º do Art. 16, “Compete à Secretaria de Tecnologia da Informação...” (pág. 6), termine o bloco antes de “§ 3º As informações produzidas ou recebidas...” e inicie um bloco próprio para o § 3º.\n- Crie um bloco para “Art. 17. Fica alterado o art. 9º da Resolução TCU nº 191...” (págs. 6–7), incluindo integralmente o texto citado até a aspa final após o § 8º; não abra blocos nos marcadores “Art. 9º” e “§§ 3º” a “8º” que estão dentro da citação.\n- Termine o bloco do Art. 17 imediatamente após a aspa final que encerra a redação citada do § 8º (pág. 7) e inicie um bloco próprio em “Art. 18. Fica alterado o art. 97 da Resolução TCU nº 191...”, mantendo no bloco do Art. 18 todo o texto citado entre aspas."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19646/NORMA-19646_ciclo5.json"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 15. \"Em razão do inciso I do art. 88... passa a vigorar com a seguinte redação:\" (pág. 3)",
+          "tipo": "sem_bloco",
+          "descricao": "o trecho final do texto citado, \"zedello Corrêa.\", ficou sem bloco, interrompendo a expressão \"Instituto Serzedello Corrêa.\" dentro da redação entre aspas."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua, no bloco do Art. 15 que abre com \"Em razão do inciso I do art. 88...\", todo o texto citado entre aspas, inclusive o trecho final \"zedello Corrêa.\" (pág. 3). Não inicie bloco no \"Art. 6º\" citado, pois ele integra a redação alterada."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "- Inclua, no bloco do Art. 15 que abre com \"Em razão do inciso I do art. 88...\", todo o texto citado entre aspas, inclusive o trecho final \"zedello Corrêa.\" (pág. 3). Não inicie bloco no \"Art. 6º\" citado, pois ele integra a redação alterada.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO V — DISPOSIÇÕES GERAIS`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo capítulo contém também `Art. 12. O Serviço de Documentação...`, que é marcador de artigo e deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 47,
+    "insights_aplicados": "- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º O ISC conta com a seguinte estrutura:`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "As unidades `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;` ficaram sem bloco próprio."
+        },
+        {
+          "onde": "`Art. 6º Compete ao Instituto Serzedello Corrêa:`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `VI - administrar e zelar pela conservação...` e `VII - elaborar e revisar...` ficaram sem bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No rol do `Art. 3º O ISC conta com a seguinte estrutura:` (pág. 1), inicie blocos próprios em `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;`.\n- No rol do `Art. 6º Compete ao Instituto Serzedello Corrêa:` (pág. 2), inicie blocos próprios em `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` e `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...`.\n- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 52,
+    "insights_aplicados": "- No rol do `Art. 3º O ISC conta com a seguinte estrutura:` (pág. 1), inicie blocos próprios em `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;`.\n- No rol do `Art. 6º Compete ao Instituto Serzedello Corrêa:` (pág. 2), inicie blocos próprios em `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` e `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...`.\n- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - coordenar trabalhos de editoração;`, pág. 1 / `V - administrar e gerir os recursos...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V do Art. 6º está fora de qualquer bloco, embora seja uma unidade própria da lista de competências."
+        },
+        {
+          "onde": "`Art. 7º Para o desempenho de suas funções...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 7º contém também o inciso `I - Programa de Treinamento e Qualificação - PTQ...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No rol do `Art. 3º O ISC conta com a seguinte estrutura:` (pág. 1), inicie blocos próprios em `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;`.\n- No rol do `Art. 6º Compete ao Instituto Serzedello Corrêa:` (págs. 1 e 2), inicie um bloco próprio em `V - administrar e gerir os recursos que lhes forem descentralizados...` (pág. 2), bem como em `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` e `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...` (pág. 2).\n- No `Art. 7º Para o desempenho de suas funções e atividades, o Instituto manterá regularmente os seguintes programas:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...` e inicie um bloco próprio nesse inciso.\n- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 52,
+    "insights_aplicados": "- No rol do `Art. 3º O ISC conta com a seguinte estrutura:` (pág. 1), inicie blocos próprios em `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;`.\n- No rol do `Art. 6º Compete ao Instituto Serzedello Corrêa:` (págs. 1 e 2), inicie um bloco próprio em `V - administrar e gerir os recursos que lhes forem descentralizados...` (pág. 2), bem como em `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` e `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...` (pág. 2).\n- No `Art. 7º Para o desempenho de suas funções e atividades, o Instituto manterá regularmente os seguintes programas:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...` e inicie um bloco próprio nesse inciso.\n- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 6º Compete ao Instituto Serzedello Corrêa:` e `I - planejar, coordenar, desenvolver e avaliar...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no Art. 6º contém também o inciso I, sem corte antes desse marcador."
+        },
+        {
+          "onde": "`VI - administrar e zelar pela conservação e o funcionamento do alojamento...` e `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o inciso VII, sem corte antes do marcador VII."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No rol do `Art. 3º O ISC conta com a seguinte estrutura:` (pág. 1), inicie blocos próprios em `c) Serviço de Apoio a Eventos Internos;`, `d) Serviço de Contratação e Acompanhamento de Eventos Externos;`, `V) - Divisão de Pesquisa e Publicações;`, `a) Serviço de Desenvolvimento de Pesquisa;` e `b) Serviço de Administração de Pesquisa;`.\n- No `Art. 6º Compete ao Instituto Serzedello Corrêa:` (págs. 1 e 2), termine o bloco do artigo imediatamente antes de `I - planejar, coordenar, desenvolver e avaliar...` (pág. 1) e inicie um bloco próprio nesse inciso.\n- No rol do `Art. 6º Compete ao Instituto Serzedello Corrêa:` (págs. 1 e 2), inicie um bloco próprio em `V - administrar e gerir os recursos que lhes forem descentralizados...` (pág. 2), bem como em `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` (pág. 2).\n- Termine o bloco de `VI - administrar e zelar pela conservação e o funcionamento do alojamento...` imediatamente antes de `VII - elaborar e revisar, em coordenação com a Secretaria de Planejamento...` (pág. 2) e inicie um bloco próprio no inciso VII.\n- No `Art. 7º Para o desempenho de suas funções e atividades, o Instituto manterá regularmente os seguintes programas:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Programa de Treinamento e Qualificação - PTQ...` e inicie um bloco próprio nesse inciso.\n- Termine o bloco de `CAPÍTULO V — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Serviço de Documentação...` (pág. 2) e inicie um bloco próprio no Art. 12.\n- Inclua, no bloco do `Art. 15` que abre com `Em razão do inciso I do art. 88...` (pág. 3), todo o texto citado entre aspas, inclusive o trecho final `Serzedello Corrêa.`. Não inicie bloco no `Art. 6º` citado, pois ele integra a redação alterada."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20055/NORMA-20055_ciclo5.json"
+  }
+]

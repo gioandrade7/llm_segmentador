@@ -1,0 +1,122 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso III do Art. 2º contém, sem blocos próprios, os incisos IV a XI do mesmo artigo."
+        },
+        {
+          "onde": "Art. 6º, entre `II - disseminar orientação sobre a classificação da informação` e `IV - participar do levantamento de requisitos`, pág. 3",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos salta de II para IV, sem inciso III no texto segmentado."
+        },
+        {
+          "onde": "Art. 6º, entre `IX - atuar, em articulação com a Diac e com o Seprod` e `XI – articular com a Secretaria de Gestão de Processos`, pág. 4",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos salta de IX para XI, sem inciso X no texto segmentado."
+        },
+        {
+          "onde": "Art. 6º, entre `XIII – supervisionar o planejamento de ações` e `XV - orientar e prestar suporte técnico`, pág. 4",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos salta de XIII para XV, sem inciso XIV no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- Ao processar o Art. 6º (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 110,
+    "insights_aplicados": "- No Art. 2º (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- Ao processar o Art. 6º (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;`, Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XI contém também os incisos `XII - manter atualizadas as informações de processos...` e `XIII - desempenhar outras atividades...`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- Ao processar o Art. 6º (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No Art. 10 (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 96,
+    "insights_aplicados": "- No Art. 2º (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- Ao processar o Art. 6º (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No Art. 10 (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo capítulo contém, sem blocos próprios, o `Art. 4º Compete às subunidades da Semec:` e todos os seus incisos, de `I - responder consultas...` a `XV - desempenhar outras atividades...`."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, págs. 3 e 4",
+          "tipo": "sequencia",
+          "descricao": "A numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Em seguida, inicie blocos próprios no Art. 4º e em cada um dos incisos `I - responder consultas...` até `XV - desempenhar outras atividades que lhes forem atribuídas pelo titular da Semec.`\n- Ao processar o `Art. 6º Compete à Dipron:` (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No `Art. 2º` (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)...` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- No `Art. 10` (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 101,
+    "insights_aplicados": "- No `CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Em seguida, inicie blocos próprios no Art. 4º e em cada um dos incisos `I - responder consultas...` até `XV - desempenhar outras atividades que lhes forem atribuídas pelo titular da Semec.`\n- Ao processar o `Art. 6º Compete à Dipron:` (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No `Art. 2º` (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)...` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- No `Art. 10` (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º A Semec tem a seguinte estrutura:` (pág. 2)",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 3º contém, sem blocos próprios, os incisos I, II, III e IV, as alíneas `a) Serviço de Avaliação da Qualidade (Serav).` e `a) Serviço de Produção de Sistemas Departamentais (Seprod).`, além do `Parágrafo único.`."
+        },
+        {
+          "onde": "`Art. 5º Compete à Diraud:` (pág. 2)",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 5º contém também o inciso `I - desenvolver, aperfeiçoar, propor, manter atualizadas e disseminar normas...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`CAPÍTULO VI — DAS COMPETÊNCIAS DO SERAV` (pág. 4)",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém o `Art. 7º Compete ao Serav:` e os incisos I, II e III, todos sem cortes próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 3º A Semec tem a seguinte estrutura:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Diretoria de Auditoria e Contas Anuais (Diraud);` e inicie blocos próprios em cada inciso I, II, III e IV. Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron), à qual se vincula o:` antes de `a) Serviço de Avaliação da Qualidade (Serav).`, e o de `III - Diretoria de Gestão de Soluções de TI para o Controle Externo (Diac), à qual se vincula o:` antes de `a) Serviço de Produção de Sistemas Departamentais (Seprod).`; cada alínea deve iniciar bloco próprio. Termine o bloco de `IV - Assessoria.` antes de `Parágrafo único. A Secretaria conta, ainda...`, que também deve iniciar bloco próprio.\n- No `CAPÍTULO VI — DAS COMPETÊNCIAS DO SERAV` (pág. 4), termine o bloco do capítulo imediatamente antes de `Art. 7º Compete ao Serav:`. Em seguida, termine o bloco do artigo antes de `I - propor, aperfeiçoar, manter atualizados...` e inicie blocos próprios em cada inciso I, II e III.\n- No `Art. 5º Compete à Diraud:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas e disseminar normas...`; o inciso I deve iniciar bloco próprio.\n- No `CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Em seguida, inicie blocos próprios no Art. 4º e em cada um dos incisos `I - responder consultas...` até `XV - desempenhar outras atividades que lhes forem atribuídas pelo titular da Semec.`\n- Ao processar o `Art. 6º Compete à Dipron:` (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No `Art. 2º` (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)...` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- No `Art. 10` (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 111,
+    "insights_aplicados": "- No `Art. 3º A Semec tem a seguinte estrutura:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Diretoria de Auditoria e Contas Anuais (Diraud);` e inicie blocos próprios em cada inciso I, II, III e IV. Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron), à qual se vincula o:` antes de `a) Serviço de Avaliação da Qualidade (Serav).`, e o de `III - Diretoria de Gestão de Soluções de TI para o Controle Externo (Diac), à qual se vincula o:` antes de `a) Serviço de Produção de Sistemas Departamentais (Seprod).`; cada alínea deve iniciar bloco próprio. Termine o bloco de `IV - Assessoria.` antes de `Parágrafo único. A Secretaria conta, ainda...`, que também deve iniciar bloco próprio.\n- No `CAPÍTULO VI — DAS COMPETÊNCIAS DO SERAV` (pág. 4), termine o bloco do capítulo imediatamente antes de `Art. 7º Compete ao Serav:`. Em seguida, termine o bloco do artigo antes de `I - propor, aperfeiçoar, manter atualizados...` e inicie blocos próprios em cada inciso I, II e III.\n- No `Art. 5º Compete à Diraud:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas e disseminar normas...`; o inciso I deve iniciar bloco próprio.\n- No `CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Em seguida, inicie blocos próprios no Art. 4º e em cada um dos incisos `I - responder consultas...` até `XV - desempenhar outras atividades que lhes forem atribuídas pelo titular da Semec.`\n- Ao processar o `Art. 6º Compete à Dipron:` (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No `Art. 2º` (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)...` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- No `Art. 10` (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais desenvolvidas por outras unidades organizacionais da Segecex;`, Art. 9º, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso III está fora de qualquer bloco, entre os blocos dos incisos II e IV do Art. 9º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 9º Compete ao Seprod:` (pág. 5), termine o bloco de `II - desenvolver, dentro dos padrões estabelecidos...` imediatamente antes de `III - apoiar o desenvolvimento de soluções de tecnologia da informação departamentais desenvolvidas por outras unidades organizacionais da Segecex;` e inicie um bloco próprio nesse inciso III; termine-o antes de `IV - manifestar-se...`.\n- No `Art. 3º A Semec tem a seguinte estrutura:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - Diretoria de Auditoria e Contas Anuais (Diraud);` e inicie blocos próprios em cada inciso I, II, III e IV. Termine o bloco de `II - Diretoria de Normas Processuais e Avaliação da Qualidade (Dipron), à qual se vincula o:` antes de `a) Serviço de Avaliação da Qualidade (Serav).`, e o de `III - Diretoria de Gestão de Soluções de TI para o Controle Externo (Diac), à qual se vincula o:` antes de `a) Serviço de Produção de Sistemas Departamentais (Seprod).`; cada alínea deve iniciar bloco próprio. Termine o bloco de `IV - Assessoria.` antes de `Parágrafo único. A Secretaria conta, ainda...`, que também deve iniciar bloco próprio.\n- No `CAPÍTULO VI — DAS COMPETÊNCIAS DO SERAV` (pág. 4), termine o bloco do capítulo imediatamente antes de `Art. 7º Compete ao Serav:`. Em seguida, termine o bloco do artigo antes de `I - propor, aperfeiçoar, manter atualizados...` e inicie blocos próprios em cada inciso I, II e III.\n- No `Art. 5º Compete à Diraud:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas e disseminar normas...`; o inciso I deve iniciar bloco próprio.\n- No `CAPÍTULO III — DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Em seguida, inicie blocos próprios no Art. 4º e em cada um dos incisos `I - responder consultas...` até `XV - desempenhar outras atividades que lhes forem atribuídas pelo titular da Semec.`\n- Ao processar o `Art. 6º Compete à Dipron:` (págs. 3 e 4), revise os trechos entre os incisos II e IV, IX e XI, e XIII e XV para não omitir os incisos III, X e XIV caso estejam presentes no texto fonte; cada inciso encontrado deve iniciar seu próprio bloco.\n- No `Art. 2º` (pág. 1), termine o bloco de `III - adotar, em conjunto com a Secretaria de Tecnologia da Informação (STI)...` antes de `IV - propor e realizar fiscalizações` e inicie blocos próprios em cada inciso IV, V, VI, VII, VIII, IX, X e XI.\n- No `Art. 10` (pág. 5), termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` antes de `XII - manter atualizadas as informações de processos` e inicie blocos próprios nos incisos XII e XIII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-1516/NORMA-1516_ciclo5.json"
+  }
+]

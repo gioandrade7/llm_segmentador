@@ -1,0 +1,157 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 150,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 14 contém também os incisos `I - ordinário` e `II - sumário`, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "`Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único do Art. 11 contém os incisos I a VI da gradação para declaração de inidoneidade, sem iniciar blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`Art. 33. É admitida a reabilitação do licitante ou contratado...`, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 33 contém os incisos I a V, que devem constituir unidades separadas."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie um bloco para cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- Termine o bloco de `Art. 33. É admitida a reabilitação do licitante ou contratado...` imediatamente antes de `I - reparação integral do dano causado à Administração Pública` (pág. 9); inicie blocos distintos em cada um dos incisos I, II, III, IV e V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21767/NORMA-21767_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie um bloco para cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- Termine o bloco de `Art. 33. É admitida a reabilitação do licitante ou contratado...` imediatamente antes de `I - reparação integral do dano causado à Administração Pública` (pág. 9); inicie blocos distintos em cada um dos incisos I, II, III, IV e V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º O licitante ou o contratado será responsabilizado...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém, sem blocos próprios, os incisos I a XII, o `Parágrafo único. Os editais de licitações...`, a `Seção II Sanções` e o `Art. 6º Serão aplicadas...`."
+        },
+        {
+          "onde": "`§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso I contém também o inciso `II - a conduta praticada ser decorrente...`."
+        },
+        {
+          "onde": "`Art. 8º A dosimetria das sanções previstas nesta Portaria...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VI contém também o inciso `VII - a manutenção do emprego dos trabalhadores`."
+        },
+        {
+          "onde": "`Art. 11. As infrações administrativas de que tratam os incisos II a VII...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV, V e VI da primeira gradação."
+        },
+        {
+          "onde": "`Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também os incisos V e VI da gradação para declaração de inidoneidade."
+        },
+        {
+          "onde": "`Seção II Procedimento ordinário`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "o bloco da Seção II contém também o `Art. 19. No procedimento ordinário...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 33. É admitida a reabilitação do licitante ou contratado...`, pág. 9",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV e V dos requisitos de reabilitação."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- Termine o bloco de `Art. 33. É admitida a reabilitação do licitante ou contratado...` imediatamente antes de `I - reparação integral do dano causado à Administração Pública` (pág. 9); inicie blocos distintos em cada um dos incisos I, II, III, IV e V.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes...` do Art. 7º (pág. 4), termine o bloco de `I - o licitante ou o contratado...` imediatamente antes de `II - a conduta praticada ser decorrente...` e inicie um bloco novo no inciso II.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco de `VI - a implantação ou o aperfeiçoamento do programa de integridade...` imediatamente antes de `VII - a manutenção do emprego dos trabalhadores` e inicie um bloco novo no inciso VII.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21767/NORMA-21767_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 148,
+    "insights_aplicados": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- Termine o bloco de `Art. 33. É admitida a reabilitação do licitante ou contratado...` imediatamente antes de `I - reparação integral do dano causado à Administração Pública` (pág. 9); inicie blocos distintos em cada um dos incisos I, II, III, IV e V.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes...` do Art. 7º (pág. 4), termine o bloco de `I - o licitante ou o contratado...` imediatamente antes de `II - a conduta praticada ser decorrente...` e inicie um bloco novo no inciso II.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco de `VI - a implantação ou o aperfeiçoamento do programa de integridade...` imediatamente antes de `VII - a manutenção do emprego dos trabalhadores` e inicie um bloco novo no inciso VII.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 8º A dosimetria das sanções previstas nesta Portaria...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no Art. 8º contém, sem blocos próprios, os incisos I a VII e também os textos integrais do Art. 9º e do Art. 10."
+        },
+        {
+          "onde": "`IV - cumprimento das condições de reabilitação definidas no ato punitivo; e`, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV do Art. 33 também contém o inciso `V - análise jurídica prévia, com posicionamento conclusivo...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco do artigo imediatamente antes de `I - a importância da preservação da empresa...`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI e VII, em `Art. 9º A sanção de advertência...` e em `Art. 10. A multa e o regramento de sua incidência...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- No `Art. 33. É admitida a reabilitação do licitante ou contratado...` (pág. 9), termine o bloco do artigo imediatamente antes de `I - reparação integral do dano causado à Administração Pública`; inicie blocos distintos nos incisos I, II, III, IV e V. Em especial, termine o bloco de `IV - cumprimento das condições de reabilitação definidas no ato punitivo; e` imediatamente antes de `V - análise jurídica prévia, com posicionamento conclusivo...`.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes...` do Art. 7º (pág. 4), termine o bloco de `I - o licitante ou o contratado...` imediatamente antes de `II - a conduta praticada ser decorrente...` e inicie um bloco novo no inciso II.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21767/NORMA-21767_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 156,
+    "insights_aplicados": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco do artigo imediatamente antes de `I - a importância da preservação da empresa...`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI e VII, em `Art. 9º A sanção de advertência...` e em `Art. 10. A multa e o regramento de sua incidência...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- No `Art. 33. É admitida a reabilitação do licitante ou contratado...` (pág. 9), termine o bloco do artigo imediatamente antes de `I - reparação integral do dano causado à Administração Pública`; inicie blocos distintos nos incisos I, II, III, IV e V. Em especial, termine o bloco de `IV - cumprimento das condições de reabilitação definidas no ato punitivo; e` imediatamente antes de `V - análise jurídica prévia, com posicionamento conclusivo...`.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes...` do Art. 7º (pág. 4), termine o bloco de `I - o licitante ou o contratado...` imediatamente antes de `II - a conduta praticada ser decorrente...` e inicie um bloco novo no inciso II.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - circunstâncias agravantes e atenuantes; e`, Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II também contém `III - funções social e econômica da empresa.`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes, entre outras:`, Art. 7º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º também contém o inciso `I - o licitante ou o contratado, por sua espontânea vontade...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco do artigo imediatamente antes de `I - a importância da preservação da empresa...`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI e VII, em `Art. 9º A sanção de advertência...` e em `Art. 10. A multa e o regramento de sua incidência...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- No `Art. 33. É admitida a reabilitação do licitante ou contratado...` (pág. 9), termine o bloco do artigo imediatamente antes de `I - reparação integral do dano causado à Administração Pública`; inicie blocos distintos nos incisos I, II, III, IV e V. Em especial, termine o bloco de `IV - cumprimento das condições de reabilitação definidas no ato punitivo; e` imediatamente antes de `V - análise jurídica prévia, com posicionamento conclusivo...`.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes, entre outras:` do Art. 7º (pág. 4), termine o bloco do parágrafo imediatamente antes de `I - o licitante ou o contratado, por sua espontânea vontade...` e inicie um bloco novo nesse inciso; mantenha também o corte entre esse inciso I e `II - a conduta praticada ser decorrente...`.\n- No `Art. 7º A aplicação das sanções previstas nesta Portaria deverá observar os seguintes fatores no caso concreto:` (pág. 3), termine o bloco de `II - circunstâncias agravantes e atenuantes; e` imediatamente antes de `III - funções social e econômica da empresa.` e inicie um bloco novo no inciso III.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21767/NORMA-21767_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 151,
+    "insights_aplicados": "- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco do artigo imediatamente antes de `I - a importância da preservação da empresa...`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI e VII, em `Art. 9º A sanção de advertência...` e em `Art. 10. A multa e o regramento de sua incidência...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- No `Art. 33. É admitida a reabilitação do licitante ou contratado...` (pág. 9), termine o bloco do artigo imediatamente antes de `I - reparação integral do dano causado à Administração Pública`; inicie blocos distintos nos incisos I, II, III, IV e V. Em especial, termine o bloco de `IV - cumprimento das condições de reabilitação definidas no ato punitivo; e` imediatamente antes de `V - análise jurídica prévia, com posicionamento conclusivo...`.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes, entre outras:` do Art. 7º (pág. 4), termine o bloco do parágrafo imediatamente antes de `I - o licitante ou o contratado, por sua espontânea vontade...` e inicie um bloco novo nesse inciso; mantenha também o corte entre esse inciso I e `II - a conduta praticada ser decorrente...`.\n- No `Art. 7º A aplicação das sanções previstas nesta Portaria deverá observar os seguintes fatores no caso concreto:` (pág. 3), termine o bloco de `II - circunstâncias agravantes e atenuantes; e` imediatamente antes de `III - funções social e econômica da empresa.` e inicie um bloco novo no inciso III.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º São objetivos do processo de responsabilização:` (pág. 2), seguido de `I - garantir a adequada condução...` e `II - assegurar ao licitante...`",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 3º contém, sem cortes próprios, os incisos I e II."
+        },
+        {
+          "onde": "`Art. 4º Constituem diretrizes para o alcance dos objetivos...` (pág. 2), seguido de `I - a busca da verdade real;`",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 4º contém o inciso I, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`III - a estrita observância:` do Art. 4º (pág. 3)",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém as alíneas `a)`, `b)` e `c)`, sem blocos próprios para cada alínea."
+        },
+        {
+          "onde": "`Art. 12. As infrações administrativas de que tratam os incisos VIII a XII...` (pág. 5), seguido de `I - de três a quatro anos...`",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 12 contém o inciso I, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 3º São objetivos do processo de responsabilização:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - garantir a adequada condução das licitações e contratos administrativos...`; inicie blocos distintos nos incisos I e II, terminando o bloco do inciso I imediatamente antes de `II - assegurar ao licitante e ao contratado...`.\n- No `Art. 4º Constituem diretrizes para o alcance dos objetivos enumerados no art. 3º desta Portaria:` (pág. 2), termine o bloco do artigo imediatamente antes de `I - a busca da verdade real;` e inicie um bloco próprio nesse inciso.\n- No `III - a estrita observância:` do Art. 4º (pág. 3), termine o bloco do inciso imediatamente antes de `a) das fases do processo...`; inicie blocos distintos nas alíneas `a)`, `b)` e `c)`, cortando também entre `a) das fases do processo...` e `b) dos princípios...`, e entre `b) dos princípios...` e `c) das vedações...`.\n- No `Art. 12. As infrações administrativas de que tratam os incisos VIII a XII do art. 5º desta Portaria...` (pág. 5), termine o bloco do artigo imediatamente antes de `I - de três a quatro anos, na hipótese de apresentar declaração...` e inicie um bloco próprio nesse inciso.\n- No `Art. 5º O licitante ou o contratado será responsabilizado administrativamente...` (pág. 3), termine o bloco do artigo imediatamente antes de `I - dar causa à inexecução parcial do contrato`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI, VII, VIII, IX, X, XI e XII, no `Parágrafo único. Os editais de licitações...`, na `Seção II Sanções` e no `Art. 6º Serão aplicadas ao responsável...`.\n- No `Art. 8º A dosimetria das sanções previstas nesta Portaria...` (pág. 4), termine o bloco do artigo imediatamente antes de `I - a importância da preservação da empresa...`; inicie blocos distintos em cada inciso I, II, III, IV, V, VI e VII, em `Art. 9º A sanção de advertência...` e em `Art. 10. A multa e o regramento de sua incidência...`.\n- No `Art. 11. As infrações administrativas de que tratam os incisos II a VII...` (pág. 5), termine o bloco de `III - de dois meses a seis meses...` imediatamente antes de `IV - de dois meses a um ano`; inicie blocos distintos em `IV - de dois meses a um ano`, `V - de seis meses a um ano` e `VI - de três meses a um ano`.\n- No `Parágrafo único. Caso as infrações administrativas a que se refere o caput deste artigo...` do Art. 11 (pág. 5), termine o bloco imediatamente antes de `I - de três a cinco anos`; inicie blocos distintos em cada inciso I, II, III, IV, V e VI dessa gradação, inclusive quando V e VI estiverem na mesma sequência de linhas.\n- No `Art. 33. É admitida a reabilitação do licitante ou contratado...` (pág. 9), termine o bloco do artigo imediatamente antes de `I - reparação integral do dano causado à Administração Pública`; inicie blocos distintos nos incisos I, II, III, IV e V. Em especial, termine o bloco de `IV - cumprimento das condições de reabilitação definidas no ato punitivo; e` imediatamente antes de `V - análise jurídica prévia, com posicionamento conclusivo...`.\n- No `§ 2º Para os fins desta Portaria, constituem circunstâncias atenuantes, entre outras:` do Art. 7º (pág. 4), termine o bloco do parágrafo imediatamente antes de `I - o licitante ou o contratado, por sua espontânea vontade...` e inicie um bloco novo nesse inciso; mantenha também o corte entre esse inciso I e `II - a conduta praticada ser decorrente...`.\n- No `Art. 7º A aplicação das sanções previstas nesta Portaria deverá observar os seguintes fatores no caso concreto:` (pág. 3), termine o bloco de `II - circunstâncias agravantes e atenuantes; e` imediatamente antes de `III - funções social e econômica da empresa.` e inicie um bloco novo no inciso III.\n- Na `Seção II Procedimento ordinário` (pág. 7), termine o bloco da seção imediatamente antes de `Art. 19. No procedimento ordinário...` e inicie um bloco novo no Art. 19.\n- Termine o bloco de `Art. 14. Serão adotados os seguintes procedimentos nos processos de responsabilização:` imediatamente antes de `I - ordinário` (pág. 6); inicie blocos distintos em `I - ordinário` e em `II - sumário`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21767/NORMA-21767_ciclo5.json"
+  }
+]

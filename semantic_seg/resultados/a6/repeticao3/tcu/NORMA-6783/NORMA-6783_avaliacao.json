@@ -1,0 +1,62 @@
+{
+  "prefixo": "resultados/a6/repeticao3/tcu/NORMA-6783/NORMA-6783",
+  "gabarito": "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/gabarito/NORMA-6783.md",
+  "tolerancia": 0,
+  "posicoes_de": "pos_inicio/pos_fim gravados",
+  "ciclos": [
+    {
+      "ciclo": 1,
+      "blocos": 216,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 216,
+      "fronteiras_gabarito": 288,
+      "acertos": 216,
+      "precisao": 1.0,
+      "revocacao": 0.75,
+      "f1": 0.8571428571428571,
+      "fins": {
+        "previstos": 216,
+        "gabarito": 288,
+        "fins_nao_localizados": 0,
+        "acertos": 216,
+        "precisao": 1.0,
+        "revocacao": 0.75,
+        "f1": 0.8571428571428571
+      },
+      "blocos_exatos": {
+        "acertos": 205,
+        "precisao": 0.9490740740740741,
+        "revocacao": 0.7118055555555556,
+        "f1": 0.8134920634920634
+      },
+      "cobertura": 1.0
+    },
+    {
+      "ciclo": 2,
+      "blocos": 288,
+      "ancoras_nao_localizadas": 0,
+      "fronteiras_previstas": 288,
+      "fronteiras_gabarito": 288,
+      "acertos": 288,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "fins": {
+        "previstos": 288,
+        "gabarito": 288,
+        "fins_nao_localizados": 0,
+        "acertos": 288,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "blocos_exatos": {
+        "acertos": 288,
+        "precisao": 1.0,
+        "revocacao": 1.0,
+        "f1": 1.0
+      },
+      "cobertura": 1.0
+    }
+  ]
+}

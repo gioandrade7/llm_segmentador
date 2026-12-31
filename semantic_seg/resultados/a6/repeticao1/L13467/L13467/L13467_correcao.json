@@ -1,0 +1,50 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 26,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`p) § 5º do art. 899`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea `p) § 5º do art. 899 ;`, integrante do inciso I do art. 5º, ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio em `p) § 5º do art. 899 ;` (pág. 2), como alínea do inciso `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` do art. 5º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/L13467/L13467/L13467_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 20,
+    "insights_aplicados": "- Inicie um bloco próprio em `p) § 5º do art. 899 ;` (pág. 2), como alínea do inciso `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` do art. 5º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`i) art. 384 ;` até `o) §§ 3º, 4º, 5º e 6º do art. 896 ;`, pág. 2, sob `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` do Art. 5º",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas i) a o) têm texto do documento, mas não foram incluídas em nenhum bloco. Cada alínea é uma unidade hierárquica e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 5º, sob `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` (pág. 2), inicie um bloco próprio em cada uma das alíneas `i) art. 384 ;`, `j) §§ 1º, 3º e 7º do art. 477 ;`, `k) art. 601 ;`, `l) art. 604 ;`, `m) art. 792 ;`, `n) parágrafo único do art. 878 ;` e `o) §§ 3º, 4º, 5º e 6º do art. 896 ;`.\n- Inicie um bloco próprio em `p) § 5º do art. 899 ;` (pág. 2), como alínea do inciso `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` do Art. 5º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/L13467/L13467/L13467_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- No Art. 5º, sob `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` (pág. 2), inicie um bloco próprio em cada uma das alíneas `i) art. 384 ;`, `j) §§ 1º, 3º e 7º do art. 477 ;`, `k) art. 601 ;`, `l) art. 604 ;`, `m) art. 792 ;`, `n) parágrafo único do art. 878 ;` e `o) §§ 3º, 4º, 5º e 6º do art. 896 ;`.\n- Inicie um bloco próprio em `p) § 5º do art. 899 ;` (pág. 2), como alínea do inciso `I - os seguintes dispositivos da Consolidação das Leis do Trabalho...` do Art. 5º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/L13467/L13467/L13467_ciclo3.json"
+  }
+]

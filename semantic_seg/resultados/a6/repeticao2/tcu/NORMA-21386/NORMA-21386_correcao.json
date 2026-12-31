@@ -1,0 +1,60 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 77,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`b) enunciados das súmulas da jurisprudência;`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea b) contém também a alínea seguinte, `c) portarias de provimento e vacância de cargos, e de designação e dispensa de funções de confiança.`"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco da alínea `b) enunciados das súmulas da jurisprudência;` imediatamente antes de `c) portarias de provimento e vacância de cargos, e de designação e dispensa de funções de confiança.` e inicie um bloco próprio para a alínea c) (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Termine o bloco da alínea `b) enunciados das súmulas da jurisprudência;` imediatamente antes de `c) portarias de provimento e vacância de cargos, e de designação e dispensa de funções de confiança.` e inicie um bloco próprio para a alínea c) (pág. 4).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 2º Na aplicação do parágrafo anterior, observa-se que:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º contém também o inciso `I - a Adgedam pode definir horário limite...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`II - atos e matérias, com publicação obrigatória no Diário Oficial da União (DOU), abaixo relacionados:`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `a) atos normativos expedidos pelo TCU...` e `b) enunciados das súmulas da jurisprudência;` ficaram sem bloco, embora cada alínea deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 17 contém os incisos `I - pareceres...`, `II - atos concernentes...`, `III - matérias de natureza patrimonial...` e `IV - outros expedientes...`, que deveriam ser blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `§ 2º Na aplicação do parágrafo anterior, observa-se que:` imediatamente antes de `I - a Adgedam pode definir horário limite para envio das matérias...` e inicie um bloco próprio para esse inciso I (pág. 3).\n- Em `II - atos e matérias, com publicação obrigatória no Diário Oficial da União (DOU), abaixo relacionados:`, inicie blocos próprios para as alíneas `a) atos normativos expedidos pelo TCU que fixem normas de caráter geral...` e `b) enunciados das súmulas da jurisprudência;`, mantendo também a alínea `c) portarias de provimento e vacância...` como bloco próprio (pág. 4).\n- Termine o bloco de `Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...` antes de cada inciso e inicie blocos próprios para `I - pareceres dos dirigentes...`, `II - atos concernentes à vida funcional dos servidores;`, `III - matérias de natureza patrimonial, orçamentária e financeira;` e `IV - outros expedientes considerados de interesse geral.` (pág. 4)."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 81,
+    "insights_aplicados": "- Termine o bloco de `§ 2º Na aplicação do parágrafo anterior, observa-se que:` imediatamente antes de `I - a Adgedam pode definir horário limite para envio das matérias...` e inicie um bloco próprio para esse inciso I (pág. 3).\n- Em `II - atos e matérias, com publicação obrigatória no Diário Oficial da União (DOU), abaixo relacionados:`, inicie blocos próprios para as alíneas `a) atos normativos expedidos pelo TCU que fixem normas de caráter geral...` e `b) enunciados das súmulas da jurisprudência;`, mantendo também a alínea `c) portarias de provimento e vacância...` como bloco próprio (pág. 4).\n- Termine o bloco de `Art. 17. Poderão, ainda, ser publicados no Caderno Administrativo...` antes de cada inciso e inicie blocos próprios para `I - pareceres dos dirigentes...`, `II - atos concernentes à vida funcional dos servidores;`, `III - matérias de natureza patrimonial, orçamentária e financeira;` e `IV - outros expedientes considerados de interesse geral.` (pág. 4).",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21386/NORMA-21386_ciclo3.json"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 299,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 8º, incisos IX e XI, pág. 4",
+          "tipo": "sequencia",
+          "descricao": "a enumeração dos órgãos suplementares salta do inciso IX para o inciso XI; não há inciso X no texto disponível."
+        },
+        {
+          "onde": "Art. 10, inciso IV, alíneas a), b) e c), pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso IV contém as alíneas a), b) e c), embora cada alínea seja uma unidade própria."
+        },
+        {
+          "onde": "Art. 10, inciso IV, alíneas d), e) e f), pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "as alíneas d), e) e f) não foram incluídas em nenhum bloco."
+        },
+        {
+          "onde": "Art. 12, incisos VII a XVIII, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso VII contém também os incisos VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII e XVIII, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "Art. 17, § 1º, alínea i), pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "a alínea i) (“medidas de natureza corretiva ou punitiva...”) não foi incluída em nenhum bloco."
+        },
+        {
+          "onde": "Art. 19, incisos VI, VI e VIII, págs. 9-10",
+          "tipo": "sequencia",
+          "descricao": "a enumeração repete o inciso VI para “conceder licença...” e passa em seguida ao inciso VIII, sem inciso VII identificado no texto."
+        },
+        {
+          "onde": "CAPÍTULO III — DA EXTENSÃO e Art. 52, pág. 15",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por CAPÍTULO III contém também o marcador e o texto do Art. 52, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 72 e Parágrafo Único, pág. 19",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 72 contém o marcador “Parágrafo Único” e seu texto, sem iniciar bloco próprio para o parágrafo."
+        },
+        {
+          "onde": "Fecho “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...”, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "o texto final de encaminhamento, após o Art. 81, está fora de qualquer bloco; trata-se de fecho e deve constituir um único bloco final."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 312,
+    "insights_aplicados": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso II do § 1º do Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “II. disponibilidade de instalações e de equipamentos” também contém o inciso III (“III. número de professores não inferior a 08...”), sem corte próprio antes deste último."
+        },
+        {
+          "onde": "TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco do TÍTULO IV contém, sem blocos próprios, os Arts. 54, 55, 56 e 57."
+        },
+        {
+          "onde": "Após o Art. 81, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O fecho “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.” ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 292,
+    "insights_aplicados": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco da seção contém, sem blocos próprios, o Art. 11, os incisos I a VII e o Parágrafo Único desse artigo."
+        },
+        {
+          "onde": "Inciso III do § 1º do Art. 7º — “número de professores não inferior a 08...”, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O final da palavra “área.” aparece como texto sem bloco, separado do bloco do inciso III."
+        },
+        {
+          "onde": "Art. 21 — “Compete ao Vice-Reitor:”, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém os incisos I (“substituir o Reitor...”) e II (“exercer as atribuições...”) sem cortes próprios."
+        },
+        {
+          "onde": "Art. 24 — “A administração das Unidades Acadêmicas...”, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do artigo contém os incisos I (“Conselho Departamental”), II (“Diretoria”) e III (“Departamentos”) sem blocos individuais."
+        },
+        {
+          "onde": "Art. 35 — “A Universidade poderá ministrar...”, pág. 13",
+          "tipo": "englobante",
+          "descricao": "O inciso I (“seqüenciais, por campo de saber...”) está dentro do bloco do Art. 35, sem corte antes dele."
+        },
+        {
+          "onde": "TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco do título contém os Arts. 54, 55, 56 e 57, sem blocos próprios para esses artigos."
+        },
+        {
+          "onde": "Art. 59 — “O corpo discente é constituído...”, pág. 16",
+          "tipo": "englobante",
+          "descricao": "O § 1º (“São alunos regulares...”) está no mesmo bloco do Art. 59, sem corte antes do parágrafo."
+        },
+        {
+          "onde": "TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, págs. 18-19",
+          "tipo": "englobante",
+          "descricao": "O bloco do título contém CAPÍTULO I, Art. 66, CAPÍTULO II, Art. 67 e o Parágrafo Único do Art. 67, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Após o Art. 81 — “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...”, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O texto de fecho está fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- Na SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5, encerre o bloco da seção antes de “Art. 11 – O Conselho Universitário...” e inicie blocos próprios para o Art. 11, para cada um dos seus incisos I a VII e para o “Parágrafo Único - Os membros do Conselho Universitário...”.\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III; inclua no bloco desse inciso a continuação “respectiva área.”, ainda que atravessada pela quebra de página.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- No Art. 21, pág. 10, encerre o bloco do artigo antes de “I. substituir o Reitor...” e inicie blocos próprios para os incisos I e II (“exercer as atribuições que lhe forem delegadas pelo Reitor”).\n- No Art. 24, pág. 11, encerre o bloco do artigo antes de “I. Conselho Departamental” e inicie blocos próprios para os incisos I, II (“Diretoria”) e III (“Departamentos”).\n- No Art. 35, pág. 13, encerre o bloco do artigo antes de “I. seqüenciais, por campo de saber...” e inicie um bloco próprio para esse inciso.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- No Art. 59, pág. 16, encerre o bloco do artigo antes de “§ 1º – São alunos regulares...” e inicie um bloco próprio para esse parágrafo.\n- No TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, pág. 18, encerre o bloco do título antes de “CAPÍTULO I — DO PATRIMÔNIO”; inicie blocos próprios para o CAPÍTULO I, o Art. 66, o CAPÍTULO II — “DA ADMINISTRAÇÃO FINANCEIRA”, o Art. 67 e o Parágrafo Único do Art. 67.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego dos recursos da comunidade...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 304,
+    "insights_aplicados": "- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- Na SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5, encerre o bloco da seção antes de “Art. 11 – O Conselho Universitário...” e inicie blocos próprios para o Art. 11, para cada um dos seus incisos I a VII e para o “Parágrafo Único - Os membros do Conselho Universitário...”.\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III; inclua no bloco desse inciso a continuação “respectiva área.”, ainda que atravessada pela quebra de página.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- No Art. 21, pág. 10, encerre o bloco do artigo antes de “I. substituir o Reitor...” e inicie blocos próprios para os incisos I e II (“exercer as atribuições que lhe forem delegadas pelo Reitor”).\n- No Art. 24, pág. 11, encerre o bloco do artigo antes de “I. Conselho Departamental” e inicie blocos próprios para os incisos I, II (“Diretoria”) e III (“Departamentos”).\n- No Art. 35, pág. 13, encerre o bloco do artigo antes de “I. seqüenciais, por campo de saber...” e inicie um bloco próprio para esse inciso.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- No Art. 59, pág. 16, encerre o bloco do artigo antes de “§ 1º – São alunos regulares...” e inicie um bloco próprio para esse parágrafo.\n- No TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, pág. 18, encerre o bloco do título antes de “CAPÍTULO I — DO PATRIMÔNIO”; inicie blocos próprios para o CAPÍTULO I, o Art. 66, o CAPÍTULO II — “DA ADMINISTRAÇÃO FINANCEIRA”, o Art. 67 e o Parágrafo Único do Art. 67.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego dos recursos da comunidade...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 1º do Art. 6º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “§ 1º - Os institutos e faculdades referidos neste artigo...” contém, sem blocos próprios, o § 2º do Art. 6º, o Art. 7º, os §§ 1º, 2º e 3º do Art. 7º e os incisos I, II e III do § 1º do Art. 7º."
+        },
+        {
+          "onde": "CAPÍTULO II — “DA PESQUISA”, pág. 14",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém também “Art. 49 - A pesquisa terá por objetivo fundamental...”, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "“Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98...”, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O texto final de encerramento está fora de qualquer bloco; ele é o fecho do documento e deve formar um único bloco até o fim."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º, pág. 3, encerre o bloco do § 1º (“Os institutos e faculdades referidos neste artigo...”) antes do § 2º e inicie blocos próprios para o § 2º do Art. 6º, para o Art. 7º, para cada § 1º, § 2º e § 3º do Art. 7º e para os incisos I, II e III do § 1º do Art. 7º, inclusive quando o texto atravesse a quebra de página.\n- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- Na SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5, encerre o bloco da seção antes de “Art. 11 – O Conselho Universitário...” e inicie blocos próprios para o Art. 11, para cada um dos seus incisos I a VII e para o “Parágrafo Único - Os membros do Conselho Universitário...”.\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III; inclua no bloco desse inciso a continuação “respectiva área.”, ainda que atravessada pela quebra de página.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- No Art. 21, pág. 10, encerre o bloco do artigo antes de “I. substituir o Reitor...” e inicie blocos próprios para os incisos I e II (“exercer as atribuições que lhe forem delegadas pelo Reitor”).\n- No Art. 24, pág. 11, encerre o bloco do artigo antes de “I. Conselho Departamental” e inicie blocos próprios para os incisos I, II (“Diretoria”) e III (“Departamentos”).\n- No Art. 35, pág. 13, encerre o bloco do artigo antes de “I. seqüenciais, por campo de saber...” e inicie um bloco próprio para esse inciso.\n- No CAPÍTULO II — “DA PESQUISA”, pág. 14, encerre o bloco do capítulo imediatamente antes de “Art. 49 - A pesquisa terá por objetivo fundamental...” e inicie um bloco próprio para o Art. 49.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- No Art. 59, pág. 16, encerre o bloco do artigo antes de “§ 1º – São alunos regulares...” e inicie um bloco próprio para esse parágrafo.\n- No TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, pág. 18, encerre o bloco do título antes de “CAPÍTULO I — DO PATRIMÔNIO”; inicie blocos próprios para o CAPÍTULO I, o Art. 66, o CAPÍTULO II — “DA ADMINISTRAÇÃO FINANCEIRA”, o Art. 67 e o Parágrafo Único do Art. 67.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego dos recursos da comunidade...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 312,
+    "insights_aplicados": "- No Art. 6º, pág. 3, encerre o bloco do § 1º (“Os institutos e faculdades referidos neste artigo...”) antes do § 2º e inicie blocos próprios para o § 2º do Art. 6º, para o Art. 7º, para cada § 1º, § 2º e § 3º do Art. 7º e para os incisos I, II e III do § 1º do Art. 7º, inclusive quando o texto atravesse a quebra de página.\n- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- Na SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5, encerre o bloco da seção antes de “Art. 11 – O Conselho Universitário...” e inicie blocos próprios para o Art. 11, para cada um dos seus incisos I a VII e para o “Parágrafo Único - Os membros do Conselho Universitário...”.\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III; inclua no bloco desse inciso a continuação “respectiva área.”, ainda que atravessada pela quebra de página.\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- No Art. 21, pág. 10, encerre o bloco do artigo antes de “I. substituir o Reitor...” e inicie blocos próprios para os incisos I e II (“exercer as atribuições que lhe forem delegadas pelo Reitor”).\n- No Art. 24, pág. 11, encerre o bloco do artigo antes de “I. Conselho Departamental” e inicie blocos próprios para os incisos I, II (“Diretoria”) e III (“Departamentos”).\n- No Art. 35, pág. 13, encerre o bloco do artigo antes de “I. seqüenciais, por campo de saber...” e inicie um bloco próprio para esse inciso.\n- No CAPÍTULO II — “DA PESQUISA”, pág. 14, encerre o bloco do capítulo imediatamente antes de “Art. 49 - A pesquisa terá por objetivo fundamental...” e inicie um bloco próprio para o Art. 49.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- No Art. 59, pág. 16, encerre o bloco do artigo antes de “§ 1º – São alunos regulares...” e inicie um bloco próprio para esse parágrafo.\n- No TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, pág. 18, encerre o bloco do título antes de “CAPÍTULO I — DO PATRIMÔNIO”; inicie blocos próprios para o CAPÍTULO I, o Art. 66, o CAPÍTULO II — “DA ADMINISTRAÇÃO FINANCEIRA”, o Art. 67 e o Parágrafo Único do Art. 67.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego dos recursos da comunidade...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "CAPÍTULO I — “DA FINALIDADE”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também o marcador e o texto do “Art. 4º. – A Universidade tem por finalidade cultivar o saber...”"
+        },
+        {
+          "onde": "CAPÍTULO I — “DA ADMINISTRAÇÃO SUPERIOR”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também o marcador e o texto do “Art. 10 – A administração superior da Universidade será exercida:”"
+        },
+        {
+          "onde": "VII. “02 (dois) representantes da comunidade local ou regional.” do Art. 11, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também o marcador e o texto do “Parágrafo Único - Os membros do Conselho Universitário...”"
+        },
+        {
+          "onde": "alíneas g) e h) do § 1º do Art. 17, pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "as alíneas “g) as atribuições das funções do pessoal docente;” e “h) as atividades de supervisão e fiscalização;” ficaram fora de qualquer bloco"
+        },
+        {
+          "onde": "fecho “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...”, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "o texto de fecho, incluindo a data e o número do processo, ficou fora de qualquer bloco após o Art. 81"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º, pág. 3, encerre o bloco do § 1º (“Os institutos e faculdades referidos neste artigo...”) antes do § 2º e inicie blocos próprios para o § 2º do Art. 6º, para o Art. 7º, para cada § 1º, § 2º e § 3º do Art. 7º e para os incisos I, II e III do § 1º do Art. 7º, inclusive quando o texto atravesse a quebra de página.\n- No Art. 8º, mantenha blocos próprios para os incisos IX (“Prefeitura do Campus Universitário”), XI (“Centro de Apoio Multidisciplinar”) e XII (“Museu Amazônico”), na pág. 4, sem inventar um inciso X ausente no texto.\n- No Art. 10, inciso IV (“pelas seguintes câmaras setoriais”), pág. 5, encerre o bloco do inciso antes da alínea a) e inicie um bloco para cada alínea a), b), c), d), e) e f).\n- Na SEÇÃO I — “DOS ÓRGÃOS DELIBERATIVOS SUPERIORES”, pág. 5, encerre o bloco da seção antes de “Art. 11 – O Conselho Universitário...” e inicie blocos próprios para o Art. 11, para cada um dos seus incisos I a VII e para o “Parágrafo Único - Os membros do Conselho Universitário...”.\n- No Art. 12, pág. 6, encerre cada bloco imediatamente antes do próximo inciso: os incisos VII (“decidir, após inquérito administrativo...”), VIII (“promover, mediante Inquérito Administrativo...”) até XVIII (“homologar a criação ou extinção de departamentos...”) devem iniciar blocos individuais.\n- No § 1º do Art. 7º, pág. 3, termine o bloco do inciso II (“disponibilidade de instalações e de equipamentos”) imediatamente antes de “III. número de professores não inferior a 08...” e inicie um bloco próprio para o inciso III; inclua no bloco desse inciso a continuação “respectiva área.”, ainda que atravessada pela quebra de página.\n- Inicie blocos próprios para as alíneas g) (“as atribuições das funções do pessoal docente”) e h) (“as atividades de supervisão e fiscalização”) do § 1º do Art. 17, na pág. 9, entre a alínea f) e a alínea i).\n- Inicie um bloco para a alínea i) do § 1º do Art. 17 (“medidas de natureza corretiva ou punitiva...”), na pág. 9.\n- No Art. 19, preserve blocos individuais para os dois marcadores VI (“expedir atos de provimento...” e “conceder licença...”) e para VIII (“exercer o poder disciplinar...”), nas págs. 9-10, sem inventar um inciso VII que não aparece no texto.\n- No Art. 21, pág. 10, encerre o bloco do artigo antes de “I. substituir o Reitor...” e inicie blocos próprios para os incisos I e II (“exercer as atribuições que lhe forem delegadas pelo Reitor”).\n- No Art. 24, pág. 11, encerre o bloco do artigo antes de “I. Conselho Departamental” e inicie blocos próprios para os incisos I, II (“Diretoria”) e III (“Departamentos”).\n- No Art. 35, pág. 13, encerre o bloco do artigo antes de “I. seqüenciais, por campo de saber...” e inicie um bloco próprio para esse inciso.\n- No CAPÍTULO II — “DA PESQUISA”, pág. 14, encerre o bloco do capítulo imediatamente antes de “Art. 49 - A pesquisa terá por objetivo fundamental...” e inicie um bloco próprio para o Art. 49.\n- Encerre o bloco de CAPÍTULO III — “DA EXTENSÃO” imediatamente antes de “Art. 52 - A extensão terá por objetivo...”, na pág. 15, e inicie um bloco novo no Art. 52.\n- No TÍTULO IV — “DA COMUNIDADE UNIVERSITÁRIA”, pág. 15, encerre o bloco do título antes de “Art. 54 - A Comunidade Universitária...” e inicie blocos próprios para os Arts. 54, 55, 56 e 57.\n- No Art. 59, pág. 16, encerre o bloco do artigo antes de “§ 1º – São alunos regulares...” e inicie um bloco próprio para esse parágrafo.\n- No TÍTULO VI — “DO PATRIMÔNIO E REGIME FINANCEIRO”, pág. 18, encerre o bloco do título antes de “CAPÍTULO I — DO PATRIMÔNIO”; inicie blocos próprios para o CAPÍTULO I, o Art. 66, o CAPÍTULO II — “DA ADMINISTRAÇÃO FINANCEIRA”, o Art. 67 e o Parágrafo Único do Art. 67.\n- Encerre o bloco do Art. 72 imediatamente antes de “Parágrafo Único - Quando, além do emprego dos recursos da comunidade...”, na pág. 19, e inicie um bloco próprio para esse parágrafo.\n- No CAPÍTULO I — “DA FINALIDADE”, pág. 1, encerre o bloco do capítulo imediatamente antes de “Art. 4º. – A Universidade tem por finalidade cultivar o saber...” e inicie um bloco próprio para o Art. 4º.\n- No CAPÍTULO I — “DA ADMINISTRAÇÃO SUPERIOR”, pág. 4, encerre o bloco do capítulo imediatamente antes de “Art. 10 – A administração superior da Universidade será exercida:” e inicie um bloco próprio para o Art. 10.\n- No Art. 11, pág. 5, encerre o bloco do inciso VII (“02 (dois) representantes da comunidade local ou regional.”) antes de “Parágrafo Único - Os membros do Conselho Universitário...” e inicie um bloco próprio para esse parágrafo.\n- Após o Art. 81, na pág. 21, inicie um único bloco de fecho em “Entregue para apreciação e aprovação pelo Conselho Nacional de Educação...” e inclua nele todas as linhas restantes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo5.json"
+  }
+]

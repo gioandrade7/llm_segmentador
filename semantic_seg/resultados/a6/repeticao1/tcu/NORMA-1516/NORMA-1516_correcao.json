@@ -1,0 +1,122 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 100,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - atuar na gestão do conhecimento em controle externo...`, Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso IV contém também os incisos irmãos `V - acompanhar o planejamento...` até `XIII - desempenhar outras atividades...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 7º Compete ao Serav:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 7º contém os incisos `I - propor...`, `II - avaliar...` e `III - participar...`, embora cada inciso deva constituir bloco próprio."
+        },
+        {
+          "onde": "`IV - gerir mudanças, evoluções e correções...`, Art. 8º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso IV contém também os incisos irmãos `V - conceber novas soluções...` e `VI - manifestar-se previamente...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 6º Compete à Dipron:`, págs. 3-4",
+          "tipo": "sequencia",
+          "descricao": "A sequência de incisos salta de II para IV, de IX para XI e de XIII para XV, sem que os incisos III, X e XIV apareçam no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e III, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`.\n- Ao segmentar o art. 6º, preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV; não crie incisos ausentes."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 106,
+    "insights_aplicados": "- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e III, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`.\n- Ao segmentar o art. 6º, preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV; não crie incisos ausentes.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 6º Compete à Dipron:` (pág. 3)",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 6º contém, sem blocos próprios, os incisos `I - propor...`, `II - disseminar...` e `IV - participar...`."
+        },
+        {
+          "onde": "`Art. 9º Compete ao Seprod:` (pág. 5)",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 9º contém, sem blocos próprios, os incisos `I - identificar...`, `II - desenvolver...`, `III - apoiar...` e `IV - manifestar-se...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e III, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e III, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`XIII - promover a integração entre os atores internos e externos ao Tribunal...`, Art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XIII contém também os incisos `XIV - promover a integração do processo de prestação de contas anuais...` e `XV - acompanhar o processo de entrega, instrução e julgamento das contas...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`II - avaliar a qualidade de relatórios de fiscalização...` e `III - participar do levantamento de requisitos...`, Art. 7º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II e III do Art. 7º ficaram fora de qualquer bloco, embora ambos sejam marcadores de inciso e devam iniciar unidades próprias."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, termine o bloco de `XIII - promover a integração entre os atores internos e externos ao Tribunal...` (pág. 3) antes de `XIV - promover a integração do processo de prestação de contas anuais...` e inicie blocos próprios nos incisos XIV e XV.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...`; inicie um bloco próprio no inciso I, termine-o antes de `II - avaliar a qualidade de relatórios de fiscalização...`, e inicie blocos próprios nos incisos II e III.\n- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 110,
+    "insights_aplicados": "- No art. 5º, termine o bloco de `XIII - promover a integração entre os atores internos e externos ao Tribunal...` (pág. 3) antes de `XIV - promover a integração do processo de prestação de contas anuais...` e inicie blocos próprios nos incisos XIV e XV.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...`; inicie um bloco próprio no inciso I, termine-o antes de `II - avaliar a qualidade de relatórios de fiscalização...`, e inicie blocos próprios nos incisos II e III.\n- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 10, termine o bloco de `IV - atuar na gestão do conhecimento em controle externo...` (pág. 5) antes de `V - acompanhar o planejamento e o alcance das metas da Semec;` e inicie blocos próprios em cada inciso de V a XIII.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XI contém também os incisos `XII - manter atualizadas as informações de processos...` e `XIII - desempenhar outras atividades...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 10, termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` (pág. 5) antes de `XII - manter atualizadas as informações de processos sob responsabilidade da Semec...`; inicie um bloco próprio no inciso XII, termine-o antes de `XIII - desempenhar outras atividades que lhe forem atribuídas...` e inicie também um bloco próprio no inciso XIII, embora os três incisos estejam em linhas contíguas.\n- No art. 5º, termine o bloco de `XIII - promover a integração entre os atores internos e externos ao Tribunal...` (pág. 3) antes de `XIV - promover a integração do processo de prestação de contas anuais...` e inicie blocos próprios nos incisos XIV e XV.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...`; inicie um bloco próprio no inciso I, termine-o antes de `II - avaliar a qualidade de relatórios de fiscalização...`, e inicie blocos próprios nos incisos II e III.\n- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 111,
+    "insights_aplicados": "- No art. 10, termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` (pág. 5) antes de `XII - manter atualizadas as informações de processos sob responsabilidade da Semec...`; inicie um bloco próprio no inciso XII, termine-o antes de `XIII - desempenhar outras atividades que lhe forem atribuídas...` e inicie também um bloco próprio no inciso XIII, embora os três incisos estejam em linhas contíguas.\n- No art. 5º, termine o bloco de `XIII - promover a integração entre os atores internos e externos ao Tribunal...` (pág. 3) antes de `XIV - promover a integração do processo de prestação de contas anuais...` e inicie blocos próprios nos incisos XIV e XV.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...`; inicie um bloco próprio no inciso I, termine-o antes de `II - avaliar a qualidade de relatórios de fiscalização...`, e inicie blocos próprios nos incisos II e III.\n- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`X - elaborar conteúdos e promover...`, Art. 2º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso X contém também o marcador e o texto de `XI - manifestar-se sobre normas, métodos e técnicas...`."
+        },
+        {
+          "onde": "`Art. 5º Compete à Diraud:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém também o marcador e o texto de `I - desenvolver, aperfeiçoar, propor...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 2º, termine o bloco de `X - elaborar conteúdos e promover, em parceria com o Instituto Serzedello Corrêa (ISC)...` (pág. 1) antes de `XI - manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco próprio no inciso XI.\n- No art. 5º, termine o bloco de `Art. 5º Compete à Diraud:` (pág. 2) antes de `I - desenvolver, aperfeiçoar, propor, manter atualizadas e disseminar...` e inicie um bloco próprio no inciso I, embora ele esteja em linha contígua ao artigo.\n- No art. 10, termine o bloco de `XI - manter arquivo sistemático e atualizado de documentos, publicações e expedientes de interesse da Semec;` (pág. 5) antes de `XII - manter atualizadas as informações de processos sob responsabilidade da Semec...`; inicie um bloco próprio no inciso XII, termine-o antes de `XIII - desempenhar outras atividades que lhe forem atribuídas...` e inicie também um bloco próprio no inciso XIII, embora os três incisos estejam em linhas contíguas.\n- No art. 5º, termine o bloco de `XIII - promover a integração entre os atores internos e externos ao Tribunal...` (pág. 3) antes de `XIV - promover a integração do processo de prestação de contas anuais...` e inicie blocos próprios nos incisos XIV e XV.\n- No art. 7º, termine o bloco de `Art. 7º Compete ao Serav:` (pág. 4) antes de `I - propor, aperfeiçoar...`; inicie um bloco próprio no inciso I, termine-o antes de `II - avaliar a qualidade de relatórios de fiscalização...`, e inicie blocos próprios nos incisos II e III.\n- No art. 6º, termine o bloco de `Art. 6º Compete à Dipron:` (pág. 3) antes de `I - propor, aperfeiçoar...` e inicie blocos próprios nos incisos I, II e IV, inclusive quando estiverem na mesma linha do artigo; preserve as lacunas de numeração verificadas entre os incisos II e IV, IX e XI, e XIII e XV, sem criar incisos ausentes.\n- No art. 9º, termine o bloco de `Art. 9º Compete ao Seprod:` (pág. 5) antes de `I - identificar oportunidades...` e inicie blocos próprios em cada inciso de I a IV, inclusive quando estiverem na mesma linha.\n- No art. 8º, termine o bloco de `IV - gerir mudanças, evoluções e correções...` (pág. 4) antes de `V - conceber novas soluções de TI...` e inicie também um bloco próprio em `VI - manifestar-se previamente...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1516/NORMA-1516_ciclo5.json"
+  }
+]

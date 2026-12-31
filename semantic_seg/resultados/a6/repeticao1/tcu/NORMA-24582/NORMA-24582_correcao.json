@@ -1,0 +1,96 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo capítulo contém também o marcador e o texto de `Art. 10. O Presidente do Tribunal é autorizado...`, que deve constituir bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-24582/NORMA-24582_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 61,
+    "insights_aplicados": "- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V do Art. 3º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`IV - atuação em conformidade com normas éticas, leis e regulamentos...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV do Art. 4º contém também os incisos V e VI, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`VI - comunicar valores e padrões de integridade do Tribunal ao público externo...`, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI do Art. 9º contém também os incisos VII, VIII, IX e X, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º, inicie um bloco próprio em `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` (pág. 2).\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-24582/NORMA-24582_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "- No Art. 3º, inicie um bloco próprio em `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` (pág. 2).\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - programa de integridade: conjunto de ações organizacionais...`, pág. 1 a pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `II - programa de integridade` contém, sem blocos próprios, os incisos `III` a `VII` do Art. 2º; `CAPÍTULO II`, `Art. 3º` e seus incisos `I` a `V`; `CAPÍTULO III`, `Art. 4º` e seus incisos `I` a `VI`; `Art. 5º` e seus incisos `I` a `VIII`; `CAPÍTULO IV`, `Art. 6º` e seus incisos `I` a `IV`; `Art. 7º` e seus incisos `I` a `III`; e `CAPÍTULO V`, `Art. 8º` e seus incisos `I` a `IV`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º, termine o bloco de `II - programa de integridade: conjunto de ações organizacionais...` imediatamente antes de `III - fraude: ato intencional...` (pág. 1) e inicie blocos próprios em cada um dos incisos `III`, `IV`, `V`, `VI` e `VII`.\n- Após o inciso `VII - alta administração: conjunto de gestores...` do Art. 2º, inicie blocos próprios em `CAPÍTULO II — DOS OBJETIVOS` (pág. 1), `Art. 3º São objetivos da política de integridade:` (pág. 1) e em cada inciso `I`, `II`, `III`, `IV` e `V` desse artigo (pág. 2).\n- Após o inciso `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` do Art. 3º, inicie blocos próprios em `CAPÍTULO III — DOS PRINCÍPIOS E DAS DIRETRIZES DA INTEGRIDADE NO TCU` (pág. 2), `Art. 4º São princípios da integridade no TCU:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` do Art. 4º.\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- Após o inciso `VI - observância de requisitos de conduta íntegra...` do Art. 4º, inicie blocos próprios em `Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V`, `VI`, `VII` e `VIII` do Art. 5º.\n- Após o inciso `VIII - detectar e tratar os riscos de integridade.` do Art. 5º, inicie blocos próprios em `CAPÍTULO IV — DO MODELO DE INTEGRIDADE DO TCU` (pág. 2), `Art. 6º O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2) e em cada inciso `I`, `II`, `III` e `IV` do Art. 6º (págs. 2 e 3).\n- Após o inciso `IV - responsabilização: apuração e adoção de penalidades...` do Art. 6º, inicie blocos próprios em `Art. 7º No planejamento das ações do Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II` e `III` do Art. 7º.\n- Após o inciso `III - gerenciamento da integridade: envolve a gestão do programa...` do Art. 7º, inicie blocos próprios em `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II`, `III` e `IV` do Art. 8º.\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-24582/NORMA-24582_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "- No Art. 2º, termine o bloco de `II - programa de integridade: conjunto de ações organizacionais...` imediatamente antes de `III - fraude: ato intencional...` (pág. 1) e inicie blocos próprios em cada um dos incisos `III`, `IV`, `V`, `VI` e `VII`.\n- Após o inciso `VII - alta administração: conjunto de gestores...` do Art. 2º, inicie blocos próprios em `CAPÍTULO II — DOS OBJETIVOS` (pág. 1), `Art. 3º São objetivos da política de integridade:` (pág. 1) e em cada inciso `I`, `II`, `III`, `IV` e `V` desse artigo (pág. 2).\n- Após o inciso `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` do Art. 3º, inicie blocos próprios em `CAPÍTULO III — DOS PRINCÍPIOS E DAS DIRETRIZES DA INTEGRIDADE NO TCU` (pág. 2), `Art. 4º São princípios da integridade no TCU:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` do Art. 4º.\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- Após o inciso `VI - observância de requisitos de conduta íntegra...` do Art. 4º, inicie blocos próprios em `Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V`, `VI`, `VII` e `VIII` do Art. 5º.\n- Após o inciso `VIII - detectar e tratar os riscos de integridade.` do Art. 5º, inicie blocos próprios em `CAPÍTULO IV — DO MODELO DE INTEGRIDADE DO TCU` (pág. 2), `Art. 6º O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2) e em cada inciso `I`, `II`, `III` e `IV` do Art. 6º (págs. 2 e 3).\n- Após o inciso `IV - responsabilização: apuração e adoção de penalidades...` do Art. 6º, inicie blocos próprios em `Art. 7º No planejamento das ações do Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II` e `III` do Art. 7º.\n- Após o inciso `III - gerenciamento da integridade: envolve a gestão do programa...` do Art. 7º, inicie blocos próprios em `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II`, `III` e `IV` do Art. 8º.\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "CAPÍTULO I — DAS DISPOSIÇÕES GERAIS, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém também o marcador e o texto do Art. 1º, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 1º A Política de Integridade do Tribunal de Contas da União (TCU) observa o disposto nesta Resolução.` (pág. 1) e inicie um bloco próprio no Art. 1º.\n- No Art. 2º, termine o bloco de `II - programa de integridade: conjunto de ações organizacionais...` imediatamente antes de `III - fraude: ato intencional...` (pág. 1) e inicie blocos próprios em cada um dos incisos `III`, `IV`, `V`, `VI` e `VII`.\n- Após o inciso `VII - alta administração: conjunto de gestores...` do Art. 2º, inicie blocos próprios em `CAPÍTULO II — DOS OBJETIVOS` (pág. 1), `Art. 3º São objetivos da política de integridade:` (pág. 1) e em cada inciso `I`, `II`, `III`, `IV` e `V` desse artigo (pág. 2).\n- Após o inciso `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` do Art. 3º, inicie blocos próprios em `CAPÍTULO III — DOS PRINCÍPIOS E DAS DIRETRIZES DA INTEGRIDADE NO TCU` (pág. 2), `Art. 4º São princípios da integridade no TCU:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` do Art. 4º.\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- Após o inciso `VI - observância de requisitos de conduta íntegra...` do Art. 4º, inicie blocos próprios em `Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V`, `VI`, `VII` e `VIII` do Art. 5º.\n- Após o inciso `VIII - detectar e tratar os riscos de integridade.` do Art. 5º, inicie blocos próprios em `CAPÍTULO IV — DO MODELO DE INTEGRIDADE DO TCU` (pág. 2), `Art. 6º O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2) e em cada inciso `I`, `II`, `III` e `IV` do Art. 6º (págs. 2 e 3).\n- Após o inciso `IV - responsabilização: apuração e adoção de penalidades...` do Art. 6º, inicie blocos próprios em `Art. 7º No planejamento das ações do Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II` e `III` do Art. 7º.\n- Após o inciso `III - gerenciamento da integridade: envolve a gestão do programa...` do Art. 7º, inicie blocos próprios em `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II`, `III` e `IV` do Art. 8º.\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-24582/NORMA-24582_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 68,
+    "insights_aplicados": "- Termine o bloco de `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 1º A Política de Integridade do Tribunal de Contas da União (TCU) observa o disposto nesta Resolução.` (pág. 1) e inicie um bloco próprio no Art. 1º.\n- No Art. 2º, termine o bloco de `II - programa de integridade: conjunto de ações organizacionais...` imediatamente antes de `III - fraude: ato intencional...` (pág. 1) e inicie blocos próprios em cada um dos incisos `III`, `IV`, `V`, `VI` e `VII`.\n- Após o inciso `VII - alta administração: conjunto de gestores...` do Art. 2º, inicie blocos próprios em `CAPÍTULO II — DOS OBJETIVOS` (pág. 1), `Art. 3º São objetivos da política de integridade:` (pág. 1) e em cada inciso `I`, `II`, `III`, `IV` e `V` desse artigo (pág. 2).\n- Após o inciso `V - alinhar as unidades envolvidas no sentido de fortalecer a integridade institucional.` do Art. 3º, inicie blocos próprios em `CAPÍTULO III — DOS PRINCÍPIOS E DAS DIRETRIZES DA INTEGRIDADE NO TCU` (pág. 2), `Art. 4º São princípios da integridade no TCU:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V` e `VI` do Art. 4º.\n- No Art. 4º, termine o bloco de `IV - atuação em conformidade com normas éticas, leis e regulamentos...` imediatamente antes de `V - disponibilização tempestiva e acessível de informações completas...` (pág. 2); inicie também um bloco próprio em `VI - observância de requisitos de conduta íntegra...` (pág. 2).\n- Após o inciso `VI - observância de requisitos de conduta íntegra...` do Art. 4º, inicie blocos próprios em `Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:` (pág. 2) e em cada inciso `I`, `II`, `III`, `IV`, `V`, `VI`, `VII` e `VIII` do Art. 5º.\n- Após o inciso `VIII - detectar e tratar os riscos de integridade.` do Art. 5º, inicie blocos próprios em `CAPÍTULO IV — DO MODELO DE INTEGRIDADE DO TCU` (pág. 2), `Art. 6º O modelo de integridade para o TCU envolve as seguintes fases:` (pág. 2) e em cada inciso `I`, `II`, `III` e `IV` do Art. 6º (págs. 2 e 3).\n- Após o inciso `IV - responsabilização: apuração e adoção de penalidades...` do Art. 6º, inicie blocos próprios em `Art. 7º No planejamento das ações do Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II` e `III` do Art. 7º.\n- Após o inciso `III - gerenciamento da integridade: envolve a gestão do programa...` do Art. 7º, inicie blocos próprios em `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE` (pág. 3), `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU...` (pág. 3) e em cada inciso `I`, `II`, `III` e `IV` do Art. 8º.\n- No Art. 9º, termine o bloco de `VI - comunicar valores e padrões de integridade do Tribunal ao público externo...` imediatamente antes de `VII - estimular a divulgação de informações de interesse público;` (pág. 3) e inicie blocos próprios em `VII`, `VIII - avaliar periodicamente a suficiência dos canais específicos...`, `IX - estimular ações preventivas relativas a conflitos de interesses...` (pág. 3) e `X - verificar o funcionamento de controles internos...` (pág. 4).\n- Termine o bloco de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` imediatamente antes de `Art. 10. O Presidente do Tribunal é autorizado a expedir os atos necessários...` (pág. 4) e inicie um bloco próprio no Art. 10.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-24582/NORMA-24582_ciclo5.json"
+  }
+]

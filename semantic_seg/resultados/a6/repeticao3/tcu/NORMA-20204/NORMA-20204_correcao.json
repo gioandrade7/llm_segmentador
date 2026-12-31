@@ -1,0 +1,92 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 47,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II- Segunda Etapa:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `II- Segunda Etapa:` contém também as unidades autônomas `a) contrato assinado e a comprovação de publicação...` e `b) justificativas técnicas de alterações...`, sem cortes antes desses marcadores."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `II- Segunda Etapa:` (pág. 1) imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;` e inicie um bloco para essa alínea; termine esse bloco imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie outro bloco para essa alínea."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 48,
+    "insights_aplicados": "- Termine o bloco de `II- Segunda Etapa:` (pág. 1) imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;` e inicie um bloco para essa alínea; termine esse bloco imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie outro bloco para essa alínea.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "O item 2 está fora de qualquer bloco, embora seja uma unidade própria da lista iniciada em `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `II- Segunda Etapa:` (pág. 1) imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;` e inicie um bloco para essa alínea; termine esse bloco imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie outro bloco para essa alínea."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `II- Segunda Etapa:` (pág. 1) imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;` e inicie um bloco para essa alínea; termine esse bloco imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie outro bloco para essa alínea.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I- Primeira Etapa:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso contém indevidamente a alínea `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` e os itens `1. planilha de preços...` e `2. cronograma físico-financeiro...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `I- Primeira Etapa:` imediatamente antes de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` (pág. 1) e inicie um bloco próprio para essa alínea.\n- Termine o bloco de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` imediatamente antes de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Mantenha `II- Segunda Etapa:` (pág. 1) em bloco próprio, terminando-o imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;`; termine o bloco dessa alínea imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie um bloco próprio para essa alínea."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 45,
+    "insights_aplicados": "- Termine o bloco de `I- Primeira Etapa:` imediatamente antes de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` (pág. 1) e inicie um bloco próprio para essa alínea.\n- Termine o bloco de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` imediatamente antes de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Mantenha `II- Segunda Etapa:` (pág. 1) em bloco próprio, terminando-o imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;`; termine o bloco dessa alínea imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie um bloco próprio para essa alínea.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 2º contém, sem cortes próprios, os incisos `I- pré-contrato`, `II- contrato`, `III- empresa estatal` e `IV- unidade responsável`, embora cada inciso deva iniciar um bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:` imediatamente antes de `I- pré-contrato: acordo de vontades celebrado entre empresa estatal e terceiro...` (pág. 1) e inicie um bloco próprio para esse inciso; termine cada inciso imediatamente antes do inciso seguinte, iniciando blocos próprios para `II- contrato:`, `III- empresa estatal:` e `IV- unidade responsável:`.\n- Termine o bloco de `I- Primeira Etapa:` imediatamente antes de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` (pág. 1) e inicie um bloco próprio para essa alínea.\n- Termine o bloco de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` imediatamente antes de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Mantenha `II- Segunda Etapa:` (pág. 1) em bloco próprio, terminando-o imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;`; termine o bloco dessa alínea imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie um bloco próprio para essa alínea."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 46,
+    "insights_aplicados": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:` imediatamente antes de `I- pré-contrato: acordo de vontades celebrado entre empresa estatal e terceiro...` (pág. 1) e inicie um bloco próprio para esse inciso; termine cada inciso imediatamente antes do inciso seguinte, iniciando blocos próprios para `II- contrato:`, `III- empresa estatal:` e `IV- unidade responsável:`.\n- Termine o bloco de `I- Primeira Etapa:` imediatamente antes de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` (pág. 1) e inicie um bloco próprio para essa alínea.\n- Termine o bloco de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` imediatamente antes de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Mantenha `II- Segunda Etapa:` (pág. 1) em bloco próprio, terminando-o imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;`; termine o bloco dessa alínea imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie um bloco próprio para essa alínea.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II- justificativa técnica da escolha da empresa para assinatura do pré-contrato...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `II- justificativa técnica da escolha da empresa...` contém também os incisos irmãos `III- BDI e taxa de encargos sociais detalhados...` e `IV- comprovação da regularidade fiscal...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, consideram-se:` imediatamente antes de `I- pré-contrato: acordo de vontades celebrado entre empresa estatal e terceiro...` (pág. 1) e inicie um bloco próprio para esse inciso; termine cada inciso imediatamente antes do inciso seguinte, iniciando blocos próprios para `II- contrato:`, `III- empresa estatal:` e `IV- unidade responsável:`.\n- Termine o bloco de `I- Primeira Etapa:` imediatamente antes de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` (pág. 1) e inicie um bloco próprio para essa alínea.\n- Termine o bloco de `a) proposta técnica da empresa escolhida para a assinatura do pré-contrato, contendo:` imediatamente antes de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Termine o bloco de `1. planilha de preços do contrato, incluindo serviços e fornecimento de bens;` imediatamente antes de `2. cronograma físico-financeiro da obra, serviço ou fornecimento de bens;` (pág. 1) e inicie um bloco próprio para esse item.\n- Mantenha `II- Segunda Etapa:` (pág. 1) em bloco próprio, terminando-o imediatamente antes de `a) contrato assinado e a comprovação de publicação de seu extrato no Diário Oficial da União;`; termine o bloco dessa alínea imediatamente antes de `b) justificativas técnicas de alterações no escopo e no preço...` e inicie um bloco próprio para essa alínea.\n- Na lista do `Art. 5º`, termine o bloco de `II- justificativa técnica da escolha da empresa para assinatura do pré-contrato...` imediatamente antes de `III- BDI e taxa de encargos sociais detalhados relativos à proposta técnica da empresa pré-contratada;` (pág. 2), iniciando um bloco próprio para o inciso III; termine esse bloco imediatamente antes de `IV- comprovação da regularidade fiscal e das qualificações técnica, econômica e financeira da empresa pré-contratada;`, iniciando outro bloco próprio para o inciso IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20204/NORMA-20204_ciclo5.json"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 23,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - Ministério Extraordinário dos Esportes - MESP;`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso V contém também os incisos irmãos `VI - Ministério da Indústria, do Comércio e do Turismo - MICT;`, `VII - Ministério do Meio Ambiente, dos Recursos Hídricos e da Amazônia Legal - MMA;`, `VIII - Ministério da Previdência e Assistência Social - MPAS;` e `IX - Ministério das Relações Exteriores - MRE.`"
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco do inciso `V - Ministério Extraordinário dos Esportes - MESP;` antes de `VI - Ministério da Indústria, do Comércio e do Turismo - MICT;` e inicie um bloco próprio em cada um dos incisos VI, VII, VIII e IX."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20542/NORMA-20542_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- Na pág. 2, termine o bloco do inciso `V - Ministério Extraordinário dos Esportes - MESP;` antes de `VI - Ministério da Indústria, do Comércio e do Turismo - MICT;` e inicie um bloco próprio em cada um dos incisos VI, VII, VIII e IX.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20542/NORMA-20542_ciclo2.json"
+  }
+]

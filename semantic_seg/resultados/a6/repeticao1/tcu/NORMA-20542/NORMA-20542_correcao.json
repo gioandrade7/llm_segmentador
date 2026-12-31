@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 24,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 2º Os Órgãos de Controle Interno deverão:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo § 2º contém também os incisos `I - averiguar`, `II - verificar` e `III - solicitar`, que são unidades próprias e deveriam iniciar blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `§ 2º Os Órgãos de Controle Interno deverão:` imediatamente antes de `I - averiguar as demonstrações financeiras no Sainco` (pág. 1). Inicie um bloco para cada inciso `I -`, `II - verificar, no Sainco` e `III - solicitar, quando verificar incorreções`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20542/NORMA-20542_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 27,
+    "insights_aplicados": "- Termine o bloco de `§ 2º Os Órgãos de Controle Interno deverão:` imediatamente antes de `I - averiguar as demonstrações financeiras no Sainco` (pág. 1). Inicie um bloco para cada inciso `I -`, `II - verificar, no Sainco` e `III - solicitar, quando verificar incorreções`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20542/NORMA-20542_ciclo2.json"
+  }
+]

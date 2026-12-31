@@ -1,0 +1,232 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 152,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 4º São competências privativas da STI`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` contém também os incisos II, III, IV e V do art. 4º, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 6º São competências comuns a todas as subunidades`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O texto integral de abertura do art. 6º ficou sem bloco antes do inciso I."
+        },
+        {
+          "onde": "`Art. 6º São competências comuns a todas as subunidades`, pág. 3",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco para o art. 6º, mas sua âncora não foi localizada no texto segmentado; o artigo aparece efetivamente sem bloco."
+        },
+        {
+          "onde": "`§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do §2º do art. 11 contém os incisos I, II, III, IV, V e VI, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`VI - apoiar as subunidades da STI e da Setic em contatos`, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VI do art. 15 contém também os incisos VII, VIII, IX e X, que deveriam estar em blocos separados."
+        },
+        {
+          "onde": "`Art. 16. Fica constituído o Comitê Permanente de Integração Contínua`, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 16 contém também o `Parágrafo único. São competências do CPIC` e os incisos I a IV, todos marcadores que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-6257/NORMA-6257_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 131,
+    "insights_aplicados": "- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º São competências comuns à STI e à Setic`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 3º contém sem cortes próprios os incisos `I-propor` até `VI-prover`."
+        },
+        {
+          "onde": "`XI-viabilizar o intercâmbio de dados`, `XII-participar de ações` e `XIII-desenvolver outras atividades`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XI a XIII do art. 3º ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`XI-desenvolver outras atividades inerentes à sua finalidade`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso XI do art. 4º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 5º contém os incisos I a IV e todas as alíneas a) a d), sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do §2º do art. 11 contém os incisos I a VI sem cortes próprios."
+        },
+        {
+          "onde": "`XV - manifestar-se quanto aos aspectos técnicos e custos`, págs. 6-7",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso XV do art. 8º ficou fora de qualquer bloco, embora continue a lista iniciada no art. 8º."
+        },
+        {
+          "onde": "`§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo`, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do §2º do art. 12 contém os incisos I a IV sem blocos próprios."
+        },
+        {
+          "onde": "`Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria`, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 15 contém os incisos I a V sem cortes próprios."
+        },
+        {
+          "onde": "`Parágrafo único. São competências do Núcleo de Mobilidade Digital`, págs. 10-11",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único do art. 17 contém os incisos I a IV sem blocos próprios; apenas o inciso V foi iniciado separadamente."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, inicie blocos próprios em `XI-viabilizar o intercâmbio de dados`, `XII-participar de ações de controle externo` e `XIII-desenvolver outras atividades inerentes à sua finalidade`, todos do art. 3º.\n- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, termine o bloco de `Parágrafo único. São competências do Núcleo de Mobilidade Digital` antes de `I-coordenar o desenvolvimento`; inicie blocos próprios em cada inciso I a V desse parágrafo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-6257/NORMA-6257_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 163,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, inicie blocos próprios em `XI-viabilizar o intercâmbio de dados`, `XII-participar de ações de controle externo` e `XIII-desenvolver outras atividades inerentes à sua finalidade`, todos do art. 3º.\n- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, termine o bloco de `Parágrafo único. São competências do Núcleo de Mobilidade Digital` antes de `I-coordenar o desenvolvimento`; inicie blocos próprios em cada inciso I a V desse parágrafo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)`, art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco da alínea b) contém o início da alínea irmã `c) Serviço de Apoio`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`ao Desenvolvimento Descentralizado (Seade) .`, alínea c) do art. 5º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "o restante do texto da alínea c) ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 7º São competências comuns a todas as diretorias...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém, sem cortes próprios, todos os incisos I a VI."
+        },
+        {
+          "onde": "`e`, no fim do inciso II do art. 10, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "a conjunção conclusiva do inciso II ficou fora do bloco, embora seja continuação desse inciso."
+        },
+        {
+          "onde": "`Art. 18. Em complemento às competências atribuídas...`, págs. 10-11",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém os incisos I a IV sem blocos próprios, e o bloco do inciso IV contém também o inciso V."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, inicie blocos próprios em `XI-viabilizar o intercâmbio de dados`, `XII-participar de ações de controle externo` e `XIII-desenvolver outras atividades inerentes à sua finalidade`, todos do art. 3º.\n- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, termine o bloco de `b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)` imediatamente antes de `c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)`; inicie um bloco próprio nessa alínea c) e inclua nele todo o seu texto.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 5, termine o bloco de `Art. 7º São competências comuns a todas as diretorias da Secretaria de Soluções de Tecnologia da Informação` antes de `I - assegurar a definição`; inicie blocos próprios em cada inciso I a VI do art. 7º.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, mantenha a conjunção `e` ao final de `II - soluções de suporte a inteligência de negócio;` dentro do mesmo bloco desse inciso, sem criar bloco separado nem deixar texto sem bloco.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, termine o bloco de `Parágrafo único. São competências do Núcleo de Mobilidade Digital` antes de `I-coordenar o desenvolvimento`; inicie blocos próprios em cada inciso I a V desse parágrafo.\n- Nas págs. 10-11, termine o bloco de `Art. 18. Em complemento às competências atribuídas às respectivas unidades` antes de `I - apoiar os clientes da Secretaria`; inicie blocos próprios em cada inciso I a V, incluindo um novo bloco em `V - promover a articulação e o bom relacionamento com clientes e usuários`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-6257/NORMA-6257_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 160,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, inicie blocos próprios em `XI-viabilizar o intercâmbio de dados`, `XII-participar de ações de controle externo` e `XIII-desenvolver outras atividades inerentes à sua finalidade`, todos do art. 3º.\n- Na pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão` do art. 4º antes de `II - levantar, documentar e gerenciar regras de negócio`; inicie blocos próprios também em `III - avaliar`, `IV - negociar` e `V - prover`.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, termine o bloco de `b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)` imediatamente antes de `c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)`; inicie um bloco próprio nessa alínea c) e inclua nele todo o seu texto.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 5, termine o bloco de `Art. 7º São competências comuns a todas as diretorias da Secretaria de Soluções de Tecnologia da Informação` antes de `I - assegurar a definição`; inicie blocos próprios em cada inciso I a VI do art. 7º.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, mantenha a conjunção `e` ao final de `II - soluções de suporte a inteligência de negócio;` dentro do mesmo bloco desse inciso, sem criar bloco separado nem deixar texto sem bloco.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie um bloco para cada um dos incisos I a VI desse parágrafo.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, termine o bloco de `VI - apoiar as subunidades da STI e da Setic em contatos` do art. 15 antes de `VII - apoiar os servidores da STI e da Setic`; inicie blocos próprios também em `VIII - desenvolver estudos`, `IX - apoiar os servidores` e `X - promover a adoção`.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, termine o bloco de `Parágrafo único. São competências do Núcleo de Mobilidade Digital` antes de `I-coordenar o desenvolvimento`; inicie blocos próprios em cada inciso I a V desse parágrafo.\n- Nas págs. 10-11, termine o bloco de `Art. 18. Em complemento às competências atribuídas às respectivas unidades` antes de `I - apoiar os clientes da Secretaria`; inicie blocos próprios em cada inciso I a V, incluindo um novo bloco em `V - promover a articulação e o bom relacionamento com clientes e usuários`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VII-apoiar o ISC e as unidades gestoras`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VII do art. 3º contém também o início e todo o texto do inciso `VIII-apoiar o requisitante de contratação`."
+        },
+        {
+          "onde": "`III - avaliar as regras de negócio`, art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do art. 4º contém, sem blocos próprios, os incisos IV, V, VI e VII."
+        },
+        {
+          "onde": "`XXIII - prospectar e propor adoção de novas tecnologias`, art. 6º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XXIII contém também o inciso `XXIV - desenvolver outras atividades inerentes à sua finalidade`."
+        },
+        {
+          "onde": "`IV - auxiliar as unidades do Tribunal na seleção e no desenvolvimento de competências`, §2º do art. 11, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso IV está explicitamente marcado como texto sem bloco."
+        },
+        {
+          "onde": "`IV - auxiliar as unidades do Tribunal na seleção e no desenvolvimento de competências`, §2º do art. 11, pág. 7",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco para esse inciso, mas sua âncora não foi localizada no texto segmentado."
+        },
+        {
+          "onde": "`VIII - desenvolver estudos e pesquisas`, art. 15, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VIII contém também os incisos IX e X do art. 15."
+        },
+        {
+          "onde": "`III-definir padrões, requisitos e restrições`, parágrafo único do art. 17, págs. 10-11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também o inciso IV, em vez de terminar antes dele."
+        },
+        {
+          "onde": "`e`, após o inciso IV do parágrafo único do art. 17, págs. 10-11",
+          "tipo": "sem_bloco",
+          "descricao": "A conjunção final `e`, pertencente ao inciso IV, ficou fora de qualquer bloco antes do início do inciso V."
+        },
+        {
+          "onde": "`III - promover a necessária articulação`, art. 18, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também os incisos IV e V do art. 18."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, termine o bloco de `VII-apoiar o ISC e as unidades gestoras` do art. 3º imediatamente antes de `VIII-apoiar o requisitante de contratação` e inicie um bloco próprio no inciso VIII; mantenha blocos próprios também nos incisos IX a XIII.\n- Na pág. 2, no art. 4º, termine cada bloco de inciso imediatamente antes do inciso seguinte e inicie blocos próprios nos incisos I a XI; em especial, termine `III - avaliar as regras de negócio e os requisitos definidos` antes de `IV - negociar níveis de serviço`, e separe igualmente os incisos V, VI e VII.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, termine o bloco de `b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)` imediatamente antes de `c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)`; inicie um bloco próprio nessa alínea c) e inclua nele todo o seu texto.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 5, termine o bloco de `XXIII - prospectar e propor adoção de novas tecnologias para benefício do controle externo; e` do art. 6º antes de `XXIV - desenvolver outras atividades inerentes à sua finalidade` e inicie um bloco próprio no inciso XXIV.\n- Na pág. 5, termine o bloco de `Art. 7º São competências comuns a todas as diretorias da Secretaria de Soluções de Tecnologia da Informação` antes de `I - assegurar a definição`; inicie blocos próprios em cada inciso I a VI do art. 7º.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, mantenha a conjunção `e` ao final de `II - soluções de suporte a inteligência de negócio;` dentro do mesmo bloco desse inciso, sem criar bloco separado nem deixar texto sem bloco.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie e emita um bloco corretamente ancorado para cada inciso I a VI desse parágrafo, especialmente para `IV - auxiliar as unidades do Tribunal na seleção e no desenvolvimento de competências de servidores e colaboradores responsáveis pelo desenvolvimento descentralizado`.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, no art. 15, termine o bloco de `VIII - desenvolver estudos e pesquisas, preparar minutas` antes de `IX - apoiar os servidores da STI e da Setic`; inicie blocos próprios nos incisos IX e X, sem incorporá-los ao inciso VIII.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, no parágrafo único do art. 17, inicie blocos próprios em cada inciso I a V; termine especificamente o bloco de `III-definir padrões, requisitos e restrições` antes de `IV-apoiar o processo de prospecção`, e mantenha a conjunção `e` após o texto do inciso IV dentro do bloco desse inciso.\n- Nas págs. 10-11, termine o bloco de `Art. 18. Em complemento às competências atribuídas às respectivas unidades` antes de `I - apoiar os clientes da Secretaria`; inicie blocos próprios em cada inciso I a V. Em especial, termine o inciso III antes de `IV - assegurar o encaminhamento tempestivo` e termine o inciso IV antes de `V - promover a articulação e o bom relacionamento com clientes e usuários`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-6257/NORMA-6257_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 163,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, termine o bloco de `VII-apoiar o ISC e as unidades gestoras` do art. 3º imediatamente antes de `VIII-apoiar o requisitante de contratação` e inicie um bloco próprio no inciso VIII; mantenha blocos próprios também nos incisos IX a XIII.\n- Na pág. 2, no art. 4º, termine cada bloco de inciso imediatamente antes do inciso seguinte e inicie blocos próprios nos incisos I a XI; em especial, termine `III - avaliar as regras de negócio e os requisitos definidos` antes de `IV - negociar níveis de serviço`, e separe igualmente os incisos V, VI e VII.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, termine o bloco de `b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)` imediatamente antes de `c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)`; inicie um bloco próprio nessa alínea c) e inclua nele todo o seu texto.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 5, termine o bloco de `XXIII - prospectar e propor adoção de novas tecnologias para benefício do controle externo; e` do art. 6º antes de `XXIV - desenvolver outras atividades inerentes à sua finalidade` e inicie um bloco próprio no inciso XXIV.\n- Na pág. 5, termine o bloco de `Art. 7º São competências comuns a todas as diretorias da Secretaria de Soluções de Tecnologia da Informação` antes de `I - assegurar a definição`; inicie blocos próprios em cada inciso I a VI do art. 7º.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, mantenha a conjunção `e` ao final de `II - soluções de suporte a inteligência de negócio;` dentro do mesmo bloco desse inciso, sem criar bloco separado nem deixar texto sem bloco.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie e emita um bloco corretamente ancorado para cada inciso I a VI desse parágrafo, especialmente para `IV - auxiliar as unidades do Tribunal na seleção e no desenvolvimento de competências de servidores e colaboradores responsáveis pelo desenvolvimento descentralizado`.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 10, no art. 15, termine o bloco de `VIII - desenvolver estudos e pesquisas, preparar minutas` antes de `IX - apoiar os servidores da STI e da Setic`; inicie blocos próprios nos incisos IX e X, sem incorporá-los ao inciso VIII.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, no parágrafo único do art. 17, inicie blocos próprios em cada inciso I a V; termine especificamente o bloco de `III-definir padrões, requisitos e restrições` antes de `IV-apoiar o processo de prospecção`, e mantenha a conjunção `e` após o texto do inciso IV dentro do bloco desse inciso.\n- Nas págs. 10-11, termine o bloco de `Art. 18. Em complemento às competências atribuídas às respectivas unidades` antes de `I - apoiar os clientes da Secretaria`; inicie blocos próprios em cada inciso I a V. Em especial, termine o inciso III antes de `IV - assegurar o encaminhamento tempestivo` e termine o inciso IV antes de `V - promover a articulação e o bom relacionamento com clientes e usuários`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VII - assegurar a observância aos requisitos obrigatórios...`, art. 6º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VII contém, sem blocos próprios, os incisos VIII a XIV do art. 6º."
+        },
+        {
+          "onde": "`V - definir, implementar e manter visões dos bancos de dados corporativos...`, §2º do art. 11, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V está explicitamente fora de qualquer bloco."
+        },
+        {
+          "onde": "`V - definir, implementar e manter visões dos bancos de dados corporativos...`, §2º do art. 11, pág. 7",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco para esse inciso, mas sua âncora não foi localizada no texto segmentado; o trecho correspondente permaneceu sem bloco."
+        },
+        {
+          "onde": "`IV - coordenar a elaboração e a execução de pesquisas de opinião...`, art. 15, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também o inciso `V - apoiar as subunidades da STI e da Setic no planejamento...`, sem corte antes deste último."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Art. 3º São competências comuns à STI e à Setic` antes de `I-propor a formulação de políticas` e inicie um bloco próprio em cada inciso I a VI; mantenha também blocos próprios nos incisos VII a XIII.\n- Na pág. 2, termine o bloco de `VII-apoiar o ISC e as unidades gestoras` do art. 3º imediatamente antes de `VIII-apoiar o requisitante de contratação` e inicie um bloco próprio no inciso VIII; mantenha blocos próprios também nos incisos IX a XIII.\n- Na pág. 2, no art. 4º, termine cada bloco de inciso imediatamente antes do inciso seguinte e inicie blocos próprios nos incisos I a XI; em especial, termine `III - avaliar as regras de negócio e os requisitos definidos` antes de `IV - negociar níveis de serviço`, e separe igualmente os incisos V, VI e VII.\n- Na pág. 3, inicie um bloco próprio em `XI-desenvolver outras atividades inerentes à sua finalidade`, inciso XI do art. 4º.\n- Na pág. 3, no `Art. 5º A Secretaria de Soluções de Tecnologia da Informação tem a seguinte estrutura`, termine o bloco do artigo antes de `I - Diretoria de Soluções de Controle Externo (Ditex)` e inicie blocos próprios em cada inciso I a IV e em cada alínea a), b), c) ou d) subordinada a esses incisos.\n- Na pág. 3, termine o bloco de `b) 5º Serviço de Soluções de Tecnologia da Informação (Sesol-5)` imediatamente antes de `c) Serviço de Apoio ao Desenvolvimento Descentralizado (Seade)`; inicie um bloco próprio nessa alínea c) e inclua nele todo o seu texto.\n- Na pág. 3, inicie e emita um bloco ancorado em `Art. 6º São competências comuns a todas as subunidades da Secretaria de Soluções de Tecnologia da Informação`, antes de `I - participar da formulação de políticas`.\n- Na pág. 4, no art. 6º, termine o bloco de `VII - assegurar a observância aos requisitos obrigatórios para implantação e alteração dos serviços e soluções` antes de `VIII - disseminar e incentivar o uso`; inicie e emita blocos próprios, corretamente ancorados, para cada inciso VIII a XIV.\n- Na pág. 5, termine o bloco de `XXIII - prospectar e propor adoção de novas tecnologias para benefício do controle externo; e` do art. 6º antes de `XXIV - desenvolver outras atividades inerentes à sua finalidade` e inicie um bloco próprio no inciso XXIV.\n- Na pág. 5, termine o bloco de `Art. 7º São competências comuns a todas as diretorias da Secretaria de Soluções de Tecnologia da Informação` antes de `I - assegurar a definição`; inicie blocos próprios em cada inciso I a VI do art. 7º.\n- Nas págs. 6-7, inicie um bloco próprio em `XV - manifestar-se quanto aos aspectos técnicos e custos envolvidos`, inciso XV do art. 8º, mesmo que o texto continue na página seguinte.\n- Na pág. 7, mantenha a conjunção `e` ao final de `II - soluções de suporte a inteligência de negócio;` dentro do mesmo bloco desse inciso, sem criar bloco separado nem deixar texto sem bloco.\n- Na pág. 7, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria` do art. 11 antes de `I - definir processos de trabalho`; inicie e emita um bloco corretamente ancorado para cada inciso I a VI desse parágrafo, especialmente para `IV - auxiliar as unidades do Tribunal na seleção e no desenvolvimento de competências de servidores e colaboradores responsáveis pelo desenvolvimento descentralizado` e `V - definir, implementar e manter visões dos bancos de dados corporativos necessárias ao desenvolvimento e funcionamento de soluções descentralizadas; e`.\n- Na pág. 8, termine o bloco de `§2º Em complemento ao disposto nos arts. 6º e 8º desta Portaria, compete ao Serviço de Soluções de Gestão de Conteúdo` antes de `I - conceber, implementar e manter estruturas`; inicie blocos próprios também nos incisos II, III e IV desse parágrafo.\n- Na pág. 9, termine o bloco de `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria` antes de `I - apoiar as subunidades da STI e da Setic`; inicie blocos próprios nos incisos I a V.\n- Na pág. 9, termine o bloco de `IV - coordenar a elaboração e a execução de pesquisas de opinião e outros instrumentos` antes de `V - apoiar as subunidades da STI e da Setic no planejamento`; inicie e emita um bloco próprio no inciso V.\n- Na pág. 10, no art. 15, termine o bloco de `VIII - desenvolver estudos e pesquisas, preparar minutas` antes de `IX - apoiar os servidores da STI e da Setic`; inicie blocos próprios nos incisos IX e X, sem incorporá-los ao inciso VIII.\n- Na pág. 10, termine o bloco de `Art. 16. Fica constituído o Comitê Permanente de Integração Contínua` antes de `Parágrafo único. São competências do CPIC`; inicie blocos próprios no parágrafo único e em cada inciso I a IV que o segue.\n- Nas págs. 10-11, no parágrafo único do art. 17, inicie blocos próprios em cada inciso I a V; termine especificamente o bloco de `III-definir padrões, requisitos e restrições` antes de `IV-apoiar o processo de prospecção`, e mantenha a conjunção `e` após o texto do inciso IV dentro do bloco desse inciso.\n- Nas págs. 10-11, termine o bloco de `Art. 18. Em complemento às competências atribuídas às respectivas unidades` antes de `I - apoiar os clientes da Secretaria`; inicie blocos próprios em cada inciso I a V. Em especial, termine o inciso III antes de `IV - assegurar o encaminhamento tempestivo` e termine o inciso IV antes de `V - promover a articulação e o bom relacionamento com clientes e usuários`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-6257/NORMA-6257_ciclo5.json"
+  }
+]

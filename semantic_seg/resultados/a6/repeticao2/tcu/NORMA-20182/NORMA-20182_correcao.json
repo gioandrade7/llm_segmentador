@@ -1,0 +1,122 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 119,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do item `4.` contém também o inciso `V - quinto estágio:` e todas as suas unidades internas: alíneas `a)` a `d)` e itens `1.` a `4.` da alínea `d)`."
+        },
+        {
+          "onde": "`Art. 8º A fiscalização das rodovias federais delegadas...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 8º contém os incisos `I - solicitação do Congresso Nacional...`, `II - iniciativa própria do Tribunal de Contas da União...` e `III - denúncia encaminhada por qualquer cidadão...`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4). Inicie blocos próprios em `V - quinto estágio:`, em cada alínea `a)` a `d)` e em cada item `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `Art. 8º A fiscalização das rodovias federais delegadas...` imediatamente antes de `I - solicitação do Congresso Nacional...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -` e `III -`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20182/NORMA-20182_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 130,
+    "insights_aplicados": "- Termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4). Inicie blocos próprios em `V - quinto estágio:`, em cada alínea `a)` a `d)` e em cada item `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `Art. 8º A fiscalização das rodovias federais delegadas...` imediatamente antes de `I - solicitação do Congresso Nacional...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -` e `III -`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - solicitação do Congresso Nacional...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso I contém também o inciso irmão `II - iniciativa própria do Tribunal de Contas da União...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4). Inicie blocos próprios em `V - quinto estágio:`, em cada alínea `a)` a `d)` e em cada item `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20182/NORMA-20182_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 74,
+    "insights_aplicados": "- Termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4). Inicie blocos próprios em `V - quinto estágio:`, em cada alínea `a)` a `d)` e em cada item `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 2º contém o inciso `I - concessão de serviço público:`, que é uma unidade hierárquica própria e deveria iniciar bloco separado."
+        },
+        {
+          "onde": "`Seção I Outorga da Concessão`, págs. 2 a 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção I contém o `Art. 3º`, todos os seus incisos, alíneas e itens, sem blocos próprios para esses marcadores. Entre as unidades englobadas estão os incisos `I - primeiro estágio:` a `V - quinto estágio:`, as alíneas correspondentes e os itens numerados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - concessão de serviço público:` (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `Seção I Outorga da Concessão` imediatamente antes de `Art. 3º A fiscalização prévia e concomitante...` (pág. 2) e inicie um bloco próprio no art. 3º. No art. 3º, inicie também blocos próprios em todos os incisos `I - primeiro estágio:` a `V - quinto estágio:`; em cada alínea `a)` a `g)` pertinente; e em todos os itens numerados das alíneas `c)` e `d)`, nas págs. 2 a 4. Em especial, termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4), iniciando blocos próprios no inciso V, nas alíneas `a)` a `d)` e nos itens `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20182/NORMA-20182_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 120,
+    "insights_aplicados": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - concessão de serviço público:` (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `Seção I Outorga da Concessão` imediatamente antes de `Art. 3º A fiscalização prévia e concomitante...` (pág. 2) e inicie um bloco próprio no art. 3º. No art. 3º, inicie também blocos próprios em todos os incisos `I - primeiro estágio:` a `V - quinto estágio:`; em cada alínea `a)` a `g)` pertinente; e em todos os itens numerados das alíneas `c)` e `d)`, nas págs. 2 a 4. Em especial, termine o bloco do item `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas econômico-financeiras;` imediatamente antes de `V - quinto estágio:` (pág. 4), iniciando blocos próprios no inciso V, nas alíneas `a)` a `d)` e nos itens `1.` a `4.` da alínea `d)`.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - quinto estágio:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso V contém, sem cortes próprios, as alíneas `a) ato de outorga;` a `d) cópia da proposta econômico-financeira...` e os itens `1.` a `4.` subordinados à alínea d)."
+        },
+        {
+          "onde": "`IV - quarto estágio - dez dias, no máximo, após:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também, sem cortes antes delas, as alíneas `a) a divulgação do resultado final da fase de julgamento das propostas técnicas...` e `b) a análise conclusiva dos recursos...`."
+        },
+        {
+          "onde": "`Art. 6º Na fase de execução contratual...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 6º contém também o marcador `Parágrafo único. A atuação da unidade técnica...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - concessão de serviço público:` (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `Seção I Outorga da Concessão` imediatamente antes de `Art. 3º A fiscalização prévia e concomitante...` (pág. 2) e inicie um bloco próprio no art. 3º. No art. 3º, inicie também blocos próprios em todos os incisos `I - primeiro estágio:` a `V - quinto estágio:`, em cada alínea `a)` a `g)` pertinente e em todos os itens numerados das alíneas correspondentes. Em especial, após `V - quinto estágio:` (pág. 4), corte antes de cada uma das alíneas `a) ato de outorga;`, `b) contrato de concessão assinado;`, `c) Programa de Exploração da Rodovia...` e `d) cópia da proposta econômico-financeira...`, e, dentro da alínea d), corte antes de cada item `1.` a `4.`.\n- No `Art. 4° O dirigente do órgão ou da entidade federal concedente...`, termine o bloco de `IV - quarto estágio - dez dias, no máximo, após:` imediatamente antes de `a) a divulgação do resultado final da fase de julgamento das propostas técnicas...` (pág. 4). Inicie também um bloco próprio em `b) a análise conclusiva dos recursos interpostos contra o resultado final da fase de julgamento das propostas técnicas;`.\n- Termine o bloco de `Art. 6º Na fase de execução contratual...` imediatamente antes de `Parágrafo único. A atuação da unidade técnica na fiscalização da execução contratual...` (pág. 5) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20182/NORMA-20182_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 127,
+    "insights_aplicados": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - concessão de serviço público:` (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `Seção I Outorga da Concessão` imediatamente antes de `Art. 3º A fiscalização prévia e concomitante...` (pág. 2) e inicie um bloco próprio no art. 3º. No art. 3º, inicie também blocos próprios em todos os incisos `I - primeiro estágio:` a `V - quinto estágio:`, em cada alínea `a)` a `g)` pertinente e em todos os itens numerados das alíneas correspondentes. Em especial, após `V - quinto estágio:` (pág. 4), corte antes de cada uma das alíneas `a) ato de outorga;`, `b) contrato de concessão assinado;`, `c) Programa de Exploração da Rodovia...` e `d) cópia da proposta econômico-financeira...`, e, dentro da alínea d), corte antes de cada item `1.` a `4.`.\n- No `Art. 4° O dirigente do órgão ou da entidade federal concedente...`, termine o bloco de `IV - quarto estágio - dez dias, no máximo, após:` imediatamente antes de `a) a divulgação do resultado final da fase de julgamento das propostas técnicas...` (pág. 4). Inicie também um bloco próprio em `b) a análise conclusiva dos recursos interpostos contra o resultado final da fase de julgamento das propostas técnicas;`.\n- Termine o bloco de `Art. 6º Na fase de execução contratual...` imediatamente antes de `Parágrafo único. A atuação da unidade técnica na fiscalização da execução contratual...` (pág. 5) e inicie um bloco próprio no parágrafo único.\n- Termine o bloco de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` imediatamente antes de `II - iniciativa própria do Tribunal de Contas da União...` (pág. 6). Inicie blocos próprios nos incisos `I -`, `II -`, `III -` e `IV -` do art. 8º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas técnicas;`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O item 4 está fora de qualquer bloco; por ser item numerado da alínea `a) fase de julgamento das propostas técnicas, quando houver:`, deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 8º A fiscalização das rodovias federais delegadas...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 8º contém, sem corte anterior, o inciso `I - solicitação do Congresso Nacional...`, que deve ser uma unidade autônoma."
+        },
+        {
+          "onde": "`8. projeção de ganhos de produtividade...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do item 8 contém também os itens irmãos `9. eventuais fontes de receitas alternativas...` e `10. fluxo de caixa projetado do empreendimento...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - concessão de serviço público:` (pág. 1) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `Seção I Outorga da Concessão` imediatamente antes de `Art. 3º A fiscalização prévia e concomitante...` (pág. 2) e inicie um bloco próprio no art. 3º. No art. 3º, inicie também blocos próprios em todos os incisos `I - primeiro estágio:` a `V - quinto estágio:`, em cada alínea `a)` a `g)` pertinente e em todos os itens numerados das alíneas correspondentes. Em especial, na alínea `c) estudos de viabilidade técnica e econômica do empreendimento...` do inciso `I - primeiro estágio:`, termine cada bloco de item imediatamente antes dos itens seguintes `2.` a `10.`: corte especialmente antes de `9. eventuais fontes de receitas alternativas...` e de `10. fluxo de caixa projetado do empreendimento...` (pág. 2). Após `V - quinto estágio:` (pág. 4), corte antes de cada uma das alíneas `a) ato de outorga;`, `b) contrato de concessão assinado;`, `c) Programa de Exploração da Rodovia...` e `d) cópia da proposta econômico-financeira...`, e, dentro da alínea d), corte antes de cada item `1.` a `4.`.\n- Na alínea `a) fase de julgamento das propostas técnicas, quando houver:` do inciso `IV - quarto estágio:` do art. 3º, termine o bloco de `3. relatório de julgamento das propostas técnicas;` imediatamente antes de `4. decisões proferidas em recursos interpostos contra os resultados da fase de julgamento das propostas técnicas;` (pág. 3) e inicie um bloco próprio no item 4.\n- No `Art. 4° O dirigente do órgão ou da entidade federal concedente...`, termine o bloco de `IV - quarto estágio - dez dias, no máximo, após:` imediatamente antes de `a) a divulgação do resultado final da fase de julgamento das propostas técnicas...` (pág. 4). Inicie também um bloco próprio em `b) a análise conclusiva dos recursos interpostos contra o resultado final da fase de julgamento das propostas técnicas;`.\n- Termine o bloco de `Art. 6º Na fase de execução contratual...` imediatamente antes de `Parágrafo único. A atuação da unidade técnica na fiscalização da execução contratual...` (pág. 5) e inicie um bloco próprio no parágrafo único.\n- No `Art. 8º A fiscalização das rodovias federais delegadas...`, termine o bloco do artigo imediatamente antes de `I - solicitação do Congresso Nacional, de suas casas ou comissões...` (pág. 6) e inicie um bloco próprio no inciso I. Inicie igualmente blocos próprios nos incisos `II - iniciativa própria do Tribunal de Contas da União...`, `III - denúncia encaminhada por qualquer cidadão...` e `IV - representação legitimamente formulada...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20182/NORMA-20182_ciclo5.json"
+  }
+]

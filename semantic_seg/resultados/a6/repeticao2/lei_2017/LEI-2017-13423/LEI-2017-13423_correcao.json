@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 4,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 1º Fica inscrito no Livro dos Heróis da Pátria`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o trecho “da Liberdade e da Democracia Tancredo Neves, em Brasília, Distrito Federal, o nome de Antonia Alves Feitosa, conhecida como Jovita Alves Feitosa.” ficou fora de qualquer bloco, embora seja continuação do caput do Art. 1º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua no mesmo bloco de `Art. 1º Fica inscrito no Livro dos Heróis da Pátria` (pág. 1) todo o restante de seu caput, desde `da Liberdade e da Democracia Tancredo Neves` até `conhecida como Jovita Alves Feitosa.`"
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/lei_2017/LEI-2017-13423/LEI-2017-13423_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 4,
+    "insights_aplicados": "- Inclua no mesmo bloco de `Art. 1º Fica inscrito no Livro dos Heróis da Pátria` (pág. 1) todo o restante de seu caput, desde `da Liberdade e da Democracia Tancredo Neves` até `conhecida como Jovita Alves Feitosa.`",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Inclua no mesmo bloco de `Art. 1º Fica inscrito no Livro dos Heróis da Pátria` (pág. 1) todo o restante de seu caput, desde `da Liberdade e da Democracia Tancredo Neves` até `conhecida como Jovita Alves Feitosa.`"
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/lei_2017/LEI-2017-13423/LEI-2017-13423_ciclo2.json"
+  }
+]

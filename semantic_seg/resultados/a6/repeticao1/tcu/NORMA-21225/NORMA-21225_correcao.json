@@ -1,0 +1,93 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 129,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 3º Para os efeitos desta Resolução...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 3º contém também o inciso `I - informação: conjunto de dados...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`III - a permanência das razões da classificação; e`, do § 1º do Art. 17, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também o inciso `IV - a possibilidade de danos ou riscos decorrentes...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º As informações a que se refere este artigo...`, do Art. 19, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém os incisos `I - têm o seu acesso restrito...` e `II - podem ter autorizada sua divulgação...`, ambos marcadores que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`§ 2º O consentimento referido no inciso II do § 1º não é exigido...`, do Art. 19, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º contém os incisos `I - à prevenção e diagnóstico médico...` até `V - à proteção do interesse público e geral preponderante.`, que devem ser blocos individuais."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`"
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21225/NORMA-21225_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 129,
+    "insights_aplicados": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º As informações produzidas pelo TCU classificam-se...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém também os marcadores e os textos dos §§ 1º, 2º, 3º e 4º, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 9º Em função do grau de confidencialidade...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 9º contém também o inciso `I - no grau ultrassecreto...`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º No momento em que for recebida a informação...`, Art. 14, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.` ficaram fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No `Art. 5º As informações produzidas pelo TCU classificam-se...` (pág. 2), encerre o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos próprios para os §§ 1º, 2º, 3º e 4º.\n- No `Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:` (pág. 3), encerre o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie um bloco próprio para o inciso I.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`\n- No § 1º do Art. 14, iniciado por `No momento em que for recebida a informação...` (pág. 5), inicie blocos próprios para `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21225/NORMA-21225_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 134,
+    "insights_aplicados": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No `Art. 5º As informações produzidas pelo TCU classificam-se...` (pág. 2), encerre o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos próprios para os §§ 1º, 2º, 3º e 4º.\n- No `Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:` (pág. 3), encerre o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie um bloco próprio para o inciso I.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`\n- No § 1º do Art. 14, iniciado por `No momento em que for recebida a informação...` (pág. 5), inicie blocos próprios para `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV - custodiante: qualquer pessoa física ou jurídica...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também os incisos `V - gestor da informação...`, `VI - classificação da informação...` e `VII - rótulo...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No `IV - custodiante: qualquer pessoa física ou jurídica...` do Art. 3º (pág. 2), encerre o bloco antes de `V - gestor da informação...` e inicie blocos próprios para os incisos V, VI (`VI - classificação da informação...`) e VII (`VII - rótulo...`).\n- No `Art. 5º As informações produzidas pelo TCU classificam-se...` (pág. 2), encerre o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos próprios para os §§ 1º, 2º, 3º e 4º.\n- No `Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:` (pág. 3), encerre o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie um bloco próprio para o inciso I.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`\n- No § 1º do Art. 14, iniciado por `No momento em que for recebida a informação...` (pág. 5), inicie blocos próprios para `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21225/NORMA-21225_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 137,
+    "insights_aplicados": "- No `Art. 3º Para os efeitos desta Resolução...` (pág. 2), encerre o bloco do artigo imediatamente antes de `I - informação: conjunto de dados...` e inicie um bloco próprio para esse inciso.\n- No `IV - custodiante: qualquer pessoa física ou jurídica...` do Art. 3º (pág. 2), encerre o bloco antes de `V - gestor da informação...` e inicie blocos próprios para os incisos V, VI (`VI - classificação da informação...`) e VII (`VII - rótulo...`).\n- No `Art. 5º As informações produzidas pelo TCU classificam-se...` (pág. 2), encerre o bloco do artigo antes de `§ 1º Classifica-se como pública...` e inicie blocos próprios para os §§ 1º, 2º, 3º e 4º.\n- No `Art. 9º Em função do grau de confidencialidade, a classificação da informação é de competência:` (pág. 3), encerre o bloco do artigo antes de `I - no grau ultrassecreto...` e inicie um bloco próprio para o inciso I.\n- No § 1º do Art. 17, termine o bloco de `III - a permanência das razões da classificação; e` antes de `IV - a possibilidade de danos ou riscos decorrentes...` (pág. 5) e inicie um bloco próprio para o inciso IV.\n- No § 1º do Art. 19, encerre o bloco do parágrafo antes de `I - têm o seu acesso restrito...` (pág. 6); inicie blocos próprios para os incisos I e II, separando o inciso II em `II - podem ter autorizada sua divulgação...`.\n- No § 2º do Art. 19 (pág. 6), encerre o bloco do parágrafo antes de `I - à prevenção e diagnóstico médico...` e inicie blocos distintos para cada inciso I, II, III, IV e V, até `V - à proteção do interesse público e geral preponderante.`\n- No § 1º do Art. 14, iniciado por `No momento em que for recebida a informação...` (pág. 5), inicie blocos próprios para `IV - assunto sobre o qual versa a informação;`, `V - fundamento da classificação; e` e `VI - responsável pela classificação.`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-21225/NORMA-21225_ciclo4.json"
+  }
+]

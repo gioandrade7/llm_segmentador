@@ -1,0 +1,57 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 52,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - aprovar, até o mês de setembro`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III do art. 6º contém também o inciso `IV - selecionar, quando for o caso`."
+        },
+        {
+          "onde": "`Art. 7º Compete ao Presidente do Conselho Curador`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 7º contém os incisos próprios `I - representar`, `II - convocar` e `III - conduzir`, sem blocos separados para esses marcadores."
+        },
+        {
+          "onde": "`VI - orientar a elaboração do cronograma`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VI do art. 8º contém também os incisos VII a XV."
+        },
+        {
+          "onde": "`VI - fiscalizar o uso do Espaço Cultural`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VI do art. 9º contém também os incisos VII a X."
+        },
+        {
+          "onde": "`VII - zelar pela manutenção do Museu`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no segundo inciso VII do art. 11 contém também os incisos VIII a XIII."
+        },
+        {
+          "onde": "`VII - zelar pela manutenção do Museu`, pág. 3",
+          "tipo": "sequencia",
+          "descricao": "no art. 11, o inciso `VII - zelar pela manutenção do Museu` repete o marcador VII, que já foi usado imediatamente antes em `VII - promover ações relacionadas à documentação`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `III - aprovar, até o mês de setembro` imediatamente antes de `IV - selecionar, quando for o caso` (pág. 1) e inicie um bloco próprio no inciso IV.\n- No art. 7º, iniciado por `Art. 7º Compete ao Presidente do Conselho Curador` (pág. 1), inicie blocos próprios em `I - representar o Conselho junto ao TCU`, `II - convocar reuniões do Conselho Curador` e `III - conduzir as reuniões do Conselho`.\n- No art. 8º, termine o bloco de `VI - orientar a elaboração do cronograma` antes de `VII - favorecer o estabelecimento de parceria` (pág. 2) e inicie blocos próprios em cada inciso de VII a XV.\n- No art. 9º, termine o bloco de `VI - fiscalizar o uso do Espaço Cultural` antes de `VII - representar o Espaço Cultural em suas relações externas` (pág. 2) e inicie blocos próprios em cada inciso de VII a X.\n- No art. 11, trate o segundo marcador `VII - zelar pela manutenção do Museu e pela preservação de seu patrimônio` (pág. 3) como início de bloco próprio, apesar da repetição do numeral VII, e inicie também blocos próprios em `VIII - indicar obras` até `XIII - apresentar à Presidência`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19618/NORMA-19618_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Termine o bloco de `III - aprovar, até o mês de setembro` imediatamente antes de `IV - selecionar, quando for o caso` (pág. 1) e inicie um bloco próprio no inciso IV.\n- No art. 7º, iniciado por `Art. 7º Compete ao Presidente do Conselho Curador` (pág. 1), inicie blocos próprios em `I - representar o Conselho junto ao TCU`, `II - convocar reuniões do Conselho Curador` e `III - conduzir as reuniões do Conselho`.\n- No art. 8º, termine o bloco de `VI - orientar a elaboração do cronograma` antes de `VII - favorecer o estabelecimento de parceria` (pág. 2) e inicie blocos próprios em cada inciso de VII a XV.\n- No art. 9º, termine o bloco de `VI - fiscalizar o uso do Espaço Cultural` antes de `VII - representar o Espaço Cultural em suas relações externas` (pág. 2) e inicie blocos próprios em cada inciso de VII a X.\n- No art. 11, trate o segundo marcador `VII - zelar pela manutenção do Museu e pela preservação de seu patrimônio` (pág. 3) como início de bloco próprio, apesar da repetição do numeral VII, e inicie também blocos próprios em `VIII - indicar obras` até `XIII - apresentar à Presidência`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19618/NORMA-19618_ciclo2.json"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 92,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - realizar intercâmbio com especialistas e instituições`, Art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso V contém também os incisos VI a XIII do Art. 4º, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "`VI - manifestar-se previamente sobre as demandas`, Art. 8º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso VI contém também o inciso VII, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`III - apoiar o desenvolvimento de soluções`, Art. 9º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso III contém também o inciso IV, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`V - acompanhar o planejamento e o alcance das metas da Semec`, Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso V contém também os incisos VI a XIII do Art. 10, sem blocos próprios para esses marcadores."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1463/NORMA-1463_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 84,
+    "insights_aplicados": "- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO V — DAS COMPETÊNCIAS DA DEPRON`, Art. 6º e incisos I a XV, págs. 3 e 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `CAPÍTULO V` contém, sem blocos próprios, o marcador e o texto do `Art. 6º Compete à Depron:` e todos os seus incisos I a XV."
+        },
+        {
+          "onde": "`Art. 8º Compete ao Siac:` e incisos I a IX, págs. 4 e 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 8º contém, sem cortes, os marcadores e os textos dos incisos I, II, III, IV, V, VI, VII, VIII e IX."
+        },
+        {
+          "onde": "`XII - manter atualizadas as informações de processos...` e `XIII - desempenhar outras atividades...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XII do Art. 10 contém também o inciso XIII, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No CAPÍTULO V — `DAS COMPETÊNCIAS DA DEPRON` (pág. 3), termine o bloco do capítulo imediatamente antes de `Art. 6º Compete à Depron:` e inicie um bloco próprio para o artigo.\n- No Art. 6º — `Compete à Depron:` (págs. 3 e 4), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4.\n- No Art. 8º — `Compete ao Siac:` (pág. 4), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5.\n- No Art. 10 (pág. 5), termine o bloco do inciso `XII - manter atualizadas as informações de processos sob responsabilidade da Semec` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec` e inicie um bloco próprio para o inciso XIII.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1463/NORMA-1463_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "- No CAPÍTULO V — `DAS COMPETÊNCIAS DA DEPRON` (pág. 3), termine o bloco do capítulo imediatamente antes de `Art. 6º Compete à Depron:` e inicie um bloco próprio para o artigo.\n- No Art. 6º — `Compete à Depron:` (págs. 3 e 4), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4.\n- No Art. 8º — `Compete ao Siac:` (pág. 4), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5.\n- No Art. 10 (pág. 5), termine o bloco do inciso `XII - manter atualizadas as informações de processos sob responsabilidade da Semec` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec` e inicie um bloco próprio para o inciso XIII.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º`, inciso `IX - disseminar boas práticas de controle externo` (pág. 1)",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IX contém também o marcador e o texto do inciso `X - manifestar-se sobre normas, métodos e técnicas`."
+        },
+        {
+          "onde": "`Art. 5º`, inciso `X - promover a integração entre os atores internos e externos` (pág. 3)",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso X contém também o marcador e o texto do inciso `XI - promover a integração do processo de prestação de contas anuais`."
+        },
+        {
+          "onde": "`Art. 6º`, inciso `I - propor, aperfeiçoar, atualizar e disseminar normas` (pág. 3)",
+          "tipo": "sem_bloco",
+          "descricao": "Todo o texto do inciso I está fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 6º`, inciso `I - propor, aperfeiçoar, atualizar e disseminar normas` (pág. 3)",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco com início nesse inciso, mas sua âncora não foi localizada nas marcações; o texto correspondente permanece sem bloco."
+        },
+        {
+          "onde": "`Art. 6º`, inciso `XIII - colaborar com o Serav no planejamento` (pág. 4)",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XIII contém também os marcadores e textos dos incisos XIV e XV."
+        },
+        {
+          "onde": "`Art. 7º`, inciso `I - propor, aperfeiçoar, manter atualizados` (pág. 4)",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também os marcadores e textos dos incisos II e III."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º — `Compete à Depron:` (pág. 3), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões` e inicie um bloco próprio, localizado no texto, para esse inciso I; em seguida, mantenha blocos próprios para cada inciso II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4.\n- No Art. 7º — `Compete ao Serav:` (pág. 4), termine o bloco do inciso `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` imediatamente antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios para os incisos II e III.\n- No Art. 2º (pág. 1), termine o bloco do inciso `IX - disseminar boas práticas de controle externo entre as unidades técnicas subordinadas à Segecex` imediatamente antes de `X - manifestar-se sobre normas, métodos e técnicas` e inicie um bloco próprio para o inciso X.\n- No Art. 5º (pág. 3), termine o bloco do inciso `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie um bloco próprio para o inciso XI.\n- No Art. 8º — `Compete ao Siac:` (pág. 4), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `XII - manter atualizadas as informações de processos sob responsabilidade da Semec` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec` e inicie um bloco próprio para o inciso XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1463/NORMA-1463_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 105,
+    "insights_aplicados": "- No Art. 6º — `Compete à Depron:` (pág. 3), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões` e inicie um bloco próprio, localizado no texto, para esse inciso I; em seguida, mantenha blocos próprios para cada inciso II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4.\n- No Art. 7º — `Compete ao Serav:` (pág. 4), termine o bloco do inciso `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` imediatamente antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios para os incisos II e III.\n- No Art. 2º (pág. 1), termine o bloco do inciso `IX - disseminar boas práticas de controle externo entre as unidades técnicas subordinadas à Segecex` imediatamente antes de `X - manifestar-se sobre normas, métodos e técnicas` e inicie um bloco próprio para o inciso X.\n- No Art. 5º (pág. 3), termine o bloco do inciso `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie um bloco próprio para o inciso XI.\n- No Art. 8º — `Compete ao Siac:` (pág. 4), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5.\n- No Art. 10 (pág. 5), termine o bloco do inciso `V - acompanhar o planejamento e o alcance das metas da Semec` antes de `VI - gerenciar a caixa postal eletrônica da Semec` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso `XII - manter atualizadas as informações de processos sob responsabilidade da Semec` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec` e inicie um bloco próprio para o inciso XIII.\n- No Art. 8º (pág. 4), termine o bloco do inciso `VI - manifestar-se previamente sobre as demandas` imediatamente antes de `VII - atuar em articulação com demais unidades desta Secretaria` e inicie um bloco para o inciso VII.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco para o inciso IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 6º, inciso XIII — `XIII - colaborar com o Serav...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XIII contém também os incisos XIV — `XIV - esclarecer dúvidas...` — e XV — `XV - orientar e prestar suporte técnico...`."
+        },
+        {
+          "onde": "Art. 10, após o inciso VIII — `VIII - supervisionar a elaboração de produtos de comunicação;`, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso `IX - comunicar à Secretaria de Comunicação (Secom) informações sobre trabalhos relevantes realizados pela Semec ou com a sua participação;` ficou sem bloco."
+        },
+        {
+          "onde": "Art. 10, inciso XI — `XI - manter arquivo sistemático e atualizado...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso XI contém também os incisos XII — `XII - manter atualizadas as informações de processos...` — e XIII — `XIII - desempenhar outras atividades...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º — `Compete à Depron:` (págs. 3 e 4), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4; em especial, termine o inciso XIII antes de `XIV - esclarecer dúvidas, receber sugestões de aperfeiçoamento` e termine o inciso XIV antes de `XV - orientar e prestar suporte técnico`.\n- No Art. 8º — `Compete ao Siac:` (págs. 4 e 5), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5; em particular, termine o inciso VI antes de `VII - atuar em articulação com demais unidades desta Secretaria`.\n- No Art. 10 — `Compete à Assessoria:` (pág. 5), inicie blocos próprios para todos os incisos VI a XIII. Termine o inciso VIII — `VIII - supervisionar a elaboração de produtos de comunicação;` — antes de `IX - comunicar à Secretaria de Comunicação (Secom)`, para que o inciso IX seja incluído em bloco próprio; termine o inciso XI antes de `XII - manter atualizadas as informações de processos` e termine o inciso XII antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec`.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 5º (pág. 3), termine o bloco do inciso `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie um bloco próprio para o inciso XI.\n- No Art. 2º (pág. 1), termine o bloco do inciso `IX - disseminar boas práticas de controle externo entre as unidades técnicas subordinadas à Segecex` imediatamente antes de `X - manifestar-se sobre normas, métodos e técnicas` e inicie um bloco próprio para o inciso X.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio para o inciso IV.\n- No Art. 7º — `Compete ao Serav:` (pág. 4), termine o bloco do inciso `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` imediatamente antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios para os incisos II e III."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1463/NORMA-1463_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- No Art. 6º — `Compete à Depron:` (págs. 3 e 4), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4; em especial, termine o inciso XIII antes de `XIV - esclarecer dúvidas, receber sugestões de aperfeiçoamento` e termine o inciso XIV antes de `XV - orientar e prestar suporte técnico`.\n- No Art. 8º — `Compete ao Siac:` (págs. 4 e 5), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5; em particular, termine o inciso VI antes de `VII - atuar em articulação com demais unidades desta Secretaria`.\n- No Art. 10 — `Compete à Assessoria:` (pág. 5), inicie blocos próprios para todos os incisos VI a XIII. Termine o inciso VIII — `VIII - supervisionar a elaboração de produtos de comunicação;` — antes de `IX - comunicar à Secretaria de Comunicação (Secom)`, para que o inciso IX seja incluído em bloco próprio; termine o inciso XI antes de `XII - manter atualizadas as informações de processos` e termine o inciso XII antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec`.\n- No Art. 4º (pág. 2), termine o bloco do inciso `V - realizar intercâmbio com especialistas e instituições` antes de `VI - participar de comitês` e inicie blocos próprios para cada um dos incisos VI, VII, VIII, IX, X, XI, XII e XIII.\n- No Art. 5º (pág. 3), termine o bloco do inciso `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie um bloco próprio para o inciso XI.\n- No Art. 2º (pág. 1), termine o bloco do inciso `IX - disseminar boas práticas de controle externo entre as unidades técnicas subordinadas à Segecex` imediatamente antes de `X - manifestar-se sobre normas, métodos e técnicas` e inicie um bloco próprio para o inciso X.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio para o inciso IV.\n- No Art. 7º — `Compete ao Serav:` (pág. 4), termine o bloco do inciso `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` imediatamente antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios para os incisos II e III.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 4º, inciso XI — `XI - manter atualizadas as informações sob sua responsabilidade em sistemas corporativos do TCU;`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XI contém também o inciso XII — `XII - manter registro sobre a pactuação de metas quando da autorização para realização de trabalho fora das dependências do TCU...` — sem corte antes deste marcador."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º — `Compete à Depron:` (págs. 3 e 4), termine o bloco do artigo imediatamente antes de `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 3 e para cada inciso IX, X, XI, XII, XIII, XIV e XV na pág. 4; em especial, termine o inciso XIII antes de `XIV - esclarecer dúvidas, receber sugestões de aperfeiçoamento` e termine o inciso XIV antes de `XV - orientar e prestar suporte técnico`.\n- No Art. 8º — `Compete ao Siac:` (págs. 4 e 5), termine o bloco do artigo imediatamente antes de `I - realizar a gestão integrada das soluções` e inicie blocos próprios para cada inciso I, II, III, IV, V, VI, VII e VIII na pág. 4 e para o inciso `IX - manifestar-se sobre a colocação em ambiente de produção` na pág. 5; em particular, termine o inciso VI antes de `VII - atuar em articulação com demais unidades desta Secretaria`.\n- No Art. 10 — `Compete à Assessoria:` (pág. 5), inicie blocos próprios para todos os incisos VI a XIII. Termine o inciso VIII — `VIII - supervisionar a elaboração de produtos de comunicação;` — antes de `IX - comunicar à Secretaria de Comunicação (Secom)`, para que o inciso IX seja incluído em bloco próprio; termine o inciso XI antes de `XII - manter atualizadas as informações de processos` e termine o inciso XII antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec`.\n- No Art. 4º — `Compete às subunidades da Semec:` (pág. 2), termine cada inciso antes do marcador do inciso seguinte e inicie blocos próprios para os incisos VI, VII, VIII, IX, X, XI, XII e XIII. Em especial, termine o inciso XI — `XI - manter atualizadas as informações sob sua responsabilidade em sistemas corporativos do TCU;` — imediatamente antes de `XII - manter registro sobre a pactuação de metas quando da autorização para realização de trabalho fora das dependências do TCU`.\n- No Art. 5º (pág. 3), termine o bloco do inciso `X - promover a integração entre os atores internos e externos ao Tribunal` imediatamente antes de `XI - promover a integração do processo de prestação de contas anuais` e inicie um bloco próprio para o inciso XI.\n- No Art. 2º (pág. 1), termine o bloco do inciso `IX - disseminar boas práticas de controle externo entre as unidades técnicas subordinadas à Segecex` imediatamente antes de `X - manifestar-se sobre normas, métodos e técnicas` e inicie um bloco próprio para o inciso X.\n- No Art. 9º (pág. 5), termine o bloco do inciso `III - apoiar o desenvolvimento de soluções` imediatamente antes de `IV - manifestar-se, ouvida a unidade desenvolvedora e o Siac` e inicie um bloco próprio para o inciso IV.\n- No Art. 7º — `Compete ao Serav:` (pág. 4), termine o bloco do inciso `I - propor, aperfeiçoar, manter atualizados e disseminar os normativos` imediatamente antes de `II - avaliar a qualidade de relatórios` e inicie blocos próprios para os incisos II e III."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-1463/NORMA-1463_ciclo5.json"
+  }
+]
