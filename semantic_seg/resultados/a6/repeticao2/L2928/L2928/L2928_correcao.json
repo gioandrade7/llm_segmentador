@@ -1,0 +1,257 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 174,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I – fixação de padrões e critérios...`, Art. 1.º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso I contém também os incisos II, III e IV do Art. 1.º, embora cada inciso seja marcador de unidade própria."
+        },
+        {
+          "onde": "`I – Analista Municipal I...`, Art. 4.º, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I reúne indevidamente os incisos II, III, IV e V do Art. 4.º."
+        },
+        {
+          "onde": "`III – serviço militar obrigatório...`, Art. 10, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso III contém também os incisos IV a XVII do Art. 10, cujos marcadores, ainda que apareçam na mesma linha, devem iniciar blocos distintos."
+        },
+        {
+          "onde": "`II – ter sofrido pena administrativa...`, Art. 20, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II também contém o inciso III do Art. 20."
+        },
+        {
+          "onde": "`I – ato regulamentador da Avaliação Periódica...`, § 1.º do Art. 28, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso I contém os incisos II, III, IV e V da lista do § 1.º do Art. 28."
+        },
+        {
+          "onde": "`III – as gratificações de que tratam...`, Art. 29, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém também os incisos IV, V, VI e VII do Art. 29."
+        },
+        {
+          "onde": "`(Redação dada pela Lei n. 3509, de 17.06.2025)`, após as tabelas do ANEXO IV, pág. 16",
+          "tipo": "sem_bloco",
+          "descricao": "A nota de redação é texto do documento e ficou sem bloco entre o término do ANEXO IV e o início do ANEXO V."
+        },
+        {
+          "onde": "`(Redação dada pela Lei n. 3078, de 21.06.2023)`, após as tabelas do ANEXO XI, pág. 61",
+          "tipo": "sem_bloco",
+          "descricao": "A nota de redação final do ANEXO XI ficou sem bloco; não é ruído de página."
+        },
+        {
+          "onde": "`ANEXO VII — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL SUPERIOR — ANALISTA MUNICIPAL I`, pág. 17",
+          "tipo": "englobante",
+          "descricao": "Após o marcador do ANEXO VII, a ordem extraída ainda emite tabelas identificadas como `QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` e `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO`, que pertencem ao ANEXO VI, antes de iniciar efetivamente o conteúdo do ANEXO VII."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/L2928/L2928/L2928_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 198,
+    "insights_aplicados": "- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 10. Para fins de enquadramento...`, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "A abertura do Art. 10 e a frase introdutória `o afastamento concedido em virtude de:` ficaram fora de qualquer bloco; o bloco seguinte começa diretamente no inciso I."
+        },
+        {
+          "onde": "`d) por motivo de licença para acompanhar o cônjuge...` e `e) tratar de interesses particulares`, pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas d) e e) do inciso I do Art. 21 ficaram fora de bloco, embora sejam unidades da hierarquia."
+        },
+        {
+          "onde": "`Parágrafo único. Ficam extintos, na medida em que vagarem...`, pág. 12",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 32 contém, sem corte próprio, o Parágrafo único que começa após o texto principal do artigo."
+        },
+        {
+          "onde": "`TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO`, pág. 17",
+          "tipo": "sem_bloco",
+          "descricao": "A tabela do Técnico Municipal III, continuação do conteúdo do ANEXO VI, ficou fora de bloco antes do marcador `ANEXO VI — QUADRO SUPLEMENTAR`."
+        },
+        {
+          "onde": "`aria assim como atividades correlatas.`, págs. 31-32",
+          "tipo": "sem_bloco",
+          "descricao": "O final da atribuição de ENGENHARIA CIVIL, no ANEXO VIII, foi separado e ficou fora de bloco, embora continue diretamente o texto iniciado na página anterior."
+        },
+        {
+          "onde": "`(Redação dada pela Lei n. 3078, de 21.06.2023)`, pág. 61",
+          "tipo": "sem_bloco",
+          "descricao": "A nota final de redação do ANEXO XI ficou fora de bloco, apesar de ser continuação do conteúdo do anexo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 21 (pág. 9), inicie blocos próprios nas alíneas `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, mesmo quando ambas vierem na mesma linha.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/L2928/L2928/L2928_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 197,
+    "insights_aplicados": "- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 21 (pág. 9), inicie blocos próprios nas alíneas `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, mesmo quando ambas vierem na mesma linha.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II – Analista Municipal II; III – Técnico Municipal I; IV – Técnico Municipal II; V – Técnico Municipal III.`, Art. 4.º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém também os marcadores e textos dos incisos III, IV e V, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Seção II Da Progressão`, após o parágrafo único do Art. 22, págs. 9-10",
+          "tipo": "englobante",
+          "descricao": "A Seção II aparece sem corte, incorporada ao bloco do parágrafo único do Art. 22."
+        },
+        {
+          "onde": "`Art. 23. É habilitado à progressão por tempo de serviço...`, págs. 9-10",
+          "tipo": "englobante",
+          "descricao": "O Art. 23 aparece sem corte, incorporado ao bloco do parágrafo único do Art. 22."
+        },
+        {
+          "onde": "`Parágrafo único. A progressão por tempo de serviço dar-se-á...`, Art. 23, págs. 9-10",
+          "tipo": "englobante",
+          "descricao": "O parágrafo único do Art. 23 aparece sem corte, incorporado ao bloco do parágrafo único do Art. 22."
+        },
+        {
+          "onde": "`II – a obtenção de carga horária mínima...; e III – a forma de comprovação...`, Art. 26, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II contém também o marcador e o texto do inciso III, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR`, pág. 14",
+          "tipo": "sem_bloco",
+          "descricao": "O marcador de ANEXO II e suas tabelas aparecem dentro de trecho sem bloco, entre o fim do ANEXO I e o início do ANEXO III."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, inclusive quando os marcadores III, IV e V vierem na mesma linha do inciso II; termine cada bloco imediatamente antes do próximo inciso ou parágrafo.\n- Após o `Parágrafo único. Ato do Chefe do Poder Executivo disporá sobre o procedimento relativo à APD.` do Art. 22, inicie um bloco próprio em `Seção II Da Progressão` (pág. 9), mesmo que a seção venha logo após o parágrafo.\n- Na Seção II, inicie um bloco próprio em `Art. 23. É habilitado à progressão por tempo de serviço...` (pág. 9), separado da seção e do parágrafo único do Art. 22.\n- No Art. 23 (págs. 9-10), inicie um bloco próprio em `Parágrafo único. A progressão por tempo de serviço dar-se-á...`, mantendo nele a continuação da frase na página 10 até o Art. 24.\n- No Art. 26 (pág. 10), inicie um bloco próprio em `III – a forma de comprovação e validação da qualificação profissional apresentada.`, mesmo quando vier na mesma linha ao final do inciso II.\n- Inicie um bloco próprio em `ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR` (pág. 14) e mantenha nele as tabelas do Anexo II até o marcador `ANEXO III`.\n- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 21 (pág. 9), inicie blocos próprios nas alíneas `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, mesmo quando ambas vierem na mesma linha.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/L2928/L2928/L2928_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 196,
+    "insights_aplicados": "- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, inclusive quando os marcadores III, IV e V vierem na mesma linha do inciso II; termine cada bloco imediatamente antes do próximo inciso ou parágrafo.\n- Após o `Parágrafo único. Ato do Chefe do Poder Executivo disporá sobre o procedimento relativo à APD.` do Art. 22, inicie um bloco próprio em `Seção II Da Progressão` (pág. 9), mesmo que a seção venha logo após o parágrafo.\n- Na Seção II, inicie um bloco próprio em `Art. 23. É habilitado à progressão por tempo de serviço...` (pág. 9), separado da seção e do parágrafo único do Art. 22.\n- No Art. 23 (págs. 9-10), inicie um bloco próprio em `Parágrafo único. A progressão por tempo de serviço dar-se-á...`, mantendo nele a continuação da frase na página 10 até o Art. 24.\n- No Art. 26 (pág. 10), inicie um bloco próprio em `III – a forma de comprovação e validação da qualificação profissional apresentada.`, mesmo quando vier na mesma linha ao final do inciso II.\n- Inicie um bloco próprio em `ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR` (pág. 14) e mantenha nele as tabelas do Anexo II até o marcador `ANEXO III`.\n- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 21 (pág. 9), inicie blocos próprios nas alíneas `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, mesmo quando ambas vierem na mesma linha.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII, após o inciso III.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II – Analista Municipal II;`, Art. 4.º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso II também contém os marcadores e textos dos incisos III, IV e V, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`CAPÍTULO V — DO ENQUADRAMENTO`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém, sem corte, o marcador `Art. 8.º Ato do Poder Executivo promoverá...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 2.º Para fins do enquadramento por qualificação profissional...`, Art. 9.º, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "O parágrafo aparece dentro de `SEM BLOCO`; a unidade foi omitida da segmentação."
+        },
+        {
+          "onde": "`§ 2.º Para fins do enquadramento por qualificação profissional...`, Art. 9.º, pág. 6",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco para esse parágrafo, mas sua âncora não foi localizada no texto segmentado."
+        },
+        {
+          "onde": "`I – no respectivo interstício...`, Art. 21, págs. 8-9",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém, sem cortes próprios, as alíneas `a)`, `b)` e `c)`, que são marcadores de unidades autônomas."
+        },
+        {
+          "onde": "`V – a gratificação prevista no art. 12...`, Art. 29, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso V também contém os incisos VI e VII, sem cortes antes de seus marcadores."
+        },
+        {
+          "onde": "`ANEXO XI — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL INCOMPLETO – TÉCNICO MUNICIPAL III`, págs. 56-58",
+          "tipo": "sem_bloco",
+          "descricao": "Após a primeira linha da tabela do Anexo XI, o conteúdo das especialidades de `AUXILIAR DE SERVIÇOS GERAIS` até `PINTOR` ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`(Redação dada pela Lei n. 3078, de 21.06.2023)`, fim do ANEXO XI, pág. 61",
+          "tipo": "sem_bloco",
+          "descricao": "A nota final de redação do Anexo XI ficou dentro de `SEM BLOCO`, embora seja continuação do anexo."
+        },
+        {
+          "onde": "`ANEXO VII — REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL SUPERIOR – ANALISTA MUNICIPAL I`, pág. 17",
+          "tipo": "englobante",
+          "descricao": "O bloco do Anexo VII recebe, antes da sua tabela de cargos, tabelas de remuneração identificadas como `QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL III` e `TÉCNICO MUNICIPAL III`, pertencentes ao Anexo VI."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, inclusive quando os marcadores III, IV e V vierem na mesma linha do inciso II; termine cada bloco imediatamente antes do próximo inciso ou parágrafo.\n- No CAPÍTULO V — DO ENQUADRAMENTO (pág. 4), encerre o bloco do capítulo imediatamente antes de `Art. 8.º Ato do Poder Executivo promoverá...` e inicie um bloco próprio nesse artigo.\n- No Art. 9.º (pág. 6), inicie um bloco próprio em `§ 2.º Para fins do enquadramento por qualificação profissional de que trata o caput do presente artigo...`, mesmo que ele venha após uma quebra de página, e mantenha nele todo o parágrafo até o próximo marcador.\n- No Art. 21 (págs. 8-9), inicie blocos próprios em todas as alíneas `a) tratamento da própria saúde...`, `b) por motivo de doença em pessoa da família...`, `c) exercer atividade política`, `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, inclusive quando compartilhem uma linha com outra alínea.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII; em especial, termine o bloco do inciso V antes de `VI – as gratificações vinculadas...` e termine o do inciso VI antes de `VII – as gratificações vinculadas...`.\n- No ANEXO XI iniciado em `REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL INCOMPLETO – TÉCNICO MUNICIPAL III` (págs. 56-58), mantenha no bloco do anexo todas as linhas da tabela, de `TÉCNICO MUNICIPAL III — AGENTE DE INUMAÇÃO` até `PINTOR`, até o próximo marcador `ANEXO XI ... (QUADRO SUPLEMENTAR)`.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- Após o `Parágrafo único. Ato do Chefe do Poder Executivo disporá sobre o procedimento relativo à APD.` do Art. 22, inicie um bloco próprio em `Seção II Da Progressão` (pág. 9), mesmo que a seção venha logo após o parágrafo.\n- Na Seção II, inicie um bloco próprio em `Art. 23. É habilitado à progressão por tempo de serviço...` (pág. 9), separado da seção e do parágrafo único do Art. 22.\n- No Art. 23 (págs. 9-10), inicie um bloco próprio em `Parágrafo único. A progressão por tempo de serviço dar-se-á...`, mantendo nele a continuação da frase na página 10 até o Art. 24.\n- No Art. 26 (pág. 10), inicie um bloco próprio em `III – a forma de comprovação e validação da qualificação profissional apresentada.`, mesmo quando vier na mesma linha ao final do inciso II.\n- Inicie um bloco próprio em `ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR` (pág. 14) e mantenha nele as tabelas do Anexo II até o marcador `ANEXO III`.\n- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/L2928/L2928/L2928_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 190,
+    "insights_aplicados": "- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, inclusive quando os marcadores III, IV e V vierem na mesma linha do inciso II; termine cada bloco imediatamente antes do próximo inciso ou parágrafo.\n- No CAPÍTULO V — DO ENQUADRAMENTO (pág. 4), encerre o bloco do capítulo imediatamente antes de `Art. 8.º Ato do Poder Executivo promoverá...` e inicie um bloco próprio nesse artigo.\n- No Art. 9.º (pág. 6), inicie um bloco próprio em `§ 2.º Para fins do enquadramento por qualificação profissional de que trata o caput do presente artigo...`, mesmo que ele venha após uma quebra de página, e mantenha nele todo o parágrafo até o próximo marcador.\n- No Art. 21 (págs. 8-9), inicie blocos próprios em todas as alíneas `a) tratamento da própria saúde...`, `b) por motivo de doença em pessoa da família...`, `c) exercer atividade política`, `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, inclusive quando compartilhem uma linha com outra alínea.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII; em especial, termine o bloco do inciso V antes de `VI – as gratificações vinculadas...` e termine o do inciso VI antes de `VII – as gratificações vinculadas...`.\n- No ANEXO XI iniciado em `REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL INCOMPLETO – TÉCNICO MUNICIPAL III` (págs. 56-58), mantenha no bloco do anexo todas as linhas da tabela, de `TÉCNICO MUNICIPAL III — AGENTE DE INUMAÇÃO` até `PINTOR`, até o próximo marcador `ANEXO XI ... (QUADRO SUPLEMENTAR)`.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- Após o `Parágrafo único. Ato do Chefe do Poder Executivo disporá sobre o procedimento relativo à APD.` do Art. 22, inicie um bloco próprio em `Seção II Da Progressão` (pág. 9), mesmo que a seção venha logo após o parágrafo.\n- Na Seção II, inicie um bloco próprio em `Art. 23. É habilitado à progressão por tempo de serviço...` (pág. 9), separado da seção e do parágrafo único do Art. 22.\n- No Art. 23 (págs. 9-10), inicie um bloco próprio em `Parágrafo único. A progressão por tempo de serviço dar-se-á...`, mantendo nele a continuação da frase na página 10 até o Art. 24.\n- No Art. 26 (pág. 10), inicie um bloco próprio em `III – a forma de comprovação e validação da qualificação profissional apresentada.`, mesmo quando vier na mesma linha ao final do inciso II.\n- Inicie um bloco próprio em `ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR` (pág. 14) e mantenha nele as tabelas do Anexo II até o marcador `ANEXO III`.\n- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 10`, incisos XI a XVII, pág. 6",
+          "tipo": "sem_bloco",
+          "descricao": "Após o bloco do inciso X, os incisos `XI – provas de competições esportivas...` até `XVII – casamento.` estão sem bloco, embora cada inciso seja marcador de unidade."
+        },
+        {
+          "onde": "`Art. 13` até `Art. 15`, págs. 7-8",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `Art. 13. Ao servidor efetivo...` contém, sem cortes próprios, `Seção II Da Função Gratificada`, `Art. 14`, `Seção III Das Indenizações pelo Exercício do Cargo em Condições Especiais` e `Art. 15`."
+        },
+        {
+          "onde": "`Art. 4.º`, incisos II a V, págs. 3-4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso `II – Analista Municipal II;` contém também os marcadores e textos dos incisos III, IV e V, que devem iniciar blocos próprios, inclusive quando compartilharem a mesma linha."
+        },
+        {
+          "onde": "`Art. 23`, Parágrafo único, págs. 9-10",
+          "tipo": "englobante",
+          "descricao": "O `Parágrafo único. A progressão por tempo de serviço dar-se-á...` permanece no bloco do Art. 23, embora seja marcador de parágrafo e deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 3.º`, inciso IV, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso `IV – Cargo Público: conjunto de atribuições e responsabilidades...` está sem bloco entre os blocos dos incisos III e V."
+        },
+        {
+          "onde": "`IV – Cargo Público...`, pág. 2",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco não localizado cuja âncora é o inciso IV do Art. 3.º; o mesmo texto está visivelmente sem bloco no documento marcado."
+        },
+        {
+          "onde": "`ANEXO VI` — `QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO`, pág. 17",
+          "tipo": "sem_bloco",
+          "descricao": "O marcador repetido `ANEXO VI` e todo o quadro suplementar subsequente até antes do ANEXO VII estão sem bloco."
+        },
+        {
+          "onde": "`ANEXO VII`, continuação da tabela a partir de `HISTÓRIA`, págs. 24-30",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação das linhas da tabela do ANEXO VII, de `HISTÓRIA` até `FISCALIZAÇÃO/ URBANISMO`, está sem bloco, apesar de integrar o conteúdo do anexo iniciado na pág. 17."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 6), inicie um bloco próprio em cada inciso de III a XVII, inclusive quando vários incisos estiverem na mesma linha; termine cada bloco imediatamente antes do próximo marcador.\n- Após `Art. 13. Ao servidor efetivo da Área Não Específica que ingressar...` (pág. 7), termine o bloco do artigo antes de `Seção II Da Função Gratificada`; inicie blocos próprios em `Seção II`, `Art. 14. A gratificação correspondente...`, `Seção III Das Indenizações pelo Exercício do Cargo em Condições Especiais` e `Art. 15. Ato do Poder Executivo disporá...`.\n- No Art. 4.º (págs. 3-4), inicie blocos próprios nos incisos II, III, IV e V, inclusive quando os marcadores III, IV e V vierem na mesma linha do inciso II; termine cada bloco imediatamente antes do próximo inciso ou parágrafo.\n- No Art. 23 (págs. 9-10), inicie um bloco próprio em `Parágrafo único. A progressão por tempo de serviço dar-se-á...`, mantendo nele a continuação da frase na página 10 até o Art. 24.\n- No Art. 3.º (pág. 2), inicie um bloco próprio em `IV – Cargo Público: conjunto de atribuições e responsabilidades incumbidas a um servidor...`, entre os incisos III e V, e use esse trecho como âncora localizável do bloco.\n- No ANEXO VI (pág. 17), inicie um bloco próprio no marcador repetido `ANEXO VI` que antecede `QUADRO SUPLEMENTAR – TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` e mantenha nele todo o quadro e suas tabelas até `ANEXO VII`.\n- No ANEXO VII iniciado em `REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL SUPERIOR – ANALISTA MUNICIPAL I` (pág. 17), mantenha no bloco do anexo todas as linhas da tabela, inclusive de `HISTÓRIA` até `FISCALIZAÇÃO/ URBANISMO` (págs. 24-30), até o marcador `ANEXO VIII`.\n- No CAPÍTULO V — DO ENQUADRAMENTO (pág. 4), encerre o bloco do capítulo imediatamente antes de `Art. 8.º Ato do Poder Executivo promoverá...` e inicie um bloco próprio nesse artigo.\n- No Art. 9.º (pág. 6), inicie um bloco próprio em `§ 2.º Para fins do enquadramento por qualificação profissional de que trata o caput do presente artigo...`, mesmo que ele venha após uma quebra de página, e mantenha nele todo o parágrafo até o próximo marcador.\n- No Art. 21 (págs. 8-9), inicie blocos próprios em todas as alíneas `a) tratamento da própria saúde...`, `b) por motivo de doença em pessoa da família...`, `c) exercer atividade política`, `d) por motivo de licença para acompanhar o cônjuge ou companheiro (a)` e `e) tratar de interesses particulares`, inclusive quando compartilhem uma linha com outra alínea.\n- No Art. 29 (pág. 11), inicie blocos próprios nos incisos IV, V, VI e VII; em especial, termine o bloco do inciso V antes de `VI – as gratificações vinculadas...` e termine o do inciso VI antes de `VII – as gratificações vinculadas...`.\n- No ANEXO XI iniciado em `REQUISITOS E ATRIBUIÇÕES DOS CARGOS DE NÍVEL FUNDAMENTAL INCOMPLETO – TÉCNICO MUNICIPAL III` (págs. 56-58), mantenha no bloco do anexo todas as linhas da tabela, de `TÉCNICO MUNICIPAL III — AGENTE DE INUMAÇÃO` até `PINTOR`, até o próximo marcador `ANEXO XI ... (QUADRO SUPLEMENTAR)`.\n- Mantenha a nota `(Redação dada pela Lei n. 3078, de 21.06.2023)` (pág. 61) no bloco do ANEXO XI, como continuação do anexo.\n- Após o `Parágrafo único. Ato do Chefe do Poder Executivo disporá sobre o procedimento relativo à APD.` do Art. 22, inicie um bloco próprio em `Seção II Da Progressão` (pág. 9), mesmo que a seção venha logo após o parágrafo.\n- Na Seção II, inicie um bloco próprio em `Art. 23. É habilitado à progressão por tempo de serviço...` (pág. 9), separado da seção e do parágrafo único do Art. 22.\n- No Art. 26 (pág. 10), inicie um bloco próprio em `III – a forma de comprovação e validação da qualificação profissional apresentada.`, mesmo quando vier na mesma linha ao final do inciso II.\n- Inicie um bloco próprio em `ANEXO II ANALISTA MUNICIPAL I – NÍVEL SUPERIOR` (pág. 14) e mantenha nele as tabelas do Anexo II até o marcador `ANEXO III`.\n- No Art. 10 (pág. 6), inicie um bloco em `Art. 10. Para fins de enquadramento, será considerado como efetivo exercício o afastamento concedido em virtude de:` e mantenha nele toda a frase introdutória até o inciso I.\n- No Art. 32 (pág. 12), termine o bloco do artigo antes de `Parágrafo único. Ficam extintos, na medida em que vagarem...` e inicie um bloco próprio nesse parágrafo.\n- No ANEXO VI, mantenha no bloco do anexo a tabela que começa por `TÉCNICO MUNICIPAL III – NÍVEL FUNDAMENTAL INCOMPLETO` (pág. 17), até o próximo marcador `ANEXO VI — QUADRO SUPLEMENTAR`.\n- No ANEXO VIII, mantenha no bloco do anexo o trecho `aria assim como atividades correlatas.` (págs. 31-32), como continuação da atribuição de ENGENHARIA CIVIL, até o início do ANEXO IX.\n- No § 1.º do Art. 28 (pág. 11), inicie blocos próprios nos incisos II, III, IV e V, após o inciso I.\n- No Art. 1.º (pág. 1), inicie blocos próprios nos incisos II, III e IV, após o inciso I.\n- No Art. 20 (pág. 8), termine o bloco do inciso II imediatamente antes de `III – estar cumprindo pena decorrente de processo disciplinar ou criminal` e inicie um novo bloco nesse inciso.\n- Mantenha a nota `(Redação dada pela Lei n. 3509, de 17.06.2025)` (pág. 16) no bloco do ANEXO IV, até o início de `ANEXO V`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/L2928/L2928/L2928_ciclo5.json"
+  }
+]

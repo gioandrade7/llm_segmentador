@@ -1,0 +1,187 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 467,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - necessidade: limitação do tratamento...`, Art. 6º, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso III contém também os incisos IV a X do art. 6º, iniciados por `IV - livre acesso`, `V - qualidade dos dados`, `VI - transparência`, `VII - segurança`, `VIII - prevenção`, `IX - não discriminação` e `X - responsabilização e prestação de contas`."
+        },
+        {
+          "onde": "`II - a natureza dos dados;`, Art. 34, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também os incisos III a VI do art. 34, que se iniciam por `III - a observância dos princípios gerais...`, `IV - a adoção de medidas de segurança...`, `V - a existência de garantias...` e `VI - outras circunstâncias específicas...`."
+        },
+        {
+          "onde": "`§ 3º No juízo de gravidade do incidente...`, Art. 48, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 3º do art. 48 contém o marcador e o texto integral do `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...`."
+        },
+        {
+          "onde": "`f) esteja integrado a sua estrutura geral de governança...`, Art. 50, § 2º, inciso I, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "as alíneas f), g) e h) do inciso I do § 2º do art. 50 ficaram fora de qualquer bloco: `f) esteja integrado...`, `g) conte com planos...` e `h) seja atualizado constantemente...`."
+        },
+        {
+          "onde": "`§ 1º Nos termos do cap t deste artigo...`, Art. 55-E, págs. 1-2",
+          "tipo": "ancora",
+          "descricao": "há texto corrompido do § 1º no fim da página 1 e, após a marca de página 2, repetição íntegra do mesmo § 1º. Trata-se de duplicação e corrupção de extração em mudança de página."
+        },
+        {
+          "onde": "`Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 58-B contém também o inciso I, iniciado por `I - propor diretrizes estratégicas e fornecer subsídios...`."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/L13709compilado/L13709compilado/L13709compilado_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 475,
+    "insights_aplicados": "- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 38. A autoridade nacional poderá determinar ao controlador...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 38 contém, sem corte próprio, o marcador `Parágrafo único. Observado o disposto no caput deste artigo...`."
+        },
+        {
+          "onde": "`Art. 44. O tratamento de dados pessoais será irregular...`, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o Art. 44 está fora de qualquer bloco; além disso, o bloco devolvido para esse artigo consta como não localizado."
+        },
+        {
+          "onde": "`Art. 55-C. A ANPD é composta de:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 55-C contém também, sem cortes próprios, os incisos I, II, III, IV, V, V-A, V-B e VI."
+        },
+        {
+          "onde": "`§ 1º Nos termos do cap t deste artigo...`, pág. 1, e `§ 1º Nos termos do caput deste artigo...`, pág. 2",
+          "tipo": "sequencia",
+          "descricao": "há duplicação do § 1º do Art. 55-E: uma versão corrompida no fim da pág. 1 e a versão legível reiniciada na pág. 2, indicando erro de extração."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` imediatamente antes de `Parágrafo único. Observado o disposto no caput deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na pág. 1, inicie um bloco próprio em `Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação...`; não deixe esse artigo sem bloco."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/L13709compilado/L13709compilado/L13709compilado_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 415,
+    "insights_aplicados": "- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` imediatamente antes de `Parágrafo único. Observado o disposto no caput deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na pág. 1, inicie um bloco próprio em `Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação...`; não deixe esse artigo sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`c) segurança do Estado; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, Art. 4º, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "as alíneas c) e d), pertencentes ao inciso III do Art. 4º, ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`IX - quando necessário para atender as hipóteses previstas...`, Art. 33, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IX contém também `Parágrafo único. Para os fins do inciso I deste artigo...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º Nos termos do cap t deste artigo...`, Art. 55-E, fim da pág. 1 / início da pág. 2",
+          "tipo": "sequencia",
+          "descricao": "o § 1º aparece primeiro em versão corrompida no fim da página 1 e é repetido integralmente após o marcador de página 2; trata-se de duplicação e corrupção de texto da extração."
+        },
+        {
+          "onde": "`II - zelar pela observância dos segredos comercial e industrial...`, Art. 55-J, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II engloba os incisos III a XXIV, os §§ 1º a 6º, os Arts. 55-K, 55-L e 55-M e suas unidades internas, os Arts. 56 e 57, a Seção II, os Arts. 58 e 58-A e suas unidades internas, e o início do Art. 58-B até o inciso II."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 4º (pág. 1), inicie blocos próprios nas alíneas `c) segurança do Estado; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, imediatamente após a alínea b), sem deixá-las fora de bloco.\n- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` imediatamente antes de `Parágrafo único. Observado o disposto no caput deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na pág. 1, inicie um bloco próprio em `Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação...`; não deixe esse artigo sem bloco.\n- No Art. 33 (pág. 1), termine o bloco de `IX - quando necessário para atender as hipóteses previstas...` imediatamente antes de `Parágrafo único. Para os fins do inciso I deste artigo...` e inicie um bloco próprio no parágrafo único.\n- No Art. 55-J (pág. 2), após o bloco de `II - zelar pela observância dos segredos comercial e industrial...`, inicie blocos próprios em todos os incisos subsequentes, de `III - elaborar diretrizes para a Política Nacional...` até `XXIV - implementar mecanismos simplificados...`, e em cada um dos §§ 1º a 6º que se seguem.\n- Na pág. 2, após os §§ do Art. 55-J, inicie blocos próprios em `Art. 55-K. A aplicação das sanções previstas nesta Lei...`, em seu `Parágrafo único. A ANPD articulará sua atuação...`, em `Art. 55-L. Constituem receitas da ANPD:`, nos incisos I a VII do Art. 55-L, em `Art. 55-M. Constituem o patrimônio da ANPD...` e nos seus incisos I e II, bem como em `Art. 56. (VETADO).` e `Art. 57. (VETADO).`.\n- Na pág. 2, inicie blocos próprios em `Seção II Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade`, `Art. 58. (VETADO).`, `Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto...`, em cada inciso I a XI do Art. 58-A, em cada um dos §§ 1º a 4º e, dentro do § 3º, nos incisos I, II e III.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso; inicie também blocos próprios no inciso II e nos incisos III, IV e V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/L13709compilado/L13709compilado/L13709compilado_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 416,
+    "insights_aplicados": "- No Art. 4º (pág. 1), inicie blocos próprios nas alíneas `c) segurança do Estado; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, imediatamente após a alínea b), sem deixá-las fora de bloco.\n- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` imediatamente antes de `Parágrafo único. Observado o disposto no caput deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na pág. 1, inicie um bloco próprio em `Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação...`; não deixe esse artigo sem bloco.\n- No Art. 33 (pág. 1), termine o bloco de `IX - quando necessário para atender as hipóteses previstas...` imediatamente antes de `Parágrafo único. Para os fins do inciso I deste artigo...` e inicie um bloco próprio no parágrafo único.\n- No Art. 55-J (pág. 2), após o bloco de `II - zelar pela observância dos segredos comercial e industrial...`, inicie blocos próprios em todos os incisos subsequentes, de `III - elaborar diretrizes para a Política Nacional...` até `XXIV - implementar mecanismos simplificados...`, e em cada um dos §§ 1º a 6º que se seguem.\n- Na pág. 2, após os §§ do Art. 55-J, inicie blocos próprios em `Art. 55-K. A aplicação das sanções previstas nesta Lei...`, em seu `Parágrafo único. A ANPD articulará sua atuação...`, em `Art. 55-L. Constituem receitas da ANPD:`, nos incisos I a VII do Art. 55-L, em `Art. 55-M. Constituem o patrimônio da ANPD...` e nos seus incisos I e II, bem como em `Art. 56. (VETADO).` e `Art. 57. (VETADO).`.\n- Na pág. 2, inicie blocos próprios em `Seção II Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade`, `Art. 58. (VETADO).`, `Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto...`, em cada inciso I a XI do Art. 58-A, em cada um dos §§ 1º a 4º e, dentro do § 3º, nos incisos I, II e III.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso; inicie também blocos próprios no inciso II e nos incisos III, IV e V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 38. A autoridade nacional poderá determinar ao controlador...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco de Art. 38 engloba seu Parágrafo único e, sem cortes, os Arts. 39 a 44, a Seção II, a Seção III, os parágrafos e incisos desses artigos."
+        },
+        {
+          "onde": "`Seção I Das Sanções Administrativas`, `Art. 52. Os agentes de tratamento de dados...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "um único bloco contém a Seção I, o Art. 52, os incisos I a XII, os §§ 1º a 7º e os incisos internos dos §§ 1º e 6º, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "`Art. 55-D. O Conselho Diretor da ANPD será composto...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 55-D contém também os §§ 1º, 2º, 3º e 4º, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 55-J. Compete à ANPD:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 55-J contém, sem cortes, os incisos I e II; cada inciso deve constituir bloco próprio."
+        },
+        {
+          "onde": "`§ 1º Nos termos do cap t deste artigo...`, seguido de `§ 1º Nos termos do caput deste artigo...`, págs. 1-2",
+          "tipo": "sequencia",
+          "descricao": "a extração emite uma versão corrompida e truncada do § 1º do Art. 55-E no fim da pág. 1 e repete a mesma unidade, corretamente recomposta, no início da pág. 2; trata-se de duplicação e desordem originadas na extração."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 4º (pág. 1), inicie blocos próprios nas alíneas `c) segurança pública; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, imediatamente após a alínea b), sem deixá-las fora de bloco.\n- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no Art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` antes de `Parágrafo único. Observado o disposto no caput deste artigo...`; inicie também blocos próprios nesse parágrafo único, nos Arts. 39, 40, 41, 42, 43 e 44, nas Seções II e III, em todos os parágrafos desses artigos, em todos os incisos de `§ 2º As atividades do encarregado consistem em:`, de `§ 1º A fim de assegurar a efetiva indenização...`, de `Art. 43. Os agentes de tratamento...` e de `Art. 44. O tratamento de dados pessoais será irregular...`, e no parágrafo único do Art. 44.\n- No Art. 33 (pág. 1), termine o bloco de `IX - quando necessário para atender as hipóteses previstas...` imediatamente antes de `Parágrafo único. Para os fins do inciso I deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na Seção I `Das Sanções Administrativas` (pág. 1), inicie um bloco próprio na Seção I, em `Art. 52. Os agentes de tratamento de dados...`, em cada inciso I a XII do Art. 52, em cada § 1º a 7º e, dentro dos §§ 1º e 6º, em cada inciso I a XI e I a II, respectivamente.\n- No Art. 55-D (pág. 1), termine o bloco de `Art. 55-D. O Conselho Diretor da ANPD será composto...` antes de `§ 1º Os membros do Conselho Diretor...` e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 55-J (pág. 1), termine o bloco de `Art. 55-J. Compete à ANPD:` antes de `I - zelar pela proteção dos dados pessoais...`; inicie também um bloco próprio no inciso I e outro no inciso II `zelar pela observância dos segredos comercial e industrial...`.\n- No Art. 55-J (pág. 2), após o bloco de `II - zelar pela observância dos segredos comercial e industrial...`, inicie blocos próprios em todos os incisos subsequentes, de `III - elaborar diretrizes para a Política Nacional...` até `XXIV - implementar mecanismos simplificados...`, e em cada um dos §§ 1º a 6º que se seguem.\n- Na pág. 2, após os §§ do Art. 55-J, inicie blocos próprios em `Art. 55-K. A aplicação das sanções previstas nesta Lei...`, em seu `Parágrafo único. A ANPD articulará sua atuação...`, em `Art. 55-L. Constituem receitas da ANPD:`, nos incisos I a VII do Art. 55-L, em `Art. 55-M. Constituem o patrimônio da ANPD...` e nos seus incisos I e II, bem como em `Art. 56. (VETADO).` e `Art. 57. (VETADO).`.\n- Na pág. 2, inicie blocos próprios em `Seção II Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade`, `Art. 58. (VETADO).`, `Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto...`, em cada inciso I a XI do Art. 58-A, em cada um dos §§ 1º a 4º e, dentro do § 3º, nos incisos I, II e III.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso; inicie também blocos próprios no inciso II e nos incisos III, IV e V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/L13709compilado/L13709compilado/L13709compilado_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 479,
+    "insights_aplicados": "- No Art. 4º (pág. 1), inicie blocos próprios nas alíneas `c) segurança pública; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, imediatamente após a alínea b), sem deixá-las fora de bloco.\n- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no Art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` antes de `Parágrafo único. Observado o disposto no caput deste artigo...`; inicie também blocos próprios nesse parágrafo único, nos Arts. 39, 40, 41, 42, 43 e 44, nas Seções II e III, em todos os parágrafos desses artigos, em todos os incisos de `§ 2º As atividades do encarregado consistem em:`, de `§ 1º A fim de assegurar a efetiva indenização...`, de `Art. 43. Os agentes de tratamento...` e de `Art. 44. O tratamento de dados pessoais será irregular...`, e no parágrafo único do Art. 44.\n- No Art. 33 (pág. 1), termine o bloco de `IX - quando necessário para atender as hipóteses previstas...` imediatamente antes de `Parágrafo único. Para os fins do inciso I deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na Seção I `Das Sanções Administrativas` (pág. 1), inicie um bloco próprio na Seção I, em `Art. 52. Os agentes de tratamento de dados...`, em cada inciso I a XII do Art. 52, em cada § 1º a 7º e, dentro dos §§ 1º e 6º, em cada inciso I a XI e I a II, respectivamente.\n- No Art. 55-D (pág. 1), termine o bloco de `Art. 55-D. O Conselho Diretor da ANPD será composto...` antes de `§ 1º Os membros do Conselho Diretor...` e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 55-J (pág. 1), termine o bloco de `Art. 55-J. Compete à ANPD:` antes de `I - zelar pela proteção dos dados pessoais...`; inicie também um bloco próprio no inciso I e outro no inciso II `zelar pela observância dos segredos comercial e industrial...`.\n- No Art. 55-J (pág. 2), após o bloco de `II - zelar pela observância dos segredos comercial e industrial...`, inicie blocos próprios em todos os incisos subsequentes, de `III - elaborar diretrizes para a Política Nacional...` até `XXIV - implementar mecanismos simplificados...`, e em cada um dos §§ 1º a 6º que se seguem.\n- Na pág. 2, após os §§ do Art. 55-J, inicie blocos próprios em `Art. 55-K. A aplicação das sanções previstas nesta Lei...`, em seu `Parágrafo único. A ANPD articulará sua atuação...`, em `Art. 55-L. Constituem receitas da ANPD:`, nos incisos I a VII do Art. 55-L, em `Art. 55-M. Constituem o patrimônio da ANPD...` e nos seus incisos I e II, bem como em `Art. 56. (VETADO).` e `Art. 57. (VETADO).`.\n- Na pág. 2, inicie blocos próprios em `Seção II Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade`, `Art. 58. (VETADO).`, `Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto...`, em cada inciso I a XI do Art. 58-A, em cada um dos §§ 1º a 4º e, dentro do § 3º, nos incisos I, II e III.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso; inicie também blocos próprios no inciso II e nos incisos III, IV e V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - sem fornecimento de consentimento do titular, nas hipóteses em que for indispensável para:`, Art. 11, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém as alíneas `a) cumprimento de obrigação legal ou regulatória pelo controlador;` e `b) tratamento compartilhado de dados necessários à execução...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`II - o resultado e os riscos que razoavelmente dele se esperam;`, Art. 44, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II está marcado como texto sem bloco entre os blocos dos incisos I e III."
+        },
+        {
+          "onde": "`§ 6º As sanções previstas nos incisos X, XI e XII do caput deste artigo serão aplicadas:`, Art. 52, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 6º contém também os incisos `I - somente após já ter sido imposta...` e `II - em caso de controladores submetidos...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`§ 1º Nos termos do caput deste artigo cabe ao Ministro de Estado Chefe da Casa Civil...`, Art. 55-E, págs. 1-2",
+          "tipo": "ancora",
+          "descricao": "a página 1 contém uma versão corrompida do § 1º, com caracteres e palavras truncadas, e a página 2 reinicia o mesmo § 1º em versão legível. Trata-se de duplicação e corrupção da extração do PDF."
+        },
+        {
+          "onde": "`§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo...`, Art. 55-J, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "a continuação editorial ` (Incluído pela Lei nº 13.853, de 2019)` ficou sem bloco, embora pertença ao texto do § 6º."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 4º (pág. 1), inicie blocos próprios nas alíneas `c) segurança pública; ou` e `d) atividades de investigação e repressão de infrações penais; ou`, imediatamente após a alínea b), sem deixá-las fora de bloco.\n- No Art. 6º (pág. 1), termine o bloco de `III - necessidade: limitação do tratamento...` imediatamente antes de `IV - livre acesso` e inicie blocos próprios em cada um dos incisos IV, V, VI, VII, VIII, IX e X.\n- No Art. 11, inciso II (pág. 1), termine o bloco de `II - sem fornecimento de consentimento do titular, nas hipóteses em que for indispensável para:` antes de `a) cumprimento de obrigação legal ou regulatória pelo controlador;` e inicie blocos próprios nas alíneas a) e b), assim como nas alíneas c) a g).\n- No Art. 34 (pág. 1), termine o bloco de `II - a natureza dos dados;` antes de `III - a observância dos princípios gerais...` e inicie um bloco próprio em cada um dos incisos III, IV, V e VI.\n- No Art. 48 (pág. 1), termine o bloco de `§ 3º No juízo de gravidade do incidente...` imediatamente antes de `Art. 49. Os sistemas utilizados para o tratamento de dados pessoais...` e inicie um novo bloco no Art. 49.\n- No Art. 50, § 2º, inciso I (pág. 1), inicie blocos próprios nas alíneas `f) esteja integrado a sua estrutura geral de governança...`, `g) conte com planos de resposta a incidentes...` e `h) seja atualizado constantemente...`.\n- No Art. 55-C (pág. 1), termine o bloco de `Art. 55-C. A ANPD é composta de:` antes de `I - Conselho Diretor, órgão máximo de direção;` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V, V-A, V-B e VI.\n- No Art. 38 (pág. 1), termine o bloco de `Art. 38. A autoridade nacional poderá determinar ao controlador...` antes de `Parágrafo único. Observado o disposto no caput deste artigo...`; inicie também blocos próprios nesse parágrafo único, nos Arts. 39, 40, 41, 42, 43 e 44, nas Seções II e III, em todos os parágrafos desses artigos, em todos os incisos de `§ 2º As atividades do encarregado consistem em:`, de `§ 1º A fim de assegurar a efetiva indenização...`, de `Art. 43. Os agentes de tratamento...` e de `Art. 44. O tratamento de dados pessoais será irregular...`, e no parágrafo único do Art. 44.\n- No Art. 44 (pág. 1), inicie um bloco próprio em `II - o resultado e os riscos que razoavelmente dele se esperam;`, entre os incisos I e III, sem deixá-lo fora de bloco.\n- No Art. 33 (pág. 1), termine o bloco de `IX - quando necessário para atender as hipóteses previstas...` imediatamente antes de `Parágrafo único. Para os fins do inciso I deste artigo...` e inicie um bloco próprio no parágrafo único.\n- Na Seção I `Das Sanções Administrativas` (pág. 1), inicie um bloco próprio na Seção I, em `Art. 52. Os agentes de tratamento de dados...`, em cada inciso I a XII do Art. 52, em cada § 1º a 7º e, dentro dos §§ 1º e 6º, em cada inciso I a XI e I a II, respectivamente. Em especial, termine o bloco do `§ 6º As sanções previstas nos incisos X, XI e XII...` antes de `I - somente após já ter sido imposta...` e separe também o inciso II desse § 6º.\n- No Art. 55-D (pág. 1), termine o bloco de `Art. 55-D. O Conselho Diretor da ANPD será composto...` antes de `§ 1º Os membros do Conselho Diretor...` e inicie blocos próprios nos §§ 1º, 2º, 3º e 4º.\n- No Art. 55-J (pág. 1), termine o bloco de `Art. 55-J. Compete à ANPD:` antes de `I - zelar pela proteção dos dados pessoais...`; inicie também um bloco próprio no inciso I e outro no inciso II `zelar pela observância dos segredos comercial e industrial...`.\n- No Art. 55-J (pág. 2), após o bloco de `II - zelar pela observância dos segredos comercial e industrial...`, inicie blocos próprios em todos os incisos subsequentes, de `III - elaborar diretrizes para a Política Nacional...` até `XXIV - implementar mecanismos simplificados...`, e em cada um dos §§ 1º a 6º que se seguem. Mantenha a anotação ` (Incluído pela Lei nº 13.853, de 2019)` dentro do bloco do `§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo...`.\n- Na pág. 2, após os §§ do Art. 55-J, inicie blocos próprios em `Art. 55-K. A aplicação das sanções previstas nesta Lei...`, em seu `Parágrafo único. A ANPD articulará sua atuação...`, em `Art. 55-L. Constituem receitas da ANPD:`, nos incisos I a VII do Art. 55-L, em `Art. 55-M. Constituem o patrimônio da ANPD...` e nos seus incisos I e II, bem como em `Art. 56. (VETADO).` e `Art. 57. (VETADO).`.\n- Na pág. 2, inicie blocos próprios em `Seção II Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade`, `Art. 58. (VETADO).`, `Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto...`, em cada inciso I a XI do Art. 58-A, em cada um dos §§ 1º a 4º e, dentro do § 3º, nos incisos I, II e III.\n- No Art. 58-B (pág. 2), termine o bloco de `Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:` antes de `I - propor diretrizes estratégicas e fornecer subsídios...` e inicie um bloco próprio nesse inciso; inicie também blocos próprios no inciso II e nos incisos III, IV e V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/L13709compilado/L13709compilado/L13709compilado_ciclo5.json"
+  }
+]

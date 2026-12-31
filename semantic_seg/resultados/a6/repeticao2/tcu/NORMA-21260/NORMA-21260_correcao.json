@@ -1,0 +1,127 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições”, pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "todo o texto inicial, da epígrafe até “RESOLVE:”, ficou sem bloco, embora a epígrafe seja um marcador de unidade."
+        },
+        {
+          "onde": "Epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições”, pág. 1",
+          "tipo": "ancora",
+          "descricao": "foi devolvido um bloco não localizado que começa nessa epígrafe e termina em “RESOLVE:”; ele não foi ancorado no texto marcado."
+        },
+        {
+          "onde": "Inciso VII - “efeitos generalizados:”, art. 2º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também as alíneas “a) os que não estão restritos”, “b) se estiverem restritos” e “c) são fundamentais”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 1º do Art. 13, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém, sem blocos próprios, os incisos “I - tendo sido obtida evidência...” e “II - não tendo sido obtida evidência...”, que são unidades hierárquicas distintas."
+        },
+        {
+          "onde": "CAPÍTULO V, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “CAPÍTULO V — DA FORMA DE DELIBERAÇÃO” contém também o marcador e o texto do “Art. 15.”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 70,
+    "insights_aplicados": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO I — DAS DISPOSIÇÕES GERAIS`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também o marcador e todo o texto do `Art. 1º Esta Resolução disciplina...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º A Unidade Técnica especializada manifestar-se-á...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 1º do Art. 3º contém também o `§ 2º`, o `Art. 4º` e o `§ 1º` do Art. 4º, todos marcadores de unidades que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`IV - aplicações em ações e serviços públicos de saúde...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV do § 2º do Art. 14 contém também os incisos `V - execução orçamentária...` e `VI - inobservância dos princípios...`, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` (pág. 1), termine o bloco do capítulo imediatamente antes de `Art. 1º Esta Resolução disciplina` e inicie um bloco próprio no Art. 1º.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 3º — “A Unidade Técnica especializada manifestar-se-á” (pág. 2), termine o bloco imediatamente antes de “§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar”. Inicie blocos próprios no § 2º, no “Art. 4º Identificados no relatório preliminar” e no “§ 1º Na hipótese prevista no caput”, encerrando cada unidade antes do marcador seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No § 2º do Art. 14 (pág. 5), termine o bloco do inciso “IV - aplicações em ações e serviços públicos de saúde” imediatamente antes de “V - execução orçamentária e financeira”. Inicie blocos próprios nos incisos V e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais”, encerrando o inciso V antes do VI e o VI antes de “a) aos limites ou condições”.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` (pág. 1), termine o bloco do capítulo imediatamente antes de `Art. 1º Esta Resolução disciplina` e inicie um bloco próprio no Art. 1º.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 3º — “A Unidade Técnica especializada manifestar-se-á” (pág. 2), termine o bloco imediatamente antes de “§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar”. Inicie blocos próprios no § 2º, no “Art. 4º Identificados no relatório preliminar” e no “§ 1º Na hipótese prevista no caput”, encerrando cada unidade antes do marcador seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No § 2º do Art. 14 (pág. 5), termine o bloco do inciso “IV - aplicações em ações e serviços públicos de saúde” imediatamente antes de “V - execução orçamentária e financeira”. Inicie blocos próprios nos incisos V e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais”, encerrando o inciso V antes do VI e o VI antes de “a) aos limites ou condições”.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "inciso III do Art. 2º — “III - materialidade: ... podendo ser:”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém as alíneas “a) qualitativa, baseado na sua natureza; ou,” e “b) quantitativa, considerando sua magnitude...”, que são marcadores de unidades próprias e deveriam iniciar blocos separados."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No inciso III do Art. 2º — “III - materialidade: ... podendo ser:” (pág. 1), termine o bloco imediatamente antes de “a) qualitativa, baseado na sua natureza; ou,”. Inicie blocos próprios em “a) qualitativa” e em “b) quantitativa, considerando sua magnitude”, encerrando a alínea a) antes da alínea b).\n- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` (pág. 1), termine o bloco do capítulo imediatamente antes de `Art. 1º Esta Resolução disciplina` e inicie um bloco próprio no Art. 1º.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 3º — “A Unidade Técnica especializada manifestar-se-á” (pág. 2), termine o bloco imediatamente antes de “§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar”. Inicie blocos próprios no § 2º, no “Art. 4º Identificados no relatório preliminar” e no “§ 1º Na hipótese prevista no caput”, encerrando cada unidade antes do marcador seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No § 2º do Art. 14 (pág. 5), termine o bloco do inciso “IV - aplicações em ações e serviços públicos de saúde” imediatamente antes de “V - execução orçamentária e financeira”. Inicie blocos próprios nos incisos V e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais”, encerrando o inciso V antes do VI e o VI antes de “a) aos limites ou condições”.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 72,
+    "insights_aplicados": "- No inciso III do Art. 2º — “III - materialidade: ... podendo ser:” (pág. 1), termine o bloco imediatamente antes de “a) qualitativa, baseado na sua natureza; ou,”. Inicie blocos próprios em “a) qualitativa” e em “b) quantitativa, considerando sua magnitude”, encerrando a alínea a) antes da alínea b).\n- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No `CAPÍTULO I — DAS DISPOSIÇÕES GERAIS` (pág. 1), termine o bloco do capítulo imediatamente antes de `Art. 1º Esta Resolução disciplina` e inicie um bloco próprio no Art. 1º.\n- No inciso VII - “efeitos generalizados:” do art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”; inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada um antes da alínea seguinte.\n- No § 1º do Art. 3º — “A Unidade Técnica especializada manifestar-se-á” (pág. 2), termine o bloco imediatamente antes de “§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar”. Inicie blocos próprios no § 2º, no “Art. 4º Identificados no relatório preliminar” e no “§ 1º Na hipótese prevista no caput”, encerrando cada unidade antes do marcador seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”; inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No § 2º do Art. 14 (pág. 5), termine o bloco do inciso “IV - aplicações em ações e serviços públicos de saúde” imediatamente antes de “V - execução orçamentária e financeira”. Inicie blocos próprios nos incisos V e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais”, encerrando o inciso V antes do VI e o VI antes de “a) aos limites ou condições”.\n- No CAPÍTULO V — “DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso III do Art. 2º — “III - materialidade: ... podendo ser:”, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III contém as alíneas “a) qualitativa, baseado na sua natureza; ou,” e “b) quantitativa, considerando sua magnitude”, que são unidades hierárquicas próprias."
+        },
+        {
+          "onde": "Art. 12 — “Para a emissão da conclusão do parecer prévio... serão consideradas as opiniões sobre:”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 12 contém também os incisos “I - os balanços gerais da União;” e “II - a execução orçamentária e a gestão dos recursos públicos federais.”, sem blocos próprios para esses marcadores."
+        },
+        {
+          "onde": "§ 3º do Art. 13 — “O Tribunal ficará impossibilitado de emitir opinião...”, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 3º contém também os parágrafos “§ 4° A opinião de auditoria...” e “§ 5° Para os fins do disposto no parágrafo anterior...”, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No inciso III do Art. 2º — “III - materialidade: ... podendo ser:” (pág. 1), termine o bloco imediatamente antes de “a) qualitativa, baseado na sua natureza; ou,”. Inicie blocos próprios em “a) qualitativa, baseado na sua natureza; ou,” e em “b) quantitativa, considerando sua magnitude”, encerrando a alínea a) antes da alínea b).\n- No Art. 12 — “Para a emissão da conclusão do parecer prévio... serão consideradas as opiniões sobre:” (pág. 4), termine o bloco do artigo imediatamente antes de “I - os balanços gerais da União;”. Inicie blocos próprios em “I - os balanços gerais da União;” e em “II - a execução orçamentária e a gestão dos recursos públicos federais.”, encerrando o inciso I antes do inciso II.\n- No § 3º do Art. 13 — “O Tribunal ficará impossibilitado de emitir opinião...” (pág. 4), termine o bloco imediatamente antes de “§ 4° A opinião de auditoria dos balanços gerais da União levará em consideração”. Inicie blocos próprios no § 4° e no “§ 5° Para os fins do disposto no parágrafo anterior”, encerrando o § 4° antes do § 5°.\n- Inicie um bloco na epígrafe “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições” (pág. 1), inclua integralmente os três parágrafos iniciados por “CONSIDERANDO” e termine-o em “RESOLVE:”, imediatamente antes de “CAPÍTULO I”. Ancore o bloco por esse início e esse fim efetivamente presentes no texto.\n- No “CAPÍTULO I — DAS DISPOSIÇÕES GERAIS” (pág. 1), termine o bloco do capítulo imediatamente antes de “Art. 1º Esta Resolução disciplina” e inicie um bloco próprio no Art. 1º.\n- No inciso VII — “efeitos generalizados:” do Art. 2º (pág. 2), termine o bloco do inciso imediatamente antes de “a) os que não estão restritos”. Inicie blocos próprios em “a)”, “b) se estiverem restritos” e “c) são fundamentais”, encerrando cada alínea antes da seguinte.\n- No § 1º do Art. 3º — “A Unidade Técnica especializada manifestar-se-á” (pág. 2), termine o bloco imediatamente antes de “§ 2º O Ministério Público junto ao Tribunal de Contas da União poderá se manifestar”. Inicie blocos próprios no § 2º, no “Art. 4º Identificados no relatório preliminar” e no “§ 1º Na hipótese prevista no caput”, encerrando cada unidade antes do marcador seguinte.\n- No § 1º do Art. 13 (pág. 4), termine o bloco do parágrafo imediatamente antes de “I - tendo sido obtida evidência de auditoria adequada e suficiente”. Inicie blocos próprios nesse inciso I e em “II - não tendo sido obtida evidência de auditoria adequada e suficiente”, encerrando o inciso I antes do inciso II.\n- No § 2º do Art. 14 (pág. 5), termine o bloco do inciso “IV - aplicações em ações e serviços públicos de saúde” imediatamente antes de “V - execução orçamentária e financeira”. Inicie blocos próprios nos incisos V e “VI - inobservância dos princípios e regras constitucionais e infraconstitucionais”, encerrando o inciso V antes do VI e o VI antes de “a) aos limites ou condições”.\n- No “CAPÍTULO V — DA FORMA DE DELIBERAÇÃO” (pág. 5), termine o bloco do capítulo imediatamente antes de “Art. 15. A deliberação do Tribunal” e inicie um bloco próprio no Art. 15."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21260/NORMA-21260_ciclo5.json"
+  }
+]

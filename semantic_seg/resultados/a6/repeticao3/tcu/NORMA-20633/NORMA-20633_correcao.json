@@ -1,0 +1,32 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 29,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo Parágrafo Único do Art. 5º contém, sem blocos próprios, os incisos `I - se os atos de que resultam receita e despesa`, `II - a exatidão dos registros contábeis`, `III - o preenchimento correto dos documentos` e `IV - se a aplicação dos recursos`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:` imediatamente antes de `I - se os atos de que resultam receita e despesa`. Inicie blocos próprios em cada um dos incisos `I -`, `II -`, `III -` e `IV -`, encerrando cada bloco imediatamente antes do inciso seguinte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20633/NORMA-20633_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 33,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Parágrafo Único. Devem ser verificados em relação aos projetos e atividades da UG:` imediatamente antes de `I - se os atos de que resultam receita e despesa`. Inicie blocos próprios em cada um dos incisos `I -`, `II -`, `III -` e `IV -`, encerrando cada bloco imediatamente antes do inciso seguinte.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20633/NORMA-20633_ciclo2.json"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 63,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`X - unidade gestora do acesso a base de dados`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso X contém também os incisos autônomos `XI - unidade interessada` e `XII - unidade responsável por base de dados`."
+        },
+        {
+          "onde": "`Art. 5º A concessão de acesso a bases de dados`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém o inciso autônomo `I - solicitação da unidade interessada à unidade gestora`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `X - unidade gestora do acesso a base de dados` imediatamente antes de `XI - unidade interessada` e inicie blocos próprios em `XI - unidade interessada` e em `XII - unidade responsável por base de dados`.\n- Na pág. 4, termine o bloco de `Art. 5º A concessão de acesso a bases de dados de que trata esta Resolução` imediatamente antes de `I - solicitação da unidade interessada à unidade gestora` e inicie um bloco próprio nesse inciso."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20797/NORMA-20797_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 66,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `X - unidade gestora do acesso a base de dados` imediatamente antes de `XI - unidade interessada` e inicie blocos próprios em `XI - unidade interessada` e em `XII - unidade responsável por base de dados`.\n- Na pág. 4, termine o bloco de `Art. 5º A concessão de acesso a bases de dados de que trata esta Resolução` imediatamente antes de `I - solicitação da unidade interessada à unidade gestora` e inicie um bloco próprio nesse inciso.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-20797/NORMA-20797_ciclo2.json"
+  }
+]

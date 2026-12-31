@@ -1,0 +1,37 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 55,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - encontrar-se impedido de participar de concurso da espécie...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II do § 4º do Art. 3º contém também o marcador e o texto do `§ 5º O servidor que omitir dados ou prestar informações falsas...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`II) maior tempo de efetivo exercício no TCU;`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II do § 6º do Art. 15 contém também o marcador e o texto do `III) maior idade.`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `II - encontrar-se impedido de participar de concurso da espécie...` imediatamente antes de `§ 5º O servidor que omitir dados ou prestar informações falsas...` (pág. 1) e inicie um bloco novo no § 5º.\n- Termine o bloco de `II) maior tempo de efetivo exercício no TCU;` imediatamente antes de `III) maior idade.` (pág. 4) e inicie um bloco novo no inciso III."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-18793/NORMA-18793_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 57,
+    "insights_aplicados": "- Termine o bloco de `II - encontrar-se impedido de participar de concurso da espécie...` imediatamente antes de `§ 5º O servidor que omitir dados ou prestar informações falsas...` (pág. 1) e inicie um bloco novo no § 5º.\n- Termine o bloco de `II) maior tempo de efetivo exercício no TCU;` imediatamente antes de `III) maior idade.` (pág. 4) e inicie um bloco novo no inciso III.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-18793/NORMA-18793_ciclo2.json"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "inicio": "2026-12-30T07:40:42-04:00",
+  "fim": "2026-12-30T07:43:16-04:00",
+  "comando": [
+    "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/pipeline/main.py",
+    "--diretorio",
+    "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/../text_extraction/out/edital-sorteio/paginas",
+    "--saida",
+    "resultados/a6/repeticao3/edital-sorteio/edital-sorteio/edital-sorteio.json",
+    "--janela-paginas",
+    "10",
+    "--max-ciclos",
+    "5",
+    "--paginas-amostra",
+    "5",
+    "--hierarquia-gabarito",
+    "gabarito/edital-sorteio.md"
+  ],
+  "parametros": {
+    "diretorio": "/Users/gioandrade/mestrado-local/llm_segmentador/semantic_seg/../text_extraction/out/edital-sorteio/paginas",
+    "extensao": ".md",
+    "saida": "resultados/a6/repeticao3/edital-sorteio/edital-sorteio/edital-sorteio.json",
+    "model": "gpt-5.6-terra",
+    "janela_paginas": 10,
+    "max_ciclos": 5,
+    "paginas_amostra": 5,
+    "seed": 42,
+    "reasoning_effort": "medium",
+    "hierarquia_gabarito": "gabarito/edital-sorteio.md"
+  },
+  "amostragem": {
+    "seed": 42,
+    "reasoning_effort": "medium",
+    "observacao": "temperatura padrão da API (1) nos modelos gpt-5*, que recusam 0"
+  },
+  "modelos_devolvidos": [
+    "gpt-5.6-terra"
+  ],
+  "commit": "aabd757f73091902102e264fc8d16c269870a2fa",
+  "branch": "ablacao-a6",
+  "alteracoes_nao_commitadas": [],
+  "python": "3.12.2",
+  "openai": "2.33.0",
+  "plataforma": "macOS-26.6.2-arm64-arm-64bit"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 59,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso II do Art. 5º contém, sem cortes próprios, os incisos III, IV, V, VI, VII e VIII."
+        },
+        {
+          "onde": "`Art. 6º O modelo de integridade para o TCU envolve as seguintes fases:`, págs. 2–3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 6º contém os incisos I, II e III, que deveriam iniciar blocos próprios; apenas o inciso IV foi separado."
+        },
+        {
+          "onde": "`IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, págs. 3–4",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso IX do Art. 9º ficou fora de qualquer bloco, interrompendo a sequência entre os incisos VIII e X."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII.\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 63,
+    "insights_aplicados": "- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII.\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...`, Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II contém também os incisos `III - definir a estrutura de governança da integridade no Tribunal;`, `IV - estabelecer o direcionamento անհրաժեշտário...` e `V - alinhar as unidades envolvidas...`, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "`VI - apropriar as informações geradas pelo sistema de integridade...`, Art. 5º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também os incisos `VII - estabelecer mecanismos de monitoramento e controle...` e `VIII - detectar e tratar os riscos de integridade.`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`X - verificar o funcionamento de controles internos...`, Art. 9º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso X contém o marcador e o texto de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 67,
+    "insights_aplicados": "- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também o marcador e todo o texto inicial de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3, termine o bloco do capítulo imediatamente antes de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...` e inicie um bloco próprio para o Art. 8º.\n- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3, termine o bloco do capítulo imediatamente antes de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...` e inicie um bloco próprio para o Art. 8º.\n- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 8º, incisos II a IV, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)(Resolução-TCU nº 369, de 19 de março de 2024)` estão fora de qualquer bloco, após o bloco próprio do inciso I."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3, termine o bloco do capítulo imediatamente antes de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...` e inicie um bloco próprio para o Art. 8º.\n- No Art. 8º, pág. 3, inicie blocos próprios para `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)(Resolução-TCU nº 369, de 19 de março de 2024)`, encerrando cada inciso imediatamente antes do marcador seguinte ou do `§ 1º`.\n- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3, termine o bloco do capítulo imediatamente antes de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...` e inicie um bloco próprio para o Art. 8º.\n- No Art. 8º, pág. 3, inicie blocos próprios para `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)(Resolução-TCU nº 369, de 19 de março de 2024)`, encerrando cada inciso imediatamente antes do marcador seguinte ou do `§ 1º`.\n- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, encerre o bloco de `II - promover o alinhamento da Política de Integridade às Políticas de Governança e de Gestão de Riscos do TCU;` antes de `III - estimular a aprendizagem e a melhoria contínua da integridade;` (pág. 2) e inicie blocos próprios para cada um dos incisos III, IV, V, VI, VII e VIII; em especial, termine o inciso VI antes de `VII - estabelecer mecanismos de monitoramento e controle...` e o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém também o inciso `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`VIII - detectar e tratar os riscos de integridade.`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso VIII do Art. 5º ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Art. 7º No planejamento das ações do Programa de Integridade do TCU, devem ser observados os seguintes eixos:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 7º contém também o inciso `I - sistema de integridade: envolve a estruturação da política...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No `CAPÍTULO V — DA ESTRUTURA DE INTEGRIDADE`, pág. 3, termine o bloco do capítulo imediatamente antes de `Art. 8º As ações destinadas a implementar o Programa de Integridade do TCU serão definidas pela Comissão de Integridade Corporativa (CIC)...` e inicie um bloco próprio para o Art. 8º.\n- No Art. 8º, pág. 3, inicie blocos próprios para `II - Corregedoria;`, `III - Ouvidoria;` e `IV - Secretaria-Geral Adjunta de Administração (Adgedam). (NR)(Resolução-TCU nº 369, de 19 de março de 2024)`, encerrando cada inciso imediatamente antes do marcador seguinte ou do `§ 1º`.\n- No Art. 3º, pág. 2, termine o bloco de `II - estabelecer modelo de integridade organizacional baseado na construção de sistema de integridade...` imediatamente antes de `III - definir a estrutura de governança da integridade no Tribunal;` e inicie blocos próprios para os incisos III, IV e V, encerrando cada um antes do marcador seguinte.\n- No Art. 5º, pág. 2, termine o bloco de `Art. 5º A integridade no TCU orienta-se pelas seguintes diretrizes:` imediatamente antes de `I - definir formalmente as competências das unidades responsáveis pela estrutura de integridade;` e inicie blocos próprios para todos os incisos I a VIII. Encerre cada inciso imediatamente antes do marcador seguinte, em especial o inciso VII antes de `VIII - detectar e tratar os riscos de integridade.`.\n- No Art. 6º, pág. 2, inicie blocos próprios em `I - prevenção:`, `II - detecção:` e `III - correção:`; encerre cada inciso imediatamente antes do próximo marcador, mantendo `IV - responsabilização:` como bloco próprio na pág. 3.\n- No Art. 7º, pág. 3, termine o bloco de `Art. 7º No planejamento das ações do Programa de Integridade do TCU, devem ser observados os seguintes eixos:` imediatamente antes de `I - sistema de integridade: envolve a estruturação da política...` e inicie um bloco próprio para esse inciso I.\n- No Art. 9º, termine o bloco de `X - verificar o funcionamento de controles internos e o cumprimento de recomendações de auditoria relacionados a riscos de integridade.` antes de `CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS` (pág. 4) e inicie um bloco próprio para esse capítulo.\n- Inicie um bloco próprio para `IX - estimular ações preventivas relativas a conflitos de interesses, nepotismo e demais infrações éticas;`, que começa na pág. 3 e continua antes da pág. 4, entre os incisos VIII e X do Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-24582/NORMA-24582_ciclo5.json"
+  }
+]

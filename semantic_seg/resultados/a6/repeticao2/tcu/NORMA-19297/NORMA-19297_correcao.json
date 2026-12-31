@@ -1,0 +1,55 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 49,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 7º contém, sem blocos próprios, todos os incisos I a X, de `I - representar e coordenar o Comitê;` até `X - promover avaliação periódica dos conteúdos do portal...`."
+        },
+        {
+          "onde": "`VI - deliberar sobre a retirada de conteúdos publicados...`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI do Art. 6º contém também o inciso VII, iniciado por `VII - deliberar sobre casos omissos inerentes ao Portal TCU...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` imediatamente antes de `I - representar e coordenar o Comitê;`. Inicie um bloco próprio em cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do Art. 7º, até `X - promover avaliação periódica dos conteúdos do portal...`.\n- Na pág. 3, termine o bloco de `VI - deliberar sobre a retirada de conteúdos publicados...` imediatamente antes de `VII - deliberar sobre casos omissos inerentes ao Portal TCU...` e inicie um bloco próprio no inciso VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` imediatamente antes de `I - representar e coordenar o Comitê;`. Inicie um bloco próprio em cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do Art. 7º, até `X - promover avaliação periódica dos conteúdos do portal...`.\n- Na pág. 3, termine o bloco de `VI - deliberar sobre a retirada de conteúdos publicados...` imediatamente antes de `VII - deliberar sobre casos omissos inerentes ao Portal TCU...` e inicie um bloco próprio no inciso VII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 1º O Comitê Gestor do Portal TCU é composto...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém também os incisos I a VI, de `I - Secretaria de Comunicação (Secom);` até `VI - Instituto Serzedello Corrêa (ISC).`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` imediatamente antes de `I - Secretaria de Comunicação (Secom);`. Inicie um bloco próprio em cada inciso I, II, III, IV, V e VI desse parágrafo, até `VI - Instituto Serzedello Corrêa (ISC).`.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` imediatamente antes de `I - representar e coordenar o Comitê;`. Inicie um bloco próprio em cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do Art. 7º, até `X - promover avaliação periódica dos conteúdos do portal...`.\n- Na pág. 3, termine o bloco de `VI - deliberar sobre a retirada de conteúdos publicados...` imediatamente antes de `VII - deliberar sobre casos omissos inerentes ao Portal TCU...` e inicie um bloco próprio no inciso VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` imediatamente antes de `I - Secretaria de Comunicação (Secom);`. Inicie um bloco próprio em cada inciso I, II, III, IV, V e VI desse parágrafo, até `VI - Instituto Serzedello Corrêa (ISC).`.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` imediatamente antes de `I - representar e coordenar o Comitê;`. Inicie um bloco próprio em cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do Art. 7º, até `X - promover avaliação periódica dos conteúdos do portal...`.\n- Na pág. 3, termine o bloco de `VI - deliberar sobre a retirada de conteúdos publicados...` imediatamente antes de `VII - deliberar sobre casos omissos inerentes ao Portal TCU...` e inicie um bloco próprio no inciso VII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-19297/NORMA-19297_ciclo3.json"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 53,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 11. Compete ao Gestor do Museu do TCU:`, pág. 2–3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo inciso `IV - coordenar e supervisionar as atividades desenvolvidas no Museu` contém também os incisos subsequentes `V - supervisionar`, `VI - promover`, os dois incisos iniciados por `VII -`, e os incisos `VIII -` a `XIII -`, que devem ser blocos próprios."
+        },
+        {
+          "onde": "`Art. 9º Compete ao Gestor do Espaço Cultural:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por `VI - fiscalizar o uso do Espaço Cultural;` contém também os incisos `VII - representar`, `VIII - promover`, `IX - gerenciar` e `X - apresentar`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 8º Compete ao Curador do Espaço Cultural`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por `XI - orientar e acompanhar a execução do programa educativo;` contém também os incisos `XII - acompanhar`, `XIII - supervisionar`, `XIV - indicar` e `XV - comparecer`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 7º Compete ao Presidente do Conselho Curador:`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do artigo contém os incisos `I - representar`, `II - convocar` e `III - conduzir`, embora cada inciso deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`CAPÍTULO IV — DISPOSIÇÕES GERAIS`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também `Art. 12. O Tribunal de Contas da União...`, que é marcador de artigo e deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 3, termine cada inciso do Art. 11 antes do próximo marcador e inicie blocos próprios em `V - supervisionar o trabalho de Curadores independentes`, `VI - promover os programas, projetos e ações`, no primeiro `VII - promover ações relacionadas à documentação`, no segundo `VII - zelar pela manutenção do Museu`, e em `VIII - indicar`, `IX - fiscalizar`, `X - representar`, `XI - promover intercâmbio`, `XII - gerenciar` e `XIII - apresentar à Presidência`.\n- Na pág. 2, termine o bloco de `VI - fiscalizar o uso do Espaço Cultural;` antes de `VII - representar o Espaço Cultural em suas relações externas;` e inicie também blocos próprios em `VIII - promover intercâmbio`, `IX - gerenciar servidores` e `X - apresentar à Presidência`.\n- Na pág. 2, termine o bloco de `XI - orientar e acompanhar a execução do programa educativo;` antes de `XII - acompanhar o treinamento dos monitores` e inicie também blocos próprios em `XIII - supervisionar as publicações`, `XIV - indicar obras` e `XV - comparecer às reuniões`.\n- Na pág. 1, após `Art. 7º Compete ao Presidente do Conselho Curador:`, inicie blocos próprios em `I - representar o Conselho junto ao TCU;`, `II - convocar reuniões do Conselho Curador;` e `III - conduzir as reuniões do Conselho.`\n- Na pág. 3, termine o bloco de `CAPÍTULO IV — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Tribunal de Contas da União...` e inicie um bloco novo no artigo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 75,
+    "insights_aplicados": "- Na pág. 3, termine cada inciso do Art. 11 antes do próximo marcador e inicie blocos próprios em `V - supervisionar o trabalho de Curadores independentes`, `VI - promover os programas, projetos e ações`, no primeiro `VII - promover ações relacionadas à documentação`, no segundo `VII - zelar pela manutenção do Museu`, e em `VIII - indicar`, `IX - fiscalizar`, `X - representar`, `XI - promover intercâmbio`, `XII - gerenciar` e `XIII - apresentar à Presidência`.\n- Na pág. 2, termine o bloco de `VI - fiscalizar o uso do Espaço Cultural;` antes de `VII - representar o Espaço Cultural em suas relações externas;` e inicie também blocos próprios em `VIII - promover intercâmbio`, `IX - gerenciar servidores` e `X - apresentar à Presidência`.\n- Na pág. 2, termine o bloco de `XI - orientar e acompanhar a execução do programa educativo;` antes de `XII - acompanhar o treinamento dos monitores` e inicie também blocos próprios em `XIII - supervisionar as publicações`, `XIV - indicar obras` e `XV - comparecer às reuniões`.\n- Na pág. 1, após `Art. 7º Compete ao Presidente do Conselho Curador:`, inicie blocos próprios em `I - representar o Conselho junto ao TCU;`, `II - convocar reuniões do Conselho Curador;` e `III - conduzir as reuniões do Conselho.`\n- Na pág. 3, termine o bloco de `CAPÍTULO IV — DISPOSIÇÕES GERAIS` imediatamente antes de `Art. 12. O Tribunal de Contas da União...` e inicie um bloco novo no artigo.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19618/NORMA-19618_ciclo2.json"
+  }
+]

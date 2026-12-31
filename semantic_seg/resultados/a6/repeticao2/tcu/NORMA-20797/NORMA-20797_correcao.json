@@ -1,0 +1,101 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 63,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º A concessão de acesso a bases de dados...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado pelo Art. 5º contém também o inciso `I - solicitação da unidade interessada...`, que é marcador hierárquico e deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VI - informação: conjunto de dados...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso VI também contém os incisos irmãos `VII - informação sigilosa`, `VIII - interessado externo`, `IX - item não digitalizável`, `X - unidade gestora do acesso a base de dados`, `XI - unidade interessada` e `XII - unidade responsável por base de dados`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 61,
+    "insights_aplicados": "- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º Para os efeitos desta Resolução, entende-se por:`, págs. 1–2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2º contém, sem corte próprio, o inciso `I - base de dados: arquivo ou conjunto de arquivos...`."
+        },
+        {
+          "onde": "`IX - item não digitalizável: objeto recebido...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IX contém também os incisos `X - unidade gestora do acesso a base de dados...`, `XI - unidade interessada...` e `XII - unidade responsável por base de dados...`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 5º contém, sem corte próprio, o inciso `I - solicitação da unidade interessada à unidade gestora...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os efeitos desta Resolução, entende-se por:` imediatamente antes de `I - base de dados: arquivo ou conjunto de arquivos...` (pág. 2) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- Termine o bloco de `IX - item não digitalizável: objeto recebido...` imediatamente antes de `X - unidade gestora do acesso a base de dados...` (pág. 2) e inicie blocos próprios nos incisos X, XI e XII.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 65,
+    "insights_aplicados": "- Termine o bloco de `Art. 2º Para os efeitos desta Resolução, entende-se por:` imediatamente antes de `I - base de dados: arquivo ou conjunto de arquivos...` (pág. 2) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- Termine o bloco de `IX - item não digitalizável: objeto recebido...` imediatamente antes de `X - unidade gestora do acesso a base de dados...` (pág. 2) e inicie blocos próprios nos incisos X, XI e XII.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`X - unidade gestora do acesso a base de dados: unidade da Secretaria do TCU responsável...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso X e o inciso XI aparecem fora de qualquer bloco após o inciso IX; ambos são unidades hierárquicas que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`X - unidade gestora do acesso a base de dados: unidade da Secretaria do TCU responsável...`, págs. 2–2",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco para o inciso X, mas sua âncora não foi localizada no texto marcado; consequentemente, o conteúdo do inciso não foi associado a um bloco válido."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2º Para os efeitos desta Resolução, entende-se por:` imediatamente antes de `I - base de dados: arquivo ou conjunto de arquivos...` (pág. 2) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- No inciso IX da lista do `Art. 2º` (pág. 2), termine o bloco de `IX - item não digitalizável: objeto recebido...` imediatamente antes de `X - unidade gestora do acesso a base de dados: unidade da Secretaria do TCU responsável...`; crie um bloco próprio com todo o inciso X, termine-o antes de `XI - unidade interessada...` e crie outro bloco próprio com todo o inciso XI, terminando-o antes de `XII - unidade responsável por base de dados...`. Use literalmente o início `X - unidade gestora do acesso a base de dados` como âncora do bloco do inciso X.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 66,
+    "insights_aplicados": "- Termine o bloco de `Art. 2º Para os efeitos desta Resolução, entende-se por:` imediatamente antes de `I - base de dados: arquivo ou conjunto de arquivos...` (pág. 2) e inicie um bloco próprio no inciso I.\n- Termine o bloco de `VI - informação: conjunto de dados...` imediatamente antes de `VII - informação sigilosa` (pág. 2) e inicie um bloco próprio em cada um dos incisos VII, VIII, IX, X, XI e XII.\n- No inciso IX da lista do `Art. 2º` (pág. 2), termine o bloco de `IX - item não digitalizável: objeto recebido...` imediatamente antes de `X - unidade gestora do acesso a base de dados: unidade da Secretaria do TCU responsável...`; crie um bloco próprio com todo o inciso X, termine-o antes de `XI - unidade interessada...` e crie outro bloco próprio com todo o inciso XI, terminando-o antes de `XII - unidade responsável por base de dados...`. Use literalmente o início `X - unidade gestora do acesso a base de dados` como âncora do bloco do inciso X.\n- Termine o bloco de `Art. 5º A concessão de acesso a bases de dados... deverá ser precedida de:` antes de `I - solicitação da unidade interessada...` (pág. 4) e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20797/NORMA-20797_ciclo5.json"
+  }
+]

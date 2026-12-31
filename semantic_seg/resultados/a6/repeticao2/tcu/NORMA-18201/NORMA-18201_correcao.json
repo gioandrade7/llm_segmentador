@@ -1,0 +1,157 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 131,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - quando a informação tiver sido requisitada...`, art. 5º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso IV do art. 5º (`IV- quando da publicação das informações na transparência ativa...`) ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "`Parágrafo único. É facultado aplicar provisoriamente...`, art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do parágrafo único do art. 5º contém também o inciso I (`I - documentos não classificados pela origem...`), que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do Capítulo IV contém também o art. 13 (`Art. 13. Compete às autoridades...`), que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 125,
+    "insights_aplicados": "- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 3º do art. 8º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 3º contém também os incisos I, II e III, que são unidades próprias e deveriam iniciar blocos separados."
+        },
+        {
+          "onde": "§ 6º do art. 9º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 6º contém também o inciso I - \"a gravidade do risco ou dano à segurança da sociedade e do Estado; e\", que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "inciso II do § 6º do art. 9º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso II - \"o prazo máximo de restrição de acesso ou o evento que defina seu termo final.\" ficou fora de qualquer bloco."
+        },
+        {
+          "onde": "incisos II a V do § 2º do art. 10, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos II, III, IV e V, iniciados por \"II - à realização de estatísticas...\", ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "inciso III do art. 12, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III - \"no grau reservado e nas de natureza pessoal...\" ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Inicie um bloco próprio no inciso `III - no grau reservado e nas de natureza pessoal...` do art. 12 (pág. 5).\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 127,
+    "insights_aplicados": "- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Inicie um bloco próprio no inciso `III - no grau reservado e nas de natureza pessoal...` do art. 12 (pág. 5).\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`II - relacionadas a operações e serviços no mercado de capitais;` a `V - aquelas relativas a denúncias apresentadas ao TCU...`, art. 11, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II, III, IV e V do art. 11 ficaram sem bloco próprio."
+        },
+        {
+          "onde": "`Art. 12. A classificação da informação é de competência:`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 12 contém, sem cortes próprios, os incisos I, II e III."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Termine o bloco de `Art. 12. A classificação da informação é de competência:` imediatamente antes de `I - no grau ultrassecreto, de colegiado do TCU...` (pág. 5) e inicie blocos próprios nos incisos I, II e III desse artigo.\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.\n- Após o bloco do inciso `I - de natureza fiscal ou bancária;` do art. 11, inicie blocos próprios nos incisos `II - relacionadas a operações e serviços no mercado de capitais;`, `III - protegidas por sigilo comercial, profissional ou industrial;`, `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU nos termos do art. 53 da Lei 8.443, de 16 de julho de 1992.` (pág. 5)."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 127,
+    "insights_aplicados": "- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Termine o bloco de `Art. 12. A classificação da informação é de competência:` imediatamente antes de `I - no grau ultrassecreto, de colegiado do TCU...` (pág. 5) e inicie blocos próprios nos incisos I, II e III desse artigo.\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.\n- Após o bloco do inciso `I - de natureza fiscal ou bancária;` do art. 11, inicie blocos próprios nos incisos `II - relacionadas a operações e serviços no mercado de capitais;`, `III - protegidas por sigilo comercial, profissional ou industrial;`, `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU nos termos do art. 53 da Lei 8.443, de 16 de julho de 1992.` (pág. 5).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 9º São consideradas imprescindíveis à segurança da sociedade ou do Estado as informações cuja divulgação ou acesso irrestrito possam:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 9º contém também os incisos I, II, III, IV e V, que são marcadores de unidades próprias."
+        },
+        {
+          "onde": "`Seção II — Das informações relativas à intimidade, vida privada, honra e imagem da pessoa`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção II contém também o marcador e o texto do `Art. 10.`."
+        },
+        {
+          "onde": "`§ 2º O consentimento referido no inciso II do § 1º não é exigido quando as informações forem necessárias:`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2º do art. 10 contém também o inciso `I - à prevenção e diagnóstico médico...`, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 9º São consideradas imprescindíveis à segurança da sociedade ou do Estado as informações cuja divulgação ou acesso irrestrito possam:` imediatamente antes de `I - pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional;` (pág. 3) e inicie blocos próprios nos incisos I, II, III, IV e V desse artigo.\n- Termine o bloco de `Seção II — Das informações relativas à intimidade, vida privada, honra e imagem da pessoa` imediatamente antes de `Art. 10. O tratamento das informações pessoais...` (pág. 4) e inicie um bloco próprio no art. 10.\n- Termine o bloco de `§ 2º O consentimento referido no inciso II do § 1º não é exigido quando as informações forem necessárias:` do art. 10 imediatamente antes de `I - à prevenção e diagnóstico médico...` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Termine o bloco de `Art. 12. A classificação da informação é de competência:` imediatamente antes de `I - no grau ultrassecreto, de colegiado do TCU...` (pág. 5) e inicie blocos próprios nos incisos I, II e III desse artigo.\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.\n- Após o bloco do inciso `I - de natureza fiscal ou bancária;` do art. 11, inicie blocos próprios nos incisos `II - relacionadas a operações e serviços no mercado de capitais;`, `III - protegidas por sigilo comercial, profissional ou industrial;`, `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU nos termos do art. 53 da Lei 8.443, de 16 de julho de 1992.` (pág. 5)."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 129,
+    "insights_aplicados": "- Termine o bloco de `Art. 9º São consideradas imprescindíveis à segurança da sociedade ou do Estado as informações cuja divulgação ou acesso irrestrito possam:` imediatamente antes de `I - pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional;` (pág. 3) e inicie blocos próprios nos incisos I, II, III, IV e V desse artigo.\n- Termine o bloco de `Seção II — Das informações relativas à intimidade, vida privada, honra e imagem da pessoa` imediatamente antes de `Art. 10. O tratamento das informações pessoais...` (pág. 4) e inicie um bloco próprio no art. 10.\n- Termine o bloco de `§ 2º O consentimento referido no inciso II do § 1º não é exigido quando as informações forem necessárias:` do art. 10 imediatamente antes de `I - à prevenção e diagnóstico médico...` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Termine o bloco de `Art. 12. A classificação da informação é de competência:` imediatamente antes de `I - no grau ultrassecreto, de colegiado do TCU...` (pág. 5) e inicie blocos próprios nos incisos I, II e III desse artigo.\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3).\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.\n- Após o bloco do inciso `I - de natureza fiscal ou bancária;` do art. 11, inicie blocos próprios nos incisos `II - relacionadas a operações e serviços no mercado de capitais;`, `III - protegidas por sigilo comercial, profissional ou industrial;`, `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU nos termos do art. 53 da Lei 8.443, de 16 de julho de 1992.` (pág. 5).",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.`, Art. 5º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no inciso IV do art. 5º contém também o marcador e o texto do `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`IV - oferecer elevado risco à estabilidade financeira, econômica ou monetária do País;`, Art. 9º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV contém também o inciso `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;`, sem corte antes deste último."
+        },
+        {
+          "onde": "`§ 1º As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:`, Art. 10, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 1º contém os marcadores e textos dos incisos I, II e III, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`I - sigilosas: quando classificadas como imprescindíveis à segurança da sociedade ou do Estado...`, Art. 21, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso I do art. 21 está fora de qualquer bloco, embora seja uma unidade hierárquica."
+        },
+        {
+          "onde": "bloco não localizado, págs. 7–7, início em `I - sigilosas: quando classificadas como imprescindíveis à segurança da sociedade ou`",
+          "tipo": "ancora",
+          "descricao": "foi devolvido um bloco cuja âncora não ocorre de forma localizável e cujo fim é texto não contíguo de `§ 2º O consentimento referido no inciso II do § 1º não é exigido...`, do art. 10. O bloco espúrio mistura unidades distantes."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 9º São consideradas imprescindíveis à segurança da sociedade ou do Estado as informações cuja divulgação ou acesso irrestrito possam:` imediatamente antes de `I - pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional;` (pág. 3) e inicie blocos próprios nos incisos I, II, III, IV e V desse artigo.\n- Termine o bloco do inciso `IV - oferecer elevado risco à estabilidade financeira, econômica ou monetária do País;` do art. 9º imediatamente antes de `V - prejudicar ou causar risco a planos ou operações estratégicas das Forças Armadas;` (pág. 3) e inicie um bloco próprio nesse inciso V.\n- Termine o bloco de `Seção II — Das informações relativas à intimidade, vida privada, honra e imagem da pessoa` imediatamente antes de `Art. 10. O tratamento das informações pessoais...` (pág. 4) e inicie um bloco próprio no art. 10.\n- Termine o bloco de `§ 1º As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:` do art. 10 imediatamente antes de `I - devem ter o seu acesso restrito a agentes públicos legalmente autorizados...` (pág. 4) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 2º O consentimento referido no inciso II do § 1º não é exigido quando as informações forem necessárias:` do art. 10 imediatamente antes de `I - à prevenção e diagnóstico médico...` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Inicie blocos próprios nos incisos `II - à realização de estatísticas e pesquisas científicas...`, `III - ao cumprimento de ordem judicial;`, `IV - à defesa de direitos humanos; ou` e `V - à proteção do interesse público e geral preponderante.` do § 2º do art. 10 (pág. 5).\n- Termine o bloco de `§ 3º São consideradas sigilosas as informações:` do art. 8º imediatamente antes de `I - imprescindíveis à segurança da sociedade ou do Estado;` (pág. 3) e inicie blocos próprios nos incisos I, II e III desse parágrafo.\n- Termine o bloco de `§ 6º Para a classificação da informação nos graus reservado, secreto e ultrassecreto...` do art. 9º imediatamente antes de `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` (pág. 4) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco do inciso `I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e` do § 6º do art. 9º imediatamente antes de `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` (pág. 4) e inicie um bloco próprio nesse inciso II.\n- Termine o bloco de `Art. 12. A classificação da informação é de competência:` imediatamente antes de `I - no grau ultrassecreto, de colegiado do TCU...` (pág. 5) e inicie blocos próprios nos incisos I, II e III desse artigo.\n- Inicie um bloco próprio no inciso `IV- quando da publicação das informações na transparência ativa ou outras iniciativas para promover dados abertos.` do art. 5º (pág. 3) e termine-o antes de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:`, que deve iniciar bloco próprio.\n- Termine o bloco de `Parágrafo único. É facultado aplicar provisoriamente a chancela \"Pendente de classificação\" para:` do art. 5º imediatamente antes de `I - documentos não classificados pela origem...` (pág. 3) e inicie um bloco próprio nesse inciso I.\n- Termine o bloco de `CAPÍTULO IV — DOS PROCEDIMENTOS DE CLASSIFICAÇÃO DA INFORMAÇÃO` imediatamente antes de `Art. 13. Compete às autoridades e aos dirigentes da Secretaria do Tribunal...` (pág. 5) e inicie um bloco próprio no art. 13.\n- Após o bloco do inciso `I - de natureza fiscal ou bancária;` do art. 11, inicie blocos próprios nos incisos `II - relacionadas a operações e serviços no mercado de capitais;`, `III - protegidas por sigilo comercial, profissional ou industrial;`, `IV - que envolvam segredo de justiça; ou` e `V - aquelas relativas a denúncias apresentadas ao TCU nos termos do art. 53 da Lei 8.443, de 16 de julho de 1992.` (pág. 5).\n- Inicie um bloco próprio em `I - sigilosas: quando classificadas como imprescindíveis à segurança da sociedade ou do Estado, nos graus reservado, secreto e ultrassecreto...` do art. 21 (pág. 7), imediatamente após o bloco de `Art. 21. Até a implementação dos ajustes necessários...`, e encerre-o antes de `II - públicas: quando classificadas como públicas.`.\n- Não crie um bloco que una o inciso `I - sigilosas: quando classificadas como imprescindíveis à segurança da sociedade ou do Estado...` do art. 21 (pág. 7) ao texto de `§ 2º O consentimento referido no inciso II do § 1º não é exigido quando as informações forem necessárias:` do art. 10 (pág. 4); essas unidades são distantes e não pertencem ao mesmo bloco."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-18201/NORMA-18201_ciclo5.json"
+  }
+]

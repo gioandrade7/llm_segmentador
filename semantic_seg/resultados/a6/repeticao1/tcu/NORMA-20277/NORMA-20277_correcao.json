@@ -1,0 +1,37 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 19,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - o Ministério Público da União;`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo inciso V contém também os incisos irmãos VI a XVI, de `VI - os serviços sociais autônomos;` até `XVI - a aplicação de subvenções, auxílios e contribuições.`"
+        },
+        {
+          "onde": "`Art. 3º A clientela das Secretarias de Controle Externo situadas nos Estados`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 3º contém também o `Art. 4º As Secretarias de Controle Externo nos Estados` e o `Parágrafo único. Os processos referentes às inspeções e auditorias previstas nesse artigo`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine cada inciso do Art. 1º no início do inciso seguinte: após `V - o Ministério Público da União;`, inicie um bloco em `VI - os serviços sociais autônomos;` e abra blocos próprios também em cada um dos incisos VII, VIII, IX, X, XI, XII, XIII, XIV, XV e XVI.\n- Na pág. 1, termine o bloco do `Art. 3º A clientela das Secretarias de Controle Externo situadas nos Estados` imediatamente antes de `Art. 4º As Secretarias de Controle Externo nos Estados` e inicie um bloco novo no Art. 4º; termine esse bloco antes de `Parágrafo único. Os processos referentes às inspeções e auditorias previstas nesse artigo` e inicie um bloco próprio no parágrafo único."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20277/NORMA-20277_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 32,
+    "insights_aplicados": "- Na pág. 1, termine cada inciso do Art. 1º no início do inciso seguinte: após `V - o Ministério Público da União;`, inicie um bloco em `VI - os serviços sociais autônomos;` e abra blocos próprios também em cada um dos incisos VII, VIII, IX, X, XI, XII, XIII, XIV, XV e XVI.\n- Na pág. 1, termine o bloco do `Art. 3º A clientela das Secretarias de Controle Externo situadas nos Estados` imediatamente antes de `Art. 4º As Secretarias de Controle Externo nos Estados` e inicie um bloco novo no Art. 4º; termine esse bloco antes de `Parágrafo único. Os processos referentes às inspeções e auditorias previstas nesse artigo` e inicie um bloco próprio no parágrafo único.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-20277/NORMA-20277_ciclo2.json"
+  }
+]

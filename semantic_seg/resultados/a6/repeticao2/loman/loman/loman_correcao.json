@@ -1,0 +1,612 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 2109,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "lista de vereadores titulares, págs. 2–3",
+          "tipo": "sem_bloco",
+          "descricao": "Os nomes de vereadores, de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\", ficaram fora de bloco embora sejam continuação do material introdutório iniciado por \"Lei Orgânica do Município de Manaus\"."
+        },
+        {
+          "onde": "Art. 48, pág. 19",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por \"Art. 48. A consultoria e assessoria jurídica do Poder Legislativo\" contém também o marcador e o texto do \"§ 1.º No desempenho de suas atribuições, aos Procuradores da Câmara\"."
+        },
+        {
+          "onde": "Art. 53, pág. 21",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 53. Perderá o mandato o Vereador:\" contém, sem blocos próprios, os incisos I a VIII e os §§ 1.º a 4.º."
+        },
+        {
+          "onde": "Art. 86 a Art. 88, pág. 35",
+          "tipo": "englobante",
+          "descricao": "Após o bloco do inciso II do parágrafo único do art. 84, os arts. 86, 87 e 88, seus incisos e o parágrafo único do art. 87 aparecem no mesmo trecho sem cortes próprios."
+        },
+        {
+          "onde": "Art. 159, pág. 61",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 159. A Câmara Municipal terá sua própria contabilidade.\" contém também o \"Parágrafo único. A contabilidade da Câmara Municipal encaminhará\"."
+        },
+        {
+          "onde": "Art. 217, pág. 74",
+          "tipo": "englobante",
+          "descricao": "O bloco do \"Art. 217. A política urbana tem por objetivo\" contém também o \"§ 1.º As funções sociais são compreendidas\"."
+        },
+        {
+          "onde": "Art. 288, pág. 97",
+          "tipo": "englobante",
+          "descricao": "O bloco de \"Art. 288. O Município, através de órgão específico, instituirá plano\" contém o \"Parágrafo único. O Município, na forma do disposto no art. 214\"."
+        },
+        {
+          "onde": "Art. 314, pág. 104",
+          "tipo": "englobante",
+          "descricao": "O bloco do \"Art. 314. A saúde é direito de todos os munícipes\" contém também o \"Parágrafo único. Entende-se como saúde\"."
+        },
+        {
+          "onde": "Art. 337, pág. 109",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por \"Art. 337. O Executivo Municipal dotará as Regiões Administrativas\" também contém o \"§ 1.º Entende-se por estrutura complexa\"."
+        },
+        {
+          "onde": "Art. 370-A, pág. 119",
+          "tipo": "englobante",
+          "descricao": "O art. 370-A e seus §§ 1.º a 6.º foram mantidos no mesmo bloco, apesar de cada parágrafo ser marcador de unidade."
+        },
+        {
+          "onde": "§ 3.º do art. 23, pág. 12",
+          "tipo": "sem_bloco",
+          "descricao": "Depois da alínea \"b) Código de Posturas\", as alíneas \"c) Plano Diretor\", \"d) Estatuto dos Servidores\" e \"e) Concessão de Serviço Público\" ficaram sem bloco."
+        },
+        {
+          "onde": "Art. 80, pág. 31",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XVII a XXIV do art. 80, iniciados por \"XVII – fixar as tarifas dos serviços públicos permitidos e concedidos\", ficaram sem bloco entre os incisos XVI e a Seção V."
+        },
+        {
+          "onde": "Art. 83, pág. 34",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a VIII do art. 83, iniciados por \"I – dívidas do Município, por credor\", ficaram fora de bloco."
+        },
+        {
+          "onde": "§ 8.º do art. 147, págs. 54–56",
+          "tipo": "sem_bloco",
+          "descricao": "Há texto de unidades fora de bloco, inclusive os incisos I a III do § 8.º, o prosseguimento do inciso III do § 13 e o início do inciso IV; alguns trechos foram ainda separados no meio de palavras, como \"Red...ação\"."
+        },
+        {
+          "onde": "Art. 147-A, pág. 57",
+          "tipo": "sem_bloco",
+          "descricao": "A unidade iniciada por \"147-A. As entidades privadas beneficiadas por subvenção social ou auxílio\" ficou sem bloco, embora seja artigo, e suas alíneas c) a e) também ficaram sem bloco."
+        },
+        {
+          "onde": "Art. 328, pág. 107",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido para \"Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis\" não foi localizado; no texto marcado, o art. 328 permanece fora de bloco."
+        },
+        {
+          "onde": "ATO DAS DISPOSIÇÕES TRANSITÓRIAS, pág. 138",
+          "tipo": "sem_bloco",
+          "descricao": "O título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" ficou sem bloco entre o art. 446 e o Art. 1.º das disposições transitórias."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua a lista de vereadores titulares, de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\" (págs. 2–3), no bloco introdutório iniciado por \"Lei Orgânica do Município de Manaus\"; não deixe esse texto fora de bloco.\n- Termine o bloco do \"Art. 48. A consultoria e assessoria jurídica do Poder Legislativo\" imediatamente antes de \"§ 1.º No desempenho de suas atribuições, aos Procuradores da Câmara\" (pág. 19) e inicie um bloco próprio para esse parágrafo.\n- No \"Art. 53. Perderá o mandato o Vereador:\" (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- Na pág. 35, reconheça como inícios de blocos próprios o \"Art. 86. Aos Secretários do Município cabe:\", seus incisos I a V, o \"Art. 87. Os Secretários do Município são obrigados\", o parágrafo único do art. 87 e o \"Art. 88. São infrações político-administrativas\".\n- Termine o bloco de \"Art. 159. A Câmara Municipal terá sua própria contabilidade.\" antes de \"Parágrafo único. A contabilidade da Câmara Municipal encaminhará\" (pág. 61) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 217. A política urbana tem por objetivo\" antes de \"§ 1.º As funções sociais são compreendidas\" (pág. 74) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 288. O Município, através de órgão específico, instituirá plano\" antes de \"Parágrafo único. O Município, na forma do disposto no art. 214\" (pág. 97) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 314. A saúde é direito de todos os munícipes\" antes de \"Parágrafo único. Entende-se como saúde\" (pág. 104) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 337. O Executivo Municipal dotará as Regiões Administrativas\" antes de \"§ 1.º Entende-se por estrutura complexa\" (pág. 109) e abra bloco próprio para o parágrafo.\n- No \"Art. 370-A. O Município promoverá e incentivará formas de valorização\" (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º.\n- Na pág. 12, inicie blocos próprios para as alíneas \"c) Plano Diretor\", \"d) Estatuto dos Servidores\" e \"e) Concessão de Serviço Público\" do § 3.º do art. 23.\n- No art. 80 (pág. 31), inicie blocos próprios para os incisos XVII a XXIV, a partir de \"XVII – fixar as tarifas dos serviços públicos permitidos e concedidos\".\n- No art. 83 (pág. 34), inicie blocos próprios para os incisos I a VIII, a partir de \"I – dívidas do Município, por credor\".\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do art. 147 e preserve no bloco da unidade o texto que continua após quebra de página ou no meio de palavra; não deixe fragmentos como \"Red...ação\" fora de bloco.\n- Reconheça \"147-A. As entidades privadas beneficiadas por subvenção social ou auxílio\" (pág. 57) como artigo, mesmo sem a abreviação \"Art.\", e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- Localize e inicie um bloco para \"Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis\" (pág. 107), normalizando espaços indevidos dentro de palavras para que a âncora seja encontrada.\n- Atribua o título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" (pág. 138) ao bloco seguinte iniciado por \"Art. 1.º O Prefeito, o Presidente da Câmara Municipal e os Vereadores\"; não o deixe fora de bloco."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/loman/loman/loman_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 2028,
+    "insights_aplicados": "- Inclua a lista de vereadores titulares, de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\" (págs. 2–3), no bloco introdutório iniciado por \"Lei Orgânica do Município de Manaus\"; não deixe esse texto fora de bloco.\n- Termine o bloco do \"Art. 48. A consultoria e assessoria jurídica do Poder Legislativo\" imediatamente antes de \"§ 1.º No desempenho de suas atribuições, aos Procuradores da Câmara\" (pág. 19) e inicie um bloco próprio para esse parágrafo.\n- No \"Art. 53. Perderá o mandato o Vereador:\" (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- Na pág. 35, reconheça como inícios de blocos próprios o \"Art. 86. Aos Secretários do Município cabe:\", seus incisos I a V, o \"Art. 87. Os Secretários do Município são obrigados\", o parágrafo único do art. 87 e o \"Art. 88. São infrações político-administrativas\".\n- Termine o bloco de \"Art. 159. A Câmara Municipal terá sua própria contabilidade.\" antes de \"Parágrafo único. A contabilidade da Câmara Municipal encaminhará\" (pág. 61) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 217. A política urbana tem por objetivo\" antes de \"§ 1.º As funções sociais são compreendidas\" (pág. 74) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 288. O Município, através de órgão específico, instituirá plano\" antes de \"Parágrafo único. O Município, na forma do disposto no art. 214\" (pág. 97) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 314. A saúde é direito de todos os munícipes\" antes de \"Parágrafo único. Entende-se como saúde\" (pág. 104) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 337. O Executivo Municipal dotará as Regiões Administrativas\" antes de \"§ 1.º Entende-se por estrutura complexa\" (pág. 109) e abra bloco próprio para o parágrafo.\n- No \"Art. 370-A. O Município promoverá e incentivará formas de valorização\" (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º.\n- Na pág. 12, inicie blocos próprios para as alíneas \"c) Plano Diretor\", \"d) Estatuto dos Servidores\" e \"e) Concessão de Serviço Público\" do § 3.º do art. 23.\n- No art. 80 (pág. 31), inicie blocos próprios para os incisos XVII a XXIV, a partir de \"XVII – fixar as tarifas dos serviços públicos permitidos e concedidos\".\n- No art. 83 (pág. 34), inicie blocos próprios para os incisos I a VIII, a partir de \"I – dívidas do Município, por credor\".\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do art. 147 e preserve no bloco da unidade o texto que continua após quebra de página ou no meio de palavra; não deixe fragmentos como \"Red...ação\" fora de bloco.\n- Reconheça \"147-A. As entidades privadas beneficiadas por subvenção social ou auxílio\" (pág. 57) como artigo, mesmo sem a abreviação \"Art.\", e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- Localize e inicie um bloco para \"Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis\" (pág. 107), normalizando espaços indevidos dentro de palavras para que a âncora seja encontrada.\n- Atribua o título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" (pág. 138) ao bloco seguinte iniciado por \"Art. 1.º O Prefeito, o Presidente da Câmara Municipal e os Vereadores\"; não o deixe fora de bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "págs. 2–3, lista de vereadores titulares",
+          "tipo": "sem_bloco",
+          "descricao": "A lista de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\" está fora de bloco, entre o bloco introdutório da Lei Orgânica e o PREÂMBULO."
+        },
+        {
+          "onde": "Art. 2.º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2.º contém o \"Parágrafo único. Os limites do Município de Manaus são os seguintes:\" e os incisos I a VI, todos marcadores que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 22, págs. 10–11",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XI a XVI do Art. 22 estão dentro de trecho sem bloco."
+        },
+        {
+          "onde": "Art. 23, págs. 10–12",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por \"Art. 23. Competem privativamente à Câmara Municipal\" contém, sem cortes próprios, os incisos I a XXI."
+        },
+        {
+          "onde": "§ 4.º do Art. 35, pág. 16",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 4.º contém também o marcador \"§ 5.º Qualquer integrante da Mesa Diretora poderá ser destituído\"."
+        },
+        {
+          "onde": "Art. 41, pág. 17",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 41 contém o inciso I, sem corte antes de \"I – a realização de sessões especiais\"."
+        },
+        {
+          "onde": "Art. 49 e Art. 52, págs. 20–21",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos V e VI do Art. 49 e a alínea b) do inciso I do Art. 52 estão em trechos sem bloco."
+        },
+        {
+          "onde": "Art. 56, pág. 23",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III a VI do Art. 56 estão em trecho sem bloco, após o bloco do inciso II."
+        },
+        {
+          "onde": "Arts. 72 a 74, pág. 28",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado pelo Art. 72 contém também os Arts. 73 e 74, sem cortes antes desses artigos."
+        },
+        {
+          "onde": "Art. 80, pág. 31",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XXI a XXIV do Art. 80 aparecem em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 82, pág. 32",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea b) do inciso I do Art. 82 está em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 84, pág. 35",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas i) e j) do inciso I estão em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 102, pág. 39",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos V a VIII do § 1.º do Art. 102 aparecem em trecho sem bloco."
+        },
+        {
+          "onde": "CAPÍTULO II, SEÇÃO I e Art. 103, págs. 39–40",
+          "tipo": "englobante",
+          "descricao": "O bloco do \"CAPÍTULO II — DOS SERVIDORES PÚBLICOS\" contém a \"SEÇÃO I — Disposições Gerais\" e o Art. 103 sem cortes próprios."
+        },
+        {
+          "onde": "CAPÍTULO IV, SEÇÃO I, págs. 46–47",
+          "tipo": "englobante",
+          "descricao": "O bloco do \"CAPÍTULO IV — DOS TRIBUTOS MUNICIPAIS\" contém a \"SEÇÃO I — Disposições Gerais\" sem corte próprio."
+        },
+        {
+          "onde": "§ 2.º do Art. 147, pág. 53",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 2.º contém os incisos I a VI sem cortes antes dos respectivos marcadores."
+        },
+        {
+          "onde": "§ 13 do Art. 147, págs. 55–56",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso III do § 13, inclusive sua continuação na página seguinte, está em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 150, pág. 59",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso II do § 1.º contém também o marcador \"§ 2.º Os Poderes Legislativo e Executivo\"."
+        },
+        {
+          "onde": "§ 1.º do Art. 158 e Art. 161, pág. 61",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II a V do § 1.º do Art. 158 e os incisos IV e V do Art. 161 estão em trechos sem bloco."
+        },
+        {
+          "onde": "Parágrafo único do Art. 162, pág. 62",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso III do parágrafo único do Art. 162 contém também o Art. 163, sem corte antes deste artigo."
+        },
+        {
+          "onde": "Art. 178, pág. 65",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a V do Art. 178 estão em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 189, pág. 68",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II e III do Art. 189 estão em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 206, pág. 72",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos IV a VIII do Art. 206 estão em trecho sem bloco."
+        },
+        {
+          "onde": "§ 1.º do Art. 221, pág. 76",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XI contém os incisos XII a XVII, sem cortes próprios antes desses marcadores."
+        },
+        {
+          "onde": "Art. 251, págs. 83–84",
+          "tipo": "sem_bloco",
+          "descricao": "O parágrafo único do Art. 251, iniciado ao fim da página 83 e concluído na página 84, está em trecho sem bloco."
+        },
+        {
+          "onde": "§ 6.º do Art. 254, pág. 85",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V do § 6.º está em trecho sem bloco, embora seja unidade própria."
+        },
+        {
+          "onde": "Art. 257, pág. 86",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o inciso VII, sem corte antes de \"VII – o dinheiro que servirá de troco\"."
+        },
+        {
+          "onde": "Art. 264, pág. 91",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 264 contém os incisos I a VIII sem cortes próprios."
+        },
+        {
+          "onde": "Arts. 314 e 315, págs. 104–105",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 314 contém seu parágrafo único, o Art. 315, os incisos I a VI e o parágrafo único do Art. 315, sem cortes para essas unidades."
+        },
+        {
+          "onde": "Art. 332, págs. 108–109",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 332 contém os incisos I a XII, sendo que os incisos XI e XII também ficaram em trecho sem bloco."
+        },
+        {
+          "onde": "§ 4.º do Art. 338, págs. 110–111",
+          "tipo": "sem_bloco",
+          "descricao": "A continuação da alínea III, incluindo a palavra quebrada \"Emenda\", está fora de bloco."
+        },
+        {
+          "onde": "SEÇÃO II e Art. 346, pág. 112",
+          "tipo": "englobante",
+          "descricao": "O bloco da \"SEÇÃO II — Da Educação\" contém o Art. 346 sem corte antes do artigo."
+        },
+        {
+          "onde": "§ 3.º do Art. 373, pág. 121",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém também o inciso II, sem corte antes deste marcador."
+        },
+        {
+          "onde": "Art. 385-B, págs. 123–124",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 385-B contém os incisos I e II; além disso, o bloco do inciso V contém o inciso VI sem corte."
+        },
+        {
+          "onde": "Art. 399, pág. 127",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XI a XIV do Art. 399 estão em trecho sem bloco."
+        },
+        {
+          "onde": "§ 1.º do Art. 402, pág. 128",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II a IV do § 1.º do Art. 402 estão em trecho sem bloco."
+        },
+        {
+          "onde": "Arts. 426 e 427, pág. 134",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos VI a VIII do Art. 426 e os incisos II e III do parágrafo único do Art. 427 estão em trechos sem bloco."
+        },
+        {
+          "onde": "Art. 427-A, pág. 134",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 427-A contém seu \"Parágrafo único\", sem corte antes do marcador."
+        },
+        {
+          "onde": "§ 1.º do Art. 432, pág. 136",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso V do § 1.º do Art. 432 está em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 446 e ATO DAS DISPOSIÇÕES TRANSITÓRIAS, pág. 138",
+          "tipo": "sem_bloco",
+          "descricao": "O título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" está fora de bloco, entre o Art. 446 e o Art. 1.º transitório."
+        },
+        {
+          "onde": "§§ 1.º e 2.º do Art. 35 do Ato das Disposições Transitórias, pág. 144",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1.º contém também o § 2.º, sem corte antes deste marcador."
+        },
+        {
+          "onde": "Art. 37 do Ato das Disposições Transitórias, págs. 144–145",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos II e III do Art. 37 estão em trecho sem bloco."
+        },
+        {
+          "onde": "Art. 11 da Lei Complementar n. 001/2012, pág. 161",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém local, data e assinaturas, que constituem o fecho e devem formar um único bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inclua a lista de vereadores titulares, de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\" (págs. 2–3), no bloco introdutório iniciado por \"Lei Orgânica do Município de Manaus\"; não deixe esse texto fora de bloco.\n- No Art. 2.º (pág. 4), termine o bloco do artigo antes de \"Parágrafo único. Os limites do Município de Manaus são os seguintes:\" e inicie blocos próprios para esse parágrafo e para os incisos I a VI.\n- No Art. 22 (págs. 10–11), inicie blocos próprios para os incisos XI a XVI, de \"XI – criação, alteração e extinção\" a \"XVI – organização e prestação de serviços públicos\".\n- No Art. 23 (págs. 10–12), inicie blocos próprios para todos os incisos I a XXI, de \"I – eleger sua Mesa Diretora\" a \"XXI – expedir ato de nomeação\".\n- Na pág. 12, inicie blocos próprios para as alíneas \"c) Plano Diretor\", \"d) Estatuto dos Servidores\" e \"e) Concessão de Serviço Público\" do § 3.º do art. 23.\n- Termine o bloco de \"Art. 48. A consultoria e assessoria jurídica do Poder Legislativo\" imediatamente antes de \"§ 1.º No desempenho de suas atribuições, aos Procuradores da Câmara\" (pág. 19) e inicie um bloco próprio para esse parágrafo.\n- No Art. 49 (pág. 20), inicie blocos próprios para os incisos V e VI; no Art. 52 (págs. 20–21), inicie bloco próprio para a alínea \"b) ocupar cargos ou funções que sejam demissíveis ad nutum\".\n- No \"Art. 53. Perderá o mandato o Vereador:\" (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- No Art. 56 (pág. 23), inicie blocos próprios para os incisos III a VI.\n- Nas págs. 28–29, termine o bloco do Art. 72 antes do Art. 73 e inicie blocos próprios para os Arts. 73 e 74.\n- No art. 80 (pág. 31), inicie blocos próprios para os incisos XVII a XXIV, a partir de \"XVII – fixar as tarifas dos serviços públicos permitidos e concedidos\".\n- No Art. 82 (pág. 32), inicie bloco próprio para a alínea \"b) ausentar-se do Município sem autorização legislativa\".\n- Na pág. 35, reconheça como inícios de blocos próprios o \"Art. 86. Aos Secretários do Município cabe:\", seus incisos I a V, o \"Art. 87. Os Secretários do Município são obrigados\", o parágrafo único do art. 87 e o \"Art. 88. São infrações político-administrativas\"; inicie também blocos próprios para as alíneas i) e j) do inciso I do Art. 84.\n- No \"CAPÍTULO II — DOS SERVIDORES PÚBLICOS\" (págs. 39–40), inicie blocos próprios para a \"SEÇÃO I — Disposições Gerais\" e para o Art. 103.\n- No Art. 102 (pág. 39), inicie blocos próprios para os incisos V a VIII do § 1.º.\n- No \"CAPÍTULO IV — DOS TRIBUTOS MUNICIPAIS\" (pág. 46), inicie bloco próprio para a \"SEÇÃO I — Disposições Gerais\".\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do art. 147 e preserve no bloco da unidade o texto que continua após quebra de página ou no meio de palavra; não deixe fragmentos como \"Red...ação\" fora de bloco. Em especial, inicie um bloco para o inciso III do § 13, antes de sua continuação na pág. 56.\n- Reconheça \"147-A. As entidades privadas beneficiadas por subvenção social ou auxílio\" (pág. 57) como artigo, mesmo sem a abreviação \"Art.\", e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- No Art. 150 (pág. 59), termine o bloco do inciso II do § 1.º antes de \"§ 2.º Os Poderes Legislativo e Executivo\" e abra bloco próprio para esse parágrafo.\n- Termine o bloco de \"Art. 159. A Câmara Municipal terá sua própria contabilidade.\" antes de \"Parágrafo único. A contabilidade da Câmara Municipal encaminhará\" (pág. 61) e abra bloco próprio para o parágrafo.\n- No § 1.º do Art. 158 (pág. 61), inicie blocos próprios para os incisos II a V; no Art. 161, inicie blocos próprios para os incisos IV e V.\n- No parágrafo único do Art. 162 (pág. 62), termine o bloco do inciso III antes de \"Art. 163. Os responsáveis pelo controle interno\" e abra bloco próprio para o artigo.\n- No Art. 178 (pág. 65), inicie blocos próprios para os incisos I a V.\n- No Art. 189 (pág. 68), inicie blocos próprios para os incisos II e III.\n- No Art. 206 (pág. 72), inicie blocos próprios para os incisos IV a VIII.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XII a XVII, a partir de \"XII – Conselho Regional de Engenharia e Agronomia do Amazonas\".\n- Termine o bloco de \"Art. 217. A política urbana tem por objetivo\" antes de \"§ 1.º As funções sociais são compreendidas\" (pág. 74) e abra bloco próprio para o parágrafo.\n- No Art. 251 (págs. 83–84), inicie bloco próprio para o \"Parágrafo único. O Poder Executivo Municipal destinará\" e mantenha nele sua continuação na página seguinte.\n- No § 6.º do Art. 254 (pág. 85), inicie bloco próprio para o inciso V.\n- No Art. 257 (pág. 86), termine o bloco do inciso VI antes de \"VII – o dinheiro que servirá de troco\" e inicie bloco próprio para o inciso VII.\n- No Art. 264 (pág. 91), inicie blocos próprios para os incisos I a VIII.\n- Termine o bloco de \"Art. 288. O Município, através de órgão específico, instituirá plano\" antes de \"Parágrafo único. O Município, na forma do disposto no art. 214\" (pág. 97) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 314. A saúde é direito de todos os munícipes\" antes de \"Parágrafo único. Entende-se como saúde\" (pág. 104) e abra bloco próprio para o parágrafo. Em seguida, inicie bloco próprio para o Art. 315, para cada um de seus incisos I a VI e para o parágrafo único do Art. 315.\n- Localize e inicie um bloco para \"Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis\" (pág. 107), normalizando espaços indevidos dentro de palavras para que a âncora seja encontrada.\n- No Art. 332 (págs. 108–109), inicie blocos próprios para os incisos I a XII, inclusive XI e XII; não deixe os dois últimos incisos fora de bloco.\n- Termine o bloco de \"Art. 337. O Executivo Municipal dotará as Regiões Administrativas\" antes de \"§ 1.º Entende-se por estrutura complexa\" (pág. 109) e abra bloco próprio para o parágrafo.\n- Na alínea III do § 4.º do Art. 338 (págs. 110–111), mantenha no bloco da alínea toda a continuação após a quebra de página, incluindo o fragmento que completa \"Emenda\".\n- Na pág. 112, termine o bloco da \"SEÇÃO II — Da Educação\" antes do Art. 346 e inicie bloco próprio para \"Art. 346. A educação, a cargo do Município\".\n- No § 3.º do Art. 373 (pág. 121), termine o bloco do inciso I antes do inciso II e abra bloco próprio para \"II – a criação de um novo Conselho Tutelar\".\n- No Art. 385-B (págs. 123–124), inicie blocos próprios para os incisos I a VI, inclusive para o inciso VI após o inciso V.\n- No Art. 399 (pág. 127), inicie blocos próprios para os incisos XI a XIV.\n- No § 1.º do Art. 402 (pág. 128), inicie blocos próprios para os incisos II a IV.\n- No Art. 426 (pág. 134), inicie blocos próprios para os incisos VI a VIII; no parágrafo único do Art. 427, inicie blocos próprios para os incisos II e III.\n- No Art. 427-A (pág. 134), termine o bloco do artigo antes de \"Parágrafo único. Os órgãos municipais de defesa do consumidor\" e abra bloco próprio para o parágrafo.\n- No § 1.º do Art. 432 (pág. 136), inicie bloco próprio para o inciso V.\n- Atribua o título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" (pág. 138) ao bloco seguinte iniciado por \"Art. 1.º O Prefeito, o Presidente da Câmara Municipal e os Vereadores\"; não o deixe fora de bloco.\n- No Art. 35 do Ato das Disposições Transitórias (pág. 144), termine o bloco do § 1.º antes de \"§ 2.º Decorrido o prazo de 60 dias\" e abra bloco próprio para o § 2.º.\n- No Art. 37 do Ato das Disposições Transitórias (págs. 144–145), inicie blocos próprios para os incisos II e III.\n- Após \"Art. 11. A presente Lei entra em vigor na data de sua publicação.\" da Lei Complementar n. 001/2012 (pág. 161), inicie um único bloco de fecho em \"Manaus, 17 de julho de 2012\", incluindo todas as assinaturas e cargos até o fim do documento.\n- No \"Art. 370-A. O Município promoverá e incentivará formas de valorização\" (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/loman/loman/loman_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 2087,
+    "insights_aplicados": "- Inclua a lista de vereadores titulares, de \"ALLAN CAMPELO DA SILVA\" a \"ROBSON DA SILVA TEIXEIRA\" (págs. 2–3), no bloco introdutório iniciado por \"Lei Orgânica do Município de Manaus\"; não deixe esse texto fora de bloco.\n- No Art. 2.º (pág. 4), termine o bloco do artigo antes de \"Parágrafo único. Os limites do Município de Manaus são os seguintes:\" e inicie blocos próprios para esse parágrafo e para os incisos I a VI.\n- No Art. 22 (págs. 10–11), inicie blocos próprios para os incisos XI a XVI, de \"XI – criação, alteração e extinção\" a \"XVI – organização e prestação de serviços públicos\".\n- No Art. 23 (págs. 10–12), inicie blocos próprios para todos os incisos I a XXI, de \"I – eleger sua Mesa Diretora\" a \"XXI – expedir ato de nomeação\".\n- Na pág. 12, inicie blocos próprios para as alíneas \"c) Plano Diretor\", \"d) Estatuto dos Servidores\" e \"e) Concessão de Serviço Público\" do § 3.º do art. 23.\n- Termine o bloco de \"Art. 48. A consultoria e assessoria jurídica do Poder Legislativo\" imediatamente antes de \"§ 1.º No desempenho de suas atribuições, aos Procuradores da Câmara\" (pág. 19) e inicie um bloco próprio para esse parágrafo.\n- No Art. 49 (pág. 20), inicie blocos próprios para os incisos V e VI; no Art. 52 (págs. 20–21), inicie bloco próprio para a alínea \"b) ocupar cargos ou funções que sejam demissíveis ad nutum\".\n- No \"Art. 53. Perderá o mandato o Vereador:\" (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- No Art. 56 (pág. 23), inicie blocos próprios para os incisos III a VI.\n- Nas págs. 28–29, termine o bloco do Art. 72 antes do Art. 73 e inicie blocos próprios para os Arts. 73 e 74.\n- No art. 80 (pág. 31), inicie blocos próprios para os incisos XVII a XXIV, a partir de \"XVII – fixar as tarifas dos serviços públicos permitidos e concedidos\".\n- No Art. 82 (pág. 32), inicie bloco próprio para a alínea \"b) ausentar-se do Município sem autorização legislativa\".\n- Na pág. 35, reconheça como inícios de blocos próprios o \"Art. 86. Aos Secretários do Município cabe:\", seus incisos I a V, o \"Art. 87. Os Secretários do Município são obrigados\", o parágrafo único do art. 87 e o \"Art. 88. São infrações político-administrativas\"; inicie também blocos próprios para as alíneas i) e j) do inciso I do Art. 84.\n- No \"CAPÍTULO II — DOS SERVIDORES PÚBLICOS\" (págs. 39–40), inicie blocos próprios para a \"SEÇÃO I — Disposições Gerais\" e para o Art. 103.\n- No Art. 102 (pág. 39), inicie blocos próprios para os incisos V a VIII do § 1.º.\n- No \"CAPÍTULO IV — DOS TRIBUTOS MUNICIPAIS\" (pág. 46), inicie bloco próprio para a \"SEÇÃO I — Disposições Gerais\".\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do art. 147 e preserve no bloco da unidade o texto que continua após quebra de página ou no meio de palavra; não deixe fragmentos como \"Red...ação\" fora de bloco. Em especial, inicie um bloco para o inciso III do § 13, antes de sua continuação na pág. 56.\n- Reconheça \"147-A. As entidades privadas beneficiadas por subvenção social ou auxílio\" (pág. 57) como artigo, mesmo sem a abreviação \"Art.\", e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- No Art. 150 (pág. 59), termine o bloco do inciso II do § 1.º antes de \"§ 2.º Os Poderes Legislativo e Executivo\" e abra bloco próprio para esse parágrafo.\n- Termine o bloco de \"Art. 159. A Câmara Municipal terá sua própria contabilidade.\" antes de \"Parágrafo único. A contabilidade da Câmara Municipal encaminhará\" (pág. 61) e abra bloco próprio para o parágrafo.\n- No § 1.º do Art. 158 (pág. 61), inicie blocos próprios para os incisos II a V; no Art. 161, inicie blocos próprios para os incisos IV e V.\n- No parágrafo único do Art. 162 (pág. 62), termine o bloco do inciso III antes de \"Art. 163. Os responsáveis pelo controle interno\" e abra bloco próprio para o artigo.\n- No Art. 178 (pág. 65), inicie blocos próprios para os incisos I a V.\n- No Art. 189 (pág. 68), inicie blocos próprios para os incisos II e III.\n- No Art. 206 (pág. 72), inicie blocos próprios para os incisos IV a VIII.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XII a XVII, a partir de \"XII – Conselho Regional de Engenharia e Agronomia do Amazonas\".\n- Termine o bloco de \"Art. 217. A política urbana tem por objetivo\" antes de \"§ 1.º As funções sociais são compreendidas\" (pág. 74) e abra bloco próprio para o parágrafo.\n- No Art. 251 (págs. 83–84), inicie bloco próprio para o \"Parágrafo único. O Poder Executivo Municipal destinará\" e mantenha nele sua continuação na página seguinte.\n- No § 6.º do Art. 254 (pág. 85), inicie bloco próprio para o inciso V.\n- No Art. 257 (pág. 86), termine o bloco do inciso VI antes de \"VII – o dinheiro que servirá de troco\" e inicie bloco próprio para o inciso VII.\n- No Art. 264 (pág. 91), inicie blocos próprios para os incisos I a VIII.\n- Termine o bloco de \"Art. 288. O Município, através de órgão específico, instituirá plano\" antes de \"Parágrafo único. O Município, na forma do disposto no art. 214\" (pág. 97) e abra bloco próprio para o parágrafo.\n- Termine o bloco de \"Art. 314. A saúde é direito de todos os munícipes\" antes de \"Parágrafo único. Entende-se como saúde\" (pág. 104) e abra bloco próprio para o parágrafo. Em seguida, inicie bloco próprio para o Art. 315, para cada um de seus incisos I a VI e para o parágrafo único do Art. 315.\n- Localize e inicie um bloco para \"Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis\" (pág. 107), normalizando espaços indevidos dentro de palavras para que a âncora seja encontrada.\n- No Art. 332 (págs. 108–109), inicie blocos próprios para os incisos I a XII, inclusive XI e XII; não deixe os dois últimos incisos fora de bloco.\n- Termine o bloco de \"Art. 337. O Executivo Municipal dotará as Regiões Administrativas\" antes de \"§ 1.º Entende-se por estrutura complexa\" (pág. 109) e abra bloco próprio para o parágrafo.\n- Na alínea III do § 4.º do Art. 338 (págs. 110–111), mantenha no bloco da alínea toda a continuação após a quebra de página, incluindo o fragmento que completa \"Emenda\".\n- Na pág. 112, termine o bloco da \"SEÇÃO II — Da Educação\" antes do Art. 346 e inicie bloco próprio para \"Art. 346. A educação, a cargo do Município\".\n- No § 3.º do Art. 373 (pág. 121), termine o bloco do inciso I antes do inciso II e abra bloco próprio para \"II – a criação de um novo Conselho Tutelar\".\n- No Art. 385-B (págs. 123–124), inicie blocos próprios para os incisos I a VI, inclusive para o inciso VI após o inciso V.\n- No Art. 399 (pág. 127), inicie blocos próprios para os incisos XI a XIV.\n- No § 1.º do Art. 402 (pág. 128), inicie blocos próprios para os incisos II a IV.\n- No Art. 426 (pág. 134), inicie blocos próprios para os incisos VI a VIII; no parágrafo único do Art. 427, inicie blocos próprios para os incisos II e III.\n- No Art. 427-A (pág. 134), termine o bloco do artigo antes de \"Parágrafo único. Os órgãos municipais de defesa do consumidor\" e abra bloco próprio para o parágrafo.\n- No § 1.º do Art. 432 (pág. 136), inicie bloco próprio para o inciso V.\n- Atribua o título \"ATO DAS DISPOSIÇÕES TRANSITÓRIAS\" (pág. 138) ao bloco seguinte iniciado por \"Art. 1.º O Prefeito, o Presidente da Câmara Municipal e os Vereadores\"; não o deixe fora de bloco.\n- No Art. 35 do Ato das Disposições Transitórias (pág. 144), termine o bloco do § 1.º antes de \"§ 2.º Decorrido o prazo de 60 dias\" e abra bloco próprio para o § 2.º.\n- No Art. 37 do Ato das Disposições Transitórias (págs. 144–145), inicie blocos próprios para os incisos II e III.\n- Após \"Art. 11. A presente Lei entra em vigor na data de sua publicação.\" da Lei Complementar n. 001/2012 (pág. 161), inicie um único bloco de fecho em \"Manaus, 17 de julho de 2012\", incluindo todas as assinaturas e cargos até o fim do documento.\n- No \"Art. 370-A. O Município promoverá e incentivará formas de valorização\" (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 2.º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “Art. 2.º Os limites do Município...” contém, sem cortes próprios, o “Parágrafo único. Os limites do Município...” e os incisos I a VI."
+        },
+        {
+          "onde": "Art. 8.º, págs. 5–7",
+          "tipo": "sem_bloco",
+          "descricao": "Diversas alíneas e incisos foram omitidos: as alíneas c) a f) do inciso VII, as alíneas c) a e) do inciso XIX, os incisos XX a XXIV e as alíneas a) e b) do inciso XXIV; há também conteúdo de alíneas no inciso XXV sem bloco."
+        },
+        {
+          "onde": "Arts. 22 e 23, págs. 10–12",
+          "tipo": "sem_bloco",
+          "descricao": "No Art. 22, as alíneas n) e o) do inciso I estão sem bloco; no Art. 23, há conteúdo de incisos e itens em páginas sucessivas que foi deixado sem bloco, apesar de serem unidades hierárquicas."
+        },
+        {
+          "onde": "Art. 52, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas c) e d) do inciso II aparecem fora de bloco."
+        },
+        {
+          "onde": "Art. 54, pág. 22",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I contém as alíneas a), b) e c) sem cortes próprios."
+        },
+        {
+          "onde": "Art. 80, pág. 30",
+          "tipo": "sem_bloco",
+          "descricao": "A palavra final do inciso XI, “lei”, foi partida e ficou fora de bloco entre “le” e “i”."
+        },
+        {
+          "onde": "Art. 81, págs. 31–32",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas a) a e) do inciso II estão sem bloco; as alíneas f) a l) recebem cortes, mas a lista não foi integralmente segmentada."
+        },
+        {
+          "onde": "Art. 83, pág. 34",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a VIII do relatório da transição administrativa aparecem dentro de trecho sem bloco."
+        },
+        {
+          "onde": "Arts. 89 e 93, págs. 36–37",
+          "tipo": "sem_bloco",
+          "descricao": "No Art. 89, o inciso III está sem bloco; no Art. 93, o artigo termina em trecho sem bloco antes de seus incisos."
+        },
+        {
+          "onde": "Art. 99, págs. 38–39",
+          "tipo": "englobante",
+          "descricao": "O Art. 99 contém o parágrafo único e os incisos I a VI sem segmentação estrutural adequada; parte dos incisos VI a VIII foi deixada sem bloco."
+        },
+        {
+          "onde": "Art. 107, pág. 42",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos III a VI do parágrafo único estão sem bloco."
+        },
+        {
+          "onde": "Art. 130 e Art. 131, pág. 47",
+          "tipo": "sem_bloco",
+          "descricao": "No Art. 130, os incisos III e IV estão sem bloco; no Art. 131, o inciso I e sua anotação de redação aparecem fora de bloco."
+        },
+        {
+          "onde": "Art. 147, págs. 54–56",
+          "tipo": "sem_bloco",
+          "descricao": "Persistem trechos sem bloco no § 3.º, nos §§ 4.º a 8.º e no § 13; em especial, o texto do novo § 13 e unidades subsequentes não foi integralmente separado."
+        },
+        {
+          "onde": "Art. 162, pág. 62",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 162 contém o parágrafo único, os incisos I a III e o início do Art. 163 sem cortes próprios."
+        },
+        {
+          "onde": "Arts. 167 e 168, págs. 62–63",
+          "tipo": "sem_bloco",
+          "descricao": "No Art. 167, as alíneas b) e a) aparecem sem bloco; o Art. 168 contém redações repetidas e parágrafos sucessivos sem que todas as unidades marcadas sejam segmentadas."
+        },
+        {
+          "onde": "Art. 251, págs. 83–84",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso I foi quebrado no meio da palavra “ramais”, deixando fragmento textual sem bloco."
+        },
+        {
+          "onde": "Arts. 303 e 306, págs. 100–102",
+          "tipo": "sem_bloco",
+          "descricao": "No Art. 303, os incisos V e VI do § 3.º estão sem bloco; no Art. 306, o inciso IX está sem bloco."
+        },
+        {
+          "onde": "Art. 315, pág. 104",
+          "tipo": "englobante",
+          "descricao": "O bloco anterior contém o Art. 315, seus incisos I a VI e o parágrafo único, sem os cortes exigidos."
+        },
+        {
+          "onde": "Art. 328, pág. 107",
+          "tipo": "ancora",
+          "descricao": "O bloco de “Art. 328. O Município implantará programas de controle...” foi devolvido, mas sua âncora não foi localizada; o artigo aparece em trecho sem bloco."
+        },
+        {
+          "onde": "Arts. 343 a 345, pág. 112",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no Art. 343 contém também os Arts. 344 e 345 e o parágrafo único do Art. 345 sem cortes próprios."
+        },
+        {
+          "onde": "Art. 350, págs. 114–115",
+          "tipo": "sem_bloco",
+          "descricao": "A palavra “suas”, no inciso II, foi partida entre páginas, deixando o fragmento “as” fora de bloco."
+        },
+        {
+          "onde": "Arts. 368 e 370-A, págs. 118–119",
+          "tipo": "ancora",
+          "descricao": "Os blocos devolvidos para o Art. 368 e para o § 1.º do Art. 370-A não tiveram âncoras localizadas; ambos os textos aparecem dentro de trechos sem bloco."
+        },
+        {
+          "onde": "Art. 404, págs. 128–129",
+          "tipo": "sem_bloco",
+          "descricao": "O caput, os incisos I a V e o § 1.º do Art. 404 foram deixados sem bloco; há ainda um marcador de inciso VII separado de forma irregular."
+        },
+        {
+          "onde": "Arts. 436 a 440, pág. 137",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 436 contém os Arts. 437, 438, 439 e 440, além de parágrafos e incisos, sem cortes antes desses marcadores."
+        },
+        {
+          "onde": "Lei Complementar n. 001/2012, págs. 160–161",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 4.º contém seu parágrafo único e os Arts. 5.º, 6.º e 7.º; a continuação do Art. 7.º na página 161 ficou sem bloco."
+        },
+        {
+          "onde": "Págs. 150–158, tabela de emendas",
+          "tipo": "corte_indevido",
+          "descricao": "A extração apresenta tabela duplicada, colunas fora de ordem e linhas deslocadas na página 155, incluindo registros repetidos das emendas 88 a 95; esse defeito é de extração e não pode ser corrigido pelo segmentador."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- Inclua a lista de vereadores titulares, de “ALLAN CAMPELO DA SILVA” a “ROBSON DA SILVA TEIXEIRA” (págs. 2–3), no bloco introdutório iniciado por “Lei Orgânica do Município de Manaus”; não deixe esse texto fora de bloco.\n- No Art. 2.º (pág. 4), termine o bloco do artigo antes de “Parágrafo único. Os limites do Município de Manaus são os seguintes:” e inicie blocos próprios para esse parágrafo e para os incisos I a VI.\n- No Art. 8.º (págs. 5–7), inicie blocos próprios para todas as unidades omitidas: alíneas c) a f) do inciso VII; alíneas c) a e) do inciso XIX; incisos XX a XXIV; alíneas a) e b) do inciso XXIV; e alíneas do inciso XXV.\n- No Art. 22 (págs. 10–11), inicie blocos próprios para os incisos XI a XVI e para as alíneas n) e o) do inciso I.\n- No Art. 23 (págs. 10–12), inicie blocos próprios para todos os incisos I a XXI e para todas as alíneas do § 3.º, inclusive c) “Plano Diretor”, d) “Estatuto dos Servidores” e e) “Concessão de Serviço Público”.\n- Termine o bloco de “Art. 48. A consultoria e assessoria jurídica do Poder Legislativo” antes de “§ 1.º No desempenho de suas atribuições...” (pág. 19) e inicie bloco próprio para esse parágrafo.\n- No Art. 49 (pág. 20), inicie blocos próprios para os incisos V e VI; no Art. 52 (págs. 20–21), inicie blocos próprios para as alíneas b), c) e d) do inciso II.\n- No Art. 53 (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- No Art. 54 (pág. 22), inicie blocos próprios para as alíneas a), b) e c) do inciso I.\n- No Art. 56 (pág. 23), inicie blocos próprios para os incisos III a VI.\n- Nas págs. 28–29, termine o bloco do Art. 72 antes do Art. 73 e inicie blocos próprios para os Arts. 73 e 74.\n- No Art. 80 (págs. 30–31), inicie blocos próprios para os incisos XVII a XXIV e preserve integralmente o inciso XI, incluindo a palavra “lei” partida entre páginas.\n- No Art. 81 (págs. 31–32), inicie blocos próprios para as alíneas a) a e) do inciso II e para as alíneas f) a l).\n- No Art. 82 (pág. 32), inicie bloco próprio para a alínea “b) ausentar-se do Município sem autorização legislativa”.\n- No Art. 83 (pág. 34), inicie blocos próprios para os incisos I a VIII que seguem “informações atualizadas sobre:”.\n- Na pág. 35, reconheça como inícios de blocos próprios o Art. 86, seus incisos I a V, o Art. 87, o parágrafo único do Art. 87 e o Art. 88; inicie também blocos próprios para as alíneas i) e j) do inciso I do Art. 84.\n- Nos Arts. 89 e 93 (págs. 36–37), inicie bloco próprio para o inciso III do Art. 89 e para o Art. 93 e seus incisos.\n- No Art. 99 (págs. 38–39), separe em blocos o parágrafo único e os incisos I a VIII; não deixe os incisos VI a VIII fora de bloco.\n- No Art. 102 (pág. 39), inicie blocos próprios para os incisos V a VIII do § 1.º; no “CAPÍTULO II — DOS SERVIDORES PÚBLICOS”, inicie blocos próprios para a SEÇÃO I e para o Art. 103.\n- No Art. 107 (pág. 42), inicie blocos próprios para os incisos III a VI do parágrafo único.\n- No “CAPÍTULO IV — DOS TRIBUTOS MUNICIPAIS” (pág. 46), inicie bloco próprio para a “SEÇÃO I — Disposições Gerais”.\n- No Art. 130 (pág. 47), inicie blocos próprios para os incisos III e IV; no Art. 131, inicie bloco próprio para o inciso I, preservando sua anotação de redação.\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do Art. 147, inclusive o inciso III do § 13, e mantenha cada unidade íntegra através de quebras de página e palavras partidas.\n- Reconheça “147-A. As entidades privadas beneficiadas por subvenção social ou auxílio” (pág. 57) como artigo, mesmo sem “Art.”, e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- No Art. 150 (pág. 59), termine o bloco do inciso II do § 1.º antes de “§ 2.º Os Poderes Legislativo e Executivo” e abra bloco próprio para esse parágrafo.\n- No § 1.º do Art. 158 (pág. 61), inicie blocos próprios para os incisos II a V; no Art. 159, separe o parágrafo único; no Art. 161, inicie blocos próprios para os incisos IV e V.\n- No Art. 162 (pág. 62), inicie blocos próprios para o parágrafo único e seus incisos I a III; termine o inciso III antes de “Art. 163. Os responsáveis pelo controle interno” e abra bloco próprio para o Art. 163.\n- No Art. 167 (págs. 62–63), inicie blocos próprios para todas as alíneas, inclusive b) de imóveis e a) de móveis; no Art. 168, separe cada artigo, parágrafo e redação substitutiva pelo respectivo marcador.\n- No Art. 178 (pág. 65), inicie blocos próprios para os incisos I a V; no Art. 189 (pág. 68), inicie blocos próprios para os incisos II e III.\n- No Art. 206 (pág. 72), inicie blocos próprios para os incisos IV a VIII.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XII a XVII; termine o Art. 217 antes de seu § 1.º e abra bloco próprio para o parágrafo.\n- No Art. 251 (págs. 83–84), inicie bloco próprio para o parágrafo único e preserve no inciso I a palavra inteira “ramais”, sem deixar fragmento fora de bloco.\n- No § 6.º do Art. 254 (pág. 85), inicie bloco próprio para o inciso V; no Art. 257 (pág. 86), termine o inciso VI antes do VII e inicie bloco próprio para o inciso VII.\n- No Art. 264 (pág. 91), inicie blocos próprios para os incisos I a VIII.\n- No Art. 288 (pág. 97), termine o artigo antes do parágrafo único e abra bloco próprio para ele.\n- No Art. 303 (págs. 100–101), inicie blocos próprios para os incisos V e VI do § 3.º; no Art. 306 (pág. 102), inicie bloco próprio para o inciso IX.\n- Termine o bloco de “Art. 314. A saúde é direito de todos os munícipes” antes do parágrafo único; em seguida, inicie blocos próprios para o Art. 315, seus incisos I a VI e seu parágrafo único.\n- Localize e inicie um bloco para “Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis” (pág. 107), normalizando espaços indevidos dentro de palavras.\n- No Art. 332 (págs. 108–109), inicie blocos próprios para os incisos I a XII; termine o Art. 337 antes de seu § 1.º e abra bloco próprio para o parágrafo.\n- Na alínea III do § 4.º do Art. 338 (págs. 110–111), mantenha no bloco toda a continuação após a quebra de página, incluindo o fragmento que completa “Emenda”.\n- Na pág. 112, termine a “SEÇÃO II — Da Educação” antes do Art. 346 e inicie bloco próprio para o Art. 346; separe também os Arts. 343, 344 e 345 e o parágrafo único do Art. 345.\n- No Art. 350 (págs. 114–115), preserve integralmente o inciso II, incluindo a palavra “suas” atravessada pela quebra de página.\n- No Art. 370-A (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º e localize corretamente o § 1.º; localize também o bloco do Art. 368 (pág. 118).\n- No § 3.º do Art. 373 (pág. 121), termine o inciso I antes do inciso II e abra bloco próprio para “II – a criação de um novo Conselho Tutelar”.\n- No Art. 385-B (págs. 123–124), inicie blocos próprios para os incisos I a VI.\n- No Art. 399 (pág. 127), inicie blocos próprios para os incisos XI a XIV; no § 1.º do Art. 402 (pág. 128), inicie blocos próprios para os incisos II a IV.\n- No Art. 404 (págs. 128–129), inicie blocos próprios para o caput, os incisos I a V, o § 1.º e todos os seus incisos I a IX; normalize o marcador do inciso VII sem criar corte no meio de ruído tipográfico.\n- No Art. 426 (pág. 134), inicie blocos próprios para os incisos VI a VIII; no parágrafo único do Art. 427, inicie blocos próprios para os incisos II e III; no Art. 427-A, separe o parágrafo único.\n- No § 1.º do Art. 432 (pág. 136), inicie bloco próprio para o inciso V.\n- Nos Arts. 436 a 440 (pág. 137), inicie bloco próprio para cada artigo, cada parágrafo único e cada inciso; não mantenha Arts. 437, 438, 439 e 440 dentro do bloco do Art. 436.\n- Atribua “ATO DAS DISPOSIÇÕES TRANSITÓRIAS” (pág. 138) ao bloco seguinte iniciado por “Art. 1.º O Prefeito...” e não o deixe fora de bloco; no Art. 35 do Ato, separe o § 2.º; no Art. 37, inicie blocos próprios para os incisos II e III.\n- Na Lei Complementar n. 001/2012 (págs. 160–161), separe o parágrafo único do Art. 4.º e inicie blocos próprios para os Arts. 5.º, 6.º e 7.º; preserve a continuação do Art. 7.º na página 161.\n- Após “Art. 11. A presente Lei entra em vigor na data de sua publicação.” da Lei Complementar n. 001/2012 (pág. 161), inicie um único bloco de fecho em “Manaus, 17 de julho de 2012”, incluindo todas as assinaturas e cargos até o fim do documento."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/loman/loman/loman_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 2124,
+    "insights_aplicados": "- Inclua a lista de vereadores titulares, de “ALLAN CAMPELO DA SILVA” a “ROBSON DA SILVA TEIXEIRA” (págs. 2–3), no bloco introdutório iniciado por “Lei Orgânica do Município de Manaus”; não deixe esse texto fora de bloco.\n- No Art. 2.º (pág. 4), termine o bloco do artigo antes de “Parágrafo único. Os limites do Município de Manaus são os seguintes:” e inicie blocos próprios para esse parágrafo e para os incisos I a VI.\n- No Art. 8.º (págs. 5–7), inicie blocos próprios para todas as unidades omitidas: alíneas c) a f) do inciso VII; alíneas c) a e) do inciso XIX; incisos XX a XXIV; alíneas a) e b) do inciso XXIV; e alíneas do inciso XXV.\n- No Art. 22 (págs. 10–11), inicie blocos próprios para os incisos XI a XVI e para as alíneas n) e o) do inciso I.\n- No Art. 23 (págs. 10–12), inicie blocos próprios para todos os incisos I a XXI e para todas as alíneas do § 3.º, inclusive c) “Plano Diretor”, d) “Estatuto dos Servidores” e e) “Concessão de Serviço Público”.\n- Termine o bloco de “Art. 48. A consultoria e assessoria jurídica do Poder Legislativo” antes de “§ 1.º No desempenho de suas atribuições...” (pág. 19) e inicie bloco próprio para esse parágrafo.\n- No Art. 49 (pág. 20), inicie blocos próprios para os incisos V e VI; no Art. 52 (págs. 20–21), inicie blocos próprios para as alíneas b), c) e d) do inciso II.\n- No Art. 53 (pág. 21), inicie blocos próprios para cada inciso I a VIII e para cada § 1.º a § 4.º.\n- No Art. 54 (pág. 22), inicie blocos próprios para as alíneas a), b) e c) do inciso I.\n- No Art. 56 (pág. 23), inicie blocos próprios para os incisos III a VI.\n- Nas págs. 28–29, termine o bloco do Art. 72 antes do Art. 73 e inicie blocos próprios para os Arts. 73 e 74.\n- No Art. 80 (págs. 30–31), inicie blocos próprios para os incisos XVII a XXIV e preserve integralmente o inciso XI, incluindo a palavra “lei” partida entre páginas.\n- No Art. 81 (págs. 31–32), inicie blocos próprios para as alíneas a) a e) do inciso II e para as alíneas f) a l).\n- No Art. 82 (pág. 32), inicie bloco próprio para a alínea “b) ausentar-se do Município sem autorização legislativa”.\n- No Art. 83 (pág. 34), inicie blocos próprios para os incisos I a VIII que seguem “informações atualizadas sobre:”.\n- Na pág. 35, reconheça como inícios de blocos próprios o Art. 86, seus incisos I a V, o Art. 87, o parágrafo único do Art. 87 e o Art. 88; inicie também blocos próprios para as alíneas i) e j) do inciso I do Art. 84.\n- Nos Arts. 89 e 93 (págs. 36–37), inicie bloco próprio para o inciso III do Art. 89 e para o Art. 93 e seus incisos.\n- No Art. 99 (págs. 38–39), separe em blocos o parágrafo único e os incisos I a VIII; não deixe os incisos VI a VIII fora de bloco.\n- No Art. 102 (pág. 39), inicie blocos próprios para os incisos V a VIII do § 1.º; no “CAPÍTULO II — DOS SERVIDORES PÚBLICOS”, inicie blocos próprios para a SEÇÃO I e para o Art. 103.\n- No Art. 107 (pág. 42), inicie blocos próprios para os incisos III a VI do parágrafo único.\n- No “CAPÍTULO IV — DOS TRIBUTOS MUNICIPAIS” (pág. 46), inicie bloco próprio para a “SEÇÃO I — Disposições Gerais”.\n- No Art. 130 (pág. 47), inicie blocos próprios para os incisos III e IV; no Art. 131, inicie bloco próprio para o inciso I, preservando sua anotação de redação.\n- Nas págs. 54–56, inicie blocos próprios para todos os incisos do § 8.º e do § 13 do Art. 147, inclusive o inciso III do § 13, e mantenha cada unidade íntegra através de quebras de página e palavras partidas.\n- Reconheça “147-A. As entidades privadas beneficiadas por subvenção social ou auxílio” (pág. 57) como artigo, mesmo sem “Art.”, e inicie blocos próprios para ele, seus parágrafos e suas alíneas.\n- No Art. 150 (pág. 59), termine o bloco do inciso II do § 1.º antes de “§ 2.º Os Poderes Legislativo e Executivo” e abra bloco próprio para esse parágrafo.\n- No § 1.º do Art. 158 (pág. 61), inicie blocos próprios para os incisos II a V; no Art. 159, separe o parágrafo único; no Art. 161, inicie blocos próprios para os incisos IV e V.\n- No Art. 162 (pág. 62), inicie blocos próprios para o parágrafo único e seus incisos I a III; termine o inciso III antes de “Art. 163. Os responsáveis pelo controle interno” e abra bloco próprio para o Art. 163.\n- No Art. 167 (págs. 62–63), inicie blocos próprios para todas as alíneas, inclusive b) de imóveis e a) de móveis; no Art. 168, separe cada artigo, parágrafo e redação substitutiva pelo respectivo marcador.\n- No Art. 178 (pág. 65), inicie blocos próprios para os incisos I a V; no Art. 189 (pág. 68), inicie blocos próprios para os incisos II e III.\n- No Art. 206 (pág. 72), inicie blocos próprios para os incisos IV a VIII.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XII a XVII; termine o Art. 217 antes de seu § 1.º e abra bloco próprio para o parágrafo.\n- No Art. 251 (págs. 83–84), inicie bloco próprio para o parágrafo único e preserve no inciso I a palavra inteira “ramais”, sem deixar fragmento fora de bloco.\n- No § 6.º do Art. 254 (pág. 85), inicie bloco próprio para o inciso V; no Art. 257 (pág. 86), termine o inciso VI antes do VII e inicie bloco próprio para o inciso VII.\n- No Art. 264 (pág. 91), inicie blocos próprios para os incisos I a VIII.\n- No Art. 288 (pág. 97), termine o artigo antes do parágrafo único e abra bloco próprio para ele.\n- No Art. 303 (págs. 100–101), inicie blocos próprios para os incisos V e VI do § 3.º; no Art. 306 (pág. 102), inicie bloco próprio para o inciso IX.\n- Termine o bloco de “Art. 314. A saúde é direito de todos os munícipes” antes do parágrafo único; em seguida, inicie blocos próprios para o Art. 315, seus incisos I a VI e seu parágrafo único.\n- Localize e inicie um bloco para “Art. 328. O Município implantará programas de controle, prevenção e tratamento de doenças sexualmente transmissíveis” (pág. 107), normalizando espaços indevidos dentro de palavras.\n- No Art. 332 (págs. 108–109), inicie blocos próprios para os incisos I a XII; termine o Art. 337 antes de seu § 1.º e abra bloco próprio para o parágrafo.\n- Na alínea III do § 4.º do Art. 338 (págs. 110–111), mantenha no bloco toda a continuação após a quebra de página, incluindo o fragmento que completa “Emenda”.\n- Na pág. 112, termine a “SEÇÃO II — Da Educação” antes do Art. 346 e inicie bloco próprio para o Art. 346; separe também os Arts. 343, 344 e 345 e o parágrafo único do Art. 345.\n- No Art. 350 (págs. 114–115), preserve integralmente o inciso II, incluindo a palavra “suas” atravessada pela quebra de página.\n- No Art. 370-A (pág. 119), inicie blocos próprios para os §§ 1.º a 6.º e localize corretamente o § 1.º; localize também o bloco do Art. 368 (pág. 118).\n- No § 3.º do Art. 373 (pág. 121), termine o inciso I antes do inciso II e abra bloco próprio para “II – a criação de um novo Conselho Tutelar”.\n- No Art. 385-B (págs. 123–124), inicie blocos próprios para os incisos I a VI.\n- No Art. 399 (pág. 127), inicie blocos próprios para os incisos XI a XIV; no § 1.º do Art. 402 (pág. 128), inicie blocos próprios para os incisos II a IV.\n- No Art. 404 (págs. 128–129), inicie blocos próprios para o caput, os incisos I a V, o § 1.º e todos os seus incisos I a IX; normalize o marcador do inciso VII sem criar corte no meio de ruído tipográfico.\n- No Art. 426 (pág. 134), inicie blocos próprios para os incisos VI a VIII; no parágrafo único do Art. 427, inicie blocos próprios para os incisos II e III; no Art. 427-A, separe o parágrafo único.\n- No § 1.º do Art. 432 (pág. 136), inicie bloco próprio para o inciso V.\n- Nos Arts. 436 a 440 (pág. 137), inicie bloco próprio para cada artigo, cada parágrafo único e cada inciso; não mantenha Arts. 437, 438, 439 e 440 dentro do bloco do Art. 436.\n- Atribua “ATO DAS DISPOSIÇÕES TRANSITÓRIAS” (pág. 138) ao bloco seguinte iniciado por “Art. 1.º O Prefeito...” e não o deixe fora de bloco; no Art. 35 do Ato, separe o § 2.º; no Art. 37, inicie blocos próprios para os incisos II e III.\n- Na Lei Complementar n. 001/2012 (págs. 160–161), separe o parágrafo único do Art. 4.º e inicie blocos próprios para os Arts. 5.º, 6.º e 7.º; preserve a continuação do Art. 7.º na página 161.\n- Após “Art. 11. A presente Lei entra em vigor na data de sua publicação.” da Lei Complementar n. 001/2012 (pág. 161), inicie um único bloco de fecho em “Manaus, 17 de julho de 2012”, incluindo todas as assinaturas e cargos até o fim do documento.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 29, § 3.º, pág. 14",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em “§ 3.º A reclamação apresentada deverá:” contém, sem cortes próprios, os incisos I, II e III."
+        },
+        {
+          "onde": "Art. 49, pág. 20",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 49. São condições de elegibilidade...” engloba os incisos I a VI sem iniciar blocos para os incisos."
+        },
+        {
+          "onde": "Art. 84, págs. 34–35",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 84. Os Secretários e Subsecretários...” contém também o parágrafo único, o inciso I e as alíneas a) a j), sem cortes para várias dessas unidades."
+        },
+        {
+          "onde": "Art. 119, § 1.º, pág. 44",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos I a III e os §§ 2.º a 11 do Art. 119 aparecem integralmente em trecho sem bloco; além disso, o § 11 anuncia uma lista cuja continuação começa no inciso I da página 45."
+        },
+        {
+          "onde": "Art. 147, § 3.º, pág. 54",
+          "tipo": "englobante",
+          "descricao": "O bloco de “§ 3.º O orçamento anual compreenderá:” contém sem cortes próprios os incisos I a IV e os §§ 4.º a 8.º."
+        },
+        {
+          "onde": "Art. 147-A, § 1.º, pág. 57",
+          "tipo": "englobante",
+          "descricao": "O bloco de “§ 1.º A prestação de contas deverá ser instruída...” contém as alíneas a) a e) sem blocos próprios."
+        },
+        {
+          "onde": "Art. 221, § 1.º, pág. 76",
+          "tipo": "englobante",
+          "descricao": "Após o inciso XIV, os incisos XV a XXII aparecem no mesmo bloco, sem cortes para cada inciso."
+        },
+        {
+          "onde": "Art. 254, § 2.º, pág. 84",
+          "tipo": "englobante",
+          "descricao": "O bloco de “§ 2.º A infraestrutura viária abrange:” contém conjuntamente os incisos I a IV."
+        },
+        {
+          "onde": "Art. 347, pág. 113",
+          "tipo": "englobante",
+          "descricao": "O bloco de “Art. 347. O Município manterá:” contém, sem cortes próprios, os incisos I a VIII."
+        },
+        {
+          "onde": "Arts. 361 e 362, pág. 117",
+          "tipo": "englobante",
+          "descricao": "O bloco de “§ 5.º O Município investirá recursos no desporto educacional...” contém também o marcador e o texto do Art. 362."
+        },
+        {
+          "onde": "Art. 390, pág. 125",
+          "tipo": "sem_bloco",
+          "descricao": "O Art. 390 aparece dentro de trecho sem bloco; o segmento correspondente também foi devolvido como bloco não localizado."
+        },
+        {
+          "onde": "Art. 415, págs. 132–133",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos XIII e XIV seguem em trecho sem bloco após o inciso XII."
+        },
+        {
+          "onde": "Anexo “DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM”, pág. 159",
+          "tipo": "sem_bloco",
+          "descricao": "O cabeçalho “LEGISLAÇÃO COMPLEMENTAR” e a identificação da Lei Complementar n. 001/2012 ficam sem bloco antes do Art. 1.º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Mantenha todas as diretrizes anteriores e acrescente as seguintes correções.\n- No Art. 29, § 3.º (pág. 14), termine o bloco do parágrafo antes de cada inciso I, II e III e inicie um bloco próprio para cada inciso.\n- No Art. 49 (pág. 20), inicie blocos próprios para todos os incisos I a VI, inclusive os incisos I a IV que aparecem logo após o caput.\n- No Art. 84 (págs. 34–35), termine o caput antes do parágrafo único e inicie blocos próprios para o parágrafo único, para o inciso I e para todas as suas alíneas a) a j).\n- No Art. 119, § 1.º (págs. 44–45), não deixe conteúdo sem bloco: inicie blocos próprios para os incisos I a III e para os §§ 2.º a 11; preserve a continuação do § 11 até antes do inciso I que o sucede na página 45.\n- No Art. 147 (pág. 54), termine o bloco do § 3.º antes de cada inciso I a IV e antes de cada § 4.º a § 8.º, iniciando bloco próprio para cada unidade.\n- No Art. 147-A, § 1.º (pág. 57), inicie blocos próprios para as alíneas a) a e) da lista de documentos.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XV a XXII, além dos incisos anteriores já tratados.\n- No § 2.º do Art. 254 (pág. 84), inicie blocos próprios para os incisos I a IV.\n- No Art. 347 (págs. 113–114), inicie blocos próprios para todos os incisos I a VIII e mantenha íntegra a continuação do inciso VIII na página seguinte.\n- Na pág. 117, termine o bloco do § 5.º do Art. 361 antes de “Art. 362. O Executivo Municipal proverá...” e inicie bloco próprio para o Art. 362.\n- Localize “Art. 390. A atuação do Município na área rural estará voltada...” (pág. 125), inicie um bloco para ele e preserve todo o seu texto até antes do inciso I; não o deixe sem bloco nem produza âncora não localizada.\n- No Art. 415 (pág. 132), inicie blocos próprios para os incisos XIII e XIV e não deixe esses incisos fora de bloco.\n- Após a tabela do anexo “DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM” (pág. 159), inclua no bloco do anexo o cabeçalho “LEGISLAÇÃO COMPLEMENTAR” e a identificação da Lei Complementar n. 001/2012 até antes de “Art. 1.º”; não deixe esse texto introdutório sem bloco."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/loman/loman/loman_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 2120,
+    "insights_aplicados": "- Mantenha todas as diretrizes anteriores e acrescente as seguintes correções.\n- No Art. 29, § 3.º (pág. 14), termine o bloco do parágrafo antes de cada inciso I, II e III e inicie um bloco próprio para cada inciso.\n- No Art. 49 (pág. 20), inicie blocos próprios para todos os incisos I a VI, inclusive os incisos I a IV que aparecem logo após o caput.\n- No Art. 84 (págs. 34–35), termine o caput antes do parágrafo único e inicie blocos próprios para o parágrafo único, para o inciso I e para todas as suas alíneas a) a j).\n- No Art. 119, § 1.º (págs. 44–45), não deixe conteúdo sem bloco: inicie blocos próprios para os incisos I a III e para os §§ 2.º a 11; preserve a continuação do § 11 até antes do inciso I que o sucede na página 45.\n- No Art. 147 (pág. 54), termine o bloco do § 3.º antes de cada inciso I a IV e antes de cada § 4.º a § 8.º, iniciando bloco próprio para cada unidade.\n- No Art. 147-A, § 1.º (pág. 57), inicie blocos próprios para as alíneas a) a e) da lista de documentos.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XV a XXII, além dos incisos anteriores já tratados.\n- No § 2.º do Art. 254 (pág. 84), inicie blocos próprios para os incisos I a IV.\n- No Art. 347 (págs. 113–114), inicie blocos próprios para todos os incisos I a VIII e mantenha íntegra a continuação do inciso VIII na página seguinte.\n- Na pág. 117, termine o bloco do § 5.º do Art. 361 antes de “Art. 362. O Executivo Municipal proverá...” e inicie bloco próprio para o Art. 362.\n- Localize “Art. 390. A atuação do Município na área rural estará voltada...” (pág. 125), inicie um bloco para ele e preserve todo o seu texto até antes do inciso I; não o deixe sem bloco nem produza âncora não localizada.\n- No Art. 415 (pág. 132), inicie blocos próprios para os incisos XIII e XIV e não deixe esses incisos fora de bloco.\n- Após a tabela do anexo “DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM” (pág. 159), inclua no bloco do anexo o cabeçalho “LEGISLAÇÃO COMPLEMENTAR” e a identificação da Lei Complementar n. 001/2012 até antes de “Art. 1.º”; não deixe esse texto introdutório sem bloco.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 9.º, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “I – outorgar isenções...” contém também os incisos II e III, sem blocos próprios para essas unidades."
+        },
+        {
+          "onde": "Art. 48, págs. 19–20",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 48 contém os §§ 1.º a 4.º; cada parágrafo deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Art. 53, pág. 21",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 53 contém os incisos I a VIII e os §§ 1.º a 4.º sem cortes entre as unidades."
+        },
+        {
+          "onde": "Art. 60, pág. 25; Art. 62, pág. 25; Arts. 94 a 96, pág. 37",
+          "tipo": "englobante",
+          "descricao": "Há unidades hierárquicas sem corte quando aparecem em sequência: os §§ 1.º a 3.º do Art. 60, o § 1.º do Art. 62, e os Arts. 95 e 96 com o § 1.º no bloco iniciado pelo Art. 94."
+        },
+        {
+          "onde": "Art. 137, pág. 51; Art. 147, pág. 53; Art. 257, págs. 86–87; Art. 264, pág. 91; Art. 307, pág. 102",
+          "tipo": "englobante",
+          "descricao": "O segmentador deixa marcadores contíguos no mesmo bloco, especialmente parágrafo único após Art. 137, incisos I a VI do § 2.º do Art. 147, incisos V a VII e § 1.º do Art. 257, incisos IV a VIII do Art. 264 e incisos I a VI do Art. 307."
+        },
+        {
+          "onde": "Págs. 6–7, 10–11, 14, 17, 21–22, 25, 36, 41, 54, 84, 86–87, 108, 126, 132 e 134",
+          "tipo": "sem_bloco",
+          "descricao": "Diversas unidades e continuações normativas ficaram fora de bloco, incluindo as alíneas e) e f) do inciso XXIV do Art. 8.º, os incisos XI a XVI do Art. 22, o inciso IV do § 4.º do Art. 29, o inciso II do Art. 41, o § 4.º do Art. 54, os Arts. 107 e 107, o inciso II do Art. 88, o inciso III do § 2.º do Art. 147, o inciso IV do § 2.º do Art. 254, a continuação do § 1.º do Art. 257, o inciso X do Art. 332, os incisos X a XII do Art. 415 e os incisos V a VIII do Art. 426."
+        },
+        {
+          "onde": "§ 4.º do Art. 54, pág. 22; Art. 107, pág. 41",
+          "tipo": "ancora",
+          "descricao": "Foram devolvidos blocos não localizados para unidades que também aparecem fora de bloco no texto marcado, indicando falha de localização/ancoragem e perda dessas unidades na segmentação apresentada."
+        },
+        {
+          "onde": "Fecho da Lei Complementar n. 001/2012, pág. 161",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 11 contém “Manaus, 17 de julho de 2012” e todas as assinaturas e cargos. Esse conteúdo é fecho e deve constituir um único bloco separado."
+        },
+        {
+          "onde": "Anexo “LEGISLAÇÃO QUE REGULAMENTA A LEI ORGÂNICA DO MUNICÍPIO DE MANAUS”, pág. 159",
+          "tipo": "sem_bloco",
+          "descricao": "A tabela com a Lei Complementar 001/2012, situada após o título do anexo e antes de “DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM”, ficou fora de bloco."
+        },
+        {
+          "onde": "Tabela de emendas, págs. 155–158",
+          "tipo": "corte_indevido",
+          "descricao": "A extração apresenta conteúdo tabular duplicado, colunas soltas e ordem inconsistente: antes da tabela regular das Emendas 88 a 118 há linhas desestruturadas que repetem dados das mesmas emendas. Trata-se de falha de extração do PDF, não corrigível pelo segmentador."
+        }
+      ],
+      "erro_extracao": true,
+      "consistente": false,
+      "insights": "- No Art. 29, § 3.º (pág. 14), termine o bloco do parágrafo antes de cada inciso I, II e III e inicie um bloco próprio para cada inciso.\n- No Art. 49 (pág. 20), inicie blocos próprios para todos os incisos I a VI, inclusive os incisos I a IV que aparecem logo após o caput.\n- No Art. 84 (págs. 34–35), termine o caput antes do parágrafo único e inicie blocos próprios para o parágrafo único, para o inciso I e para todas as suas alíneas a) a j).\n- No Art. 119, § 1.º (págs. 44–45), não deixe conteúdo sem bloco: inicie blocos próprios para os incisos I a III e para os §§ 2.º a 11; preserve a continuação do § 11 até antes do inciso I que o sucede na página 45.\n- No Art. 147 (pág. 54), termine o bloco do § 3.º antes de cada inciso I a IV e antes de cada § 4.º a § 8.º, iniciando bloco próprio para cada unidade.\n- No Art. 147-A, § 1.º (pág. 57), inicie blocos próprios para as alíneas a) a e) da lista de documentos.\n- No § 1.º do Art. 221 (pág. 76), inicie blocos próprios para os incisos XV a XXII, além dos incisos anteriores já tratados.\n- No § 2.º do Art. 254 (pág. 84), inicie blocos próprios para os incisos I a IV.\n- No Art. 347 (págs. 113–114), inicie blocos próprios para todos os incisos I a VIII e mantenha íntegra a continuação do inciso VIII na página seguinte.\n- Na pág. 117, termine o bloco do § 5.º do Art. 361 antes de “Art. 362. O Executivo Municipal proverá...” e inicie bloco próprio para o Art. 362.\n- Localize “Art. 390. A atuação do Município na área rural estará voltada...” (pág. 125), inicie um bloco para ele e preserve todo o seu texto até antes do inciso I; não o deixe sem bloco nem produza âncora não localizada.\n- No Art. 415 (pág. 132), inicie blocos próprios para os incisos XIII e XIV e não deixe esses incisos fora de bloco.\n- Após a tabela do anexo “DISPOSITIVOS DECLARADOS INCONSTITUCIONAIS PELO TJ/AM” (pág. 159), inclua no bloco do anexo o cabeçalho “LEGISLAÇÃO COMPLEMENTAR” e a identificação da Lei Complementar n. 001/2012 até antes de “Art. 1.º”; não deixe esse texto introdutório sem bloco.\n- No Art. 9.º (pág. 7), termine o bloco do inciso I antes de “II – permitir ou fazer uso...” e inicie blocos próprios para os incisos II e III.\n- No Art. 48 (págs. 19–20), termine o bloco do caput antes de “§ 1.º No desempenho...” e inicie blocos próprios para cada um dos §§ 1.º a 6.º.\n- No Art. 53 (pág. 21), inicie bloco próprio para cada inciso I a VIII e para cada um dos §§ 1.º a 4.º, mesmo quando os marcadores vierem sem linha em branco entre si.\n- No Art. 60 (pág. 25), inicie blocos próprios para os §§ 1.º, 2.º e 3.º; no Art. 62 (pág. 25), inicie bloco próprio para o § 1.º.\n- Na Seção IX, pág. 37, termine o bloco de “Art. 94. O Prefeito poderá realizar...” antes de “Art. 95.” e antes de “Art. 96.”; inicie também bloco próprio para o § 1.º do Art. 96.\n- No Art. 137 (pág. 51), termine o bloco do artigo antes de “Parágrafo único.” e inicie bloco próprio para o parágrafo único.\n- No § 2.º do Art. 147 (pág. 53), inicie blocos próprios para os incisos I a VII, inclusive quando os incisos aparecem em linhas consecutivas sem espaçamento.\n- No Art. 257 (págs. 86–87), inicie blocos próprios para todos os incisos I a VII, para o § 1.º e para cada inciso I a V interno ao § 1.º; preserve a continuação do inciso IV e do inciso V na página 87.\n- No Art. 264 (pág. 91), inicie blocos próprios para todos os incisos I a VIII, inclusive os incisos IV a VIII que aparecem em sequência no mesmo trecho.\n- No Art. 307 (pág. 102), termine o bloco do caput antes de “I – exigência de experiência...” e inicie blocos próprios para os incisos I a VI.\n- Não omita unidades quando a página muda: mantenha no bloco da unidade a continuação textual que não abre novo marcador e abra bloco para todo novo marcador, inclusive nas páginas 6–7, 10–11, 17, 21–22, 36, 41, 54, 84, 86–87, 108, 126, 132 e 134.\n- Em especial, na pág. 7 inicie blocos para os incisos XI a XVI do Art. 22; na pág. 22 inicie bloco para “§ 4.º O afastamento para o desempenho de missões temporárias...” do Art. 54; na pág. 41 inicie bloco para “Art. 107. O Município proporcionará...”; na pág. 36 inicie bloco para o inciso II do Art. 88; na pág. 108 inicie bloco para o inciso X do Art. 332; e na pág. 134 inicie blocos para os incisos V a VIII do Art. 426.\n- No fim da Lei Complementar n. 001/2012 (pág. 161), termine o bloco do “Art. 11. A presente Lei entra em vigor...” antes de “Manaus, 17 de julho de 2012” e crie um único bloco de fecho, contendo a data, todos os nomes e todos os cargos até o final do documento."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/loman/loman/loman_ciclo5.json"
+  }
+]

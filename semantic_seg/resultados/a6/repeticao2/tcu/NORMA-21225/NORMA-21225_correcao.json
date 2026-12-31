@@ -1,0 +1,142 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "\"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\", pág. 1",
+          "tipo": "sem_bloco",
+          "descricao": "o preâmbulo iniciado pela epígrafe \"O TRIBUNAL DE CONTAS\" ficou sem bloco até \"resolve:\"; essa epígrafe inicia unidade própria."
+        },
+        {
+          "onde": "\"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\", pág. 1",
+          "tipo": "ancora",
+          "descricao": "foi devolvido um bloco para esse preâmbulo, mas sua âncora não foi localizada no texto marcado, deixando a unidade fora da segmentação exibida."
+        },
+        {
+          "onde": "\"§ 1º Para o cumprimento do disposto no caput, além do disposto no parágrafo único do art. 7º, deve ser observado:\", pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 1º do art. 17 contém sem cortes os incisos \"I - o prazo máximo...\", \"II - o prazo máximo...\", \"III - a permanência...\" e \"IV - a possibilidade...\", embora cada inciso inicie bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco na epígrafe/preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\" (pág. 1), inclua todos os considerandos e termine-o em \"Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:\"; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- No § 1º do art. 17, iniciado por \"Para o cumprimento do disposto no caput\" (pág. 5), termine o bloco antes de \"I - o prazo máximo de restrição de acesso à informação\" e inicie blocos próprios em cada um dos incisos I, II, III e IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 129,
+    "insights_aplicados": "- Inicie um bloco na epígrafe/preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\" (pág. 1), inclua todos os considerandos e termine-o em \"Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:\"; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- No § 1º do art. 17, iniciado por \"Para o cumprimento do disposto no caput\" (pág. 5), termine o bloco antes de \"I - o prazo máximo de restrição de acesso à informação\" e inicie blocos próprios em cada um dos incisos I, II, III e IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Seção I, \"Das Disposições Preliminares\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção I contém também o marcador e todo o texto do Art. 1º, bem como o marcador \"Parágrafo único.\", que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "Art. 12, \"Para fins de aplicação de controles de acesso ადმინისტrativos e tecnológicos\", pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 12 contém os incisos I, II e III, embora cada inciso deva iniciar seu próprio bloco."
+        },
+        {
+          "onde": "§ 1º do Art. 14, \"No momento em que for recebida a informação\", pág. 5",
+          "tipo": "englobante",
+          "descricao": "O texto do inciso V termina seguido de \"VI - responsável pela classificação.\" no mesmo bloco, sem início de bloco para o inciso VI."
+        },
+        {
+          "onde": "§ 1º do Art. 19, \"As informações a que se refere este artigo\", pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém também o inciso I, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Inicie um bloco na epígrafe/preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\" (pág. 1), inclua todos os considerandos e termine-o em \"Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:\"; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, \"Das Disposições Preliminares\" (pág. 1), termine o bloco da seção imediatamente antes de \"Art. 1º A classificação da informação\"; termine o bloco do Art. 1º imediatamente antes de \"Parágrafo único. A classificação prevista neste artigo\", iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, \"Para fins de aplicação de controles de acesso administrativos e tecnológicos\" (pág. 4), termine o bloco do artigo antes de \"I - grau de confidencialidade\" e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por \"No momento em que for recebida a informação\" (pág. 5), termine o bloco do inciso V antes de \"VI - responsável pela classificação\" e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por \"Para o cumprimento do disposto no caput\" (pág. 5), termine o bloco antes de \"I - o prazo máximo de restrição de acesso à informação\" e inicie blocos próprios em cada um dos incisos I, II, III e IV.\n- No § 1º do Art. 19, iniciado por \"As informações a que se refere este artigo\" (pág. 6), termine o bloco antes de \"I - têm o seu acesso restrito\" e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 125,
+    "insights_aplicados": "- Inicie um bloco na epígrafe/preâmbulo \"O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares\" (pág. 1), inclua todos os considerandos e termine-o em \"Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:\"; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, \"Das Disposições Preliminares\" (pág. 1), termine o bloco da seção imediatamente antes de \"Art. 1º A classificação da informação\"; termine o bloco do Art. 1º imediatamente antes de \"Parágrafo único. A classificação prevista neste artigo\", iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, \"Para fins de aplicação de controles de acesso administrativos e tecnológicos\" (pág. 4), termine o bloco do artigo antes de \"I - grau de confidencialidade\" e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por \"No momento em que for recebida a informação\" (pág. 5), termine o bloco do inciso V antes de \"VI - responsável pela classificação\" e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por \"Para o cumprimento do disposto no caput\" (pág. 5), termine o bloco antes de \"I - o prazo máximo de restrição de acesso à informação\" e inicie blocos próprios em cada um dos incisos I, II, III e IV.\n- No § 1º do Art. 19, iniciado por \"As informações a que se refere este artigo\" (pág. 6), termine o bloco antes de \"I - têm o seu acesso restrito\" e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1)",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado no § 2º contém também os marcadores e textos dos §§ 3º e 4º, sem cortes próprios."
+        },
+        {
+          "onde": "III - “ultrassecreta: 25 (vinte e cinco) anos; e” do Art. 6º (pág. 2)",
+          "tipo": "sem_bloco",
+          "descricao": "o inciso III está fora de qualquer bloco entre os blocos dos incisos II e IV."
+        },
+        {
+          "onde": "III - “ultrassecreta: 25 (vinte e cinco) anos; e” do Art. 6º (pág. 2)",
+          "tipo": "ancora",
+          "descricao": "há um bloco não localizado cuja âncora final contém o erro “ultrassecrecreta”, enquanto o texto fonte traz “ultrassecreta”; por isso o bloco do inciso III não foi ancorado."
+        },
+        {
+          "onde": "III - “assunto sobre o qual versa a informação;” do Art. 11 (pág. 4)",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos III, IV, V e VI do Art. 11 estão fora de qualquer bloco após o bloco do inciso II."
+        },
+        {
+          "onde": "Seção VII, “Da Proteção e do Controle da Informação” (pág. 5)",
+          "tipo": "englobante",
+          "descricao": "o bloco da Seção VII contém também o marcador e o texto do Art. 18, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "§ 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6)",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º contém os marcadores e textos dos incisos I, II, III, IV e V, sem blocos próprios para os incisos."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No § 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1), termine o bloco imediatamente antes de “§ 3º O tratamento de informação não pública...” e inicie bloco próprio no § 3º; termine o bloco do § 3º antes de “§ 4º Os controles administrativos e tecnológicos...” e inicie bloco próprio no § 4º.\n- No Art. 6º (pág. 2), inicie um bloco próprio em “III - ultrassecreta: 25 (vinte e cinco) anos; e”, entre os incisos II e IV. Localize a âncora com a grafia exata “ultrassecreta”, sem o erro “ultrassecrecreta”.\n- No Art. 11 (pág. 4), após “II - grupo de pessoas que pode acessar a informação;”, inicie blocos próprios em “III - assunto sobre o qual versa a informação;”, “IV - fundamento da classificação;”, “V - indicação do prazo e do termo final de restrição de acesso...” e “VI - identificação do responsável pela classificação.”\n- Na Seção VII, “Da Proteção e do Controle da Informação” (pág. 5), termine o bloco da seção imediatamente antes de “Art. 18. Cabe ao TCU controlar...” e inicie bloco próprio no Art. 18.\n- No § 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie blocos próprios em cada inciso I, II, III, IV e V.\n- Inicie um bloco na epígrafe/preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares” (pág. 1), inclua todos os considerandos e termine-o em “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, “Das Disposições Preliminares” (pág. 1), termine o bloco da seção imediatamente antes de “Art. 1º A classificação da informação”; termine o bloco do Art. 1º imediatamente antes de “Parágrafo único. A classificação prevista neste artigo”, iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, “Para fins de aplicação de controles de acesso administrativos e tecnológicos” (pág. 4), termine o bloco do artigo antes de “I - grau de confidencialidade” e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por “No momento em que for recebida a informação” (pág. 5), termine o bloco do inciso V antes de “VI - responsável pela classificação” e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por “Para o cumprimento do disposto no caput” (pág. 5), termine o bloco antes de “I - o prazo máximo de restrição de acesso à informação” e inicie blocos próprios em cada um dos incisos I, II, III e IV.\n- No § 1º do Art. 19, iniciado por “As informações a que se refere este artigo” (pág. 6), termine o bloco antes de “I - têm o seu acesso restrito” e inicie um bloco próprio no inciso I."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 136,
+    "insights_aplicados": "- No § 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1), termine o bloco imediatamente antes de “§ 3º O tratamento de informação não pública...” e inicie bloco próprio no § 3º; termine o bloco do § 3º antes de “§ 4º Os controles administrativos e tecnológicos...” e inicie bloco próprio no § 4º.\n- No Art. 6º (pág. 2), inicie um bloco próprio em “III - ultrassecreta: 25 (vinte e cinco) anos; e”, entre os incisos II e IV. Localize a âncora com a grafia exata “ultrassecreta”, sem o erro “ultrassecrecreta”.\n- No Art. 11 (pág. 4), após “II - grupo de pessoas que pode acessar a informação;”, inicie blocos próprios em “III - assunto sobre o qual versa a informação;”, “IV - fundamento da classificação;”, “V - indicação do prazo e do termo final de restrição de acesso...” e “VI - identificação do responsável pela classificação.”\n- Na Seção VII, “Da Proteção e do Controle da Informação” (pág. 5), termine o bloco da seção imediatamente antes de “Art. 18. Cabe ao TCU controlar...” e inicie bloco próprio no Art. 18.\n- No § 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie blocos próprios em cada inciso I, II, III, IV e V.\n- Inicie um bloco na epígrafe/preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares” (pág. 1), inclua todos os considerandos e termine-o em “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, “Das Disposições Preliminares” (pág. 1), termine o bloco da seção imediatamente antes de “Art. 1º A classificação da informação”; termine o bloco do Art. 1º imediatamente antes de “Parágrafo único. A classificação prevista neste artigo”, iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, “Para fins de aplicação de controles de acesso administrativos e tecnológicos” (pág. 4), termine o bloco do artigo antes de “I - grau de confidencialidade” e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por “No momento em que for recebida a informação” (pág. 5), termine o bloco do inciso V antes de “VI - responsável pela classificação” e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por “Para o cumprimento do disposto no caput” (pág. 5), termine o bloco antes de “I - o prazo máximo de restrição de acesso à informação” e inicie blocos próprios em cada um dos incisos I, II, III e IV.\n- No § 1º do Art. 19, iniciado por “As informações a que se refere este artigo” (pág. 6), termine o bloco antes de “I - têm o seu acesso restrito” e inicie um bloco próprio no inciso I.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "§ 1º do Art. 19, “As informações a que se refere este artigo...” e inciso I, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no § 1º contém também o marcador e o texto do inciso “I - têm o seu acesso restrito a agentes públicos legalmente autorizados...”, que deve iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No § 1º do Art. 19, “As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:” (pág. 6), encerre o bloco imediatamente antes de “I - têm o seu acesso restrito a agentes públicos legalmente autorizados...” e inicie um bloco próprio no inciso I; encerre o bloco desse inciso antes de “II - podem ter autorizada sua divulgação ou acesso por terceiros...”, iniciando bloco próprio no inciso II.\n- No § 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1), termine o bloco imediatamente antes de “§ 3º O tratamento de informação não pública...” e inicie bloco próprio no § 3º; termine o bloco do § 3º antes de “§ 4º Os controles administrativos e tecnológicos...” e inicie bloco próprio no § 4º.\n- No Art. 6º (pág. 2), inicie um bloco próprio em “III - ultrassecreta: 25 (vinte e cinco) anos; e”, entre os incisos II e IV. Localize a âncora com a grafia exata “ultrassecreta”, sem o erro “ultrassecrecreta”.\n- No Art. 11 (pág. 4), após “II - grupo de pessoas que pode acessar a informação;”, inicie blocos próprios em “III - assunto sobre o qual versa a informação;”, “IV - fundamento da classificação;”, “V - indicação do prazo e do termo final de restrição de acesso...” e “VI - identificação do responsável pela classificação.”\n- Na Seção VII, “Da Proteção e do Controle da Informação” (pág. 5), termine o bloco da seção imediatamente antes de “Art. 18. Cabe ao TCU controlar...” e inicie bloco próprio no Art. 18.\n- No § 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie blocos próprios em cada inciso I, II, III, IV e V.\n- Inicie um bloco na epígrafe/preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares” (pág. 1), inclua todos os considerandos e termine-o em “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, “Das Disposições Preliminares” (pág. 1), termine o bloco da seção imediatamente antes de “Art. 1º A classificação da informação”; termine o bloco do Art. 1º imediatamente antes de “Parágrafo único. A classificação prevista neste artigo”, iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, “Para fins de aplicação de controles de acesso administrativos e tecnológicos” (pág. 4), termine o bloco do artigo antes de “I - grau de confidencialidade” e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por “No momento em que for recebida a informação” (pág. 5), termine o bloco do inciso V antes de “VI - responsável pela classificação” e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por “Para o cumprimento do disposto no caput” (pág. 5), termine o bloco antes de “I - o prazo máximo de restrição de acesso à informação” e inicie blocos próprios em cada um dos incisos I, II, III e IV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 136,
+    "insights_aplicados": "- No § 1º do Art. 19, “As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:” (pág. 6), encerre o bloco imediatamente antes de “I - têm o seu acesso restrito a agentes públicos legalmente autorizados...” e inicie um bloco próprio no inciso I; encerre o bloco desse inciso antes de “II - podem ter autorizada sua divulgação ou acesso por terceiros...”, iniciando bloco próprio no inciso II.\n- No § 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1), termine o bloco imediatamente antes de “§ 3º O tratamento de informação não pública...” e inicie bloco próprio no § 3º; termine o bloco do § 3º antes de “§ 4º Os controles administrativos e tecnológicos...” e inicie bloco próprio no § 4º.\n- No Art. 6º (pág. 2), inicie um bloco próprio em “III - ultrassecreta: 25 (vinte e cinco) anos; e”, entre os incisos II e IV. Localize a âncora com a grafia exata “ultrassecreta”, sem o erro “ultrassecrecreta”.\n- No Art. 11 (pág. 4), após “II - grupo de pessoas que pode acessar a informação;”, inicie blocos próprios em “III - assunto sobre o qual versa a informação;”, “IV - fundamento da classificação;”, “V - indicação do prazo e do termo final de restrição de acesso...” e “VI - identificação do responsável pela classificação.”\n- Na Seção VII, “Da Proteção e do Controle da Informação” (pág. 5), termine o bloco da seção imediatamente antes de “Art. 18. Cabe ao TCU controlar...” e inicie bloco próprio no Art. 18.\n- No § 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie blocos próprios em cada inciso I, II, III, IV e V.\n- Inicie um bloco na epígrafe/preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares” (pág. 1), inclua todos os considerandos e termine-o em “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, “Das Disposições Preliminares” (pág. 1), termine o bloco da seção imediatamente antes de “Art. 1º A classificação da informação”; termine o bloco do Art. 1º imediatamente antes de “Parágrafo único. A classificação prevista neste artigo”, iniciando blocos próprios para o artigo e para o parágrafo.\n- No Art. 12, “Para fins de aplicação de controles de acesso administrativos e tecnológicos” (pág. 4), termine o bloco do artigo antes de “I - grau de confidencialidade” e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por “No momento em que for recebida a informação” (pág. 5), termine o bloco do inciso V antes de “VI - responsável pela classificação” e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por “Para o cumprimento do disposto no caput” (pág. 5), termine o bloco antes de “I - o prazo máximo de restrição de acesso à informação” e inicie blocos próprios em cada um dos incisos I, II, III e IV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 3º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por “Art. 3º Para os efeitos desta Resolução...” contém, sem corte próprio, o inciso “I - informação: conjunto de dados...”, que é uma unidade hierárquica distinta."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º, “Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:” (pág. 2), termine o bloco do artigo imediatamente antes de “I - informação: conjunto de dados...” e inicie um bloco próprio no inciso I.\n- No § 1º do Art. 19, “As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:” (pág. 6), encerre o bloco imediatamente antes de “I - têm o seu acesso restrito a agentes públicos legalmente autorizados...” e inicie um bloco próprio no inciso I; encerre o bloco desse inciso antes de “II - podem ter autorizada sua divulgação ou acesso por terceiros...”, iniciando bloco próprio no inciso II.\n- No § 2º do Art. 19, “O consentimento referido no inciso II do § 1º não é exigido...” (pág. 6), termine o bloco do parágrafo antes de “I - à prevenção e diagnóstico médico...” e inicie blocos próprios em cada inciso I, II, III, IV e V.\n- No Art. 11, “A classificação da informação em grau de confidencialidade que não o público...” (pág. 4), após “II - grupo de pessoas que pode acessar a informação;”, inicie blocos próprios em “III - assunto sobre o qual versa a informação;”, “IV - fundamento da classificação;”, “V - indicação do prazo e do termo final de restrição de acesso...” e “VI - identificação do responsável pela classificação.”\n- No Art. 12, “Para fins de aplicação de controles de acesso administrativos e tecnológicos...” (pág. 4), termine o bloco do artigo antes de “I - grau de confidencialidade” e inicie blocos próprios nos incisos I, II e III.\n- No § 1º do Art. 14, iniciado por “No momento em que for recebida a informação...” (pág. 5), termine o bloco do inciso V antes de “VI - responsável pela classificação” e inicie um bloco próprio no inciso VI.\n- No § 1º do Art. 17, iniciado por “Para o cumprimento do disposto no caput...” (pág. 5), termine o bloco antes de “I - o prazo máximo de restrição de acesso à informação” e inicie blocos próprios em cada um dos incisos I, II, III e IV.\n- No § 2º do Art. 2º, “O intercâmbio de informações e documentos entre o TCU...” (pág. 1), termine o bloco imediatamente antes de “§ 3º O tratamento de informação não pública...” e inicie bloco próprio no § 3º; termine o bloco do § 3º antes de “§ 4º Os controles administrativos e tecnológicos...” e inicie bloco próprio no § 4º.\n- No Art. 6º (pág. 2), inicie um bloco próprio em “III - ultrassecreta: 25 (vinte e cinco) anos; e”, entre os incisos II e IV. Localize a âncora com a grafia exata “ultrassecreta”, sem o erro “ultrassecrecreta”.\n- Na Seção VII, “Da Proteção e do Controle da Informação” (pág. 5), termine o bloco da seção imediatamente antes de “Art. 18. Cabe ao TCU controlar...” e inicie bloco próprio no Art. 18.\n- Inicie um bloco na epígrafe/preâmbulo “O TRIBUNAL DE CONTAS DA UNIÃO, no uso de suas atribuições constitucionais, legais e regulamentares” (pág. 1), inclua todos os considerandos e termine-o em “Considerando os estudos e os pareceres constantes do processo TC 045.809/2012-7, resolve:”; localize essa âncora no texto fonte para que a unidade não fique sem bloco.\n- Na Seção I, “Das Disposições Preliminares” (pág. 1), termine o bloco da seção imediatamente antes de “Art. 1º A classificação da informação”; termine o bloco do Art. 1º imediatamente antes de “Parágrafo único. A classificação prevista neste artigo”, iniciando blocos próprios para o artigo e para o parágrafo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-21225/NORMA-21225_ciclo5.json"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Seção I`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por `Seção I` contém também `Art. 1º A classificação da informação quanto à confidencialidade...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`Art. 1º A classificação da informação quanto à confidencialidade...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o texto do Art. 1º contém também `Parágrafo único. A classificação prevista neste artigo...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`VI - classificação da informação: ação que define...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VI contém também `VII - rótulo: registro que visa...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`Seção III`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por `Seção III` contém também `Art. 8º É responsabilidade do gestor da informação...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 134,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - fundamento da classificação;` e `VI - responsável pela classificação.`, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos V e VI do § 1º do Art. 14 ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do § 2º contém também o marcador e o texto do `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º No momento em que for recebida a informação...` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 121,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º No momento em que for recebida a informação...` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Parágrafo único` do Art. 7º, inciso II, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.` não entrou em nenhum bloco."
+        },
+        {
+          "onde": "`VII - pôr em risco a segurança de instituições...`, Art. 7º, pág. 3",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VII contém também o inciso `VIII - comprometer atividades de inteligência do Tribunal...`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º` do Art. 17, incisos III e IV, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "Os incisos `III - a permanência das razões da classificação; e` e `IV - a possibilidade de danos ou riscos...` não entraram em nenhum bloco."
+        },
+        {
+          "onde": "`Art. 19. O tratamento das informações classificadas...`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 19 contém os §§ 1º, 2º e 3º, seus incisos, e também o Art. 20, embora cada um desses marcadores deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`Seção VIII — Das Disposições Finais e Transitórias`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco da Seção VIII contém também `Art. 21. Em caso de dúvida na identificação do gestor da informação...`, que deveria iniciar bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, no Art. 7º, termine o bloco de `VII - pôr em risco a segurança de instituições ou de altas autoridades...` imediatamente antes de `VIII - comprometer atividades de inteligência do Tribunal...` e inicie um bloco próprio no inciso VIII.\n- Na pág. 3, no parágrafo único do Art. 7º, inicie um bloco próprio em `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.`.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.\n- Na pág. 5, no `§ 1º Para o cumprimento do disposto no caput...` do Art. 17, inicie blocos próprios em `III - a permanência das razões da classificação; e` e em `IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação.`.\n- Na pág. 6, termine o bloco de `Art. 19. O tratamento das informações classificadas no grau de confidencialidade pessoal...` antes de cada unidade subsequente e inicie blocos próprios em `§ 1º As informações a que se refere este artigo...`, nos incisos I e II desse § 1º, em `§ 2º O consentimento referido no inciso II do § 1º...`, nos incisos I a V desse § 2º, em `§ 3º A restrição de acesso à informação relativa à vida privada...` e em `Art. 20. A cada grau de confidencialidade...`.\n- Na pág. 6, termine o bloco de `Seção VIII` e do título `Das Disposições Finais e Transitórias` imediatamente antes de `Art. 21. Em caso de dúvida na identificação do gestor da informação...` e inicie um bloco novo no artigo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 136,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, no Art. 7º, termine o bloco de `VII - pôr em risco a segurança de instituições ou de altas autoridades...` imediatamente antes de `VIII - comprometer atividades de inteligência do Tribunal...` e inicie um bloco próprio no inciso VIII.\n- Na pág. 3, no parágrafo único do Art. 7º, inicie um bloco próprio em `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.`.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.\n- Na pág. 5, no `§ 1º Para o cumprimento do disposto no caput...` do Art. 17, inicie blocos próprios em `III - a permanência das razões da classificação; e` e em `IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação.`.\n- Na pág. 6, termine o bloco de `Art. 19. O tratamento das informações classificadas no grau de confidencialidade pessoal...` antes de cada unidade subsequente e inicie blocos próprios em `§ 1º As informações a que se refere este artigo...`, nos incisos I e II desse § 1º, em `§ 2º O consentimento referido no inciso II do § 1º...`, nos incisos I a V desse § 2º, em `§ 3º A restrição de acesso à informação relativa à vida privada...` e em `Art. 20. A cada grau de confidencialidade...`.\n- Na pág. 6, termine o bloco de `Seção VIII` e do título `Das Disposições Finais e Transitórias` imediatamente antes de `Art. 21. Em caso de dúvida na identificação do gestor da informação...` e inicie um bloco novo no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 1º As informações a que se refere este artigo, relativas à intimidade, vida privada, honra e imagem:`, Art. 19, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém, sem corte próprio antes dele, o inciso `I - têm o seu acesso restrito a agentes públicos legalmente autorizados...`, embora todo inciso deva iniciar bloco, inclusive quando aparece na mesma linha após os dois-pontos do parágrafo."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, no Art. 7º, termine o bloco de `VII - pôr em risco a segurança de instituições ou de altas autoridades...` imediatamente antes de `VIII - comprometer atividades de inteligência do Tribunal...` e inicie um bloco próprio no inciso VIII.\n- Na pág. 3, no parágrafo único do Art. 7º, inicie um bloco próprio em `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.`.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.\n- Na pág. 5, no `§ 1º Para o cumprimento do disposto no caput...` do Art. 17, inicie blocos próprios em `III - a permanência das razões da classificação; e` e em `IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação.`.\n- Na pág. 6, no Art. 19, termine o bloco de `Art. 19. O tratamento das informações classificadas no grau de confidencialidade pessoal...` antes de cada unidade subsequente e inicie blocos próprios em `§ 1º As informações a que se refere este artigo...`, em `I - têm o seu acesso restrito a agentes públicos legalmente autorizados...` — mesmo estando na mesma linha após os dois-pontos do § 1º —, em `II - podem ter autorizada sua divulgação ou acesso por terceiros...`, em `§ 2º O consentimento referido no inciso II do § 1º...`, nos incisos I a V desse § 2º, em `§ 3º A restrição de acesso à informação relativa à vida privada...` e em `Art. 20. A cada grau de confidencialidade...`.\n- Na pág. 6, termine o bloco de `Seção VIII` e do título `Das Disposições Finais e Transitórias` imediatamente antes de `Art. 21. Em caso de dúvida na identificação do gestor da informação...` e inicie um bloco novo no artigo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 133,
+    "insights_aplicados": "- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, no Art. 7º, termine o bloco de `VII - pôr em risco a segurança de instituições ou de altas autoridades...` imediatamente antes de `VIII - comprometer atividades de inteligência do Tribunal...` e inicie um bloco próprio no inciso VIII.\n- Na pág. 3, no parágrafo único do Art. 7º, inicie um bloco próprio em `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.`.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.\n- Na pág. 5, no `§ 1º Para o cumprimento do disposto no caput...` do Art. 17, inicie blocos próprios em `III - a permanência das razões da classificação; e` e em `IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação.`.\n- Na pág. 6, no Art. 19, termine o bloco de `Art. 19. O tratamento das informações classificadas no grau de confidencialidade pessoal...` antes de cada unidade subsequente e inicie blocos próprios em `§ 1º As informações a que se refere este artigo...`, em `I - têm o seu acesso restrito a agentes públicos legalmente autorizados...` — mesmo estando na mesma linha após os dois-pontos do § 1º —, em `II - podem ter autorizada sua divulgação ou acesso por terceiros...`, em `§ 2º O consentimento referido no inciso II do § 1º...`, nos incisos I a V desse § 2º, em `§ 3º A restrição de acesso à informação relativa à vida privada...` e em `Art. 20. A cada grau de confidencialidade...`.\n- Na pág. 6, termine o bloco de `Seção VIII` e do título `Das Disposições Finais e Transitórias` imediatamente antes de `Art. 21. Em caso de dúvida na identificação do gestor da informação...` e inicie um bloco novo no artigo.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2° Esta Resolução integra a Política Corporativa de Segurança da Informação...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2° contém, sem blocos próprios, os marcadores `§ 1º As autoridades do Tribunal...`, `§ 2º O intercâmbio de informações...`, `§ 3º O tratamento de informação não pública...` e `§ 4º Os controles administrativos e tecnológicos...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 1, no Art. 2°, termine o bloco de `Art. 2° Esta Resolução integra a Política Corporativa de Segurança da Informação...` imediatamente antes de `§ 1º As autoridades do Tribunal...` e inicie blocos próprios em cada um dos parágrafos `§ 1º`, `§ 2º O intercâmbio de informações...`, `§ 3º O tratamento de informação não pública...` e `§ 4º Os controles administrativos e tecnológicos...`.\n- Na pág. 1, termine o bloco de `Seção I` e do título `Das Disposições Preliminares` imediatamente antes de `Art. 1º A classificação da informação quanto à confidencialidade...` e inicie um bloco novo no artigo.\n- Na pág. 1, termine o bloco de `Art. 1º A classificação da informação quanto à confidencialidade...` imediatamente antes de `Parágrafo único. A classificação prevista neste artigo...` e inicie um bloco novo no parágrafo único.\n- Na pág. 2, termine o bloco de `VI - classificação da informação: ação que define...` imediatamente antes de `VII - rótulo: registro que visa...` e inicie um bloco novo no inciso VII.\n- Na pág. 3, no Art. 7º, termine o bloco de `VII - pôr em risco a segurança de instituições ou de altas autoridades...` imediatamente antes de `VIII - comprometer atividades de inteligência do Tribunal...` e inicie um bloco próprio no inciso VIII.\n- Na pág. 3, no parágrafo único do Art. 7º, inicie um bloco próprio em `II - o prazo máximo de restrição de acesso ou o evento que defina seu termo final.`.\n- Na pág. 3, termine o bloco de `Seção III` e do título `Da Competência para a Classificação da Informação` imediatamente antes de `Art. 8º É responsabilidade do gestor da informação...` e inicie um bloco novo no artigo.\n- Na pág. 5, no `§ 1º` do Art. 14, inicie um bloco próprio em `V - fundamento da classificação;` e termine-o imediatamente antes de `VI - responsável pela classificação.`, iniciando outro bloco próprio no inciso VI.\n- Na pág. 5, termine o bloco de `§ 2º Quando o sistema de classificação da informação do órgão ou entidade de origem...` imediatamente antes de `§ 3º Quando não fornecidos pelo órgão ou entidade de origem...` e inicie um bloco novo no § 3º.\n- Na pág. 5, no `§ 1º Para o cumprimento do disposto no caput...` do Art. 17, inicie blocos próprios em `III - a permanência das razões da classificação; e` e em `IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação.`.\n- Na pág. 6, no Art. 19, termine o bloco de `Art. 19. O tratamento das informações classificadas no grau de confidencialidade pessoal...` antes de cada unidade subsequente e inicie blocos próprios em `§ 1º As informações a que se refere este artigo...`, em `I - têm o seu acesso restrito a agentes públicos legalmente autorizados...` — mesmo estando na mesma linha após os dois-pontos do § 1º —, em `II - podem ter autorizada sua divulgação ou acesso por terceiros...`, em `§ 2º O consentimento referido no inciso II do § 1º...`, nos incisos I a V desse § 2º, em `§ 3º A restrição de acesso à informação relativa à vida privada...` e em `Art. 20. A cada grau de confidencialidade...`.\n- Na pág. 6, termine o bloco de `Seção VIII` e do título `Das Disposições Finais e Transitórias` imediatamente antes de `Art. 21. Em caso de dúvida na identificação do gestor da informação...` e inicie um bloco novo no artigo."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-21225/NORMA-21225_ciclo5.json"
+  }
+]

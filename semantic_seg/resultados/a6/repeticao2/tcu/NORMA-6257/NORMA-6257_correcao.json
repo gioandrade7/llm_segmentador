@@ -1,0 +1,127 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 156,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso I do Art. 4º contém, sem cortes próprios, os incisos II, III, IV e V do mesmo artigo."
+        },
+        {
+          "onde": "`Art. 7º São competências comuns a todas as diretorias`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 7º contém, sem cortes próprios, os incisos I, II, III, IV, V e VI."
+        },
+        {
+          "onde": "`IX - realizar testes funcionais e não funcionais`, pág. 6",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IX do Art. 8º contém, sem cortes próprios, os incisos X, XI, XII, XIII e XIV."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-6257/NORMA-6257_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 166,
+    "insights_aplicados": "- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`VI - realizar os testes necessários...`, Art. 4º, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso VI contém também o início do inciso `VII - efetuar a manutenção de soluções de tecnologia da informação...`."
+        },
+        {
+          "onde": "`XI-desenvolver outras atividades inerentes à sua finalidade.`, Art. 4º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso XI está fora de qualquer bloco."
+        },
+        {
+          "onde": "`IV - propor modalidade de provimento de cada solução de TI...`, Art. 7º, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também os incisos `V - acompanhar o andamento dos processos de contratação...` e `VI - assegurar a necessária articulação e alinhamento...`."
+        },
+        {
+          "onde": "`IV - assegurar o encaminhamento tempestivo...`, Art. 18, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém também o inciso `V - promover a articulação e o bom relacionamento com clientes e usuários...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-6257/NORMA-6257_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 169,
+    "insights_aplicados": "- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`IX-auxiliar na celebração, execução e acompanhamento de contratos...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso IX do Art. 3º contém, sem cortes próprios, também os incisos `X-gerenciar identidade e acesso...` e `XI-viabilizar o intercâmbio de dados...`."
+        },
+        {
+          "onde": "`I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado`, pág. 7",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso I do § 2º do Art. 11 está marcado como texto sem bloco, embora seja uma unidade da hierarquia e deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado`, pág. 7",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco para esse inciso, mas suas âncoras não foram localizadas no texto marcado; o conteúdo correspondente permaneceu sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 3º, pág. 2, termine o bloco do inciso `IX-auxiliar na celebração, execução e acompanhamento de contratos, convênios, acordos de cooperação ou instrumentos congêneres` imediatamente antes de `X-gerenciar identidade e acesso de usuários internos e externos` e inicie blocos próprios para os incisos X e XI.\n- No § 2º do Art. 11, pág. 7, inicie e mantenha um bloco próprio no inciso `I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado;`, terminando-o antes de `II - orientar as unidades do Tribunal`; assegure que as âncoras de início e fim desse bloco sejam localizáveis no texto extraído.\n- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-6257/NORMA-6257_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 166,
+    "insights_aplicados": "- No Art. 3º, pág. 2, termine o bloco do inciso `IX-auxiliar na celebração, execução e acompanhamento de contratos, convênios, acordos de cooperação ou instrumentos congêneres` imediatamente antes de `X-gerenciar identidade e acesso de usuários internos e externos` e inicie blocos próprios para os incisos X e XI.\n- No § 2º do Art. 11, pág. 7, inicie e mantenha um bloco próprio no inciso `I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado;`, terminando-o antes de `II - orientar as unidades do Tribunal`; assegure que as âncoras de início e fim desse bloco sejam localizáveis no texto extraído.\n- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 15, pág. 9",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria:` contém, sem blocos próprios, os incisos `I - apoiar as subunidades da STI e da Setic...`, `II - coordenar a divulgação interna e externa...`, `III - elaborar, manter e divulgar o portfólio...`, `IV - coordenar a elaboração e a execução de pesquisas...` e `V - apoiar as subunidades da STI e da Setic no planejamento...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 15, pág. 9, termine o bloco do caput `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria:` antes de `I - apoiar as subunidades da STI e da Setic na consolidação` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, terminando cada bloco imediatamente antes do inciso seguinte.\n- No Art. 3º, pág. 2, termine o bloco do inciso `IX-auxiliar na celebração, execução e acompanhamento de contratos, convênios, acordos de cooperação ou instrumentos congêneres` imediatamente antes de `X-gerenciar identidade e acesso de usuários internos e externos` e inicie blocos próprios para os incisos X e XI.\n- No § 2º do Art. 11, pág. 7, inicie e mantenha um bloco próprio no inciso `I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado;`, terminando-o antes de `II - orientar as unidades do Tribunal`; assegure que as âncoras de início e fim desse bloco sejam localizáveis no texto extraído.\n- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-6257/NORMA-6257_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 170,
+    "insights_aplicados": "- No Art. 15, pág. 9, termine o bloco do caput `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria:` antes de `I - apoiar as subunidades da STI e da Setic na consolidação` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, terminando cada bloco imediatamente antes do inciso seguinte.\n- No Art. 3º, pág. 2, termine o bloco do inciso `IX-auxiliar na celebração, execução e acompanhamento de contratos, convênios, acordos de cooperação ou instrumentos congêneres` imediatamente antes de `X-gerenciar identidade e acesso de usuários internos e externos` e inicie blocos próprios para os incisos X e XI.\n- No § 2º do Art. 11, pág. 7, inicie e mantenha um bloco próprio no inciso `I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado;`, terminando-o antes de `II - orientar as unidades do Tribunal`; assegure que as âncoras de início e fim desse bloco sejam localizáveis no texto extraído.\n- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 16, Parágrafo único, inciso III, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `III - assegurar a necessária articulação e alinhamento com as demais diretorias da STI e da Setic` contém também o inciso seguinte, `IV - definir, orientar e executar atividades inerentes à integração contínua...`, sem corte entre as duas unidades."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No parágrafo único do Art. 16, pág. 10, termine o bloco do inciso `III - assegurar a necessária articulação e alinhamento com as demais diretorias da STI e da Setic` imediatamente antes de `IV - definir, orientar e executar atividades inerentes à integração contínua de aplicações` e inicie um bloco próprio para o inciso IV.\n- No Art. 15, pág. 9, termine o bloco do caput `Art. 15. Em complemento ao disposto no art. 6º desta Portaria, compete à Assessoria:` antes de `I - apoiar as subunidades da STI e da Setic na consolidação` e inicie blocos próprios para cada um dos incisos I, II, III, IV e V, terminando cada bloco imediatamente antes do inciso seguinte.\n- No Art. 3º, pág. 2, termine o bloco do inciso `IX-auxiliar na celebração, execução e acompanhamento de contratos, convênios, acordos de cooperação ou instrumentos congêneres` imediatamente antes de `X-gerenciar identidade e acesso de usuários internos e externos` e inicie blocos próprios para os incisos X e XI.\n- No § 2º do Art. 11, pág. 7, inicie e mantenha um bloco próprio no inciso `I - definir processos de trabalho, ferramentas, padrões técnicos e de arquitetura aplicáveis ao desenvolvimento descentralizado;`, terminando-o antes de `II - orientar as unidades do Tribunal`; assegure que as âncoras de início e fim desse bloco sejam localizáveis no texto extraído.\n- No Art. 4º, pág. 2, termine o bloco do inciso `I - apoiar, em coordenação com a Secretaria de Planejamento e Gestão (Seplan)` antes de `II - levantar, documentar e gerenciar regras de negócio` e inicie blocos próprios em cada um dos incisos II, III, IV e V.\n- No Art. 4º, págs. 2 e 3, termine o bloco do inciso `VI - realizar os testes necessários para assegurar o correto funcionamento` imediatamente antes de `VII - efetuar a manutenção de soluções de tecnologia da informação` e inicie um bloco próprio para o inciso VII; mantenha blocos próprios para os incisos seguintes e inclua o inciso `XI-desenvolver outras atividades inerentes à sua finalidade.` em seu próprio bloco.\n- No Art. 7º, pág. 5, termine o bloco do caput antes de `I - assegurar a definição e a implementação de processos de trabalho` e inicie blocos próprios em cada um dos incisos I, II, III, IV, V e VI.\n- No Art. 8º, pág. 6, termine o bloco de `IX - realizar testes funcionais e não funcionais` antes de `X - efetuar a manutenção de soluções de tecnologia da informação` e inicie blocos próprios em cada um dos incisos X, XI, XII, XIII e XIV.\n- No Art. 18, pág. 11, termine o bloco do inciso `IV - assegurar o encaminhamento tempestivo às subunidades da STI e da Setic` imediatamente antes de `V - promover a articulação e o bom relacionamento com clientes e usuários` e inicie um bloco próprio para o inciso V."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-6257/NORMA-6257_ciclo5.json"
+  }
+]

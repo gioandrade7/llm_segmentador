@@ -1,0 +1,88 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 45,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`V - gestor de conteúdo: servidor responsável pela aprovação e publicação de conteúdos em áreas do Portal TCU;`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso V contém também os incisos VI - `provedor de conteúdo` e VII - `autosserviço`, que devem iniciar blocos próprios."
+        },
+        {
+          "onde": "`Art. 6º Compete ao Comitê Gestor do Portal TCU:`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o artigo 6º está fora de qualquer bloco, embora seja marcador de artigo e deva iniciar um bloco próprio."
+        },
+        {
+          "onde": "`V - deliberar sobre a desativação, por decurso de prazo, de páginas ou áreas de conteúdo criados com fim específico;`, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos V, VI e VII do art. 6º estão fora de blocos; cada inciso deve iniciar seu próprio bloco."
+        },
+        {
+          "onde": "`IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso IV do art. 6º avança até o início do inciso V, em vez de terminar após o texto do inciso IV."
+        },
+        {
+          "onde": "`Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:`, pág. 3",
+          "tipo": "englobante",
+          "descricao": "o bloco do art. 7º contém os incisos I a X, embora cada um desses incisos deva iniciar um bloco próprio."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém, sem blocos próprios, os incisos I a VI que enumeram as unidades componentes do Comitê."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` antes de `I - Secretaria de Comunicação (Secom);` e inicie blocos separados para cada inciso I, II, III, IV, V e VI desse parágrafo.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 55,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` antes de `I - Secretaria de Comunicação (Secom);` e inicie blocos separados para cada inciso I, II, III, IV, V e VI desse parágrafo.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 4º A gestão de conteúdos no Portal TCU é realizada...`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no Art. 4º contém, sem blocos próprios, os §§ 1º, 2º, 3º e 4º desse artigo e também o marcador e o texto inicial do Art. 5º."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `Art. 4º A gestão de conteúdos no Portal TCU é realizada...` antes de `§ 1º Cabe à unidade gestora de conteúdo...` e inicie blocos separados para cada um dos §§ 1º, 2º, 3º e 4º do art. 4º; após o § 4º, inicie outro bloco em `Art. 5º O Comitê Gestor do Portal TCU é órgão colegiado...`.\n- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` antes de `I - Secretaria de Comunicação (Secom);` e inicie blocos separados para cada inciso I, II, III, IV, V e VI desse parágrafo.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 60,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `Art. 4º A gestão de conteúdos no Portal TCU é realizada...` antes de `§ 1º Cabe à unidade gestora de conteúdo...` e inicie blocos separados para cada um dos §§ 1º, 2º, 3º e 4º do art. 4º; após o § 4º, inicie outro bloco em `Art. 5º O Comitê Gestor do Portal TCU é órgão colegiado...`.\n- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` antes de `I - Secretaria de Comunicação (Secom);` e inicie blocos separados para cada inciso I, II, III, IV, V e VI desse parágrafo.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": "- Na pág. 2, termine o bloco de `Art. 4º A gestão de conteúdos no Portal TCU é realizada...` antes de `§ 1º Cabe à unidade gestora de conteúdo...` e inicie blocos separados para cada um dos §§ 1º, 2º, 3º e 4º do art. 4º; após o § 4º, inicie outro bloco em `Art. 5º O Comitê Gestor do Portal TCU é órgão colegiado...`.\n- Na pág. 2, termine o bloco de `§ 1º O Comitê Gestor do Portal TCU é composto pelos dirigentes das seguintes unidades da Secretaria do Tribunal:` antes de `I - Secretaria de Comunicação (Secom);` e inicie blocos separados para cada inciso I, II, III, IV, V e VI desse parágrafo.\n- Na pág. 3, termine o bloco de `Art. 7º Cabe ao coordenador do Comitê Gestor do Portal TCU:` antes de `I - representar e coordenar o Comitê;` e inicie blocos separados para cada inciso I, II, III, IV, V, VI, VII, VIII, IX e X do art. 7º.\n- Na pág. 2, inicie um bloco em `Art. 6º Compete ao Comitê Gestor do Portal TCU:` antes do inciso `I - definir padrões, diretrizes e elaborar orientações...`.\n- Nas págs. 2 e 3, crie um bloco próprio para cada inciso do art. 6º; em particular, termine `IV - deliberar sobre tipos e formatos de conteúdo a serem publicados no portal;` antes de `V - deliberar sobre a desativação...` e inicie blocos próprios em V, VI e VII.\n- Na pág. 1, termine o bloco de `V - gestor de conteúdo: servidor responsável pela aprovação e publicação...` antes de `VI - provedor de conteúdo...` e inicie blocos próprios nos incisos VI e VII."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/tcu/NORMA-19297/NORMA-19297_ciclo4.json"
+  }
+]

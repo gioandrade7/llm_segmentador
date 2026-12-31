@@ -1,0 +1,123 @@
+{
+  "tempo_total_s": 25.3,
+  "total": {
+    "chamadas": 6,
+    "json_invalido": 0,
+    "tokens_entrada": 7745,
+    "tokens_entrada_cache": 5419,
+    "tokens_saida": 1385,
+    "tokens_raciocinio": 887,
+    "latencia_s": 25.3
+  },
+  "por_etapa": {
+    "segmentador": {
+      "chamadas": 5,
+      "json_invalido": 0,
+      "tokens_entrada": 5899,
+      "tokens_entrada_cache": 3576,
+      "tokens_saida": 1357,
+      "tokens_raciocinio": 887,
+      "latencia_s": 23.9
+    },
+    "auditor": {
+      "chamadas": 1,
+      "json_invalido": 0,
+      "tokens_entrada": 1846,
+      "tokens_entrada_cache": 1843,
+      "tokens_saida": 28,
+      "tokens_raciocinio": 0,
+      "latencia_s": 1.4
+    }
+  },
+  "por_ciclo": {
+    "1": {
+      "chamadas": 6,
+      "json_invalido": 0,
+      "tokens_entrada": 7745,
+      "tokens_entrada_cache": 5419,
+      "tokens_saida": 1385,
+      "tokens_raciocinio": 887,
+      "latencia_s": 25.3
+    }
+  },
+  "chamadas": [
+    {
+      "etapa": "segmentador",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1293,
+      "tokens_entrada_cache": 1290,
+      "tokens_saida": 748,
+      "tokens_raciocinio": 597,
+      "latencia_s": 11.129,
+      "espera_rede_s": 0,
+      "json_valido": true
+    },
+    {
+      "etapa": "segmentador",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1217,
+      "tokens_entrada_cache": 0,
+      "tokens_saida": 213,
+      "tokens_raciocinio": 124,
+      "latencia_s": 4.307,
+      "espera_rede_s": 0,
+      "json_valido": true
+    },
+    {
+      "etapa": "segmentador",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1154,
+      "tokens_entrada_cache": 1151,
+      "tokens_saida": 186,
+      "tokens_raciocinio": 111,
+      "latencia_s": 3.209,
+      "espera_rede_s": 0,
+      "json_valido": true
+    },
+    {
+      "etapa": "segmentador",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1138,
+      "tokens_entrada_cache": 1135,
+      "tokens_saida": 177,
+      "tokens_raciocinio": 55,
+      "latencia_s": 3.624,
+      "espera_rede_s": 0,
+      "json_valido": true
+    },
+    {
+      "etapa": "segmentador",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1097,
+      "tokens_entrada_cache": 0,
+      "tokens_saida": 33,
+      "tokens_raciocinio": 0,
+      "latencia_s": 1.61,
+      "espera_rede_s": 0,
+      "json_valido": true
+    },
+    {
+      "etapa": "auditor",
+      "ciclo": 1,
+      "modelo_pedido": "gpt-5.6-terra",
+      "modelo_devolvido": "gpt-5.6-terra",
+      "tokens_entrada": 1846,
+      "tokens_entrada_cache": 1843,
+      "tokens_saida": 28,
+      "tokens_raciocinio": 0,
+      "latencia_s": 1.378,
+      "espera_rede_s": 0,
+      "json_valido": true
+    }
+  ]
+}

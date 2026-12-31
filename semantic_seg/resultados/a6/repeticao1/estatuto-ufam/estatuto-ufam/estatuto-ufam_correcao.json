@@ -1,0 +1,242 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 299,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 15 - Compete ao Conselho de Administração:`, pág. 7",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 15 contém também os incisos `I.` a `V.`, que são unidades próprias e deveriam iniciar blocos separados."
+        },
+        {
+          "onde": "`c) os Diretores de unidades acadêmicas;`, pág. 8",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `c)` a `f)` da composição do Conselho de Ensino, Pesquisa e Extensão ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`h) as atividades de supervisão e fiscalização;`, pág. 9",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `h)` e `i)` da lista do § 1º do art. 17 ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "`IV. 01 (um) representante docente de cada departamento acadêmico da Unidade`, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso `IV.` do art. 25 contém também o inciso `V. representantes discentes e técnico-administrativos`, sem início de bloco próprio para este último."
+        },
+        {
+          "onde": "`Art. 29 - O Departamento compreenderá disciplinas afins`, pág. 11",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 29 contém também o `Parágrafo Único - Além dos docentes`, que deveria iniciar um bloco próprio."
+        },
+        {
+          "onde": "`Art. 54 - A Comunidade Universitária é constituída`, pág. 15",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 54 contém os arts. 55, 56 e 57, cada um com marcador próprio e sem cortes entre si."
+        },
+        {
+          "onde": "`Art. 72 - A Universidade utilizará os serviços existentes`, pág. 19",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 72 contém também o `Parágrafo Único - Quando, além do emprego dos recursos da comunidade`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`IX. Prefeitura do Campus Universitário;` seguido de `XI. Centro de Apoio Multidisciplinar;`, pág. 4",
+          "tipo": "sequencia",
+          "descricao": "A enumeração de incisos do art. 8 salta de `IX.` para `XI.`, sem inciso `X.` no texto segmentado."
+        },
+        {
+          "onde": "`VI. expedir atos de provimento` seguido de `VI. conceder licença` e `VIII. exercer o poder disciplinar`, pág. 9",
+          "tipo": "sequencia",
+          "descricao": "A enumeração de incisos do art. 19 repete `VI.` e depois salta para `VIII.`, sem inciso `VII.` identificável."
+        },
+        {
+          "onde": "`Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98`, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O texto final de encerramento, após o art. 81, ficou fora de bloco; ele constitui o fecho do documento."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 291,
+    "insights_aplicados": "- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º – A Universidade organizar-se-á`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 5º contém também os incisos `I.` a `XIII.`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`IV. pelas seguintes câmaras setoriais`, art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso IV contém as alíneas `a) Câmara de Ensino de Graduação`, `b) Câmara de Pesquisa e Pós-Graduação` e `c) Câmara de Extensão e Interiorização`, sem blocos próprios."
+        },
+        {
+          "onde": "`d) Câmara de Administração e Finanças`, art. 10, pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `d)`, `e)` e `f)` da lista do inciso IV não entraram em nenhum bloco; não são ruído de página."
+        },
+        {
+          "onde": "`§ 2º – O Conselho de Ensino, Pesquisa e Extensão delibera`, art. 16, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco da alínea `a) Câmara de Ensino de Graduação` contém também as alíneas `b) Câmara de Pesquisa e Pós-Graduação` e `c) Câmara de Extensão e Interiorização`."
+        },
+        {
+          "onde": "`Art. 17 - Ao Conselho de Ensino, Pesquisa e Extensão compete`, pág. 8",
+          "tipo": "englobante",
+          "descricao": "O bloco introdutório do art. 17 contém o inciso `I superintender ou coordenar`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`§ 1º – Cabe, ainda, ao CONSEPE decidir ou propor`, art. 17, págs. 8-9",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º contém as alíneas `a)`, `b)` e `c)`; além disso, o bloco da alínea `e) a contratação e dispensa de professores` contém as alíneas `f) os planos de carreira docente` e `g) as atribuições das funções do pessoal docente`."
+        },
+        {
+          "onde": "`CAPÍTULO II — DO CORPO DISCENTE`, pág. 16",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém o `Art. 59 - O corpo discente é constituído` e os seus §§ 1º a 4º, todos marcadores de unidades que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "`Entregue para apreciação e aprovação pelo Conselho Nacional de Educação`, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O fecho do documento, de `Entregue para apreciação...` até `n.º 23001.000455/98-99.`, ficou fora de bloco; apenas o rodapé de página pode ser excluído."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8-9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 313,
+    "insights_aplicados": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8-9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Inciso IV do Art. 10, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco de `IV. pelas seguintes câmaras setoriais, com funções deliberativas, normativas e consultivas` contém também as alíneas `a)` a `f)`, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "§ 1º do Art. 17, págs. 8–9",
+          "tipo": "englobante",
+          "descricao": "O bloco do § 1º, iniciado por `§ 1º – Cabe, ainda, ao CONSEPE decidir ou propor`, contém a alínea `a) a criação, expansão, modificação e extinção de cursos`, sem corte antes dela."
+        },
+        {
+          "onde": "Alíneas b) e c) do § 1º do Art. 17, pág. 8",
+          "tipo": "sem_bloco",
+          "descricao": "As alíneas `b) a ampliação e diminuição de vagas;` e `c) a elaboração da programação dos cursos;` ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "Alínea b) do § 1º do Art. 17, pág. 8",
+          "tipo": "ancora",
+          "descricao": "O segmentador devolveu um bloco não localizado cuja âncora começa em `b) a ampliação e diminuição de vagas;`, enquanto esse texto aparece sem bloco no documento marcado."
+        },
+        {
+          "onde": "Art. 21, pág. 10",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `Art. 21 - Compete ao Vice-Reitor:` contém também o inciso `I. substituir o Reitor em suas faltas ou impedimentos`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "CAPÍTULO III — DO CORPO TÉCNICO-ADMINISTRATIVO, pág. 17",
+          "tipo": "englobante",
+          "descricao": "O bloco do capítulo contém o marcador e o texto de `Art. 61 - O corpo técnico-administrativo é constituído`, sem corte antes do artigo."
+        },
+        {
+          "onde": "Art. 61, pág. 17",
+          "tipo": "englobante",
+          "descricao": "O texto do Art. 61 contém também `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "Fecho após o Art. 81, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "O fecho `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.` ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8–9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `b) a ampliação e diminuição de vagas;`, `c) a elaboração da programação dos cursos;`, `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 21, pág. 10, termine o bloco introdutório imediatamente antes de `I. substituir o Reitor em suas faltas ou impedimentos` e inicie um bloco próprio nesse inciso; mantenha também bloco próprio em `II. exercer as atribuições que lhe forem delegadas pelo Reitor.`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- No CAPÍTULO III, `DO CORPO TÉCNICO-ADMINISTRATIVO`, pág. 17, termine o bloco do capítulo imediatamente antes de `Art. 61 - O corpo técnico-administrativo é constituído pelos servidores da Universidade` e inicie bloco próprio no artigo.\n- No art. 61, pág. 17, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 307,
+    "insights_aplicados": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8–9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `b) a ampliação e diminuição de vagas;`, `c) a elaboração da programação dos cursos;`, `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 21, pág. 10, termine o bloco introdutório imediatamente antes de `I. substituir o Reitor em suas faltas ou impedimentos` e inicie um bloco próprio nesse inciso; mantenha também bloco próprio em `II. exercer as atribuições que lhe forem delegadas pelo Reitor.`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- No CAPÍTULO III, `DO CORPO TÉCNICO-ADMINISTRATIVO`, pág. 17, termine o bloco do capítulo imediatamente antes de `Art. 61 - O corpo técnico-administrativo é constituído pelos servidores da Universidade` e inicie bloco próprio no artigo.\n- No art. 61, pág. 17, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`TÍTULO VI — DO PATRIMÔNIO E REGIME FINANCEIRO`, pág. 18",
+          "tipo": "englobante",
+          "descricao": "o bloco do título contém, sem cortes próprios, `CAPÍTULO I — DO PATRIMÔNIO`, `Art. 66`, `CAPÍTULO II — DA ADMINISTRAÇÃO FINANCEIRA`, `Art. 67` e o respectivo `Parágrafo Único`."
+        },
+        {
+          "onde": "`TÍTULO IV — DA COMUNIDADE UNIVERSITÁRIA`, pág. 15",
+          "tipo": "englobante",
+          "descricao": "o bloco do título contém também os Arts. 54, 55, 56 e 57, embora cada artigo deva iniciar bloco próprio."
+        },
+        {
+          "onde": "`CAPÍTULO I — DO CORPO DOCENTE`, pág. 16",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém `Art. 58` e o seu `Parágrafo Único`, sem cortes antes desses marcadores."
+        },
+        {
+          "onde": "`CAPÍTULO II — DA PESQUISA`, pág. 14",
+          "tipo": "englobante",
+          "descricao": "o bloco do capítulo contém também `Art. 49 - A pesquisa terá por objetivo fundamental`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "continuação do inciso `VII. estimular o conhecimento dos problemas do mundo presente`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "o trecho `onais e os da região amazônica, prestar serviços especializados à comunidade e estabelecer com esta uma relação de reciprocidade;` ficou fora de bloco, embora seja continuação do inciso iniciado na mesma página."
+        },
+        {
+          "onde": "continuação de `Art. 27 - Nas faltas ou impedimentos do Titular`, pág. 11",
+          "tipo": "sem_bloco",
+          "descricao": "o trecho `ental mais antigo no magistério da Universidade.` ficou fora de bloco, embora complete a palavra `Departamental` e a redação do artigo."
+        },
+        {
+          "onde": "fecho após `Art. 81`, pág. 21",
+          "tipo": "sem_bloco",
+          "descricao": "a fórmula final `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.` ficou sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8–9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `b) a ampliação e diminuição de vagas;`, `c) a elaboração da programação dos cursos;`, `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 21, pág. 10, termine o bloco introdutório imediatamente antes de `I. substituir o Reitor em suas faltas ou impedimentos` e inicie um bloco próprio nesse inciso; mantenha também bloco próprio em `II. exercer as atribuições que lhe forem delegadas pelo Reitor.`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- No CAPÍTULO III, `DO CORPO TÉCNICO-ADMINISTRATIVO`, pág. 17, termine o bloco do capítulo imediatamente antes de `Art. 61 - O corpo técnico-administrativo é constituído pelos servidores da Universidade` e inicie bloco próprio no artigo.\n- No art. 61, pág. 17, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.\n- No CAPÍTULO II, `DA PESQUISA`, pág. 14, termine o bloco do capítulo imediatamente antes de `Art. 49 - A pesquisa terá por objetivo fundamental` e inicie um bloco próprio no artigo.\n- No TÍTULO IV, `DA COMUNIDADE UNIVERSITÁRIA`, pág. 15, termine o bloco do título imediatamente antes de `Art. 54 - A Comunidade Universitária é constituída`; mantenha blocos próprios para os Arts. 54, 55, 56 e 57.\n- No CAPÍTULO I, `DO CORPO DOCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 58 - O corpo docente é formado`; termine também o bloco do art. 58 imediatamente antes de `Parágrafo Único – A nomeação, a exoneração` e inicie bloco próprio no parágrafo.\n- No TÍTULO VI, `DO PATRIMÔNIO E REGIME FINANCEIRO`, pág. 18, inicie blocos próprios, nesta ordem, em `CAPÍTULO I — DO PATRIMÔNIO`, `Art. 66 - O patrimônio da Universidade`, `CAPÍTULO II — DA ADMINISTRAÇÃO FINANCEIRA`, `Art. 67 - O orçamento anual da Universidade` e `Parágrafo Único - O orçamento anual poderá ser alterado`.\n- No inciso `VII. estimular o conhecimento dos problemas do mundo presente`, pág. 2, mantenha no mesmo bloco a continuação após a quebra de página, de `onais e os da região amazônica` até `relação de reciprocidade;`, ignorando apenas o ruído de página.\n- No `Art. 27 - Nas faltas ou impedimentos do Titular`, pág. 11, mantenha no bloco do artigo a continuação após a quebra de página, de `ental mais antigo no magistério da Universidade.`, ignorando apenas o ruído de página."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 315,
+    "insights_aplicados": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8–9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `b) a ampliação e diminuição de vagas;`, `c) a elaboração da programação dos cursos;`, `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 21, pág. 10, termine o bloco introdutório imediatamente antes de `I. substituir o Reitor em suas faltas ou impedimentos` e inicie um bloco próprio nesse inciso; mantenha também bloco próprio em `II. exercer as atribuições que lhe forem delegadas pelo Reitor.`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- No CAPÍTULO III, `DO CORPO TÉCNICO-ADMINISTRATIVO`, pág. 17, termine o bloco do capítulo imediatamente antes de `Art. 61 - O corpo técnico-administrativo é constituído pelos servidores da Universidade` e inicie bloco próprio no artigo.\n- No art. 61, pág. 17, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.\n- No CAPÍTULO II, `DA PESQUISA`, pág. 14, termine o bloco do capítulo imediatamente antes de `Art. 49 - A pesquisa terá por objetivo fundamental` e inicie um bloco próprio no artigo.\n- No TÍTULO IV, `DA COMUNIDADE UNIVERSITÁRIA`, pág. 15, termine o bloco do título imediatamente antes de `Art. 54 - A Comunidade Universitária é constituída`; mantenha blocos próprios para os Arts. 54, 55, 56 e 57.\n- No CAPÍTULO I, `DO CORPO DOCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 58 - O corpo docente é formado`; termine também o bloco do art. 58 imediatamente antes de `Parágrafo Único – A nomeação, a exoneração` e inicie bloco próprio no parágrafo.\n- No TÍTULO VI, `DO PATRIMÔNIO E REGIME FINANCEIRO`, pág. 18, inicie blocos próprios, nesta ordem, em `CAPÍTULO I — DO PATRIMÔNIO`, `Art. 66 - O patrimônio da Universidade`, `CAPÍTULO II — DA ADMINISTRAÇÃO FINANCEIRA`, `Art. 67 - O orçamento anual da Universidade` e `Parágrafo Único - O orçamento anual poderá ser alterado`.\n- No inciso `VII. estimular o conhecimento dos problemas do mundo presente`, pág. 2, mantenha no mesmo bloco a continuação após a quebra de página, de `onais e os da região amazônica` até `relação de reciprocidade;`, ignorando apenas o ruído de página.\n- No `Art. 27 - Nas faltas ou impedimentos do Titular`, pág. 11, mantenha no bloco do artigo a continuação após a quebra de página, de `ental mais antigo no magistério da Universidade.`, ignorando apenas o ruído de página.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`TÍTULO II — DA ADMINISTRAÇÃO UNIVERSITÁRIA` e `Art. 9º – A administração da Universidade dar-se-á...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O TÍTULO II e o Art. 9º aparecem integralmente sem bloco. Há ainda um bloco não localizado cuja âncora combina indevidamente essas duas unidades."
+        },
+        {
+          "onde": "`CAPÍTULO I — DO PATRIMÔNIO`, pág. 18",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no CAPÍTULO I contém, sem corte próprio, o marcador e o texto de `Art. 66 - O patrimônio da Universidade será gerido...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No art. 5º, pág. 2, termine o bloco introdutório imediatamente antes de `I. unidade de patrimônio e de administração;` e inicie blocos próprios para cada inciso de `I.` a `XIII.`.\n- No inciso `IV. pelas seguintes câmaras setoriais`, do art. 10, pág. 5, termine o bloco do inciso imediatamente antes de `a) Câmara de Ensino de Graduação;` e inicie blocos próprios para cada alínea de `a)` a `f)`.\n- No § 2º do art. 16, pág. 8, termine o bloco de `a) Câmara de Ensino de Graduação;` imediatamente antes de `b) Câmara de Pesquisa e Pós-Graduação;` e inicie blocos próprios em `b)` e `c) Câmara de Extensão e Interiorização.`.\n- No art. 17, pág. 8, termine o bloco introdutório imediatamente antes de `I superintender ou coordenar, em nível superior` e inicie um bloco próprio nesse inciso.\n- No § 1º do art. 17, págs. 8–9, termine o bloco do parágrafo imediatamente antes de `a) a criação, expansão, modificação e extinção de cursos` e inicie blocos próprios para cada alínea de `a)` a `i)`, incluindo `b) a ampliação e diminuição de vagas;`, `c) a elaboração da programação dos cursos;`, `f) os planos de carreira docente;` e `g) as atribuições das funções do pessoal docente;`.\n- No CAPÍTULO II, `DO CORPO DISCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 59 - O corpo discente é constituído de alunos regulares, especiais e avulsos.`; inicie bloco próprio no art. 59 e em cada um dos seus §§ 1º a 4º.\n- No art. 15, pág. 7, termine o bloco introdutório imediatamente antes de `I. conhecer de recursos interpostos` e inicie blocos próprios para cada inciso de `I.` a `V.`.\n- Na composição do Conselho de Ensino, Pesquisa e Extensão do art. 16, pág. 8, inicie blocos próprios em `c) os Diretores de unidades acadêmicas;`, `d) 03 (três) representantes do corpo discente;`, `e) 02 (dois) representantes do corpo técnico-administrativo;` e `f) 01 (um) representante da comunidade local ou regional.`.\n- No § 1º do art. 17, pág. 9, inicie blocos próprios em `h) as atividades de supervisão e fiscalização;` e `i) medidas de natureza corretiva ou punitiva`.\n- No art. 21, pág. 10, termine o bloco introdutório imediatamente antes de `I. substituir o Reitor em suas faltas ou impedimentos` e inicie um bloco próprio nesse inciso; mantenha também bloco próprio em `II. exercer as atribuições que lhe forem delegadas pelo Reitor.`.\n- No art. 25, pág. 11, termine o bloco de `IV. 01 (um) representante docente` imediatamente antes de `V. representantes discentes e técnico-administrativos` e inicie um bloco novo nesse inciso.\n- No art. 29, pág. 11, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Além dos docentes` e inicie um bloco próprio para o parágrafo.\n- Na pág. 15, separe o bloco de `Art. 54 - A Comunidade Universitária é constituída` antes de cada marcador subsequente: `Art. 55`, `Art. 56` e `Art. 57`; cada artigo deve iniciar seu próprio bloco.\n- No art. 72, pág. 19, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Quando, além do emprego dos recursos da comunidade` e inicie um bloco próprio para o parágrafo.\n- No CAPÍTULO III, `DO CORPO TÉCNICO-ADMINISTRATIVO`, pág. 17, termine o bloco do capítulo imediatamente antes de `Art. 61 - O corpo técnico-administrativo é constituído pelos servidores da Universidade` e inicie bloco próprio no artigo.\n- No art. 61, pág. 17, termine o bloco do artigo imediatamente antes de `Parágrafo Único - Os mecanismos de ingresso, a dispensa, o regime de trabalho` e inicie um bloco próprio para o parágrafo.\n- Preserve a numeração efetivamente impressa dos incisos do art. 8, pág. 4, sem inventar um inciso `X.` inexistente entre `IX.` e `XI.`.\n- Preserve a numeração efetivamente impressa dos incisos do art. 19, pág. 9, sem inventar um inciso `VII.` entre o segundo `VI.` e `VIII.`.\n- Após `Art. 81 - O presente Estatuto`, pág. 21, inicie um único bloco de fecho em `Entregue para apreciação e aprovação pelo Conselho Nacional de Educação em 29.12.98. Processo n.º 23001.000455/98-99.`, excluindo apenas o ruído de página.\n- No CAPÍTULO II, `DA PESQUISA`, pág. 14, termine o bloco do capítulo imediatamente antes de `Art. 49 - A pesquisa terá por objetivo fundamental` e inicie um bloco próprio no artigo.\n- No TÍTULO IV, `DA COMUNIDADE UNIVERSITÁRIA`, pág. 15, termine o bloco do título imediatamente antes de `Art. 54 - A Comunidade Universitária é constituída`; mantenha blocos próprios para os Arts. 54, 55, 56 e 57.\n- No CAPÍTULO I, `DO CORPO DOCENTE`, pág. 16, termine o bloco do capítulo imediatamente antes de `Art. 58 - O corpo docente é formado`; termine também o bloco do art. 58 imediatamente antes de `Parágrafo Único – A nomeação, a exoneração` e inicie bloco próprio no parágrafo.\n- No TÍTULO VI, `DO PATRIMÔNIO E REGIME FINANCEIRO`, pág. 18, inicie blocos próprios, nesta ordem, em `CAPÍTULO I — DO PATRIMÔNIO`, `Art. 66 - O patrimônio da Universidade`, `CAPÍTULO II — DA ADMINISTRAÇÃO FINANCEIRA`, `Art. 67 - O orçamento anual da Universidade` e `Parágrafo Único - O orçamento anual poderá ser alterado`; em especial, termine o bloco de `CAPÍTULO I — DO PATRIMÔNIO` imediatamente antes de `Art. 66 - O patrimônio da Universidade será gerido`.\n- No inciso `VII. estimular o conhecimento dos problemas do mundo presente`, pág. 2, mantenha no mesmo bloco a continuação após a quebra de página, de `onais e os da região amazônica` até `relação de reciprocidade;`, ignorando apenas o ruído de página.\n- No `Art. 27 - Nas faltas ou impedimentos do Titular`, pág. 11, mantenha no bloco do artigo a continuação após a quebra de página, de `ental mais antigo no magistério da Universidade.`, ignorando apenas o ruído de página.\n- Na pág. 4, inicie um bloco próprio em `TÍTULO II — DA ADMINISTRAÇÃO UNIVERSITÁRIA`; termine-o imediatamente antes de `Art. 9º – A administração da Universidade dar-se-á em nível superior e em nível das unidades acadêmicas` e inicie outro bloco próprio no Art. 9º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao1/estatuto-ufam/estatuto-ufam/estatuto-ufam_ciclo5.json"
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 100,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 10, inciso VII - \"gerenciar processos e documentos encaminhados à Semec...\", pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso VII contém também os incisos VIII - \"supervisionar a elaboração de produtos de comunicação\", IX, X, XI, XII e XIII."
+        },
+        {
+          "onde": "Art. 8º, após o inciso VI - \"manifestar-se previamente sobre as demandas...\", pág. 5",
+          "tipo": "sem_bloco",
+          "descricao": "os incisos VII - \"atuar em articulação com demais unidades desta Secretaria...\", VIII - \"coordenar os trabalhos de desenvolvimento...\" e IX - \"manifestar-se sobre a colocação em ambiente de produção...\" ficaram sem bloco."
+        },
+        {
+          "onde": "Art. 9º, inciso II - \"desenvolver, dentro dos padrões estabelecidos...\", pág. 5",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também os incisos III - \"apoiar o desenvolvimento...\" e IV - \"manifestar-se, ouvida a unidade desenvolvedora...\"."
+        },
+        {
+          "onde": "Art. 2º, inciso X - \"elaborar conteúdos e promover...\", pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso X contém também o inciso XI - \"manifestar-se sobre normas, métodos e técnicas...\"."
+        },
+        {
+          "onde": "Art. 7º, inciso II - \"avaliar a qualidade de relatórios de fiscalização...\", pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco do inciso II contém também o inciso III - \"participar do levantamento de requisitos...\"."
+        },
+        {
+          "onde": "Art. 6º, incisos II, IV, IX, XI, XIII e XV, págs. 3 e 4",
+          "tipo": "sequencia",
+          "descricao": "a numeração dos incisos apresenta os saltos II para IV, IX para XI e XIII para XV, sem que os incisos III, X e XIV apareçam no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 10 (pág. 5), termine o bloco do inciso VII - \"gerenciar processos e documentos encaminhados à Semec...\" antes do inciso VIII - \"supervisionar a elaboração de produtos de comunicação\" e inicie blocos próprios para os incisos VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 5), após o inciso VI - \"manifestar-se previamente sobre as demandas...\", inicie blocos próprios para os incisos VII - \"atuar em articulação com demais unidades desta Secretaria...\", VIII - \"coordenar os trabalhos de desenvolvimento...\" e IX - \"manifestar-se sobre a colocação em ambiente de produção...\".\n- No Art. 9º (pág. 5), termine o bloco do inciso II - \"desenvolver, dentro dos padrões estabelecidos...\" antes do inciso III - \"apoiar o desenvolvimento...\" e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - \"elaborar conteúdos e promover...\" imediatamente antes do inciso XI - \"manifestar-se sobre normas, métodos e técnicas...\" e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - \"avaliar a qualidade de relatórios de fiscalização...\" imediatamente antes do inciso III - \"participar do levantamento de requisitos...\" e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 96,
+    "insights_aplicados": "- No Art. 10 (pág. 5), termine o bloco do inciso VII - \"gerenciar processos e documentos encaminhados à Semec...\" antes do inciso VIII - \"supervisionar a elaboração de produtos de comunicação\" e inicie blocos próprios para os incisos VIII, IX, X, XI, XII e XIII.\n- No Art. 8º (pág. 5), após o inciso VI - \"manifestar-se previamente sobre as demandas...\", inicie blocos próprios para os incisos VII - \"atuar em articulação com demais unidades desta Secretaria...\", VIII - \"coordenar os trabalhos de desenvolvimento...\" e IX - \"manifestar-se sobre a colocação em ambiente de produção...\".\n- No Art. 9º (pág. 5), termine o bloco do inciso II - \"desenvolver, dentro dos padrões estabelecidos...\" antes do inciso III - \"apoiar o desenvolvimento...\" e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - \"elaborar conteúdos e promover...\" imediatamente antes do inciso XI - \"manifestar-se sobre normas, métodos e técnicas...\" e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - \"avaliar a qualidade de relatórios de fiscalização...\" imediatamente antes do inciso III - \"participar do levantamento de requisitos...\" e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`CAPÍTULO III`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `CAPÍTULO III DAS COMPETÊNCIAS COMUNS DAS SUBUNIDADES DA SEMEC` contém, sem blocos próprios, o `Art. 4º Compete às subunidades da Semec:` e todos os seus incisos, de I a XV."
+        },
+        {
+          "onde": "`XII - manter atualizadas as informações...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do inciso XII do Art. 10 contém também o inciso XIII - `desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.`"
+        },
+        {
+          "onde": "`Art. 6º`, págs. 3 e 4",
+          "tipo": "sequencia",
+          "descricao": "A sequência dos incisos apresenta saltos concretos: de II para IV, de IX para XI e de XIII para XV; os incisos III, X e XIV não aparecem no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (pág. 5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (pág. 5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 4º, inciso XII, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado por `XII - contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` contém também os incisos XIII, XIV e XV, que deveriam iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 4º (pág. 2), termine o bloco do inciso XII - `contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` imediatamente antes de `XIII - desenvolver atividades necessárias à gestão de conhecimento da subunidade;` e inicie blocos próprios para os incisos XIII, XIV e XV.\n- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (pág. 5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 85,
+    "insights_aplicados": "- No Art. 4º (pág. 2), termine o bloco do inciso XII - `contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` imediatamente antes de `XIII - desenvolver atividades necessárias à gestão de conhecimento da subunidade;` e inicie blocos próprios para os incisos XIII, XIV e XV.\n- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (pág. 5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3 e 4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "CAPÍTULO IV e Art. 5º, págs. 2–3",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` contém também o marcador e o texto do `Art. 5º Compete à Diraud:` e todos os seus incisos I a XV, que deveriam iniciar blocos próprios."
+        },
+        {
+          "onde": "CAPÍTULO VII e Art. 8º, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "O `Art. 8º Compete à Diac:` e o inciso `I - realizar a gestão integrada das soluções de tecnologia da informação (TI)...` ficaram fora de qualquer bloco."
+        },
+        {
+          "onde": "Art. 8º, págs. 4–5",
+          "tipo": "ancora",
+          "descricao": "Foi devolvido um bloco não localizado cuja âncora inicia em `Art. 8º Compete à Diac:` e termina no inciso VI; esse trecho não corresponde a um bloco localizável na segmentação marcada, enquanto o início do artigo está sem bloco."
+        },
+        {
+          "onde": "Art. 6º, págs. 3–4",
+          "tipo": "sequencia",
+          "descricao": "A numeração dos incisos salta de II para IV, de IX para XI e de XIII para XV, sem que os incisos III, X e XIV apareçam no texto segmentado."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No CAPÍTULO IV (págs. 2–3), termine o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:`. Inicie blocos próprios para o Art. 5º e para cada um dos seus incisos I a XV, de `I - desenvolver, aperfeiçoar...` até `XV - acompanhar o processo de entrega...`.\n- No CAPÍTULO VII (pág. 4), termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DA DIAC` imediatamente antes de `Art. 8º Compete à Diac:`. Inicie um bloco próprio para o Art. 8º e outro para o inciso `I - realizar a gestão integrada das soluções de tecnologia da informação (TI)...`; não deixe esses trechos sem bloco nem crie um bloco único que se estenda até o inciso VI.\n- No Art. 4º (pág. 2), termine o bloco do inciso XII - `contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` imediatamente antes de `XIII - desenvolver atividades necessárias à gestão de conhecimento da subunidade;` e inicie blocos próprios para os incisos XIII, XIV e XV.\n- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (págs. 4–5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3–4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 109,
+    "insights_aplicados": "- No CAPÍTULO IV (págs. 2–3), termine o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:`. Inicie blocos próprios para o Art. 5º e para cada um dos seus incisos I a XV, de `I - desenvolver, aperfeiçoar...` até `XV - acompanhar o processo de entrega...`.\n- No CAPÍTULO VII (pág. 4), termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DA DIAC` imediatamente antes de `Art. 8º Compete à Diac:`. Inicie um bloco próprio para o Art. 8º e outro para o inciso `I - realizar a gestão integrada das soluções de tecnologia da informação (TI)...`; não deixe esses trechos sem bloco nem crie um bloco único que se estenda até o inciso VI.\n- No Art. 4º (pág. 2), termine o bloco do inciso XII - `contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` imediatamente antes de `XIII - desenvolver atividades necessárias à gestão de conhecimento da subunidade;` e inicie blocos próprios para os incisos XIII, XIV e XV.\n- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (págs. 4–5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3–4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "Art. 6º, pág. 3",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões sobre processos de denúncia, representação, consulta e solicitação do Congresso Nacional;` ficou sem bloco entre o caput do Art. 6º e o inciso II."
+        },
+        {
+          "onde": "Art. 6º, pág. 3",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido para o inciso I do Art. 6º não foi localizado nas marcações, embora seu texto esteja presente no documento e apareça como texto sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 6º (pág. 3), inicie um bloco próprio no inciso `I - propor, aperfeiçoar, atualizar e disseminar normas, orientações, modelos e padrões sobre processos de denúncia, representação, consulta e solicitação do Congresso Nacional;`, imediatamente após `Art. 6º Compete à Dipron:` e antes do inciso II. Ancore o bloco pelo texto integral desse inciso para que ele seja localizado.\n- No CAPÍTULO IV (págs. 2–3), termine o bloco de `CAPÍTULO IV DAS COMPETÊNCIAS DA DIRAUD` imediatamente antes de `Art. 5º Compete à Diraud:`. Inicie blocos próprios para o Art. 5º e para cada um dos seus incisos I a XV, de `I - desenvolver, aperfeiçoar...` até `XV - acompanhar o processo de entrega...`.\n- No CAPÍTULO VII (pág. 4), termine o bloco de `CAPÍTULO VII DAS COMPETÊNCIAS DA DIAC` imediatamente antes de `Art. 8º Compete à Diac:`. Inicie um bloco próprio para o Art. 8º e outro para o inciso `I - realizar a gestão integrada das soluções de tecnologia da informação (TI)...`; não deixe esses trechos sem bloco nem crie um bloco único que se estenda até o inciso VI.\n- No Art. 4º (pág. 2), termine o bloco do inciso XII - `contribuir para a definição de competências profissionais e de trilhas de desenvolvimento em controle externo;` imediatamente antes de `XIII - desenvolver atividades necessárias à gestão de conhecimento da subunidade;` e inicie blocos próprios para os incisos XIII, XIV e XV.\n- No CAPÍTULO III (pág. 2), termine o bloco do capítulo imediatamente antes de `Art. 4º Compete às subunidades da Semec:`. Inicie um bloco próprio para o Art. 4º e blocos próprios para cada um dos seus incisos I a XV, de `I - responder consultas formuladas...` até `XV - desempenhar outras atividades...`.\n- No Art. 10 (pág. 5), termine o bloco do inciso XII - `manter atualizadas as informações de processos sob responsabilidade da Semec...` imediatamente antes de `XIII - desempenhar outras atividades que lhe forem atribuídas pelo titular da Semec.` e inicie um bloco próprio para o inciso XIII.\n- No Art. 10 (pág. 5), termine o bloco do inciso VII - `gerenciar processos e documentos encaminhados à Semec...` antes do inciso VIII - `supervisionar a elaboração de produtos de comunicação` e inicie blocos próprios para os incisos VIII, IX, X, XI e XII.\n- No Art. 8º (págs. 4–5), após o inciso VI - `manifestar-se previamente sobre as demandas...`, inicie blocos próprios para os incisos VII - `atuar em articulação com demais unidades desta Secretaria...`, VIII - `coordenar os trabalhos de desenvolvimento...` e IX - `manifestar-se sobre a colocação em ambiente de produção...`.\n- No Art. 9º (pág. 5), termine o bloco do inciso II - `desenvolver, dentro dos padrões estabelecidos...` antes do inciso III - `apoiar o desenvolvimento...` e inicie blocos próprios para os incisos III e IV.\n- No Art. 2º (pág. 1), termine o bloco do inciso X - `elaborar conteúdos e promover...` imediatamente antes do inciso XI - `manifestar-se sobre normas, métodos e técnicas...` e inicie um bloco para o inciso XI.\n- No Art. 7º (pág. 4), termine o bloco do inciso II - `avaliar a qualidade de relatórios de fiscalização...` imediatamente antes do inciso III - `participar do levantamento de requisitos...` e inicie um bloco para o inciso III.\n- Verifique a continuidade dos incisos do Art. 6º (págs. 3–4): o texto salta de II para IV, de IX para XI e de XIII para XV; recupere os incisos III, X e XIV caso estejam presentes no texto fonte."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-1516/NORMA-1516_ciclo5.json"
+  }
+]

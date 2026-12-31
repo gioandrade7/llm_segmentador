@@ -1,0 +1,106 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 5º O controle das concessões florestais será prévio e concomitante`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "o bloco do Art. 5º contém também o inciso `I - o primeiro estágio terá por objetivo verificar`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`e) em até 5 (cinco) dias após sua expedição`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "a alínea e) do inciso IV do Art. 7º ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 50,
+    "insights_aplicados": "- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:`, págs. 1-2",
+          "tipo": "englobante",
+          "descricao": "O bloco do Art. 2º contém, sem blocos próprios, os incisos `I - floresta pública`, `II - manejo florestal sustentável`, `III - floresta nacional` e `IV - gestão direta`."
+        },
+        {
+          "onde": "`V - comunidade local`, pág. 2",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado no inciso V contém também o inciso irmão `VI - concessão florestal`, que deveria iniciar bloco próprio."
+        },
+        {
+          "onde": "`XI - Órgão Gestor: órgão ou entidade do poder concedente`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso XI ficou fora de qualquer bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º (págs. 1-2), termine o bloco do caput `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV.\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- No Art. 2º (págs. 1-2), termine o bloco do caput `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV.\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`a) lista dos requerimentos de qualificação de Planos de Manejo Florestal Sustentável (PMFS)`, no inciso V do Art. 7º, pág. 4",
+          "tipo": "englobante",
+          "descricao": "o bloco da alínea a) contém também as alíneas `b) comunicação quando da assinatura...` e `c) relatório sintético contendo...`, que devem iniciar blocos próprios."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No inciso V do Art. 7º (pág. 4), termine o bloco de `a) lista dos requerimentos de qualificação de Planos de Manejo Florestal Sustentável (PMFS)` imediatamente antes de `b) comunicação quando da assinatura dos referidos contratos de concessão` e inicie um bloco próprio em b); termine o bloco de b) imediatamente antes de `c) relatório sintético contendo a relação das vistorias realizadas` e inicie um bloco próprio em c).\n- No Art. 2º (págs. 1-2), termine o bloco do caput `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV.\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 54,
+    "insights_aplicados": "- No inciso V do Art. 7º (pág. 4), termine o bloco de `a) lista dos requerimentos de qualificação de Planos de Manejo Florestal Sustentável (PMFS)` imediatamente antes de `b) comunicação quando da assinatura dos referidos contratos de concessão` e inicie um bloco próprio em b); termine o bloco de b) imediatamente antes de `c) relatório sintético contendo a relação das vistorias realizadas` e inicie um bloco próprio em c).\n- No Art. 2º (págs. 1-2), termine o bloco do caput `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV.\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`III - floresta nacional` e `IV - gestão direta`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "O bloco iniciado em `III - floresta nacional` contém também o inciso `IV - gestão direta`, que deve iniciar bloco próprio."
+        },
+        {
+          "onde": "`d) em até 5 (cinco) dias após assinatura dos contratos de concessão`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "A alínea d) do inciso IV do Art. 7º ficou sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- No Art. 2º (págs. 1-2), termine o bloco de `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV; em especial, termine o bloco de `III - floresta nacional` imediatamente antes de `IV - gestão direta` e inicie um bloco próprio no inciso IV.\n- No inciso IV do Art. 7º (pág. 4), inicie um bloco próprio em `d) em até 5 (cinco) dias após assinatura dos contratos de concessão: cópia em papel dos contratos de concessão`, imediatamente após o término da alínea c).\n- No inciso V do Art. 7º (pág. 4), termine o bloco de `a) lista dos requerimentos de qualificação de Planos de Manejo Florestal Sustentável (PMFS)` imediatamente antes de `b) comunicação quando da assinatura dos referidos contratos de concessão` e inicie um bloco próprio em b); termine o bloco de b) imediatamente antes de `c) relatório sintético contendo a relação das vistorias realizadas` e inicie um bloco próprio em c).\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo4.json"
+  },
+  {
+    "ciclo": 5,
+    "blocos_produzidos": 56,
+    "insights_aplicados": "- No Art. 2º (págs. 1-2), termine o bloco de `Art. 2º Para fins do disposto nesta Instrução Normativa, considera-se:` imediatamente antes de `I - floresta pública` e inicie um bloco próprio em cada inciso I, II, III e IV; em especial, termine o bloco de `III - floresta nacional` imediatamente antes de `IV - gestão direta` e inicie um bloco próprio no inciso IV.\n- No inciso IV do Art. 7º (pág. 4), inicie um bloco próprio em `d) em até 5 (cinco) dias após assinatura dos contratos de concessão: cópia em papel dos contratos de concessão`, imediatamente após o término da alínea c).\n- No inciso V do Art. 7º (pág. 4), termine o bloco de `a) lista dos requerimentos de qualificação de Planos de Manejo Florestal Sustentável (PMFS)` imediatamente antes de `b) comunicação quando da assinatura dos referidos contratos de concessão` e inicie um bloco próprio em b); termine o bloco de b) imediatamente antes de `c) relatório sintético contendo a relação das vistorias realizadas` e inicie um bloco próprio em c).\n- Termine o bloco de `V - comunidade local` imediatamente antes de `VI - concessão florestal` (pág. 2) e inicie um bloco próprio no inciso VI.\n- Inicie um bloco próprio em `XI - Órgão Gestor: órgão ou entidade do poder concedente` (pág. 2), imediatamente após o término do inciso X.\n- Termine o bloco de `Art. 5º O controle das concessões florestais será prévio e concomitante` imediatamente antes de `I - o primeiro estágio terá por objetivo verificar` (pág. 2) e inicie um bloco próprio no inciso I.\n- Inicie um bloco próprio em `e) em até 5 (cinco) dias após sua expedição, a Licença de Operação (LO)` (pág. 4), como alínea do inciso IV do Art. 7º.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao2/tcu/NORMA-20186/NORMA-20186_ciclo5.json"
+  }
+]

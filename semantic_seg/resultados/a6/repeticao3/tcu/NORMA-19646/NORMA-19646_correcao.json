@@ -1,0 +1,83 @@
+[
+  {
+    "ciclo": 1,
+    "blocos_produzidos": 73,
+    "insights_aplicados": "",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 2° Esta resolução integra a Política Corporativa...`, pág. 1",
+          "tipo": "englobante",
+          "descricao": "o bloco iniciado por Art. 2º contém também a unidade autônoma `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...`."
+        },
+        {
+          "onde": "`IV - denúncias formuladas...` até `III - peças da etapa de instrução...`, pág. 4",
+          "tipo": "sem_bloco",
+          "descricao": "ficaram sem bloco os incisos IV, V, VI e VII do Art. 6º, o `Parágrafo único. O Presidente, os Ministros e os Auditores...`, o Art. 7º e os seus incisos I, II e III."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo1.json"
+  },
+  {
+    "ciclo": 2,
+    "blocos_produzidos": 83,
+    "insights_aplicados": "- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`I - informação: conjunto de dados, textos, imagens, métodos...`, sob `Art. 3º Para os efeitos desta Resolução...`, pág. 2",
+          "tipo": "sem_bloco",
+          "descricao": "O inciso I está fora de qualquer bloco, embora seja uma unidade iniciada por marcador de inciso."
+        },
+        {
+          "onde": "`I - informação: conjunto de dados, textos, imagens, métodos...`, pág. 2",
+          "tipo": "ancora",
+          "descricao": "O bloco devolvido para o inciso I não foi localizado pelas âncoras; o texto efetivamente marcado ficou sem bloco."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:` imediatamente antes de `I - informação: conjunto de dados, textos, imagens, métodos...` e inicie um bloco próprio para esse inciso, preservando-o até antes de `II - segurança da informação...`.\n- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo2.json"
+  },
+  {
+    "ciclo": 3,
+    "blocos_produzidos": 78,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:` imediatamente antes de `I - informação: conjunto de dados, textos, imagens, métodos...` e inicie um bloco próprio para esse inciso, preservando-o até antes de `II - segurança da informação...`.\n- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`.",
+    "analise": {
+      "problemas": [
+        {
+          "onde": "`Art. 8º Cabe ao gestor da informação classificá-la...`, pág. 4",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 8º contém, sem cortes próprios, os parágrafos `§ 1º No ato da classificação da informação...` e `§ 2º O gestor da informação, ao classificá-la como sigilosa ou restrita...`."
+        },
+        {
+          "onde": "`Art. 13. O impacto da perda de integridade...`, pág. 5",
+          "tipo": "englobante",
+          "descricao": "O bloco do art. 13 contém, sem cortes próprios, os incisos `I - baixo...`, `II - médio...` e `III - alto...`."
+        }
+      ],
+      "erro_extracao": false,
+      "consistente": false,
+      "insights": "- Na pág. 2, termine o bloco de `Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:` imediatamente antes de `I - informação: conjunto de dados, textos, imagens, métodos...` e inicie um bloco próprio para esse inciso, preservando-o até antes de `II - segurança da informação...`.\n- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`.\n- Na pág. 4, termine o bloco de `Art. 8º Cabe ao gestor da informação classificá-la quanto à confidencialidade...` imediatamente antes de `§ 1º No ato da classificação da informação...` e inicie um bloco próprio para esse parágrafo; termine-o antes de `§ 2º O gestor da informação, ao classificá-la como sigilosa ou restrita...` e inicie outro bloco próprio para esse parágrafo.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` imediatamente antes de `I - baixo: quando a perda de integridade...` e inicie blocos próprios, sucessivamente, para os incisos `I - baixo...`, `II - médio...` e `III - alto...`."
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo3.json"
+  },
+  {
+    "ciclo": 4,
+    "blocos_produzidos": 83,
+    "insights_aplicados": "- Na pág. 2, termine o bloco de `Art. 3º Para os efeitos desta Resolução, e em consonância com a PCSI/TCU, entende-se por:` imediatamente antes de `I - informação: conjunto de dados, textos, imagens, métodos...` e inicie um bloco próprio para esse inciso, preservando-o até antes de `II - segurança da informação...`.\n- Termine o bloco de `Art. 2° Esta resolução integra a Política Corporativa...` imediatamente antes de `§ 1º As autoridades do Tribunal, os usuários internos e colaboradores...` (pág. 1) e inicie um bloco próprio para esse parágrafo.\n- Na pág. 4, inicie blocos próprios para `IV - denúncias formuladas...`, `V - processos administrativos disciplinares...`, `VI - dados funcionais e pessoais...`, `VII - outros assuntos considerados pelo gestor...`, `Parágrafo único. O Presidente, os Ministros e os Auditores...`, `Art. 7º Salvo manifestação contrária...` e os incisos `I - informações relacionadas...`, `II - documentação e outros dados...` e `III - peças da etapa de instrução...`.\n- Na pág. 4, termine o bloco de `Art. 8º Cabe ao gestor da informação classificá-la quanto à confidencialidade...` imediatamente antes de `§ 1º No ato da classificação da informação...` e inicie um bloco próprio para esse parágrafo; termine-o antes de `§ 2º O gestor da informação, ao classificá-la como sigilosa ou restrita...` e inicie outro bloco próprio para esse parágrafo.\n- Na pág. 5, termine o bloco de `Art. 13. O impacto da perda de integridade das informações produzidas ou custodiadas pelo Tribunal classifica-se em:` imediatamente antes de `I - baixo: quando a perda de integridade...` e inicie blocos próprios, sucessivamente, para os incisos `I - baixo...`, `II - médio...` e `III - alto...`.",
+    "analise": {
+      "problemas": [],
+      "erro_extracao": false,
+      "consistente": true,
+      "insights": ""
+    },
+    "arquivo_blocos": "resultados/a6/repeticao3/tcu/NORMA-19646/NORMA-19646_ciclo4.json"
+  }
+]
